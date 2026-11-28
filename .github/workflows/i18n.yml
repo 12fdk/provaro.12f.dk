@@ -15,6 +15,10 @@ on:
       - 'i18n/**'
       - 'tools/build-i18n.py'
       - 'assets/data/pricing.json'
+      - 'content/**'
+      - 'css/uses.css'
+      - 'tools/build-uses.py'
+      - 'tools/check-uses-catalogue.py'
       - '.github/workflows/i18n.yml'
   pull_request:
     paths:
@@ -22,6 +26,9 @@ on:
       - 'i18n/**'
       - 'tools/build-i18n.py'
       - 'assets/data/pricing.json'
+      - 'content/**'
+      - 'tools/build-uses.py'
+      - 'tools/check-uses-catalogue.py'
   workflow_dispatch:
 
 permissions:
@@ -47,3 +54,15 @@ jobs:
           python3 tools/build-i18n.py
           git diff --exit-code \
             || { echo "::error::A translated page is out of date. Run tools/build-i18n.py and commit."; exit 1; }
+
+      # The use-case pages (/uses/, /<slug>/ and their nine translations) are
+      # generated from content/uses/*.json by tools/build-uses.py.
+      - name: Is every use-case catalogue complete?
+        run: |
+          for f in content/uses/*.json; do
+            lang=$(basename "$f" .json)
+            [ "$lang" = en ] || python3 tools/check-uses-catalogue.py "$lang"
+          done
+
+      - name: Are the use-case pages what the tool would write?
+        run: python3 tools/build-uses.py --check

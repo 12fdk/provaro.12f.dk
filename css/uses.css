@@ -1,0 +1,109 @@
+/* Use-case pages (/uses/ and /<slug>/) — written by tools/build-uses.py.
+   Everything else comes from styles.css; this is only what those pages add. */
+
+.uses-hero { padding-bottom: clamp(52px, 5vw, 72px); }
+.uses-hero .lede { max-width: 48ch; }
+.uses-hero h1 { max-width: 18ch; }
+.uses-hero .hero-inner { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); }
+.uses-shot img { width: 100%; max-width: 280px; margin-inline: auto; filter: drop-shadow(0 30px 60px rgba(4, 10, 22, .5)); }
+
+.uses-crumbs {
+  padding-top: 22px;
+  font-family: var(--mono);
+  font-size: .74rem;
+  letter-spacing: .04em;
+  color: var(--ink-3);
+}
+.uses-crumbs a { color: var(--ink-2); text-decoration: none; }
+.uses-crumbs a:hover { color: var(--ink); text-decoration: underline; }
+
+.uses-problem { padding-top: clamp(40px, 5vw, 64px); }
+.uses-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr);
+  gap: clamp(32px, 6vw, 80px);
+  align-items: center;
+}
+.uses-split h2 { max-width: 20ch; }
+.uses-photo { display: grid; gap: 12px; }
+.uses-photo img { width: 100%; border-radius: 6px; box-shadow: var(--lift-2); }
+.uses-photo figcaption { font-family: var(--mono); font-size: .74rem; letter-spacing: .04em; color: var(--ink-3); }
+
+.uses-how { background: var(--ground-2); }
+.uses-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.uses-step { background: var(--paper); padding: 28px 26px 30px; display: grid; gap: 16px; align-content: start; }
+.uses-step p { margin-top: 9px; font-size: .95rem; color: var(--ink-2); }
+.uses-num {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: .8rem;
+  width: 30px; height: 30px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  border: 1.5px solid var(--markup);
+  color: var(--ink);
+}
+
+.uses-ticks { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.uses-ticks li {
+  position: relative;
+  padding: 14px 18px 14px 46px;
+  background: var(--paper);
+  border-radius: 6px;
+  box-shadow: var(--lift);
+  color: var(--ink);
+}
+.uses-ticks li::before {
+  content: "";
+  position: absolute;
+  left: 18px; top: 50%;
+  width: 14px; height: 14px;
+  margin-top: -7px;
+  border: 2px solid var(--markup);
+  border-radius: 50%;
+}
+
+.uses-faq { background: var(--ground-2); }
+
+.uses-group { font-size: clamp(1.55rem, 2.8vw, 2.1rem); margin: 0 0 22px; }
+.uses-group:not(:first-child) { margin-top: clamp(44px, 5vw, 64px); }
+.uses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
+}
+.uses-card {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  padding: 22px 22px 24px;
+  background: var(--paper);
+  border-radius: 6px;
+  box-shadow: var(--lift);
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.uses-card:hover { transform: translateY(-2px); box-shadow: var(--lift-2); }
+.uses-card .eyebrow { color: var(--blue); }
+.uses-card-text { font-size: .98rem; line-height: 1.5; color: var(--ink-2); }
+.uses-all { margin-top: 26px; }
+.uses-all a { font-weight: 600; text-decoration: none; }
+
+@media (max-width: 960px) {
+  .uses-split { grid-template-columns: 1fr; }
+  .uses-hero .hero-inner { grid-template-columns: 1fr; }
+  .uses-shot img { max-width: 210px; }
+  .uses-steps { grid-template-columns: 1fr; }
+}

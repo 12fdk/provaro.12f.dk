@@ -1,0 +1,2769 @@
+{
+  "@meta": {
+    "language": "de",
+    "note": "Translated from en.json; regenerate pages with tools/build-uses.py."
+  },
+  "ui": {
+    "nav_how": "So funktioniert’s",
+    "nav_report": "Der Bericht",
+    "nav_pricing": "Preis",
+    "nav_uses": "Einsatzbereiche",
+    "cta_start": "Bericht starten",
+    "badge_alt": "Laden im App Store",
+    "lang_aria": "Sprache",
+    "sections_aria": "Abschnitte",
+    "breadcrumb_aria": "Brotkrümelnavigation",
+    "ticks": [
+      "Einmal bezahlen",
+      "Kein Konto",
+      "Funktioniert offline"
+    ],
+    "sample": "Beispielbericht öffnen",
+    "hub_second": "So funktioniert’s",
+    "how_eyebrow": "Mit Provaro",
+    "how_h2": "Drei Schritte, vor Ort, in unter einer Minute",
+    "faq_eyebrow": "Fragen",
+    "faq_h2": "Was zuerst gefragt wird",
+    "related_eyebrow": "Auch genutzt für",
+    "related_h2": "Derselbe Bericht, andere Aufträge",
+    "all_link": "Alle Einsatzbereiche ansehen",
+    "photo_alt": "Ein Baustellenfoto mit rotem Kreis und Pfeil auf dem Detail, auf das es ankommt",
+    "photo_caption": "Vor Ort markiert. Das Originalfoto bleibt unverändert.",
+    "shot_alt": {
+      "markup": "Markierungsansicht in Provaro: Pfeile und Kreise auf einem Baustellenfoto",
+      "document-preview": "PDF-Vorschau in Provaro mit dem fertigen Bericht und seiner Dateigröße",
+      "report-editor": "Berichtseditor in Provaro: Fotos in Abschnitten mit Bildunterschriften",
+      "report-library": "Berichtsarchiv in Provaro, durchsuchbar nach Adresse"
+    },
+    "close_h2": "Der Auftrag ist erst fertig, wenn der Papierkram fertig ist.",
+    "close_lede": "Für iPhone und iPad. Berichte erstellen, markieren und versenden ist kostenlos – ohne Ablaufdatum. Einmal {pro}, und Ihr eigenes Logo steht auf jeder Seite. Kein Abo, kein Konto, funktioniert auch ohne Netz.",
+    "fineprint": "Auf dieser Seite gibt es keine Werbung. Besuche zählen wir auf unserem eigenen Server, ohne Cookies.",
+    "footer_tag": "Fotoberichte für Handwerker",
+    "footer_home": "Startseite",
+    "footer_faq": "Fragen",
+    "footer_privacy": "Datenschutzerklärung"
+  },
+  "hub": {
+    "title": "Fotodokumentation für Handwerker – Einsatzbereiche | Provaro",
+    "description": "Vorher-Nachher-Fotos, Mängelliste, Abnahmeprotokoll, Wohnungsübergabe, Schadensbericht, Servicebericht und mehr – in unter einer Minute auf dem iPhone.",
+    "eyebrow": "Einsatzbereiche",
+    "h1": [
+      "Eine App.",
+      "Für jeden Auftrag, der einen Nachweis braucht."
+    ],
+    "lede": "Überall, wo später jemand fragt: „Wie sah das vorher aus?“, beantwortet ein datiertes PDF mit Ihren Fotos, Ihren Pfeilen und Ihrem Namen die Frage. Für diese Aufträge wird Provaro genutzt.",
+    "shot": "document-preview"
+  },
+  "groups": [
+    {
+      "name": "Die eigene Arbeit nachweisen",
+      "slugs": [
+        "before-and-after-photo-report",
+        "job-completion-report",
+        "hidden-work-photo-documentation",
+        "construction-progress-report",
+        "service-report-app",
+        "pest-control-report"
+      ]
+    },
+    {
+      "name": "Vorher und nachher, draußen und unterwegs",
+      "slugs": [
+        "cleaning-report",
+        "exterior-cleaning-before-and-after",
+        "landscaping-photo-report",
+        "tree-survey-photos",
+        "graffiti-removal-report",
+        "car-detailing-before-and-after"
+      ]
+    },
+    {
+      "name": "Abnahme und Mängel",
+      "slugs": [
+        "punch-list-app",
+        "snagging-list-app",
+        "change-order-photos",
+        "warranty-callback-photos",
+        "quality-control-documentation"
+      ]
+    },
+    {
+      "name": "Begehungen und Gutachten",
+      "slugs": [
+        "site-survey-report",
+        "roof-inspection-report",
+        "damp-and-mould-report",
+        "property-inspection-report",
+        "facility-inspection-report",
+        "fire-door-inspection-photos"
+      ]
+    },
+    {
+      "name": "Schäden, Kautionen und Ansprüche",
+      "slugs": [
+        "insurance-damage-report",
+        "rental-inspection-report",
+        "airbnb-damage-claim-photos",
+        "moving-inventory-photos",
+        "equipment-hire-condition-report",
+        "vehicle-damage-photos"
+      ]
+    },
+    {
+      "name": "Installateure",
+      "slugs": [
+        "solar-installation-photo-report",
+        "ev-charger-installation-photos",
+        "heat-pump-installation-photos",
+        "window-door-installation-photos",
+        "flooring-tiling-photo-report",
+        "kitchen-bathroom-fitting-report",
+        "alarm-cctv-installation-report"
+      ]
+    },
+    {
+      "name": "Hausbesitzer, Käufer und Mieter",
+      "slugs": [
+        "home-buyer-walkthrough",
+        "renovation-photo-record",
+        "tenant-repair-request-photos",
+        "party-wall-condition-photos"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "slug": "before-and-after-photo-report",
+      "ct": "u-before-after",
+      "shot": "document-preview",
+      "title": "Vorher-Nachher-Fotos als PDF-Bericht – App | Provaro",
+      "description": "Vorher-Nachher-Fotos nebeneinander im PDF mit Ihrem Logo, vor Ort in unter einer Minute. Für Maler, Reinigung, Garten- und Landschaftsbau.",
+      "card": "Zwei Fotos pro Seite zeigen den Unterschied auf einen Blick, mit Ihrem Namen auf jeder Seite.",
+      "eyebrow": "Vorher-Nachher-Fotos",
+      "h1": [
+        "Zeigen Sie, wie es vorher aussah.",
+        "Und dann, was Sie gemacht haben."
+      ],
+      "lede": "Sobald alles repariert ist, hat der Kunde vergessen, wie es vorher aussah. Ein Vorher-Nachher-Bericht hält es ihm vor Augen: beide Fotos nebeneinander auf einer Seite, beschriftet, datiert und mit Ihrem Logo.",
+      "problem": {
+        "h2": "Das „Nachher“ wirkt erst neben dem „Vorher“",
+        "p": [
+          "Ein frisch gestrichenes Zimmer, ein aufgeräumter Garten, ein entfetteter Backofen: Das Ergebnis sieht normal aus, und normal fällt niemandem auf. Die Arbeit dahinter sieht man nur im Vergleich zum Zustand vor Ihrer Ankunft.",
+          "Die Fotos gibt es meistens schon. Sie liegen in der Fotomediathek zwischen Urlaubsbildern und einem Screenshot einer Teilenummer. Niemand scrollt da durch, und der Kunde sieht sie nie nebeneinander."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "„Vorher“ fotografieren, wenn Sie ankommen",
+          "p": "Neuen Bericht öffnen und den Raum durchgehen, ohne die Kamera zu verlassen. Jedes Foto landet direkt im Auftrag, bereit für eine Bildunterschrift."
+        },
+        {
+          "h3": "„Nachher“ vom selben Standpunkt",
+          "p": "Stellen Sie sich wieder an dieselbe Stelle, gleicher Winkel, und fügen Sie die fertigen Fotos zum selben Auftrag hinzu. Ein Pfeil oder Kreis zeigt auf das, was sich geändert hat."
+        },
+        {
+          "h3": "Zwei Fotos pro Seite wählen und senden",
+          "p": "Mit zwei Fotos pro Seite stehen Vorher und Nachher nebeneinander. PDF prüfen und noch vor Ort per WhatsApp, iMessage oder E-Mail senden."
+        }
+      ],
+      "list": {
+        "h2": "Was einen Vorher-Nachher-Bericht überzeugend macht",
+        "intro": "Der Vergleich verkauft – also muss er fair sein.",
+        "items": [
+          "Gleicher Winkel, gleicher Bildausschnitt für beide Fotos, vom selben Standpunkt aus.",
+          "Übersichtsfotos vom ganzen Raum oder Garten, dann Nahaufnahmen der Details, die Zeit gekostet haben.",
+          "Eine Bildunterschrift, die in einfachen Worten sagt, was sich geändert hat: „Zwei Anstriche, Decke und Wände, Risse verspachtelt.“",
+          "Ein Paar pro Seite, damit der Kunde eine einzelne Seite an den Nachbarn weiterleiten kann.",
+          "Ihr Firmenname und Ihr Bewertungslink unten auf der Seite – dort, wo die Empfehlung beginnt."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich Vorher- und Nachher-Fotos auf dieselbe Seite setzen?",
+          "a": "Ja. Das Layout mit zwei Fotos pro Seite stellt sie nebeneinander, sodass Vorher und Nachher zusammenstehen. Außerdem gibt es ein Foto pro Seite und ein Raster."
+        },
+        {
+          "q": "Welche Gewerke nutzen Vorher-Nachher-Berichte?",
+          "a": "Maler und Lackierer, Gebäudereiniger, Garten- und Landschaftsbauer, Fassaden- und Dachrinnenreinigung, Fliesenleger, Teppich- und Polsterreinigung, Fahrzeugaufbereiter – und alle, deren Ergebnis nach getaner Arbeit ganz normal aussieht."
+        },
+        {
+          "q": "Kostet das etwas?",
+          "a": "Berichte erstellen, markieren und versenden ist kostenlos und läuft nicht ab. Einmal {pro}, und Ihr Logo und Ihre Firmendaten stehen auf jeder Seite, dazu kommt die iCloud-Synchronisierung."
+        }
+      ],
+      "related": [
+        "cleaning-report",
+        "construction-progress-report",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "punch-list-app",
+      "ct": "u-punch-list",
+      "shot": "markup",
+      "title": "Mängelliste mit Fotos als PDF – App für die Baustelle | Provaro",
+      "description": "Baustelle begehen, jeden offenen Punkt fotografieren, einkreisen und die Mängelliste noch vor Ort als PDF senden. iPhone und iPad, offline, einmal bezahlen.",
+      "card": "Baustelle begehen, jeden offenen Punkt einkreisen, ein PDF senden, das Team und Bauherr verstehen.",
+      "eyebrow": "Mängellisten",
+      "h1": [
+        "Einmal über die Baustelle.",
+        "Mit versendeter Mängelliste zurück."
+      ],
+      "lede": "Jeder offene Punkt fotografiert, eingekreist und beschriftet, in einem PDF, das Ihr Team und der Bauherr gleichermaßen verstehen. Kein Zettel, den Sie im Transporter abtippen, und keine Liste, die nur der versteht, der sie geschrieben hat.",
+      "problem": {
+        "h2": "Über eine Mängelliste in Worten wird in Worten gestritten",
+        "p": [
+          "„Flur nachstreichen“ heißt für den Maler eine Macke, für den Bauherrn die ganze Wand. Eine Liste aus Sätzen lässt jeden Punkt offen für Auslegung, und die letzten zehn Prozent ziehen sich, während alle diskutieren, was gemeint war.",
+          "Ein Foto mit einem Kreis beendet die Diskussion. Es zeigt genau, welche Macke, welche Steckdosenabdeckung, welche Fuge – und dasselbe Dokument zeigt eine Woche später, dass es erledigt ist."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Mit offener Kamera durch die Baustelle",
+          "p": "Raum für Raum jeden offenen Punkt fotografieren. Die Fotos in Abschnitte sortieren, damit die Liste dem Gebäude folgt."
+        },
+        {
+          "h3": "Einkreisen und in einer Zeile benennen",
+          "p": "Ein Pfeil oder Kreis genau auf die Stelle, eine Bildunterschrift in Ihren eigenen Worten. Mit gespeicherten Textbausteinen wird „Silikonfuge an der Wanne erneuern“ zu einem Tipp."
+        },
+        {
+          "h3": "An den senden, der es erledigen muss",
+          "p": "Ein PDF an den Subunternehmer, dasselbe PDF an den Bauherrn. Wenn alles erledigt ist, Bericht duplizieren und die Nacharbeiten fotografieren."
+        }
+      ],
+      "list": {
+        "h2": "Was auf eine Mängelliste mit Fotos gehört",
+        "intro": "Ziel ist, dass niemand zurückkommen und fragen muss, welcher Punkt gemeint war.",
+        "items": [
+          "Ein Punkt pro Foto, der Mangel eingekreist statt beschrieben.",
+          "Erst ein Übersichtsfoto, wenn der Punkt schwer zu finden ist, dann die Nahaufnahme.",
+          "Abschnitte in der Reihenfolge der Begehung: Küche, Bad, Außenbereich, Garage.",
+          "Eine kurze Bildunterschrift, die die Lösung nennt, nicht das Problem: „Gesprungene Abdeckung tauschen.“",
+          "Adresse und Datum auf dem Deckblatt, damit die Liste zu einem Auftrag an einem Tag gehört."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ist Provaro eine vollständige Mängelmanagement-Software?",
+          "a": "Nein. Es gibt keine Zuständigkeiten, keinen Status und keine Fristen. Provaro erstellt das Dokument: fotografierte, markierte Punkte in einem PDF, das Sie an jeden senden können. Für Einzelunternehmer und kleine Teams ist das meistens genau der Teil, der gefehlt hat."
+        },
+        {
+          "q": "Funktioniert das im Rohbau ohne WLAN?",
+          "a": "Ja. Fotografieren, Markieren und das PDF laufen komplett auf dem Handy. Senden Sie die Liste, sobald Sie wieder Netz haben."
+        },
+        {
+          "q": "Brauchen Subunternehmer und Bauherr die App?",
+          "a": "Nein. Sie bekommen ein normales PDF, das sich auf jedem Handy und Computer öffnen lässt."
+        }
+      ],
+      "related": [
+        "snagging-list-app",
+        "change-order-photos",
+        "construction-progress-report"
+      ]
+    },
+    {
+      "slug": "snagging-list-app",
+      "ct": "u-snagging",
+      "shot": "markup",
+      "title": "Abnahmeprotokoll mit Fotos – Mängel bei Abnahme als PDF | Provaro",
+      "description": "Jeden Mangel bei der Abnahme fotografieren, einkreisen und ein datiertes PDF übergeben – für Neubau, Sanierung und Übergabe. Offline, ohne Konto, einmal zahlen.",
+      "card": "Ein datiertes Abnahmeprotokoll mit jedem Mangel eingekreist, bereit zur Übergabe.",
+      "eyebrow": "Abnahme",
+      "h1": [
+        "Jeder Mangel eingekreist.",
+        "Ein Bericht bei der Abnahme."
+      ],
+      "lede": "Ob Sie als Handwerker eine Sanierung abschließen oder als Bauherr den Neubau abnehmen: Eine Mängelliste mit dem Mangel eingekreist auf dem Foto ist die Version, die niemand falsch verstehen kann.",
+      "problem": {
+        "h2": "Einen Mangel, den keiner findet, behebt auch keiner",
+        "p": [
+          "„Farbe auf Sockelleiste, Schlafzimmer 2“ schickt den Maler auf Suche durchs ganze Zimmer. Mal vierzig Punkte, und der Abnahmetermin wird zum zweiten Auftrag.",
+          "Ein datierter Bericht zählt auch nach der Schlüsselübergabe. Wurde ein Mangel bei der Abnahme festgehalten, war er da, bevor der Eigentümer eingezogen ist – und der Bericht belegt das."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Raum für Raum begehen",
+          "p": "Pro Raum einen Abschnitt anlegen und jeden Mangel fotografieren, ohne die Kamera zu verlassen. Fotos, die Sie vorher gemacht haben, holen Sie aus der Fotomediathek dazu."
+        },
+        {
+          "h3": "Mangel einkreisen, Lösung benennen",
+          "p": "Pfeile, Kreise und Textfelder sitzen genau auf dem Kratzer, der Fuge oder der Abplatzung. Ihr Originalfoto bleibt darunter unverändert."
+        },
+        {
+          "h3": "Ein datiertes PDF übergeben",
+          "p": "Ein Deckblatt mit Adresse und Datum, dann ein oder mehrere Mängel pro Seite. Direkt an der Tür senden oder ausdrucken."
+        }
+      ],
+      "list": {
+        "h2": "Worauf Sie bei der Abnahme achten sollten",
+        "intro": "Die üblichen Verdächtigen, Raum für Raum.",
+        "items": [
+          "Malerarbeiten: Läufer, Fehlstellen, Farbe auf Steckdosen, Glas und Sockelleisten.",
+          "Tischlerarbeiten: Türen, die schleifen oder nicht schließen, Fugen an Zargen, beschädigte Arbeitsplatten.",
+          "Fliesen und Silikon: gesprungene Fliesen, ungleichmäßige Fugen, fehlendes oder unsauberes Silikon.",
+          "Fenster und Türen: zerkratztes Glas, schwergängige Griffe, undichte Dichtungen.",
+          "Haustechnik: lose Steckdosen, fehlende Abdeckungen, Lecks unter Waschbecken, Heizkörper, die kalt bleiben.",
+          "Außen: beschädigtes Mauerwerk, verstopfte Dachrinnen, unfertige Wege und Zäune."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich als Bauherr damit die Mängel beim Neubau festhalten?",
+          "a": "Ja. Nichts in der App setzt voraus, dass Sie Handwerker sind. Die kostenlose Version erstellt den kompletten Bericht – nur ohne Logo."
+        },
+        {
+          "q": "Ist das Abnahmeprotokoll datiert?",
+          "a": "Ja. Der Bericht trägt sein Datum und, wenn Sie sie eintragen, die Adresse des Objekts und eine Karte."
+        },
+        {
+          "q": "Kann ich die Nacharbeiten später festhalten?",
+          "a": "Bericht duplizieren, jeden Punkt nach der Behebung neu fotografieren und die abgeschlossene Version senden."
+        }
+      ],
+      "related": [
+        "punch-list-app",
+        "rental-inspection-report",
+        "construction-progress-report"
+      ]
+    },
+    {
+      "slug": "rental-inspection-report",
+      "ct": "u-rental",
+      "shot": "report-editor",
+      "title": "Wohnungsübergabeprotokoll mit Fotos – Einzug und Auszug | Provaro",
+      "description": "Wohnung bei Einzug und Auszug fotografieren, Vorschäden markieren und ein datiertes PDF für die Kaution behalten. Für Vermieter, Hausverwaltungen und Mieter.",
+      "card": "Fotos bei Einzug und Auszug in einem datierten PDF, für den Streit um die Kaution.",
+      "eyebrow": "Wohnungsübergabe",
+      "h1": [
+        "Der Streit um die Kaution,",
+        "geklärt mit einem Foto."
+      ],
+      "lede": "Fotografieren Sie die Wohnung beim Einzug, kreisen Sie die vorhandenen Schäden ein und behalten Sie ein datiertes PDF. Beim Auszug machen Sie es noch einmal – und die beiden Berichte zeigen, was sich geändert hat.",
+      "problem": {
+        "h2": "Jeder Streit um die Kaution dreht sich darum, wie es vorher aussah",
+        "p": [
+          "Ein Jahr später weiß niemand mehr, ob die Brandstelle auf der Arbeitsplatte beim Einzug schon da war. Ohne Nachweis rät der Vermieter und der Mieter widerspricht, oder umgekehrt.",
+          "Ein Übergabeprotokoll mit eingekreisten Vorschäden, noch am selben Tag an die andere Seite geschickt, nimmt das Raten raus. Es hilft dem, der es erstellt: dem Vermieter, der seine Wohnung schützt, oder dem Mieter, der seine Kaution schützt."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Beim Einzug Raum für Raum",
+          "p": "Ein Abschnitt pro Raum. Erst das Übersichtsfoto, dann jede vorhandene Macke, jeden Fleck, jede Abplatzung – eingekreist, damit man sie wiederfindet."
+        },
+        {
+          "h3": "Am selben Tag an die andere Seite senden",
+          "p": "Schicken Sie das PDF sofort an den Mieter oder Vermieter. Ein Bericht, den beide Seiten am ersten Tag bekommen haben, ist schwer anzufechten."
+        },
+        {
+          "h3": "Beim Auszug wiederholen",
+          "p": "Einzugsbericht duplizieren und jeden Raum vom selben Standpunkt neu fotografieren. Neue Schäden fallen neben den alten sofort auf."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Übergabeprotokoll beim Einzug zeigen sollte",
+        "intro": "Die meisten Streitfälle drehen sich um dieselben paar Dinge.",
+        "items": [
+          "Wände und Decken: Flecken, Löcher, Macken und Anzeichen von Feuchtigkeit.",
+          "Böden und Teppiche: Flecken, Brandstellen, Abnutzung in Türbereichen.",
+          "Küche: Arbeitsplatten, Kochfeld, Backofen innen, Kühlschrankdichtungen, Schranktüren.",
+          "Bad: Silikon, Fugen, Kalk, Zustand von WC und Wanne.",
+          "Fenster und Türen: gesprungenes Glas, kaputte Schlösser und Griffe.",
+          "Zählerstände und Rauchmelder, mit dem Foto als Nachweis."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Können auch Mieter das nutzen, nicht nur Vermieter?",
+          "a": "Ja. Ein Mieter, der die Wohnung beim Einzug fotografiert und den Bericht per E-Mail an den Vermieter schickt, ist genauso abgesichert wie eine Hausverwaltung."
+        },
+        {
+          "q": "Steht die Adresse der Wohnung im Bericht?",
+          "a": "Ja. Adresse mit einem Tipp hinzufügen, dann kann der Bericht auch eine Karte des Standorts enthalten."
+        },
+        {
+          "q": "Ist das eine komplette Software für Hausverwaltungen?",
+          "a": "Nein. Es gibt keine Vorlagen, keine Unterschriften und kein Mieterportal. Es ist der schnellste Weg zu einer klaren, datierten Fotodokumentation – und genau darauf kommt es im Streitfall an."
+        }
+      ],
+      "related": [
+        "airbnb-damage-claim-photos",
+        "damp-and-mould-report",
+        "snagging-list-app"
+      ]
+    },
+    {
+      "slug": "insurance-damage-report",
+      "ct": "u-damage",
+      "shot": "markup",
+      "title": "Schadensbericht für die Versicherung – Fotos als PDF | Provaro",
+      "description": "Wasser-, Sturm-, Brand- oder Unfallschäden mit markierten Fotos im datierten PDF dokumentieren, das die Versicherung versteht. Vor Ort, offline, in Minuten.",
+      "card": "Sturm-, Wasser- oder Unfallschaden in einem datierten PDF, das die Versicherung versteht.",
+      "eyebrow": "Schadensberichte",
+      "h1": [
+        "Den Schaden fotografieren,",
+        "bevor aufgeräumt wird."
+      ],
+      "lede": "Versicherung, Gutachter oder Vermieter wollen sehen, was passiert ist, bevor die Reparatur beginnt. Ein Schadensbericht mit Ursache und Ausmaß eingekreist auf den Fotos liefert genau das in einer Datei.",
+      "problem": {
+        "h2": "Die Beweise verschwinden, sobald die Reparatur beginnt",
+        "p": [
+          "Die Decke kommt runter, der nasse Putz landet im Container, die kaputten Fliesen werden zusammengefegt. Nach der Notsicherung gibt es den Schaden nur noch auf den Fotos – und nur so deutlich, wie sie gemacht wurden.",
+          "Vierzig unbeschriftete Fotos in einer E-Mail bremsen die Schadensregulierung. Ein kurzer, geordneter Bericht – woher es kam, wie weit es reicht, was entfernt werden musste – lässt die Gegenseite den Schaden verstehen, ohne Sie anrufen zu müssen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Mit der Ursache anfangen",
+          "p": "Das geplatzte Rohr, die fehlenden Ziegel, die undichte Dichtung. Einkreisen, beschriften – und schon ist es Seite eins des Berichts."
+        },
+        {
+          "h3": "Dann das Ausmaß",
+          "p": "Raum für Raum nach außen arbeiten. Pfeile zeigen, wie weit das Wasser gelaufen ist; ein Textfeld nennt die Höhe oder Ihren Feuchtemesswert."
+        },
+        {
+          "h3": "Dann die Notsicherung",
+          "p": "Fotografieren Sie, was Sie getan haben, damit es nicht schlimmer wird. Senden Sie das PDF an den Kunden, der es an seine Versicherung weiterleitet."
+        }
+      ],
+      "list": {
+        "h2": "Was die Versicherung meistens sehen will",
+        "intro": "Keine Rechtsberatung – nur das, was einen Schaden leicht nachvollziehbar macht.",
+        "items": [
+          "Die Schadensursache, aus der Nähe, vor der Reparatur.",
+          "Das Ausmaß: jeder betroffene Raum, jede Wand, Decke und jeder Boden.",
+          "Beschädigtes Inventar oder Einbauten, mit etwas im Bild als Größenvergleich.",
+          "Notreparaturen oder Sicherungsmaßnahmen, und warum sie nötig waren.",
+          "Adresse und Datum im Bericht, damit er zu einem Schadensereignis gehört."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Können Hausbesitzer das für ihren eigenen Schadensfall nutzen?",
+          "a": "Ja. Die kostenlose Version erstellt, markiert und exportiert den kompletten Bericht."
+        },
+        {
+          "q": "Enthält der Bericht einen Standort?",
+          "a": "Wenn Sie die Adresse des Auftrags eintragen, kann der Bericht eine Karte enthalten, wo der Schaden ist."
+        },
+        {
+          "q": "Verändern die Markierungen meine Originalfotos?",
+          "a": "Nein. Pfeile und Kreise werden für das PDF darübergelegt; das Originalfoto bleibt genau so, wie die Kamera es gespeichert hat."
+        }
+      ],
+      "related": [
+        "damp-and-mould-report",
+        "roof-inspection-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "hidden-work-photo-documentation",
+      "ct": "u-hidden-work",
+      "shot": "markup",
+      "title": "Fotos vor dem Verschließen – Rohre, Leitungen | Provaro",
+      "description": "Rohre, Leitungen, Dämmung und Abdichtung fotografieren, bevor Putz, Estrich oder Trockenbau kommen. Ein datiertes PDF zeigt, was in der Wand steckt.",
+      "card": "Rohre, Kabel und Abdichtung fotografiert, bevor der Putz draufkommt.",
+      "eyebrow": "Vor dem Verschließen",
+      "h1": [
+        "Ist der Putz erst drauf,",
+        "bleibt nur noch das Foto."
+      ],
+      "lede": "Rohrleitungen, Kabelwege, Dämmung, Abdichtung, Befestigungen: Die wichtigste Arbeit auf der Baustelle sieht später keiner mehr. Fotografieren Sie sie, bevor sie verschwindet, und geben Sie dem Kunden einen Bericht, der zeigt, was in der Wand steckt.",
+      "problem": {
+        "h2": "Sechs Monate später streiten Sie aus dem Gedächtnis",
+        "p": [
+          "Ein Leck taucht auf, und jemand fragt, ob die Verbindung richtig gemacht wurde. Eine Steckdose fällt aus, und jemand fragt, wie das Kabel verlegt ist. Ohne Nachweis hilft nur, die Wand aufzumachen.",
+          "Ein datierter Fotobericht vom Tag, bevor die Platten draufkamen, beantwortet die Frage für Sie. Und er zeigt dem nächsten Handwerker, wo das Rohr verläuft, bevor er hineinbohrt."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografieren, sobald es fertig ist",
+          "p": "Bevor der Putzer kommt, bevor der Estrich reinkommt. Übersichtsfotos für das Wo, Nahaufnahmen für das Wie."
+        },
+        {
+          "h3": "Markieren, worauf es ankommt",
+          "p": "Pfeile entlang der Leitung, ein Kreis um die Verbindung, ein Textfeld mit Tiefe oder Rohrdurchmesser. Messen Sie von etwas Festem im Raum aus."
+        },
+        {
+          "h3": "Mit dem Auftrag übergeben",
+          "p": "Schicken Sie den Bericht am Ende des Tages an den Kunden. Er liegt auf seinem Handy, wenn sich das nächste Mal jemand fragt, was in der Wand ist."
+        }
+      ],
+      "list": {
+        "h2": "Arbeiten, die vor dem Verschließen fotografiert gehören",
+        "intro": "Alles, was hinter einer Platte, unter dem Boden oder in der Wand landet, gehört in den Bericht.",
+        "items": [
+          "Wasser- und Heizungsrohre, Verbindungen und Absperrventile.",
+          "Kabelwege, Unterputzdosen, Abzweigdosen und Installationszonen.",
+          "Fußbodenheizung vor dem Estrich.",
+          "Abdichtung in Nassräumen und Duschen.",
+          "Dämmung, Dampfbremse und Brandschutz.",
+          "Tragende Befestigungen, Stürze und Stahlträger vor dem Verkleiden."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Für wen ist das?",
+          "a": "Installateure, Elektriker, Heizungsbauer, Bauunternehmen, Badsanierer und alle, deren beste Arbeit am Ende unsichtbar ist."
+        },
+        {
+          "q": "Kann ich die Fotos in denselben Bericht wie das fertige Ergebnis packen?",
+          "a": "Ja. Rohinstallation in einen Abschnitt, den fertigen Raum in einen anderen – so erzählt ein Bericht die ganze Geschichte."
+        },
+        {
+          "q": "Funktioniert das im Gebäude ohne Netz?",
+          "a": "Ja. Alles läuft auf dem Handy; nichts wartet auf einen Upload."
+        }
+      ],
+      "related": [
+        "construction-progress-report",
+        "before-and-after-photo-report",
+        "solar-installation-photo-report"
+      ]
+    },
+    {
+      "slug": "construction-progress-report",
+      "ct": "u-progress",
+      "shot": "report-library",
+      "title": "Baufortschritt dokumentieren – Baudokumentation | Provaro",
+      "description": "Schicken Sie dem Bauherrn am Ende jedes Tages oder jeder Woche einen Fotobericht zum Baufortschritt, mit Ihrem Namen auf jeder Seite. iPhone und iPad, offline.",
+      "card": "Ein Fotobericht pro Tag oder Woche, damit der Bauherr nie anrufen und fragen muss.",
+      "eyebrow": "Baufortschritt",
+      "h1": [
+        "„Wie läuft’s?“ beantworten,",
+        "bevor jemand fragt."
+      ],
+      "lede": "Wer eine Sanierung bezahlt, will sehen, wie es vorangeht – vor allem, wenn er nicht dabei ist. Ein kurzer Fotobericht am Ende des Tages oder der Woche leistet genau das und kostet Sie weniger Zeit als der Anruf, den er ersetzt.",
+      "problem": {
+        "h2": "Funkstille macht Bauherren nervös",
+        "p": [
+          "Wenn der Kunde den ganzen Tag arbeitet und Sie bei ihm auf der Baustelle sind, kommt er nach Hause zu Staub und hat keine Ahnung, wofür er bezahlt. Aus der Sorge werden Anrufe, Nachrichten und unangekündigte Besuche.",
+          "Ein regelmäßiger Bericht verändert das Verhältnis. Der Kunde sieht Fortschritt, sieht Sorgfalt und hat etwas, das er zu Hause zeigen kann – und Sie haben eine datierte Baudokumentation, Bauabschnitt für Bauabschnitt."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ein Bericht pro Termin oder Woche",
+          "p": "Den Bericht der Vorwoche als Vorlage duplizieren – Adresse, Deckblatt und Layout stehen schon."
+        },
+        {
+          "h3": "Fotografieren, was sich geändert hat",
+          "p": "Die neue Wand, die Rohinstallation, die eingetroffene Lieferung. Je eine Bildunterschrift, gespeicherte Textbausteine für die, die Sie jedes Mal schreiben."
+        },
+        {
+          "h3": "Beim Abschließen senden",
+          "p": "Mit dem Raster passt auch ein voller Tag auf ein, zwei Seiten. Per WhatsApp senden, bevor Sie nach Hause fahren."
+        }
+      ],
+      "list": {
+        "h2": "Was in einen Bericht zum Baufortschritt gehört",
+        "intro": "Kurz ist in Ordnung. Regelmäßig ist wichtiger als ausführlich.",
+        "items": [
+          "Was heute erledigt wurde, ein Foto pro Arbeitsschritt.",
+          "Alles, was Sie vorgefunden haben und was den Plan ändert – fotografiert, nicht nur erwähnt.",
+          "Lieferungen und Material auf der Baustelle.",
+          "Wie es weitergeht und wann Sie wiederkommen.",
+          "Arbeiten, die als Nächstes verschlossen werden – fotografiert, bevor es so weit ist."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich einen Bericht als Vorlage wiederverwenden?",
+          "a": "Ja. Bericht duplizieren, Kunde, Adresse und Layout behalten und die neuen Fotos einfügen."
+        },
+        {
+          "q": "Finde ich alte Berichte zu einer Baustelle wieder?",
+          "a": "Das Berichtsarchiv ist nach Adresse und Titel durchsuchbar, und Sie können Aufträge sortieren und archivieren."
+        },
+        {
+          "q": "Kann ich auf dem iPhone anfangen und auf dem iPad weitermachen?",
+          "a": "Mit Pro synchronisieren sich die Berichte über Ihre eigene iCloud zwischen iPhone und iPad."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "change-order-photos",
+        "punch-list-app"
+      ]
+    },
+    {
+      "slug": "service-report-app",
+      "ct": "u-service",
+      "shot": "document-preview",
+      "title": "Servicebericht und Arbeitsbericht mit Fotos – App | Provaro",
+      "description": "Jeden Service- oder Wartungstermin mit einem Fotobericht abschließen: was geprüft, gefunden und gemacht wurde. Vor der Abfahrt gesendet. Kein Abo.",
+      "card": "Was Sie geprüft, gefunden und gemacht haben – gesendet, bevor Sie losfahren.",
+      "eyebrow": "Serviceberichte",
+      "h1": [
+        "Der Einsatz dauerte eine Stunde.",
+        "Der Bericht dauert eine Minute."
+      ],
+      "lede": "Heizungswartung, Klimaservice, Schädlingsbekämpfung, Dachrinnenreinigung, Prüfung der Alarmanlage: Der Kunde war nicht dabei. Ein Servicebericht mit Fotos zeigt ihm, wofür er bezahlt hat.",
+      "problem": {
+        "h2": "Die Rechnung sagt, was es kostet. Nicht, was Sie getan haben.",
+        "p": [
+          "Bei Wartungen und wiederkehrenden Einsätzen ist der Kunde oft nicht zu Hause. Er sieht nur eine Rechnung, und mit der Zeit sieht eine Rechnung ohne etwas dahinter nach Geld für nichts aus.",
+          "Ein Servicebericht – was Sie geprüft haben, welchen Verschleiß Sie gefunden haben, welches Teil Sie getauscht haben – macht den Einsatz sichtbar. Und Sie haben eine Historie, wenn Sie das nächste Mal zur selben Adresse gerufen werden."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Beim Arbeiten fotografieren",
+          "p": "In der Kamera bleiben und jeden Arbeitsschritt fotografieren. Gespeicherte Textbausteine füllen die Routine-Beschriftungen."
+        },
+        {
+          "h3": "Markieren, was Aufmerksamkeit braucht",
+          "p": "Den korrodierten Anschluss oder den verschlissenen Riemen einkreisen, damit der Kunde sieht, warum Sie etwas empfehlen."
+        },
+        {
+          "h3": "Vor der Abfahrt senden",
+          "p": "Das PDF geht an den Kunden, den Vermieter oder das Facility Management – auf dem Weg, über den Sie sowieso mit ihnen schreiben."
+        }
+      ],
+      "list": {
+        "h2": "Was ein guter Servicebericht zeigt",
+        "intro": "Genug, dass der Kunde den Einsatz jemand anderem erklären könnte.",
+        "items": [
+          "Die Anlage im vorgefundenen Zustand, mit fotografiertem Typenschild.",
+          "Jede Prüfung, die Sie gemacht haben, ein Foto und eine Zeile.",
+          "Alles Verschlissene, Beschädigte oder kurz vor dem Ausfall, eingekreist.",
+          "Getauschte Teile: das alte neben dem neuen.",
+          "Eine Empfehlung, falls es eine gibt, mit dem Foto, das sie begründet."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Für welche Einsätze wird das genutzt?",
+          "a": "Wartung von Heizung und Wärmepumpe, Klima- und Lüftungsservice, Schädlingsbekämpfung, Dachrinnen- und Dachreinigung, Prüfung von Alarm- und Brandschutztechnik, Poolservice, Gerätereparatur und Hausmeisterrundgänge."
+        },
+        {
+          "q": "Finde ich den letzten Bericht für dieselbe Adresse?",
+          "a": "Ja. Suchen Sie im Berichtsarchiv nach der Adresse, um zu sehen, was Sie beim letzten Mal gemacht haben."
+        },
+        {
+          "q": "Gibt es eine monatliche Gebühr?",
+          "a": "Nein. Berichte erstellen und senden ist kostenlos. Einmal {pro} für Ihr Logo und die iCloud-Synchronisierung."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "cleaning-report",
+        "roof-inspection-report"
+      ]
+    },
+    {
+      "slug": "change-order-photos",
+      "ct": "u-change-order",
+      "shot": "markup",
+      "title": "Nachtrag mit Fotos belegen – Mehrarbeit dokumentieren | Provaro",
+      "description": "Taucht auf der Baustelle etwas auf, das nicht im Angebot stand: fotografieren, markieren, sofort senden. Nachträge mit Foto belegt, nicht aus dem Gedächtnis.",
+      "card": "Das morsche Holz hinter den Fliesen, fotografiert und gesendet, bevor Sie den Nachtrag stellen.",
+      "eyebrow": "Nachträge",
+      "h1": [
+        "Das Angebot sagte das eine.",
+        "Die Wand sagte etwas anderes."
+      ],
+      "lede": "Morsche Balken unter dem Boden, eine alte Leitung, die raus muss, ein Rohr an der falschen Stelle. Wenn auf der Baustelle etwas auftaucht, das nicht im Angebot stand, muss der Kunde es sehen, bevor er bereit ist, dafür zu zahlen.",
+      "problem": {
+        "h2": "Nachträge werden nur zum Streit, wenn sie Wochen später erklärt werden",
+        "p": [
+          "Sie wissen, dass der Nachtrag berechtigt ist. Aber wenn er auf der Schlussrechnung auftaucht, ist der Boden längst wieder drin, und der Kunde hat nur Ihr Wort dafür, was darunter war.",
+          "Fotografieren Sie es in dem Moment, in dem Sie es finden, kreisen Sie das Problem ein, beschriften Sie es in Ihren eigenen Worten und senden Sie es innerhalb der Stunde. Dann geht es im Gespräch um das Foto, nicht darum, wer sich woran erinnert."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Anhalten und fotografieren",
+          "p": "Bevor Sie etwas beheben: fotografieren, was Sie gefunden haben, aus der Distanz und aus der Nähe. Etwas im Bild als Größenvergleich."
+        },
+        {
+          "h3": "Auf dem Foto erklären",
+          "p": "Pfeile auf das morsche Holz, ein Textfeld mit dem Maß, eine Bildunterschrift, die sagt, was zu tun ist."
+        },
+        {
+          "h3": "Senden, bevor Sie weitermachen",
+          "p": "Der Kunde stimmt mit dem Foto vor Augen zu. Behalten Sie den Bericht – er ist Ihr Nachweis, falls die Rechnung angezweifelt wird."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Nachtragsbericht klarmachen sollte",
+        "intro": "Der Kunde sollte zustimmen können, ohne vorbeizukommen.",
+        "items": [
+          "Was Sie gefunden haben, fotografiert, bevor daran gearbeitet wurde.",
+          "Warum es wichtig ist, in einem einfachen Satz.",
+          "Was es für den Auftrag bedeutet: Mehrarbeit, ein anderes Teil, mehr Zeit.",
+          "Die ursprünglich angebotene Leistung zum Vergleich, falls es hilft.",
+          "Das Datum, damit die Mehrarbeit zu dem Tag gehört, an dem sie entdeckt wurde."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Erstellt Provaro den Nachtrag mit Preisen?",
+          "a": "Nein. Provaro liefert den Fotobeleg. Senden Sie den Bericht zusammen mit Ihrem Nachtragsangebot, oder schreiben Sie den Preis in eine Bildunterschrift."
+        },
+        {
+          "q": "Kann ich das in den Auftragsbericht packen, den ich gerade erstelle?",
+          "a": "Ja. Fügen Sie demselben Bericht einen Abschnitt hinzu, oder erstellen Sie einen eigenen nur für den Nachtrag."
+        },
+        {
+          "q": "Funktioniert das ohne Netz, unter dem Boden?",
+          "a": "Ja. Senden Sie es, sobald Sie wieder oben sind und Netz haben."
+        }
+      ],
+      "related": [
+        "site-survey-report",
+        "construction-progress-report",
+        "hidden-work-photo-documentation"
+      ]
+    },
+    {
+      "slug": "site-survey-report",
+      "ct": "u-survey",
+      "shot": "report-editor",
+      "title": "Aufmaß und Besichtigung mit Fotos – Bericht zum Angebot | Provaro",
+      "description": "Machen Sie aus dem Besichtigungstermin einen Fotobericht: Ist-Zustand, was zu tun ist und warum. Mit dem Angebot senden und wie die größere Firma wirken.",
+      "card": "Aus dem Besichtigungstermin wird ein Bericht, den der Kunde neben Ihrem Preis liest.",
+      "eyebrow": "Besichtigung und Angebot",
+      "h1": [
+        "Zwei Firmen machen ein Angebot.",
+        "Eine zeigt, was sie gesehen hat."
+      ],
+      "lede": "Die meisten Angebote sind eine Zahl in einer E-Mail. Schicken Sie Ihres mit einem kurzen Fotobericht von der Besichtigung – das Problem eingekreist, mit dem Grund, warum es gemacht werden muss – und der Vergleich dreht sich nicht mehr nur um den Preis.",
+      "problem": {
+        "h2": "Was der Kunde nicht sieht, kann er nicht vergleichen",
+        "p": [
+          "Drei Angebote kommen rein, und in allen steht „Kehle erneuern“ oder „Küche neu verkabeln“. Der Kunde entscheidet nach Preis, weil sonst nichts die Angebote unterscheidet.",
+          "Ein Besichtigungsbericht zeigt, dass Sie genau hingeschaut haben. Er erklärt die Arbeit in Bildern, beantwortet die Fragen, für die der Kunde sonst angerufen hätte, und trägt Ihren Namen jedes Mal, wenn er ihn weiterleitet."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Die Besichtigung fotografieren",
+          "p": "Fotografieren Sie, was Sie im Angebot beheben wollen – in der Reihenfolge, in der Sie es an der Haustür erklären würden."
+        },
+        {
+          "h3": "Jedes Foto erklären",
+          "p": "Problem einkreisen und mit dem beschriften, was Sie tun würden. Gespeicherte Textbausteine machen es schnell."
+        },
+        {
+          "h3": "Mit dem Angebot senden",
+          "p": "Hängen Sie das PDF an die E-Mail oder WhatsApp mit Ihrem Preis. Es kommt an, solange sich der Kunde noch an Ihren Besuch erinnert."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Besichtigungsbericht zum Angebot abdecken sollte",
+        "intro": "Genug, um den Auftrag zu verstehen – kein technisches Gutachten.",
+        "items": [
+          "Der Ist-Zustand, Raum für Raum oder Fassade für Fassade.",
+          "Jedes Problem, für das Sie ein Angebot machen, eingekreist.",
+          "Maße und Zugangsprobleme direkt auf dem Foto vermerkt.",
+          "Varianten, falls Sie mehr als eine anbieten.",
+          "Ihre Firmendaten auf jeder Seite, damit das PDF auch weitergeleitet für Sie wirbt."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Schreibt Provaro das Angebot?",
+          "a": "Nein. Provaro erstellt den Fotobericht, der zu Ihrem Angebot gehört."
+        },
+        {
+          "q": "Wird das PDF zu groß für eine E-Mail?",
+          "a": "Die App zeigt vor dem Senden die genaue Dateigröße. Ein paar Seiten sind typischerweise ein paar hundert Kilobyte."
+        },
+        {
+          "q": "Kann ich den Bericht wiederverwenden, wenn ich den Auftrag bekomme?",
+          "a": "Duplizieren Sie ihn als Start für den Auftragsbericht – dann sind die Vorher-Fotos schon drin."
+        }
+      ],
+      "related": [
+        "change-order-photos",
+        "roof-inspection-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "roof-inspection-report",
+      "ct": "u-roof",
+      "shot": "markup",
+      "title": "Dachinspektion mit Fotos – Bericht als PDF | Provaro",
+      "description": "Zeigen Sie dem Hausbesitzer, was auf dem Dach ist: verrutschte Ziegel, kaputte Anschlüsse, verstopfte Rinnen, eingekreist im PDF. Auf der Leiter erstellt.",
+      "card": "Zeigen Sie dem Hausbesitzer, was auf dem Dach ist, auf das er nicht klettern kann.",
+      "eyebrow": "Dachinspektion",
+      "h1": [
+        "Er kann nicht hochklettern.",
+        "Also bringen Sie das Dach zu ihm."
+      ],
+      "lede": "Ein Hausbesitzer hat sein eigenes Dach nie gesehen. Ein Bericht mit dem verrutschten Ziegel, dem gerissenen Anschluss und dem Moos in der Kehle eingekreist auf dem Foto ist der einzige Weg, wie er versteht, was Sie empfehlen.",
+      "problem": {
+        "h2": "Dachdecker haben ein Vertrauensproblem – ein Foto löst es",
+        "p": [
+          "Jeder kennt die Geschichte vom Dachdecker, der ein teures Problem gefunden hat, das niemand nachprüfen konnte. Ehrliche Dachdecker zahlen bei jedem Angebot für diese Geschichte.",
+          "Ein Fotobericht vom Dach, mit markiertem und beschriftetem Problem, zeigt dem Kunden genau, was Sie gesehen haben. Er schützt Sie auch später, wenn jemand fragt, in welchem Zustand das Dach vor dem Sturm war."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Von oben fotografieren",
+          "p": "Jede Dachfläche, dann die Details: First, Kehlen, Anschlüsse, Kamin, Rinnen. Drohnenfotos holen Sie aus der Fotomediathek dazu."
+        },
+        {
+          "h3": "Einkreisen, was gemacht werden muss",
+          "p": "Pfeile auf verrutschte Ziegel, Kreise um bröckelnden Mörtel, ein Textfeld an der weichen Stelle."
+        },
+        {
+          "h3": "Unten übergeben",
+          "p": "Zeigen Sie das PDF an der Haustür auf dem Handy und schicken Sie es dann, damit der Kunde es hat, wenn er entscheidet."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Bericht zur Dachinspektion zeigen sollte",
+        "intro": "Jedes Problem, für das der Hausbesitzer zahlen soll.",
+        "items": [
+          "Eine Übersicht jeder Dachfläche.",
+          "Verrutschte, gebrochene oder fehlende Ziegel und Schieferplatten.",
+          "Anschlüsse, Blecharbeiten und Verfugung am Kamin.",
+          "Kehlen, Dachrinnen und Fallrohre, verstopft oder beschädigt.",
+          "Anzeichen von eindringendem Wasser, vom Dachboden aus, wenn Sie hinkommen.",
+          "Nach der Reparatur: dieselben Stellen, instand gesetzt."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich Drohnenfotos verwenden?",
+          "a": "Ja. Importieren Sie beliebige Fotos aus der Fotomediathek in den Bericht und markieren Sie sie wie alle anderen."
+        },
+        {
+          "q": "Hilft das bei Sturmschäden gegenüber der Versicherung?",
+          "a": "Ein datierter Bericht über den Schaden vor der Reparatur ist genau die Art Nachweis, nach der eine Versicherung fragt."
+        },
+        {
+          "q": "Funktioniert das auf dem Dach ohne Netz?",
+          "a": "Ja. Alles läuft auf dem Handy."
+        }
+      ],
+      "related": [
+        "insurance-damage-report",
+        "site-survey-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "damp-and-mould-report",
+      "ct": "u-damp",
+      "shot": "markup",
+      "title": "Schimmel und Feuchtigkeit dokumentieren – Fotobericht | Provaro",
+      "description": "Feuchtigkeit, Kondenswasser und Schimmel mit markierten Fotos und Messwerten im datierten PDF dokumentieren. Für Sachverständige, Vermieter und Mieter.",
+      "card": "Feuchte Stellen, Messwerte und Ursachen in einem datierten Bericht für Vermieter oder Mieter.",
+      "eyebrow": "Schimmel und Feuchtigkeit",
+      "h1": [
+        "Wo es ist, wie schlimm es ist",
+        "und was es verursacht."
+      ],
+      "lede": "Bei Schimmel und Feuchtigkeit entscheiden die Belege: wo das Problem ist, wie weit es sich ausgebreitet hat, welche Messwerte es gab und was die Ursache ist. Ein datierter Fotobericht mit all dem ist das Dokument, das alle Beteiligten brauchen.",
+      "problem": {
+        "h2": "Schimmel lässt sich leicht abstreiten, wenn ihn keiner festgehalten hat",
+        "p": [
+          "Vermieter, Mieter, Wohnungsgesellschaften und Handwerker müssen sich auf dieselben Fakten einigen: ob es feucht ist, wie ernst es ist und wer es beheben muss. Ohne Nachweis kommt die Sache nicht voran.",
+          "Ein datierter Bericht mit eingekreisten Stellen, Messwerten auf dem Foto und der wahrscheinlichen Ursache macht die Lage schwer bestreitbar – und der Folgebericht zeigt, ob die Sanierung gewirkt hat."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Raum für Raum aufnehmen",
+          "p": "Jede betroffene Wand, Decke und Fensterlaibung fotografieren, dazu die Umgebung, die es erklärt."
+        },
+        {
+          "h3": "Messwerte aufs Foto schreiben",
+          "p": "Ein Textfeld mit dem Feuchtemesswert genau dort, wo Sie gemessen haben, ein Kreis um die Ausbreitung des Schimmels."
+        },
+        {
+          "h3": "An alle Beteiligten senden",
+          "p": "Vermieter, Mieter, Hausverwaltung. Nach der Sanierung wiederholen und vergleichen."
+        }
+      ],
+      "list": {
+        "h2": "Was eine Feuchtigkeitsaufnahme festhalten sollte",
+        "intro": "Genug, dass jemand anderes handeln kann, ohne selbst vorbeizukommen.",
+        "items": [
+          "Jede betroffene Stelle, aus der Distanz und aus der Nähe, mit markierter Ausdehnung.",
+          "Messwerte des Feuchtemessgeräts, dort eingetragen, wo gemessen wurde.",
+          "Mögliche Ursachen: undichte Dachrinnen, überbrückte Horizontalsperre, verstopfte Lüftungen, Leckagen.",
+          "Lüftung: Abluftventilatoren, Fensterfalzlüfter, Zustand der Fenster.",
+          "Schäden an Möbeln, Inventar oder Tapeten.",
+          "Ein Folgebericht nach der Sanierung, von denselben Stellen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Können Mieter damit Schimmel für den Vermieter dokumentieren?",
+          "a": "Ja. Die kostenlose Version erstellt den kompletten Bericht, und ein datiertes PDF an den Vermieter ist ein klarer Nachweis, dass der Mangel gemeldet wurde."
+        },
+        {
+          "q": "Kann ich Feuchtemesswerte eintragen?",
+          "a": "Ja, als Textfeld auf dem Foto oder in der Bildunterschrift."
+        },
+        {
+          "q": "Kann ich vor und nach der Sanierung vergleichen?",
+          "a": "Bericht duplizieren und jede Stelle nach der Sanierung neu fotografieren; mit zwei Fotos pro Seite stehen sie nebeneinander."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "insurance-damage-report",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "cleaning-report",
+      "ct": "u-cleaning",
+      "shot": "document-preview",
+      "title": "Reinigungsprotokoll mit Vorher-Nachher-Fotos – App | Provaro",
+      "description": "Jede Reinigung mit Vorher-Nachher-Fotos im PDF mit Ihrem Logo belegen. Für Endreinigung, Büro- und Unterhaltsreinigung, Ferienwohnungen und Grundreinigung.",
+      "card": "Nachweis der Reinigung, vorher und nachher, für Kunden, die nicht dabei waren.",
+      "eyebrow": "Reinigungsprotokolle",
+      "h1": [
+        "Sauber sieht man nicht.",
+        "Vorher und nachher schon."
+      ],
+      "lede": "Die meisten Reinigungskunden sind nicht da, wenn Sie arbeiten. Ein Bericht mit Vorher-Nachher-Fotos, Raum für Raum, zeigt ihnen, wofür sie bezahlt haben – und erledigt jede Reklamation, bevor sie kommt.",
+      "problem": {
+        "h2": "Ein sauberer Raum sieht aus, als wäre nichts passiert",
+        "p": [
+          "Der Kunde kommt in eine aufgeräumte Wohnung und hat keine Ahnung, dass es vier Stunden gedauert hat. Wird etwas übersehen, geht die Reklamation gegen den ganzen Auftrag, und Sie können nicht zeigen, was Sie gemacht haben.",
+          "Ein kurzer Fotobericht löst beides. Er zeigt den Aufwand, und wenn ein Vermieter oder eine Hausverwaltung die Endreinigung beim Auszug bemängelt, ist der Bericht Ihr Nachweis über den Zustand, in dem Sie die Wohnung hinterlassen haben."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Vorher fotografieren, wenn Sie ankommen",
+          "p": "Zwei Minuten, Raum für Raum, ohne die Kamera zu verlassen."
+        },
+        {
+          "h3": "Nachher vom selben Standpunkt",
+          "p": "Gleicher Winkel. Kreisen Sie die Details ein, die den Unterschied machen: Backofen, Fugen, Kalk."
+        },
+        {
+          "h3": "Beim Abschließen senden",
+          "p": "Zwei Fotos pro Seite, vorher neben nachher. Der Kunde hat den Bericht, bevor Sie beim nächsten Auftrag sind."
+        }
+      ],
+      "list": {
+        "h2": "Die Fotos, die eine Reinigung verkaufen",
+        "intro": "Nehmen Sie die Stellen, an denen der Unterschied am größten ist.",
+        "items": [
+          "Backofen, Kochfeld und Dunstabzug – der Klassiker für vorher und nachher.",
+          "Bad: Kalk an Armaturen und Glas, Fugen, das WC.",
+          "Arbeitsflächen, Spüle und der Kühlschrank innen.",
+          "Böden, Sockelleisten und hinter den Möbeln.",
+          "Fenster und Rahmen.",
+          "Bei der Endreinigung: jeder Raum so, wie Sie ihn verlassen, für die Hausverwaltung."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Für welche Reinigungsaufträge ist das?",
+          "a": "Endreinigung bei Auszug, Wechselreinigung von Ferienwohnungen, Büro- und Unterhaltsreinigung, Grundreinigung, Teppich- und Polsterreinigung, Fensterreinigung und Hochdruckreinigung."
+        },
+        {
+          "q": "Kann ich mein Logo auf den Bericht setzen?",
+          "a": "Ja, mit Pro: einmal {pro}, kein Abo. Logo und Firmenname oben auf jeder Seite, Kontaktdaten und Bewertungslink unten."
+        },
+        {
+          "q": "Kann ein Team die Berichte teilen?",
+          "a": "Berichte synchronisieren sich über die iCloud einer Person zwischen deren eigenen Geräten. Ein Teamkonto gibt es nicht."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "airbnb-damage-claim-photos",
+        "rental-inspection-report"
+      ]
+    },
+    {
+      "slug": "airbnb-damage-claim-photos",
+      "ct": "u-holiday-let",
+      "shot": "report-editor",
+      "title": "Ferienwohnung und Airbnb: Schäden mit Fotos belegen | Provaro",
+      "description": "Ferienwohnung vor und nach jedem Gast fotografieren, Schäden markieren und ein datiertes PDF für die Schadensmeldung behalten. Für Gastgeber und Reinigung.",
+      "card": "Ein datiertes Zustandsprotokoll pro Gast, bereit für die Schadensmeldung.",
+      "eyebrow": "Ferienwohnungen und Kurzzeitvermietung",
+      "h1": [
+        "Vor dem Gast,",
+        "nach dem Gast, dokumentiert."
+      ],
+      "lede": "Hinterlässt ein Gast einen Schaden, will die Plattform Belege sehen: wie es vorher aussah und wie es jetzt aussieht. Ein datiertes Zustandsprotokoll bei jedem Gästewechsel liefert beides.",
+      "problem": {
+        "h2": "Eine Schadensmeldung ohne „Vorher“ verlieren Sie",
+        "p": [
+          "Gastgeber bemerken den Fleck, die kaputte Lampe oder die verbrannte Pfanne meistens, wenn die Reinigungskraft ein unscharfes Foto schickt. Ohne ein Bild derselben Stelle vor dem Aufenthalt steht Ihr Wort gegen das des Gastes.",
+          "Ein kurzes Zustandsprotokoll bei jedem Wechsel – dieselben Räume, vom selben Standpunkt – macht den Vergleich offensichtlich und gibt Ihnen ein sauberes, datiertes Dokument für die Schadensmeldung."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Einmal eine Vorlage anlegen",
+          "p": "Jeden Raum im Sollzustand fotografieren und diesen Bericht behalten. Bei jedem Gästewechsel duplizieren."
+        },
+        {
+          "h3": "Den Gästewechsel fotografieren",
+          "p": "Sie oder Ihre Reinigungskraft fotografieren nach dem Check-out dieselben Ansichten. Alles Kaputte oder Fleckige wird eingekreist."
+        },
+        {
+          "h3": "PDF ablegen oder senden",
+          "p": "Unter der Adresse ablegen und bei Bedarf an die Schadensmeldung anhängen."
+        }
+      ],
+      "list": {
+        "h2": "Was Sie bei jedem Gästewechsel fotografieren sollten",
+        "intro": "Die Dinge, die Gäste kaputt machen, verschmutzen oder mitnehmen.",
+        "items": [
+          "Sofas, Matratzen und Bettwäsche – Flecken sind der häufigste Schadensfall.",
+          "Wände und Böden in den Wohnräumen.",
+          "Küche: Pfannen, Geräte, Arbeitsplatten.",
+          "Bad: Handtücher, Armaturen, Glas.",
+          "Elektronik und alles Tragbare: Fernseher, Fernbedienungen, Lautsprecher, Lampen.",
+          "Gartenmöbel, Whirlpools und Grills."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ist Provaro mit Airbnb oder Vrbo verbunden?",
+          "a": "Nein. Provaro erstellt den Fotobericht; das PDF oder die Fotos hängen Sie selbst an die Schadensmeldung."
+        },
+        {
+          "q": "Kann meine Reinigungskraft die Berichte erstellen?",
+          "a": "Ja, auf ihrem eigenen iPhone – Berichte erstellen und senden ist kostenlos. Sie schickt Ihnen dann das PDF."
+        },
+        {
+          "q": "Steht das Datum im Bericht?",
+          "a": "Ja, und Adresse und Karte, wenn Sie sie eintragen."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "cleaning-report",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "solar-installation-photo-report",
+      "ct": "u-solar",
+      "shot": "report-editor",
+      "title": "PV-Anlage dokumentieren – Fotobericht zur Übergabe | Provaro",
+      "description": "Jede PV-Anlage dokumentieren: Dachhaken, Kabelwege, Wechselrichter, Speicher und Beschriftung, im PDF mit Ihrem Logo zur Übergabe. Auf dem Dach erstellt.",
+      "card": "Dachhaken, Kabelwege, Wechselrichter und Beschriftung, dokumentiert bei der Übergabe.",
+      "eyebrow": "PV-Installateure",
+      "h1": [
+        "Unter den Modulen steckt Arbeit,",
+        "die niemand wieder sieht."
+      ],
+      "lede": "Dachhaken, Anschlüsse, Kabeldurchführungen, Trennschalter, Wechselrichter und Speicher: Bei einer PV-Anlage ist die Qualität größtenteils verdeckt. Ein Fotobericht bei Fertigstellung zeigt dem Kunden – und jedem, der später nachschaut –, wie sie gebaut wurde.",
+      "problem": {
+        "h2": "Der Kunde sieht Module. Die Qualität steckt woanders.",
+        "p": [
+          "Sind die Module erst montiert, bleiben Befestigungen und Dachdurchdringungen zwanzig Jahre verdeckt. Taucht ein Leck oder ein Fehler auf, lautet die erste Frage, wie installiert wurde.",
+          "Ein datierter Übergabebericht beantwortet sie. Und er gibt dem Kunden mehr als einen Stapel Zertifikate: seine eigene Anlage, in Fotos erklärt, mit Ihrem Namen darauf, wenn die Nachbarn fragen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Das Dach vor den Modulen fotografieren",
+          "p": "Dachhaken, Schienen, Anschlüsse und Kabeldurchführungen, solange sie noch zu sehen sind."
+        },
+        {
+          "h3": "Dann die Elektrik",
+          "p": "Trennschalter, Wechselrichter, Speicher, Zählerschrank und Beschriftung. Kreisen Sie ein, was der Kunde finden muss."
+        },
+        {
+          "h3": "Bei Fertigstellung übergeben",
+          "p": "Senden Sie das PDF mit Ihren Unterlagen, damit der Kunde den ganzen Auftrag in einem Dokument hat."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Übergabebericht zur PV-Anlage zeigen sollte",
+        "intro": "Alles, was verdeckt wird, und alles, was der Eigentümer finden muss.",
+        "items": [
+          "Dachhaken, Schienen und Anschlüsse, bevor die Module draufkommen.",
+          "Kabelwege und Durchführungen durch Dach oder Wand.",
+          "Die fertige Anlage vom Boden aus und, wenn möglich, von oben.",
+          "Wechselrichter, Speicher und Trennschalter, mit Typenschildern.",
+          "Beschriftung und Lage der Freischaltstellen.",
+          "Der Zählerstand am Tag der Inbetriebnahme."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ersetzt das die vorgeschriebenen Unterlagen?",
+          "a": "Nein. Es ist die Fotodokumentation, die neben Ihren Zertifikaten und dem Inbetriebnahmeprotokoll steht."
+        },
+        {
+          "q": "Kann ich Fotos von einer Drohne oder einem anderen Handy importieren?",
+          "a": "Ja. Holen Sie beliebige Fotos aus der Fotomediathek und markieren Sie sie."
+        },
+        {
+          "q": "Funktioniert das auf dem Dach ohne Netz?",
+          "a": "Ja. Alles läuft auf dem Handy."
+        }
+      ],
+      "related": [
+        "ev-charger-installation-photos",
+        "hidden-work-photo-documentation",
+        "roof-inspection-report"
+      ]
+    },
+    {
+      "slug": "ev-charger-installation-photos",
+      "ct": "u-ev-charger",
+      "shot": "markup",
+      "title": "Wallbox-Installation mit Fotos dokumentieren | Provaro",
+      "description": "Jede Wallbox-Installation fotografieren: Kabelweg, Zuleitung, Absicherung und fertiges Gerät, im PDF mit Ihrem Logo. Für Elektriker und Installateure.",
+      "card": "Zuleitung, Kabelweg, Absicherung und fertige Wallbox, ein PDF pro Installation.",
+      "eyebrow": "Wallbox-Installateure",
+      "h1": [
+        "Jede Installation fotografiert.",
+        "Jeder Kunde bekommt den Nachweis."
+      ],
+      "lede": "Eine Wallbox ist schnell montiert, aber vieles bleibt verborgen: die Zuleitung, die Erdung, der Kabelweg durchs Haus. Ein Fotobericht pro Installation zeigt dem Kunden, was gemacht wurde, und hält Ihre eigene Dokumentation zu jeder einzelnen fest.",
+      "problem": {
+        "h2": "Kurze Aufträge vergisst man leicht – und sie werden leicht angezweifelt",
+        "p": [
+          "Zehn Installationen pro Woche verschwimmen. Ruft ein Kunde wegen einer ausgelösten Sicherung an oder will ein Hersteller Belege sehen, brauchen Sie die Fotos von genau diesem Haus, nicht eine Fotomediathek mit hundert Einfahrten.",
+          "Ein Bericht pro Installation, abgelegt nach Adresse, macht jeden Auftrag auffindbar – und der Kunde bekommt ein Dokument, das einen Fünf-Stunden-Auftrag so sorgfältig aussehen lässt, wie er war."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Zuerst die Zuleitung fotografieren",
+          "p": "Zählerschrank und Zähler vor Arbeitsbeginn, dann die Absicherung, die Sie ergänzt haben."
+        },
+        {
+          "h3": "Dem Kabelweg folgen",
+          "p": "Jede Wanddurchführung, jeder Schellenverlauf, jede Abzweigung, bevor etwas verkleidet wird. Pfeile zeigen den Weg."
+        },
+        {
+          "h3": "Mit der Wallbox abschließen",
+          "p": "Das montierte Gerät, die Beschriftung und das Auto beim Laden. PDF senden, bevor Sie die Einfahrt verlassen."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Bericht zur Wallbox-Installation enthalten sollte",
+        "intro": "Die Fotos, die die Fragen von später beantworten.",
+        "items": [
+          "Zählerschrank und Zähler vorher und nachher.",
+          "Schutzeinrichtungen und Erdung.",
+          "Der komplette Kabelweg, Durchführungen und Befestigungen.",
+          "Die montierte Wallbox, mit Typenschild.",
+          "Beschriftung und Freischaltstellen.",
+          "Das Auto beim Laden, als Nachweis der Inbetriebnahme."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ersetzt das mein Prüfprotokoll oder die Fotovorgaben des Herstellers?",
+          "a": "Nein. Es ist Ihre eigene Fotodokumentation, mit der Sie diese Vorgaben erfüllen und die Sie dem Kunden übergeben können."
+        },
+        {
+          "q": "Finde ich eine Installation Monate später wieder?",
+          "a": "Suchen Sie im Berichtsarchiv nach der Adresse."
+        },
+        {
+          "q": "Gibt es eine Gebühr pro Nutzer oder pro Installation?",
+          "a": "Nein. Erstellen und Senden ist kostenlos; einmal {pro} für Ihr Logo und die iCloud-Synchronisierung."
+        }
+      ],
+      "related": [
+        "solar-installation-photo-report",
+        "hidden-work-photo-documentation",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "job-completion-report",
+      "ct": "u-completion",
+      "shot": "document-preview",
+      "title": "Abschlussbericht mit Fotos – Arbeitsnachweis | Provaro",
+      "description": "Senden Sie mit der Rechnung einen Fotobericht der fertigen Arbeit: was Sie gemacht haben, wo und wie es jetzt aussieht. Kunden zahlen, was sie sehen.",
+      "card": "Fotos der fertigen Arbeit, die mit der Rechnung mitgehen und die Fragen vorab beantworten.",
+      "eyebrow": "Abschlussberichte",
+      "h1": [
+        "Die Rechnung sagt, was es kostet.",
+        "Der Bericht zeigt, wofür."
+      ],
+      "lede": "Ein Abschlussbericht ist die Seite, die mit Ihrer Rechnung rausgeht: die fertige Arbeit, fotografiert und beschriftet, mit Adresse und Datum. Der Kunde sieht, wofür er bezahlt, und die Rechnung ist nicht mehr nur eine Zahl.",
+      "problem": {
+        "h2": "Fragen zur Rechnung sind Fragen zur Arbeit",
+        "p": [
+          "Sie werden am Donnerstag fertig, schicken am Freitag die Rechnung, und am Montag fragt der Kunde, wofür der zweite Tag war. Er war bei der Arbeit, oder der Auftrag war auf dem Dachboden, oder es ging um ein Objekt, das er nie betreten hat. Jetzt erklären Sie den Auftrag per Nachricht, aus dem Gedächtnis, während die Zahlung wartet.",
+          "Ein Abschlussbericht beantwortet das, bevor jemand fragt. Sechs oder acht Fotos der fertigen Arbeit, eine Zeile unter jedem, in derselben Nachricht wie die Rechnung. Der Kunde, sein Partner oder seine Buchhaltung sehen, was gemacht wurde, ohne Sie anzurufen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fertige Arbeit fotografieren, bevor Sie einpacken",
+          "p": "Ein Übersichtsfoto von jedem Bereich, dann die Details, die Zeit gekostet haben. Alles, was später verdeckt wird, kommt auch hinein."
+        },
+        {
+          "h3": "So beschriften, wie die Rechnung lautet",
+          "p": "Eine Zeile pro Foto, passend zu einer Position auf der Rechnung: „Küchenarmatur und beide Eckventile getauscht.“ Gespeicherte Textbausteine füllen die Zeilen, die Sie jede Woche schreiben."
+        },
+        {
+          "h3": "Mit der Rechnung senden",
+          "p": "PDF und Dateigröße prüfen, dann an dieselbe E-Mail oder WhatsApp-Nachricht hängen wie die Rechnung."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Abschlussbericht zeigen sollte",
+        "intro": "So viel, dass jemand, der den Auftrag nie gesehen hat, die Rechnung freigeben kann.",
+        "items": [
+          "Adresse und Datum, damit der Bericht zu einem Auftrag gehört.",
+          "Jeder Bereich, in dem Sie gearbeitet haben, fertig und aufgeräumt.",
+          "Nahaufnahmen der Arbeit, die die Zeit rechtfertigt: Verbindungen, Befestigungen, Oberflächen.",
+          "Alles, was Sie gefunden und behoben haben und nicht im Angebot stand, mit einem Foto, warum.",
+          "Alte Teile neben den neuen, wo Sie etwas getauscht haben.",
+          "Alles, was Sie für später empfehlen, eingekreist, damit festgehalten ist, dass Sie es gesagt haben."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Erstellt Provaro die Rechnung?",
+          "a": "Nein. Provaro erstellt den Fotobericht. Senden Sie ihn zusammen mit der Rechnung aus Ihrer Buchhaltungssoftware, in derselben E-Mail oder Nachricht."
+        },
+        {
+          "q": "Welche Gewerke senden Abschlussberichte?",
+          "a": "Installateure, Elektriker, Bauunternehmen, Maler, Dachdecker, Hausmeisterdienste, Monteure und alle, die einem Kunden eine Rechnung stellen, der bei der Arbeit nicht dabei war."
+        },
+        {
+          "q": "Kann der Bericht meine Firmendaten tragen?",
+          "a": "Ja, mit Pro: einmal {pro}. Logo und Firmenname stehen oben auf jeder Seite, Handelsregister- oder Steuernummer, Kontaktdaten und Bewertungslink unten."
+        }
+      ],
+      "related": [
+        "service-report-app",
+        "before-and-after-photo-report",
+        "hidden-work-photo-documentation"
+      ]
+    },
+    {
+      "slug": "pest-control-report",
+      "ct": "u-pest",
+      "shot": "markup",
+      "title": "Schädlingsbekämpfung Bericht mit Fotos – App | Provaro",
+      "description": "Ein Fotobericht für jeden Einsatz in der Schädlingsbekämpfung: Köderstationen, Kot, Eintrittsstellen und Abdichtung, markiert und vor der Abfahrt gesendet.",
+      "card": "Köderstationen, Eintrittsstellen und Abdichtungen, bei jedem Einsatz fotografiert und markiert.",
+      "eyebrow": "Schädlingsbekämpfung",
+      "h1": [
+        "Wo sie reinkommen,",
+        "und was Sie dagegen getan haben."
+      ],
+      "lede": "Ein Einsatz in der Schädlingsbekämpfung ist meistens Arbeit, die niemand sieht: unter den Küchenschränken, hinter den Mülltonnen, auf dem Dachboden, im Abfluss. Ein Fotobericht zeigt dem Kunden den Befall, den Sie gefunden haben, die Stationen, die Sie kontrolliert haben, und die Lücken, die Sie abgedichtet haben.",
+      "problem": {
+        "h2": "Der Kunde sieht einen Transporter kommen und fahren",
+        "p": [
+          "Bei einem Monatsvertrag für ein Restaurant oder ein Lager geht der Betriebsleiter selten mit auf die Runde. Er zeichnet den Besuch ab, und nach ein paar ruhigen Monaten fragt er sich, wofür er bezahlt. Dann eine Sichtung im Gastraum, und die Frage ist, ob Sie überhaupt etwas getan haben.",
+          "Ein kurzer Bericht von jedem Einsatz ist die Antwort. Die angefressene Station, der Kot hinter der Spülmaschine, das Loch am Rohr, das Sie mit Stahlwolle und Dichtmasse geschlossen haben, die Türbürste, die getauscht werden muss. Gibt es Befall, sieht der Kunde ihn. Gibt es keinen, sieht er, dass Sie nachgeschaut haben."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Mit offener Kamera die Runde gehen",
+          "p": "Jede Station, jedes Befallszeichen und jede Eintrittsstelle fotografieren, sobald Sie dort sind. Gespeicherte Textbausteine füllen die Bildunterschriften, die Sie bei jedem Einsatz schreiben: „Station kontrolliert, kein Fraß.“"
+        },
+        {
+          "h3": "Den Befund einkreisen",
+          "p": "Ein Kreis um den Kot, ein Pfeil auf den Spalt unter der Tür, ein Textfeld mit der Stationsnummer. Der Kunde sieht genau, wo."
+        },
+        {
+          "h3": "Vor der Abfahrt senden",
+          "p": "Das PDF geht an den Betriebsleiter oder die Haustechnik. Nächsten Monat duplizieren Sie es und gehen dieselbe Runde."
+        }
+      ],
+      "list": {
+        "h2": "Was Sie bei der Schädlingsbekämpfung fotografieren sollten",
+        "intro": "Was ein Kunde sehen muss, um Ihren Rat umzusetzen.",
+        "items": [
+          "Köder- und Monitoringstationen, beschriftet mit ihrer Nummer und dem Befund.",
+          "Befallszeichen: Kot, Nagespuren, Laufspuren, Nistmaterial.",
+          "Eintrittsstellen: Spalten an Rohren, beschädigte Lüftungsziegel, verschlissene Türdichtungen.",
+          "Abdichtungsarbeiten vorher und nachher, auch Rattensperren im Kanal.",
+          "Hygienemängel, die das Problem nähren: verschüttete Lebensmittel, offene Tonnen, gelagerte Abfälle.",
+          "Empfehlungen, auf dem Foto eingekreist, damit festgehalten ist, dass Sie sie angesprochen haben."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich denselben Bericht für einen Monatsvertrag wiederverwenden?",
+          "a": "Ja. Duplizieren Sie den Bericht vom Vormonat, damit Kunde, Adresse und Layout bleiben, und fotografieren Sie dieselben Stationen erneut."
+        },
+        {
+          "q": "Ersetzt das die Aufzeichnungen, die mein Vertrag oder ein Hygieneaudit verlangt?",
+          "a": "Nein. Es ist die Fotodokumentation neben Ihren Serviceblättern und Auditunterlagen, damit der Kunde sieht, was die Unterlagen beschreiben."
+        },
+        {
+          "q": "Finde ich, was ich beim letzten Mal an einem Objekt gefunden habe?",
+          "a": "Ja. Suchen Sie im Berichtsarchiv nach Adresse oder Titel, um alle früheren Einsätze aufzurufen."
+        }
+      ],
+      "related": [
+        "service-report-app",
+        "facility-inspection-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "exterior-cleaning-before-and-after",
+      "ct": "u-ext-clean",
+      "shot": "document-preview",
+      "title": "Hochdruckreinigung vorher nachher – Fotos als PDF | Provaro",
+      "description": "Vorher-Nachher-Fotos von Dachrinnen, Einfahrt und Terrasse, Moosentfernung und Fassadenreinigung nebeneinander im PDF, bei der Abfahrt gesendet.",
+      "card": "Einfahrten, Dachrinnen, Dächer und Putz, vorher und nachher, für Kunden, die nicht da waren.",
+      "eyebrow": "Außenreinigung",
+      "h1": [
+        "Sie waren bei der Arbeit, als Sie kamen.",
+        "Zeigen Sie ihnen, was sie zu Hause erwartet."
+      ],
+      "lede": "Dachrinnen, Einfahrten, Terrassen, Dächer und Putz werden meistens gereinigt, während der Kunde nicht da ist. Ein Vorher-Nachher-Bericht, nebeneinander auf jeder Seite, zeigt ihm den Unterschied, den er sonst einfach glauben müsste.",
+      "problem": {
+        "h2": "Eine saubere Dachrinne sieht genauso aus wie eine leere",
+        "p": [
+          "Die Dachrinnenreinigung ist das deutlichste Beispiel: Der Kunde kann nicht in die Rinne schauen, weder vorher noch nachher. Er weiß nur, dass es gemacht wurde, wenn er Ihnen vertraut – und ein Fremder, der nächsten Monat klingelt und dasselbe anbietet, klingt genauso überzeugend.",
+          "Bei Einfahrten und Terrassen ist es umgekehrt. Das Ergebnis ist so deutlich, dass der Kunde eine Woche später vergessen hat, wie grün die Platten waren. Ein Bericht mit dem „Vorher“ neben dem „Nachher“ hält den Unterschied sichtbar, und es ist die Seite, die er dem Nachbarn weiterleitet, der fragt, wer die Einfahrt gemacht hat."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "„Vorher“ beim Aufbauen fotografieren",
+          "p": "Jeden Rinnenabschnitt von der Teleskopkamera oder der Leiter aus, jeden Abschnitt der Einfahrt, das Moos auf dem Dach. Fotos einer Teleskopkamera importieren Sie direkt aus der Fotomediathek."
+        },
+        {
+          "h3": "„Nachher“ vom selben Standpunkt",
+          "p": "Den Winkel treffen, damit der Vergleich fair ist. Kreisen Sie ein, was Sie in der Rinne gefunden haben, oder den gesprungenen Ziegel, der Ihnen oben aufgefallen ist."
+        },
+        {
+          "h3": "Den Bericht mit zwei Fotos pro Seite bei der Abfahrt senden",
+          "p": "Mit zwei Fotos pro Seite stehen Vorher und Nachher nebeneinander. Der Kunde hat ihn per WhatsApp oder E-Mail, bevor er zu Hause ist."
+        }
+      ],
+      "list": {
+        "h2": "Fotos, die eine Außenreinigung überzeugend machen",
+        "intro": "Wählen Sie die Stellen, an denen sich am meisten ändert, und die, die der Kunde nicht sehen kann.",
+        "items": [
+          "In den Dachrinnen, erst voll, dann frei, mit den Fallrohranschlüssen.",
+          "Einfahrten und Terrassen aus Stehhöhe, die ganze Fläche in einem Bild.",
+          "Ein halb gereinigter Streifen, gereinigt neben ungereinigt, für den ehrlichsten Vergleich.",
+          "Moos auf dem Dach vor der Entfernung, dann die freien Ziegel und das aufgetragene Biozid.",
+          "Putz und Verkleidung vor und nach der Niederdruckreinigung.",
+          "Alles, was Ihnen aufgefallen ist und was Sie nicht angefasst haben: lose Ziegel, gesprungene Platten, eine kaputte Halterung."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich Fotos von meiner Dachrinnenkamera verwenden?",
+          "a": "Ja. Importieren Sie sie aus der Fotomediathek in den Bericht und markieren Sie sie wie jedes andere Foto."
+        },
+        {
+          "q": "Kann ich meinen Bewertungslink auf den Bericht setzen?",
+          "a": "Ja, mit Pro: einmal {pro}. Ihr Bewertungslink steht unten auf jeder Seite, mit Logo und Kontaktdaten, damit ein zufriedener Kunde nur einen Tipp von einer Bewertung entfernt ist."
+        },
+        {
+          "q": "Brauche ich auf dem Dach oder hinter dem Haus Netz?",
+          "a": "Nein. Fotografieren, Markieren und das PDF laufen komplett auf dem Handy. Senden Sie es, sobald Sie Netz haben."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "cleaning-report",
+        "roof-inspection-report"
+      ]
+    },
+    {
+      "slug": "landscaping-photo-report",
+      "ct": "u-landscape",
+      "shot": "report-editor",
+      "title": "Gartenpflege Bericht mit Fotos – App für Gärtner | Provaro",
+      "description": "Vorher-Nachher-Fotos von Gartenumgestaltung und Pflegeeinsätzen im PDF mit Logo. Für Garten- und Landschaftsbau mit abwesenden Eigentümern und Gewerbeflächen.",
+      "card": "Gartenumgestaltungen und Pflegeeinsätze, fotografiert für Eigentümer, die selten da sind.",
+      "eyebrow": "Garten- und Landschaftsbau",
+      "h1": [
+        "Gärten verändern sich langsam.",
+        "Fotos zeigen, wie weit sie gekommen sind."
+      ],
+      "lede": "Eine Gartenumgestaltung dauert Wochen, ein Pflegevertrag läuft Jahre, und der Eigentümer ist selten im Garten, wenn Sie es sind. Ein Fotobericht von jedem Einsatz zeigt, was geschnitten, gepflanzt und geräumt wurde, und hält fest, wie der Garten gewachsen ist.",
+      "problem": {
+        "h2": "Niemand weiß mehr, wie der Garten im März aussah",
+        "p": [
+          "Eine Gartenumgestaltung ist das deutlichste Vorher-Nachher in jedem Gewerk – und das, was am schnellsten vergessen wird. Wenn der Rasen angewachsen ist und die Beete sich gefüllt haben, hat der Eigentümer die Brombeeren und den kaputten Zaun vergessen. Die Fotos, die ihn erinnern würden, liegen in Ihrer Fotomediathek.",
+          "Bei der Pflege ist es umgekehrt. Ein Einsatz alle zwei Wochen an einem Ferienhaus, einer Wohnanlage oder einem Firmenparkplatz hinterlässt alles ordentlich, und ordentlich erwartet der Kunde. Ein kurzer Bericht pro Einsatz zeigt die geschnittene Hecke, die gejäteten Beete und den Baum, den der Wind umgeworfen hat – so behält der Vertrag seinen Wert."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Den Garten fotografieren, wie Sie ihn vorfinden",
+          "p": "Übersichtsfotos von festen Standpunkten: Hintertür, hintere Ecke, Gartentor. Bei jedem Einsatz dieselben Standpunkte."
+        },
+        {
+          "h3": "Die Arbeit fotografieren, wenn Sie fertig sind",
+          "p": "Die geschnittene Hecke, die neue Bepflanzung, das geräumte Beet. Kreisen Sie einen eingehenden Strauch oder ein schiefes Zaunfeld ein, von dem der Eigentümer wissen sollte."
+        },
+        {
+          "h3": "Bericht senden oder weiter ergänzen",
+          "p": "Bei einer Umgestaltung senden Sie den Vorher-Nachher-Bericht bei der Übergabe. Bei der Pflege duplizieren Sie den Bericht vom letzten Einsatz und gehen dieselbe Runde."
+        }
+      ],
+      "list": {
+        "h2": "Was Sie bei einem Gartenauftrag fotografieren sollten",
+        "intro": "Die Fotos, die die Arbeit zeigen, und die, die zeigen, was der Eigentümer entscheiden muss.",
+        "items": [
+          "Der ganze Garten von denselben festen Standpunkten, vorher und nachher.",
+          "Hecken und Bäume vor und nach dem Schnitt, aus demselben Winkel.",
+          "Neue Bepflanzung, Rasen und Pflaster beim Einbau und noch einmal, wenn alles angewachsen ist.",
+          "Sturmschäden, abgebrochene Äste und kaputte Zäune an einem unbewohnten Objekt.",
+          "Pflanzen, die eingehen, mit einer Notiz, was Sie empfehlen.",
+          "Grünschnitt abgefahren und die Fläche ordentlich hinterlassen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Wer nutzt Fotoberichte im Garten?",
+          "a": "Garten- und Landschaftsbauer, Gärtner und Grünpflegebetriebe, die für Besitzer von Zweitwohnungen, Vermieter, Anwesen, Hausverwaltungen, Schulen und Büros arbeiten."
+        },
+        {
+          "q": "Sehe ich, wie sich ein Garten über ein Jahr verändert hat?",
+          "a": "Ja. Jeder Einsatz ist ein eigener datierter Bericht im Archiv. Suchen Sie nach der Adresse, um alle aufzurufen, oder importieren Sie ältere Fotos in einen neuen Bericht, um sie nebeneinanderzustellen."
+        },
+        {
+          "q": "Können meine Mitarbeiter Berichte auf ihren Handys erstellen?",
+          "a": "Jeder kann auf seinem eigenen iPhone kostenlos Berichte erstellen und Ihnen das PDF schicken. Ein Teamkonto gibt es nicht; Pro synchronisiert Berichte zwischen Ihrem eigenen iPhone und iPad."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "tree-survey-photos",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "car-detailing-before-and-after",
+      "ct": "u-detailing",
+      "shot": "markup",
+      "title": "Fahrzeugaufbereitung vorher nachher – Fotos als PDF | Provaro",
+      "description": "Vorhandene Kratzer und Dellen festhalten, bevor Sie das Auto anfassen, dann das Ergebnis zeigen. Ein markiertes PDF für Aufbereiter und Smart Repair.",
+      "card": "Vorschäden markiert, bevor Sie anfangen, das Ergebnis gezeigt, wenn Sie fertig sind.",
+      "eyebrow": "Fahrzeugaufbereitung",
+      "h1": [
+        "Jeder Kratzer am Auto",
+        "war schon da, bevor Sie anfingen."
+      ],
+      "lede": "Eine Aufbereitung hat zwei Momente, die festgehalten gehören: das Auto, wie es ankam, mit allen Schäden, und das Auto, wie Sie es zurückgeben. Ein markierter Bericht von beidem schützt Sie vor Vorwürfen und zeigt dem Besitzer, wofür er bezahlt hat.",
+      "problem": {
+        "h2": "Sobald Sie poliert haben, ist jede Macke Ihre",
+        "p": [
+          "Eine Lackkorrektur lässt den Lack wie neu aussehen, und ein Auto, das wie neu aussieht, schaut sich der Besitzer genau an. Der Steinschlag auf der Motorhaube, die Bordsteinschramme an der Felge, die Delle in der hinteren Tür: Sie waren da, als das Auto ankam, aber niemand hat sie notiert. Jetzt fragt der Besitzer, ob Sie das waren.",
+          "Ein Rundgang, bevor Sie anfangen, klärt das. Kreisen Sie die Vorschäden auf jedem Teil ein und senden Sie den Bericht vor der ersten Wäsche an den Besitzer, damit er ihn sieht, solange das Auto noch schmutzig ist. Am Ende kommen die Nachher-Fotos in denselben Bericht und zeigen das Ergebnis bei gutem Licht."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ums Auto gehen, bevor Sie es anfassen",
+          "p": "Jedes Karosserieteil, jedes Rad, der Innenraum. Kreisen Sie jeden Kratzer, Steinschlag und jede Delle ein und senden Sie diesen Teil an den Besitzer, wenn Sie ihn bestätigt haben wollen."
+        },
+        {
+          "h3": "Die Arbeit unterwegs fotografieren",
+          "p": "Ein 50/50-Foto eines korrigierten Teils, die Swirls unter der Prüflampe, der Innenraum vor und nach der Sprühextraktion."
+        },
+        {
+          "h3": "Mit Vorher und Nachher übergeben",
+          "p": "Mit zwei Fotos pro Seite steht das matte Teil neben dem korrigierten. Senden Sie es, wenn der Besitzer abholt oder wenn er zum Auto zurückkommt."
+        }
+      ],
+      "list": {
+        "h2": "Was Sie bei einer Aufbereitung fotografieren sollten",
+        "intro": "Erst die Schäden, die schon da waren, dann den Unterschied, den Sie gemacht haben.",
+        "items": [
+          "Jedes Karosserieteil bei Ankunft, mit vorhandenen Kratzern, Steinschlägen und Dellen eingekreist.",
+          "Räder und Reifen, vor allem Bordsteinschäden an den Felgen.",
+          "Lack unter der Prüflampe vor und nach der Korrektur.",
+          "Ein 50/50-Teil, halb korrigiert und halb nicht, für den deutlichsten Vergleich.",
+          "Sitze, Teppiche und Dachhimmel vor und nach der Reinigung.",
+          "Das fertige Auto bei Tageslicht – das Foto, das der Besitzer teilen will."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ist das nur für Aufbereiter?",
+          "a": "Nein. Fahrzeugpfleger, Anbieter von Keramikversiegelung und Lackschutzfolie sowie Smart-Repair-Betriebe für Stoßfänger, Felgen und Dellen nutzen denselben Bericht: Schaden vorher festgehalten, Reparatur nachher gezeigt."
+        },
+        {
+          "q": "Kann der Besitzer die Schäden abzeichnen, bevor ich anfange?",
+          "a": "Nein, Unterschriften gibt es in Provaro nicht. Senden Sie ihm den Bericht, bevor Sie anfangen, und bitten Sie um eine kurze Bestätigung per Antwort; der Nachrichtenverlauf ist Ihr Nachweis, dass er ihn gesehen hat."
+        },
+        {
+          "q": "Finde ich den Bericht eines Autos über das Kennzeichen?",
+          "a": "Ja, wenn Sie das Kennzeichen in den Berichtstitel schreiben. Das Berichtsarchiv durchsucht Titel und Adressen."
+        }
+      ],
+      "related": [
+        "vehicle-damage-photos",
+        "before-and-after-photo-report",
+        "exterior-cleaning-before-and-after"
+      ]
+    },
+    {
+      "slug": "graffiti-removal-report",
+      "ct": "u-graffiti",
+      "shot": "report-editor",
+      "title": "Graffitientfernung vorher nachher – Fotobericht | Provaro",
+      "description": "Jedes Graffiti vor und nach der Entfernung oder dem Graffitischutz fotografieren, mit Adresse und Karte, im PDF für Kommune oder Hausverwaltung.",
+      "card": "Vorher und nachher für jedes gereinigte Objekt, mit Adresse und Karte im Bericht.",
+      "eyebrow": "Graffitientfernung",
+      "h1": [
+        "Weg, bevor jemand hinschaut.",
+        "Festgehalten, dass Sie es waren."
+      ],
+      "lede": "Graffitientfernung ist Arbeit, die etwas verschwinden lässt. Kommunen, Hausverwaltungen und Ladenbesitzer sehen das Graffiti oft nie. Ein Bericht pro Objekt, mit Vorher und Nachher nebeneinander und der Adresse darauf, zeigt, was Sie entfernt haben und wo.",
+      "problem": {
+        "h2": "Eine saubere Wand beweist nicht, wer sie gereinigt hat",
+        "p": [
+          "Sie reinigen sechs Objekte an einem Tag quer durch den Bezirk, und der Auftraggeber sieht keins davon. Der Objektverwalter zeichnet eine Monatsrechnung mit vierzig Adressen ab, und ein Ratsmitglied fragt, ob die Unterführung letzte Woche wirklich gemacht wurde. Eine saubere Wand kann das nicht beantworten.",
+          "Ein Bericht pro Objekt schon. Das Graffiti, wie Sie es vorgefunden haben, die Wand nach der Entfernung, der aufgetragene Schutz, Adresse und Karte. Wird dieselbe Wand wieder besprüht, haben Sie die Vorgeschichte, und der Auftraggeber sieht, wie oft es wiederkommt."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "An jedem Objekt einen Bericht starten",
+          "p": "Adresse mit einem Tipp hinzufügen, dann kann der Bericht eine Karte enthalten. Jedes Graffiti aus der Entfernung fotografieren, um zu zeigen, wo es ist, und aus der Nähe, um die Oberfläche zu zeigen."
+        },
+        {
+          "h3": "Nach der Entfernung fotografieren",
+          "p": "Vom selben Standpunkt. Kreisen Sie Schattenbilder auf porösem Mauerwerk ein und notieren Sie den Graffitischutz, wenn Sie einen aufgetragen haben."
+        },
+        {
+          "h3": "Senden, dann zum nächsten Objekt",
+          "p": "Senden Sie den Bericht jedes Objekts, sobald Sie fertig sind, oder am Ende des Tages gesammelt an den Sachbearbeiter der Kommune oder die Hausverwaltung."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Bericht zur Graffitientfernung zeigen sollte",
+        "intro": "So viel, dass der Auftraggeber die Arbeit prüfen kann, ohne hinzufahren.",
+        "items": [
+          "Adresse und Karte, damit jeder Bericht auf eine Wand zeigt.",
+          "Jedes Graffiti vor der Entfernung, aus der Entfernung für den Ort und aus der Nähe für die Oberfläche.",
+          "Dieselbe Ansicht nach der Entfernung, vom selben Standpunkt.",
+          "Verbliebene Schattenbilder oder Verfärbungen, eingekreist, mit einer Bildunterschrift, die erklärt, warum.",
+          "Aufgetragener permanenter oder temporärer Graffitischutz, und auf welcher Fläche.",
+          "Schäden an der Oberfläche, die Sie vorgefunden haben, bevor Sie anfingen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich an einem Tag für jedes Objekt einen Bericht erstellen?",
+          "a": "Ja. Jedes Objekt bekommt einen eigenen Bericht mit eigener Adresse. Das Berichtsarchiv listet alle auf, und Sie können nach Adresse oder Titel suchen."
+        },
+        {
+          "q": "Kann ich den Bericht mit dem Meldesystem der Kommune verbinden?",
+          "a": "Nein. Provaro hat keine Schnittstellen. Senden Sie das PDF an den Sachbearbeiter oder hängen Sie es selbst an den Vorgang in dessen System."
+        },
+        {
+          "q": "Gibt es eine Gebühr pro Objekt?",
+          "a": "Nein. Berichte erstellen und senden ist kostenlos, egal wie viele Objekte Sie machen. Einmal {pro}, und Ihr Logo und Ihre Firmendaten stehen auf jeder Seite."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "exterior-cleaning-before-and-after",
+        "facility-inspection-report"
+      ]
+    },
+    {
+      "slug": "warranty-callback-photos",
+      "ct": "u-warranty",
+      "shot": "report-library",
+      "title": "Gewährleistung und Reklamation – Fotos als Nachweis | Provaro",
+      "description": "Ruft ein Kunde Monate später an, zeigt der Auftragsbericht, was Sie wie eingebaut haben. Dann halten Sie den Reklamationstermin fest: Ursache und Reparatur.",
+      "card": "Der Montagebericht beantwortet die Reklamation, und die Reklamation bekommt einen eigenen Bericht.",
+      "eyebrow": "Gewährleistung und Reklamationen",
+      "h1": [
+        "Die Reklamation kommt Monate später.",
+        "Der Montagebericht ist schon da."
+      ],
+      "lede": "Ein Kunde ruft im Frühjahr wegen der Heizung an, die Sie im Herbst eingebaut haben. Adresse suchen, den Bericht vom Tag der Fertigstellung öffnen, und Sie wissen, was eingebaut wurde und in welchem Zustand Sie es hinterlassen haben. Dann fotografieren Sie auch den Reklamationstermin, damit Ursache und Reparatur festgehalten sind.",
+      "problem": {
+        "h2": "Eine Reklamation ist eine Frage nach einem Tag, an den sich keiner erinnert",
+        "p": [
+          "„Es tropft schon wieder.“ „Seit letzter Woche geht es nicht mehr.“ Bis das Telefon klingelt, haben Sie vierzig Aufträge gemacht, und der Kunde erinnert sich an Ihren nur als das, was kaputtgegangen ist. War es ein defektes Teil, eine Verbindung, die sich bewegt hat, oder etwas, das passiert ist, nachdem Sie weg waren?",
+          "Ohne Nachweis reparieren Sie es entweder umsonst, um Ruhe zu haben, oder Sie streiten aus dem Gedächtnis. Mit dem ursprünglichen Bericht und einem zweiten vom Reklamationstermin – Ursache eingekreist, Typenschild fotografiert, Reparatur gezeigt – können Sie einen Mangel von Beschädigung oder falscher Nutzung unterscheiden und das mit dem Foto vor Augen sagen. Dieselben Fotos verlangt ein Hersteller, wenn ein Produkt in der Garantiezeit ausfällt."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Den ursprünglichen Auftrag finden",
+          "p": "Im Berichtsarchiv nach Adresse oder Titel suchen. Die Fotos vom Tag der Fertigstellung zeigen, was eingebaut wurde, wo und in welchem Zustand."
+        },
+        {
+          "h3": "Fotografieren, was Sie vorfinden, bevor Sie etwas anfassen",
+          "p": "Den ursprünglichen Bericht duplizieren, damit Kunde und Adresse bleiben, dann den Fehler so fotografieren, wie er ist. Die Ursache einkreisen: die gerissene Dichtung, das gequetschte Kabel, die Schlagstelle, den verstopften Filter."
+        },
+        {
+          "h3": "Die Reparatur zeigen und senden",
+          "p": "Die Reparatur fotografieren, eine Zeile zur Fehlerursache ergänzen und das PDF an den Kunden senden. Bei einem defekten Produkt geht derselbe Bericht mit Ihrer Reklamation an Lieferanten oder Hersteller."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Reklamationsbericht festhalten sollte",
+        "intro": "So viel, dass jemand, der nicht dabei war, sieht, warum es ausgefallen ist.",
+        "items": [
+          "Den Fehler, wie Sie ihn vorgefunden haben, bevor Sie etwas bewegt haben.",
+          "Die Ursache, eingekreist: ein defektes Teil, eine Verbindung, die sich gelöst hat, oder ein Schaden, der später entstanden ist.",
+          "Typenschilder, Seriennummern und Chargenetiketten am defekten Produkt.",
+          "Äußere Ursachen – ein Stoß, ein verstopfter Abfluss, ein Umbau in Eigenregie –, sachlich fotografiert und mit den Fakten beschriftet.",
+          "Die Reparatur, und das defekte Teil neben dem Ersatzteil.",
+          "Die ursprünglichen Montagefotos, wenn es darum geht, wie eingebaut wurde."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Finde ich einen Auftrag vom letzten Jahr?",
+          "a": "Ja. Jeder Bericht bleibt im Archiv auf Ihrem Handy, durchsuchbar nach Adresse und Titel. Mit Pro haben Sie dasselbe Archiv über Ihre eigene iCloud auch auf dem iPad."
+        },
+        {
+          "q": "Wird damit eine Garantieforderung beim Hersteller anerkannt?",
+          "a": "Das entscheidet der Hersteller, und Provaro reicht keine Forderungen für Sie ein. Aber klare Fotos vom defekten Produkt, seinem Typenschild und der Montage verlangen die meisten Formulare, und das PDF oder die Fotos können direkt mit der Reklamation mitgehen."
+        },
+        {
+          "q": "Zeigt jedes Foto, wann es aufgenommen wurde?",
+          "a": "Nein. Der Bericht trägt sein Datum und, wenn Sie sie eintragen, Adresse und Karte. Führen Sie Montagebericht und Reklamationsbericht als zwei getrennte Berichte, dann hat jeder sein eigenes Datum."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "quality-control-documentation",
+      "ct": "u-qc",
+      "shot": "report-editor",
+      "title": "Qualitätssicherung Fotodokumentation – App | Provaro",
+      "description": "Fotos zur Qualitätssicherung und Eigenkontrolle für jeden Bauabschnitt, markiert und beschriftet, im PDF für Bauleitung oder Generalunternehmer.",
+      "card": "Qualitätsfotos Abschnitt für Abschnitt, bereit zur Übergabe, wenn der Auftrag fertig ist.",
+      "eyebrow": "Qualitätssicherung",
+      "h1": [
+        "Der Generalunternehmer will Nachweise.",
+        "Machen Sie sie während der Arbeit."
+      ],
+      "lede": "Bauleitung, Generalunternehmer und Bauherren verlangen von immer mehr Gewerken Qualitätsnachweise: Fotos jedes Bauabschnitts, geprüft, bevor er verdeckt wird, und am Ende übergeben. Provaro erstellt diesen Nachweis auf der Baustelle, Abschnitt für Abschnitt, ohne Laptop und ohne System zum Einloggen.",
+      "problem": {
+        "h2": "Die Qualitätsdoku entsteht am Abend vor der Übergabe",
+        "p": [
+          "Im Vertrag steht Eigenkontrolle mit Fotodokumentation. Auf der Baustelle heißt das eine Fotomediathek voller Bilder von sechs Aufträgen und am Ende ein Abend, an dem Sie herausfinden, welche Abdichtung in welchem Bad war und welches Foto zu welchem Stockwerk gehört.",
+          "Fotos, die im passenden Bauabschnitt gemacht, vor Ort beschriftet und in einem Bericht pro Auftrag gesammelt werden, machen aus diesem Abend ein paar Minuten. Der Generalunternehmer bekommt ein Dokument, das er ablegen kann. Sie behalten einen Nachweis, was Sie übergeben haben und in welchem Zustand."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ein Bericht pro Auftrag, ein Abschnitt pro Bauphase",
+          "p": "Bericht starten, wenn der Auftrag startet, und Abschnitte nach und nach hinzufügen: Rohinstallation, Abdichtung, vor dem Verschließen, fertig. Auch Stockwerke oder Wohnungen können eigene Abschnitte bekommen."
+        },
+        {
+          "h3": "Jede Prüfung fotografieren, wenn Sie sie machen",
+          "p": "Das Detail fotografieren, um das es geht, mit Maßband oder Wasserwaage im Bild. Mit einem Pfeil markieren und mit einem gespeicherten Textbaustein beschriften: „Abdichtung 50 mm überlappt, Ecken mit Dichtband verstärkt.“"
+        },
+        {
+          "h3": "Bei Fertigstellung übergeben",
+          "p": "PDF-Vorschau ansehen, Dateigröße prüfen und an die Bauleitung senden. Nutzt sie eine Projektplattform, laden Sie das PDF selbst dort hoch."
+        }
+      ],
+      "list": {
+        "h2": "Was Qualitätsnachweise meistens zeigen müssen",
+        "intro": "Was genau, steht in Ihrem Vertrag oder in der Checkliste des Generalunternehmers. Das sind die Fotos, die die meisten verlangen.",
+        "items": [
+          "Arbeiten, die verdeckt werden: Rohre, Leitungen, Dämmung, Abdichtungen, Befestigungen.",
+          "Maße, auf die es ankommt, mit Maßband oder Wasserwaage im Bild: Gefälle, Tiefen, Abstände, Überlappungen.",
+          "Produktetiketten und Datenblätter vor Ort, damit der Nachweis zeigt, was verwendet wurde.",
+          "Jeder Bauabschnitt in jedem Stockwerk oder jeder Wohnung, so beschriftet, dass man ihn wiederfindet.",
+          "Mängel, die Sie gefunden und behoben haben, vorher und nachher.",
+          "Die fertige Arbeit bei der Übergabe, von denselben Standpunkten."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Hat Provaro Prüf-Checklisten?",
+          "a": "Nein. Es gibt keine Checklisten, Formulare oder Bestanden-/Nicht-bestanden-Felder. Sie arbeiten nach der Checkliste aus Ihrem Vertrag oder vom Generalunternehmer, und Provaro erstellt die Fotodokumentation dazu."
+        },
+        {
+          "q": "Gilt der Bericht als offizielle Qualitätsdokumentation?",
+          "a": "Das entscheiden Bauherr, Generalunternehmer oder Behörde. Provaro erstellt die Fotodokumentation, die neben den offiziellen Unterlagen steht, und viele Gewerke hängen sie an ihre eigenen Eigenkontrollformulare."
+        },
+        {
+          "q": "Kann ich den nächsten Auftrag aus diesem starten?",
+          "a": "Ja. Bericht als Vorlage duplizieren und die neuen Fotos einfügen. Ihre gespeicherten Textbausteine sind bei jedem Auftrag dabei."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "construction-progress-report",
+        "snagging-list-app"
+      ]
+    },
+    {
+      "slug": "property-inspection-report",
+      "ct": "u-property",
+      "shot": "document-preview",
+      "title": "Wohnungsbesichtigung mit Fotos – Bericht für Vermieter | Provaro",
+      "description": "Regelmäßige Besichtigungen während des Mietverhältnisses: Zustand, Reparaturen, Rauchmelder und Mieterschäden. Dieselben Standpunkte, ein datiertes PDF.",
+      "card": "Quartals- und Jahresbesichtigungen, jedes Mal von denselben Standpunkten fotografiert.",
+      "eyebrow": "Regelmäßige Wohnungsbesichtigung",
+      "h1": [
+        "Zwanzig Minuten in der Wohnung.",
+        "Ein Bericht, bevor Sie am Auto sind."
+      ],
+      "lede": "Bei einer regelmäßigen Besichtigung entdecken Sie den tropfenden Siphon, bevor daraus ein verrotteter Schrankboden wird. Fotografieren Sie jeden Raum vom selben Standpunkt wie beim letzten Mal, kreisen Sie ein, was erledigt werden muss, und senden Sie Eigentümer und Mieter noch am selben Tag einen datierten Bericht.",
+      "problem": {
+        "h2": "Ein kurzer Blick hinterlässt nichts",
+        "p": [
+          "Die meisten Besichtigungen während der Mietzeit enden mit ein paar Notizen und einer vagen Erinnerung. Drei Besuche später kann niemand sagen, ob der Fleck unter der Spüle neu ist, ob der Lüfter schon kaputt war oder wann der Mieter zum ersten Mal auf den Schimmel hinter dem Schrank hingewiesen wurde.",
+          "Ein Fotobericht von jedem Besuch, von denselben Standpunkten aus, macht die Veränderungen sichtbar. Er sagt dem Eigentümer, was repariert werden muss, bevor es schlimmer wird, und er sagt dem Mieter schriftlich, worum er sich kümmern sollte."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Von der letzten Besichtigung ausgehen",
+          "p": "Den vorigen Bericht für das Objekt duplizieren. Adresse und Layout sind schon da; Sie fügen die heutigen Fotos hinzu."
+        },
+        {
+          "h3": "Dieselben Standpunkte, dieselbe Reihenfolge",
+          "p": "Die Räume in der gewohnten Reihenfolge durchgehen und von dort fotografieren, wo Sie letztes Mal standen. Alles Neue einkreisen: ein Leck, einen Riss, einen kaputten Griff, einen Rauchmelder, der von der Decke hängt."
+        },
+        {
+          "h3": "An Eigentümer und Mieter senden",
+          "p": "Beschriften, was zu tun ist und wer es tun sollte, PDF-Vorschau ansehen und am selben Tag per E-Mail oder WhatsApp senden."
+        }
+      ],
+      "list": {
+        "h2": "Was eine regelmäßige Besichtigung abdecken sollte",
+        "intro": "Was schlimmer wird, wenn keiner hinschaut.",
+        "items": [
+          "Lecks und Wasserflecken unter Spülen, an Wannen und unter Fenstern.",
+          "Feuchtigkeit, Kondenswasser und Schimmel, vor allem in Schlafzimmern und Bädern.",
+          "Rauch- und Kohlenmonoxidmelder, an ihrem Platz fotografiert.",
+          "Schäden oder Abnutzung durch den Mieter, sachlich festgehalten und beschriftet.",
+          "Außen: Dachrinnen, Dachränder, Zäune, Wege und Müllplätze.",
+          "Seit dem letzten Besuch gemeldete Reparaturen, und ob sie erledigt wurden."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich diesen Besuch mit dem letzten vergleichen?",
+          "a": "Ja. Den Bericht vom letzten Quartal duplizieren und von denselben Standpunkten fotografieren. Mit zwei Fotos pro Seite stehen das Foto vom letzten Mal und das von heute auf einer Seite."
+        },
+        {
+          "q": "Kann ich für jedes Objekt eine Historie führen?",
+          "a": "Suchen Sie im Berichtsarchiv nach der Adresse, und jede Besichtigung dieses Objekts erscheint. Eine Objekt- oder Mieterdatenbank gibt es nicht; die Berichte selbst sind die Historie."
+        },
+        {
+          "q": "Ist das eine Software für Hausverwaltungen?",
+          "a": "Nein. Es gibt keine Mieterdaten, keine Mietverwaltung, keine Unterschriften und keine Erinnerungen. Provaro erstellt schnell den Besichtigungsbericht und überlässt den Rest dem, was Sie schon nutzen."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "damp-and-mould-report",
+        "tenant-repair-request-photos"
+      ]
+    },
+    {
+      "slug": "facility-inspection-report",
+      "ct": "u-facility",
+      "shot": "markup",
+      "title": "Objektbegehung und Hausmeister Rundgang – Fotobericht | Provaro",
+      "description": "Wöchentliche und monatliche Rundgänge in Büros, Schulen und Wohnanlagen: jeden Mangel fotografieren, markieren und das PDF an die Firma senden, die ihn behebt.",
+      "card": "Mängel vom Rundgang, an die Firma gesendet, mit dem Foto, das zeigt, wo.",
+      "eyebrow": "Objektbegehungen",
+      "h1": [
+        "Auf dem Rundgang finden.",
+        "An den senden, der es behebt."
+      ],
+      "lede": "Hausmeister und Objektbetreuer gehen jede Woche durch dieselben Gebäude: die gesprungene Scheibe im Treppenhaus, die ausgefallene Notbeleuchtung, die Tür, die nicht mehr schließt. Fotografieren Sie jeden Mangel, markieren Sie, wo er ist, und senden Sie der Firma einen Bericht, mit dem sie arbeiten kann, ohne Sie anzurufen.",
+      "problem": {
+        "h2": "„Dritter Stock, am Aufzug“ reicht einer Firma nicht",
+        "p": [
+          "Ein Mangel auf dem Klemmbrett wird zu einer E-Mail, dann zu einem Anruf, dann zu einem Monteur, der durchs Gebäude irrt und den richtigen Heizkörper sucht. Die Hälfte der Zeit kommt er ohne das Ersatzteil, weil ihm niemand gezeigt hat, worum es geht.",
+          "Eine Nahaufnahme mit eingekreistem Fehler, ein Übersichtsfoto, das zeigt, wo er ist, und eine Zeile Bildunterschrift lösen das. Am selben Tag gesendet, ist der Bericht auch ein datierter Nachweis, wann der Mangel gemeldet wurde – für das nächste Mal, wenn jemand fragt, warum es so lange gedauert hat."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Mit offener Kamera den Rundgang machen",
+          "p": "Ein Bericht pro Gebäude oder pro Rundgang. Erst ein Übersichtsfoto, damit klar ist, wo Sie sind, dann die Nahaufnahme des Mangels."
+        },
+        {
+          "h3": "So markieren, dass keiner fragen muss",
+          "p": "Den Fehler einkreisen, einen Pfeil auf das richtige Ventil setzen, die Raumnummer in ein Textfeld schreiben. Gespeicherte Textbausteine decken die Bildunterschriften ab, die Sie jede Woche schreiben."
+        },
+        {
+          "h3": "An die Richtigen senden",
+          "p": "Einen kurzen Bericht pro Gewerk für Elektriker, Installateur und Glaser erstellen, oder den ganzen Rundgang an den Eigentümer senden. Das PDF öffnet sich auf jedem Handy und Computer."
+        }
+      ],
+      "list": {
+        "h2": "Was bei einer Objektbegehung auffällt",
+        "intro": "Die kleinen Mängel, die groß werden, wenn sie keiner meldet.",
+        "items": [
+          "Ausgefallene Beleuchtung und Notbeleuchtung in Treppenhäusern, Fluren und Tiefgaragen.",
+          "Türen, die nicht schließen oder einrasten, kaputte Türschließer und beschädigte Schlösser.",
+          "Lecks, verfärbte Deckenplatten und verstopfte Abläufe.",
+          "Gesprungene Scheiben, Stolperstellen im Boden und lose Handläufe.",
+          "Graffiti, Vandalismus und abgestellter Müll an Tonnen und Eingängen.",
+          "Die Reparaturen vom letzten Rundgang, fotografiert, sobald sie erledigt sind."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Brauchen die Firmen die App?",
+          "a": "Nein. Sie bekommen ein normales PDF per E-Mail, WhatsApp, iMessage oder AirDrop. Viele Hausmeister erstellen einen kurzen Bericht pro Gewerk, sodass jede Firma nur ihre eigenen Aufgaben sieht."
+        },
+        {
+          "q": "Verfolgt Provaro, ob die Reparatur erledigt wurde?",
+          "a": "Nein. Es gibt keinen Status, keine Zuständigkeiten und keine Fristen. Fotografieren Sie die Reparatur auf dem nächsten Rundgang und fügen Sie sie dem Bericht dieses Rundgangs hinzu, dann zeigt die Dokumentation, wann der Mangel behoben wurde."
+        },
+        {
+          "q": "Kann das ganze Hausmeisterteam es nutzen?",
+          "a": "Jeder kann es kostenlos auf seinem eigenen iPhone nutzen und Berichte an alle senden, die sie brauchen. Pro synchronisiert die Berichte einer Person zwischen deren eigenem iPhone und iPad; ein Teamkonto gibt es nicht."
+        }
+      ],
+      "related": [
+        "service-report-app",
+        "property-inspection-report",
+        "graffiti-removal-report"
+      ]
+    },
+    {
+      "slug": "fire-door-inspection-photos",
+      "ct": "u-fire-door",
+      "shot": "markup",
+      "title": "Brandschutztür Prüfung Fotos – Bericht als PDF | Provaro",
+      "description": "Fotodokumentation für die Prüfung von Brandschutztüren und Abschottungen: Spaltmaße, Dichtungen, Türschließer, Kennzeichnung, Durchführungen.",
+      "card": "Die Fotodokumentation zu Ihren Befunden an Brandschutztüren und Abschottungen.",
+      "eyebrow": "Brandschutztüren und Abschottungen",
+      "h1": [
+        "Jeder Spalt, jede Dichtung, jeder Schließer,",
+        "fotografiert, wo er war."
+      ],
+      "lede": "Prüfungen von Brandschutztüren und Abschottungen liefern Befunde, um die sich jemand anderes kümmern muss: der Spalt oben an der Tür, der fehlende Brandschutzstreifen, das Kabelbündel durch eine nicht abgeschottete Wand. Provaro setzt ein Foto von jedem Befund neben Ihre Notizen, in einem PDF, das Eigentümer und Errichter gleichermaßen lesen können.",
+      "problem": {
+        "h2": "Ein Befund ohne Foto wird zur Diskussion",
+        "p": [
+          "„Spaltmaß auf der Bandseite außerhalb der Toleranz“ sagt einem Eigentümer wenig, und der Tischler, der es beheben soll, weiß nicht, welche von vierzig Türen gemeint war. Monate später, wenn jemand fragt, in welchem Zustand eine Tür an dem Tag war, gibt es nur eine Zeile in einer Tabelle.",
+          "Ein Foto jeder Tür, mit ihrem Standort, der Fühlerlehre im Spalt und dem eingekreisten Mangel, macht den Befund eindeutig. Provaro ist kein Prüfsystem und bescheinigt nichts. Es ist die Fotodokumentation zu Ihren eigenen Befunden und Ihrem eigenen Bericht."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ein Abschnitt pro Stockwerk oder Schacht",
+          "p": "Einen Bericht für das Gebäude starten und pro Stockwerk einen Abschnitt hinzufügen. Zuerst die Türnummer oder das Standortschild fotografieren, damit sich jedes folgende Foto einer Tür zuordnen lässt."
+        },
+        {
+          "h3": "Das Detail fotografieren, Lehre im Bild",
+          "p": "Spalten oben, an Band- und Schlossseite und an der Schwelle; Streifen und Dichtungen; Türschließer und Bänder; die Kennzeichnung. Mangel einkreisen und das Maß in ein Textfeld schreiben."
+        },
+        {
+          "h3": "Mit Ihren Befunden senden",
+          "p": "PDF-Vorschau ansehen und an Eigentümer, Objektverwaltung oder Errichter senden, zusammen mit Ihrem eigenen Prüfbogen."
+        }
+      ],
+      "list": {
+        "h2": "Was Sie bei der Prüfung von Brandschutztüren und Abschottungen fotografieren sollten",
+        "intro": "Jeden Punkt, auf den sich Ihre Befunde beziehen, damit keiner noch einmal nachsehen muss.",
+        "items": [
+          "Das Standortschild oder die Nummer der Tür und jedes Kennzeichnungsschild an Blatt oder Zarge.",
+          "Spalten oben, an Band- und Schlossseite und an der Schwelle, mit Fühlerlehre oder Maßband im Bild.",
+          "Brandschutz- und Rauchschutzdichtungen, die fehlen, überstrichen oder beschädigt sind.",
+          "Türschließer, Bänder und Schlösser, und die Tür im eingerasteten Zustand.",
+          "Kennzeichnung, Sichtfenster und Glashalteleisten.",
+          "Leitungsdurchführungen durch Brandwände und -decken, offen und dann abgeschottet."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ist Provaro ein zertifiziertes Prüfsystem für Brandschutztüren?",
+          "a": "Nein. Es gibt keine Prüfkriterien, keine Bestanden-/Nicht-bestanden-Ergebnisse, keine Unterschriften und keine Bescheinigungen. Provaro erstellt die Fotodokumentation; die Befunde und jede Freigabe bleiben bei der sachkundigen Person, die prüft."
+        },
+        {
+          "q": "Können Errichter von Abschottungen es nutzen?",
+          "a": "Ja. Jede Durchführung offen fotografieren, dann abgeschottet, mit dem Produktetikett im Bild. Mit zwei Fotos pro Seite stehen beide auf einer Seite – als Fotodokumentation neben Ihren eigenen Montageunterlagen."
+        },
+        {
+          "q": "Funktioniert das im Technikraum im Keller ohne Netz?",
+          "a": "Ja. Alles läuft auf dem Handy. Senden Sie den Bericht, wenn Sie wieder oben sind."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "facility-inspection-report",
+        "quality-control-documentation"
+      ]
+    },
+    {
+      "slug": "tree-survey-photos",
+      "ct": "u-tree",
+      "shot": "document-preview",
+      "title": "Baumkontrolle und Baumpflege – Fotobericht als PDF | Provaro",
+      "description": "Für Baumpfleger: Fotos zum Baumzustand fürs Angebot, dann Kronenschnitt, Fällung oder Stubbenfräsen und die aufgeräumte Fläche.",
+      "card": "Der Baum vorher, die erledigte Arbeit und die aufgeräumte Fläche, in einem Bericht für den Kunden.",
+      "eyebrow": "Baumpflege und Baumkontrolle",
+      "h1": [
+        "Mittags liegt der Baum.",
+        "Der Bericht zeigt, warum und wie."
+      ],
+      "lede": "Ist ein Baum eingekürzt oder gefällt, sieht niemand mehr, wie er vorher war: das Totholz, der eingerissene Zwiesel, der Pilz am Stammfuß. Fotografieren Sie ihn fürs Angebot, noch einmal nach der Arbeit, und geben Sie dem Hausbesitzer oder der Kommune einen Bericht mit beidem.",
+      "problem": {
+        "h2": "Nach der Arbeit ist der Grund dafür im Häcksler",
+        "p": [
+          "Ein Hausbesitzer schaut auf die eingekürzte Krone und fragt sich, ob Sie zu viel genommen haben. Ein Nachbar fragt, warum ein gesund aussehender Baum gefällt wurde. Ein Mitarbeiter der Kommune will sehen, dass die Arbeit dem entsprach, was vereinbart war. Der Nachweis für alle drei war im Baum, und der Baum hat sich verändert.",
+          "Fotos vor Beginn, mit den Schäden markiert, beantworten diese Fragen. Danach noch einmal von denselben Standpunkten, mit gefrästem Stubben und gefegter Einfahrt, zeigen sie auch den Teil, an den sich der Kunde erinnert: Sie haben es ordentlicher hinterlassen, als Sie es vorgefunden haben."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fürs Angebot fotografieren",
+          "p": "Den ganzen Baum von dort fotografieren, wo der Kunde steht, dann die Details: die Höhlung, den Konsolenpilz, den Ast über dem Dach. Jedes einkreisen und in der Bildunterschrift sagen, was Sie vorschlagen."
+        },
+        {
+          "h3": "Duplizieren, wenn Sie den Auftrag bekommen",
+          "p": "Die Besichtigung wird zum Start des Auftragsberichts, mit den Vorher-Fotos und der Adresse schon darin."
+        },
+        {
+          "h3": "Arbeit und aufgeräumte Fläche zeigen",
+          "p": "Nach Kronenschnitt, Fällung oder Stubbenfräsen von denselben Standpunkten neu fotografieren. Mit zwei Fotos pro Seite stehen Vorher und Nachher nebeneinander. PDF vor der Abfahrt senden."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Bericht über Baumarbeiten zeigen sollte",
+        "intro": "Wonach Kunde, Nachbar oder Kommune später fragen.",
+        "items": [
+          "Der ganze Baum von einem festen Standpunkt, mit etwas zum Größenvergleich: ein Haus, ein Zaun, eine Person.",
+          "Die Schäden hinter der Arbeit: Totholz, Risse, Höhlungen, Fäule, Pilze, ein schwacher Zwiesel.",
+          "Äste nah an Dächern, Leitungen, Fenstern und Grundstücksgrenzen, mit einem Pfeil auf den Konflikt.",
+          "Die Krone nach Einkürzung oder Auslichtung, vom selben Standpunkt wie vorher.",
+          "Der gefräste Stubben und das verfüllte Loch.",
+          "Die Fläche am Ende: Rasen, Einfahrt und Beete frei von Hackschnitzeln und Reisig."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich es für ein förmliches Baumgutachten nutzen?",
+          "a": "Es erstellt die Fotodokumentation dazu. Baumkataster, Zustandsklassen oder Wurzelschutzpläne erstellt es nicht; legen Sie die Fotos neben das Gutachten, das Sie in Ihrem eigenen Format schreiben."
+        },
+        {
+          "q": "Kann ich Fotos aus der Krone oder von einer Drohne hinzufügen?",
+          "a": "Ja. Jedes Foto aus der Fotomediathek kann in den Bericht, auch Drohnenfotos und die Fotos, die Ihnen ein Kletterer per AirDrop aus der Krone schickt."
+        },
+        {
+          "q": "Gibt es ein Abo?",
+          "a": "Nein. Berichte erstellen und senden ist kostenlos. Einmal {pro}, und Ihr Logo, Ihr Firmenname und Ihr Bewertungslink stehen auf jeder Seite – dort kommt oft der nächste Auftrag her."
+        }
+      ],
+      "related": [
+        "landscaping-photo-report",
+        "before-and-after-photo-report",
+        "site-survey-report"
+      ]
+    },
+    {
+      "slug": "home-buyer-walkthrough",
+      "ct": "u-buyer",
+      "shot": "markup",
+      "title": "Hausbesichtigung Mängel fotografieren – vor dem Kauf | Provaro",
+      "description": "Mängel bei der Hausbesichtigung oder der Übergabe fotografieren, einkreisen und ein datiertes PDF mit Ihren Fragen behalten, bevor Sie unterschreiben.",
+      "card": "Mängel und Fragen von der Besichtigung, eingekreist und in einem PDF, bevor Sie unterschreiben.",
+      "eyebrow": "Hauskauf",
+      "h1": [
+        "Halten Sie fest, was Sie gesehen haben,",
+        "bevor Sie unterschreiben."
+      ],
+      "lede": "Eine Besichtigung dauert eine halbe Stunde, und Ihnen fallen zwanzig Dinge auf. Ein Fotobericht über die Risse, die Flecken und Ihre Fragen macht daraus eine Datei, die Sie dem Makler, Ihrem Gutachter oder dem Verkäufer schicken können – und am Tag der Schlüsselübergabe noch einmal ansehen.",
+      "problem": {
+        "h2": "Bei der zweiten Besichtigung wissen Sie nicht mehr, welches Haus den feuchten Fleck hatte",
+        "p": [
+          "Sie sehen sich an einem Samstag vier Häuser an. Ihr Bekannter, der vom Bau ist, zeigt auf einen durchhängenden Sturz, eine morsche Fensterbank und eine Heizung, die älter aussieht, als der Makler gesagt hat. Am Montag sind die Fotos nur noch eine Fotomediathek voller Küchen, und niemand weiß, welches Haus den Riss über der Hintertür hatte.",
+          "Bei der Übergabe dreht sich das Problem um: Hat der Verkäufer die Gardinenstangen mitgenommen, war die Schramme an der Treppe schon vor dem Umzugswagen da? Ein Bericht von der Besichtigung, mit den Stellen eingekreist, lässt Sie das Haus, das Sie kaufen wollten, mit dem Haus vergleichen, das Sie übergeben bekommen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ein Bericht pro Haus",
+          "p": "Öffnen Sie einen Bericht mit der Adresse, bevor Sie hineingehen. Jedes Foto gehört zu diesem Haus, und vier Besichtigungen bleiben vier getrennte Dateien."
+        },
+        {
+          "h3": "Einkreisen und die Frage dazuschreiben",
+          "p": "Ein Kreis um den Riss, ein Pfeil auf den Wasserfleck und eine Bildunterschrift mit der Frage: „Wie alt ist das Dach?“ „Ist der Anbau genehmigt?“ Mit gespeicherten Textbausteinen sind die häufigen Fragen ein Tipp."
+        },
+        {
+          "h3": "Senden und wieder mitbringen",
+          "p": "Schicken Sie das PDF an Ihren Partner, den Makler oder Ihren Gutachter. Vor der Übergabe duplizieren Sie es und gehen das Haus noch einmal von denselben Standpunkten ab."
+        }
+      ],
+      "list": {
+        "h2": "Was Sie bei einer Besichtigung fotografieren sollten",
+        "intro": "Was später Geld kostet oder worauf Sie eine schriftliche Antwort wollen.",
+        "items": [
+          "Risse über Türen und Fenstern und dort, wo ein Anbau an das alte Haus stößt.",
+          "Flecken an Decken, unter Fenstern und um die Badewanne – und jede muffige Ecke.",
+          "Heizung, Sicherungskasten und Hauptwasserhahn, mit den Typenschildern im Bild.",
+          "Fenster: morsche Fensterbänke, beschlagene Isolierglasscheiben, Schlösser, die sich nicht drehen.",
+          "Dach, Dachrinnen und Schornstein von der Straße und vom Garten aus.",
+          "Was Ihrer Meinung nach bleiben soll: Gardinenstangen, Lampen, der Schuppen, der Backofen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ersetzt das ein Gutachten oder eine Bauabnahme durch einen Sachverständigen?",
+          "a": "Nein. Ein Gutachter oder Sachverständiger prüft das Haus richtig und steht mit seinem Namen dafür. Das hier ist Ihre eigene Dokumentation dessen, was Ihnen aufgefallen ist und was Sie fragen wollen – oft die Liste, die Sie ihm geben."
+        },
+        {
+          "q": "Kann ich es für die Übergabe vor dem Einzug nutzen?",
+          "a": "Ja. Den Besichtigungsbericht duplizieren, dieselben Räume noch einmal fotografieren, und alles, was sich verändert hat oder fehlt, lässt sich leicht zeigen."
+        },
+        {
+          "q": "Muss ich bezahlen, wenn ich es nur für ein Haus nutze?",
+          "a": "Nein. Berichte erstellen, markieren und senden ist kostenlos. Pro ist für Handwerker, die ihr Logo auf der Seite haben wollen."
+        }
+      ],
+      "related": [
+        "snagging-list-app",
+        "property-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "moving-inventory-photos",
+      "ct": "u-moving",
+      "shot": "report-editor",
+      "title": "Umzug Schadensprotokoll mit Fotos – für Umzugsfirmen | Provaro",
+      "description": "Möbel, Wände, Böden und Türrahmen vor und nach dem Umzug fotografieren. Ein datiertes PDF, das Schadensfälle für Umzugsfirmen und Umziehende klärt.",
+      "card": "Zustand von Möbeln und Wohnung vor und nach dem Umzug, in einem datierten PDF.",
+      "eyebrow": "Umzug",
+      "h1": [
+        "War der Kratzer schon da,",
+        "bevor es in den Wagen ging?"
+      ],
+      "lede": "Ein Umzug geht im Kleinen schief: ein Bein am Esstisch, eine Macke im Flur, ein Türrahmen, an dem ein Schrank hängen geblieben ist. Ein Fotobericht, bevor der erste Karton bewegt wird und nachdem der letzte steht, zeigt, was sich unterwegs verändert hat.",
+      "problem": {
+        "h2": "Schäden werden eine Woche später gemeldet, aus dem Gedächtnis",
+        "p": [
+          "Der Kunde packt eine Woche lang aus und findet dann einen Sprung im Spiegel und eine Delle in der Anrichte. Das Team, das den Umzug gemacht hat, hat seitdem drei andere Familien umgezogen. Niemand kann sagen, ob die Delle schon da war.",
+          "Vermieter machen dasselbe an der alten Adresse: ein verschrammtes Treppenhaus, ein abgeplatzter Türrahmen und ein Abzug von der Kaution. Ein paar Minuten Fotos an beiden Enden des Umzugs, am selben Tag an den Kunden gesendet, machen aus dem Streit einen Vergleich."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Bevor etwas angehoben wird",
+          "p": "Mit dem Kunden durch die Räume gehen. Die wertvollen und empfindlichen Stücke fotografieren und jede vorhandene Macke, jeden Kratzer und jedes lockere Bein einkreisen."
+        },
+        {
+          "h3": "Der Weg raus und rein",
+          "p": "Flure, Treppen, Geländer, Türrahmen und Böden an beiden Adressen. Dort passieren die Schäden, und dort schaut erst hinterher jemand hin."
+        },
+        {
+          "h3": "Nachdem das letzte Stück steht",
+          "p": "Dieselben Stücke in den neuen Räumen fotografieren und das PDF an den Kunden senden, bevor der Wagen fährt."
+        }
+      ],
+      "list": {
+        "h2": "Was Sie am Umzugstag fotografieren sollten",
+        "intro": "Die Stücke und Flächen, um die es bei den meisten Schadensfällen geht.",
+        "items": [
+          "Holzmöbel: Tischplatten, Beine, Ecken und Schubladenfronten.",
+          "Spiegel, Glastischplatten, Bilder und Fernseher, vorne und hinten.",
+          "Sofas und Matratzen, auch vorhandene Risse oder Flecken.",
+          "Türrahmen, Geländer und Wände entlang des Tragewegs.",
+          "Böden am Eingang und auf der Treppe, bevor der Schutz ausgelegt wird.",
+          "Abgeklemmte Geräte: Waschmaschine, Kühlschrank, Herd."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Können auch Umziehende es nutzen, nicht nur Umzugsfirmen?",
+          "a": "Ja. Fotografieren Sie Ihre Möbel und die leeren Räume selbst, dann haben Sie einen Nachweis für die Umzugsfirma und für den Vermieter an der alten Adresse."
+        },
+        {
+          "q": "Kann der Kunde das Protokoll in der App unterschreiben?",
+          "a": "Nein, Unterschriften gibt es nicht. Senden Sie das PDF am selben Tag an den Kunden; ein Bericht, den er zu dem Zeitpunkt erhalten hat, ist der Nachweis."
+        },
+        {
+          "q": "Kann mein Team Berichte auf eigenen Handys erstellen?",
+          "a": "Ja. Berichte erstellen und senden ist auf jedem iPhone kostenlos. Mit Pro, einmal {pro}, stehen Ihr Firmenname und Ihr Logo auf jeder Seite."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "insurance-damage-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "equipment-hire-condition-report",
+      "ct": "u-hire",
+      "shot": "report-editor",
+      "title": "Mietgeräte Übergabeprotokoll mit Fotos – Verleih | Provaro",
+      "description": "Mietgeräte bei Ausgabe und Rückgabe fotografieren, Schäden einkreisen, fehlende Teile notieren. Datiertes PDF für Kautionen bei Maschinen- und Eventverleih.",
+      "card": "Mietgeräte bei Ausgabe und Rückgabe fotografiert, für den Fall, dass um die Kaution gestritten wird.",
+      "eyebrow": "Maschinen-, Werkzeug- und Eventverleih",
+      "h1": [
+        "So hat es den Hof verlassen.",
+        "So kam es zurück."
+      ],
+      "lede": "Ein Minibagger mit gerissenem Löffel, ein Festzelt mit zerrissener Seitenwand, eine Kiste Stühle, in der vier fehlen. Ein Zustandsbericht bei Ausgabe und Rückgabe zeigt beiden Seiten, wie das Gerät war, als es den Besitzer gewechselt hat.",
+      "problem": {
+        "h2": "Jeder Streit um Mietgeräte beginnt mit „Das war schon so“",
+        "p": [
+          "Der Stemmhammer kommt mit verbogenem Meißel zurück, und der Kunde sagt, der war schon bei der Abholung verbogen. Vielleicht stimmt das. Am Freitagmorgen war viel los an der Theke, und niemand hat genau hingeschaut – also bleiben Sie auf den Kosten sitzen oder verlieren den Kunden.",
+          "Für den Mieter gilt es genauso. Holen Sie einen Anhänger mit gesprungenem Rücklicht ab und niemand schreibt es auf, zahlen Sie am Montag dafür. Ein paar Fotos an der Theke, an die andere Seite gesendet, bevor das Gerät den Hof verlässt, klären die Kaution, bevor darüber gestritten wird."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Bei der Ausgabe",
+          "p": "Das Gerät von jeder Seite fotografieren, dann die Verschleißstellen. Vorhandene Schäden einkreisen und Betriebsstundenzähler, Tankfüllstand oder Stückzahl in die Bildunterschrift schreiben."
+        },
+        {
+          "h3": "Senden, bevor es den Hof verlässt",
+          "p": "Das PDF noch an der Theke per WhatsApp oder E-Mail mit dem Kunden teilen. Beide Seiten haben jetzt denselben Nachweis."
+        },
+        {
+          "h3": "Bei der Rückgabe",
+          "p": "Den Ausgabebericht duplizieren und dieselben Ansichten fotografieren. Neue Schäden und fehlende Teile fallen neben den alten Fotos sofort auf."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Übergabeprotokoll für Mietgeräte zeigen sollte",
+        "intro": "Worum es bei einem Abzug von der Kaution meistens geht.",
+        "items": [
+          "Jede Seite des Geräts, mit Seriennummer oder Inventarnummer auf einem Foto.",
+          "Verschleißteile: Löffel, Schneiden, Meißel, Reifen, Ketten und Schläuche.",
+          "Betriebsstundenzähler und Tankanzeige, fotografiert statt aufgeschrieben.",
+          "Zubehör und Teile, abgezählt: Ladegeräte, Schlüssel, Stangen, Heringe, Stühle.",
+          "Event- und Raumvermietung: Böden, Wände, Tischwäsche und Möbel, vorher und nachher.",
+          "Sauberkeit bei der Rückgabe, wenn Sie Reinigung berechnen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ist das eine Mietverwaltung oder ein Buchungssystem?",
+          "a": "Nein. Es gibt keine Buchungen, keinen Lagerbestand, keine Verträge und keine Unterschriften. Provaro erstellt die Fotodokumentation des Zustands – den Teil, um den sich ein Streit um die Kaution dreht."
+        },
+        {
+          "q": "Können Kunden es nutzen, wenn sie etwas mieten?",
+          "a": "Ja. Das Gerät bei der Abholung fotografieren und den Bericht per E-Mail an den Verleih senden, bevor Sie losfahren. Es ist kostenlos."
+        },
+        {
+          "q": "Finde ich den Bericht zu einer Maschine später wieder?",
+          "a": "Ja. Das Archiv ist durchsuchbar – schreiben Sie die Inventarnummer oder den Kundennamen in den Berichtstitel, dann finden Sie ihn in Sekunden."
+        }
+      ],
+      "related": [
+        "vehicle-damage-photos",
+        "rental-inspection-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "vehicle-damage-photos",
+      "ct": "u-vehicle",
+      "shot": "markup",
+      "title": "Fahrzeugschäden Mietwagen und Fuhrpark – Fotos als PDF | Provaro",
+      "description": "Jeden Kratzer und jede Delle einkreisen, bevor Sie losfahren. Fahrzeugzustand im datierten PDF für Mietwagen, Firmentransporter, Inzahlungnahme und Werkstatt.",
+      "card": "Jeder Kratzer und jede Delle eingekreist, bevor Sie losfahren, in einem datierten PDF.",
+      "eyebrow": "Fahrzeugzustand",
+      "h1": [
+        "Jeden Kratzer einkreisen,",
+        "bevor Sie losfahren."
+      ],
+      "lede": "Mietwagen, Firmentransporter, Inzahlungnahmen, ein Auto zur Dellenreparatur: Jedes wechselt den Besitzer mit Macken, die niemand aufgeschrieben hat. Gehen Sie einmal herum, kreisen Sie ein, was schon da ist, und behalten Sie ein datiertes PDF mit dem Kennzeichen im Titel.",
+      "problem": {
+        "h2": "Das Schadensformular hat eine Zeichnung vom Auto. Ihr Handy hat das Auto.",
+        "p": [
+          "Am Schalter der Autovermietung bekommen Sie einen Zettel mit einem Autoumriss und drei Kreuzen darauf. Der Kratzer an der hinteren Stoßstange ist keins davon, im Parkhaus ist es dunkel, und Sie sind spät dran. Bei der Rückgabe eine Woche später findet ihn jemand mit einer Taschenlampe.",
+          "Fuhrparkleiter haben dasselbe Problem mit Transportern: Eine neue Delle taucht auf, drei Fahrer hatten den Wagen in diesem Monat, und niemand weiß, wann es passiert ist. Ein kurzer Bericht bei jeder Übergabe, mit den vorhandenen Macken eingekreist, zeigt, wann der Schaden zum ersten Mal auftaucht."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Der Reihe nach herumgehen",
+          "p": "Vorne, Fahrerseite, hinten, Beifahrerseite, das Dach, wenn Sie es sehen können. Dann Nahaufnahmen jeder Macke, der Räder, der Windschutzscheibe und des Innenraums."
+        },
+        {
+          "h3": "Die Macken einkreisen",
+          "p": "Ein Kreis um jeden Kratzer und jede Delle, eine Bildunterschrift, wo sie sind: „Stoßstange hinten, linke Ecke, Schramme.“ Das Armaturenbrett für Kilometerstand und Tankfüllung fotografieren."
+        },
+        {
+          "h3": "Senden, bevor Sie losfahren",
+          "p": "Das PDF noch auf dem Parkplatz per E-Mail an die Autovermietung oder den Fuhrparkleiter senden. Es ist festgehalten, bevor Sie den ersten Kilometer fahren."
+        }
+      ],
+      "list": {
+        "h2": "Was Sie an jedem Fahrzeug fotografieren sollten",
+        "intro": "Die Stellen, an denen bei der Rückgabe Schäden gefunden – und diskutiert – werden.",
+        "items": [
+          "Alle vier Ecken und beide Seiten, mit dem Kennzeichen auf mindestens einem Foto.",
+          "Stoßstangen, Türkanten und Spiegel: die üblichen Parkplatzschäden.",
+          "Räder und Felgen auf Bordsteinschäden, und die Reifen.",
+          "Die Windschutzscheibe, wegen Steinschlägen, aus denen Risse werden.",
+          "Das Armaturenbrett mit Kilometerstand, Tankfüllung und Warnleuchten.",
+          "Sitze, Kofferraum und Laderaum – vor allem bei Transportern."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Bekommt jedes Foto einen Zeitstempel?",
+          "a": "Nein. Der Bericht trägt das Datum, an dem er erstellt wurde, und die Fotos stehen in der Reihenfolge, in der Sie sie gemacht haben. Senden Sie ihn sofort an die andere Seite, dann trägt deren Kopie den Zeitpunkt, an dem sie angekommen ist."
+        },
+        {
+          "q": "Können Werkstätten es für Kostenvoranschläge nutzen?",
+          "a": "Ja. Den Schaden einkreisen, Karosserieteile und Ersatzteile beschriften und den Bericht mit Ihrem Angebot senden. Mit Pro stehen Ihr Logo und Ihre Kontaktdaten auf jeder Seite."
+        },
+        {
+          "q": "Ist es mit der Software von Autovermietung oder Fuhrpark verbunden?",
+          "a": "Nein. Provaro erstellt das PDF; Sie senden es per E-Mail oder hängen es dort an, wo es hin muss."
+        }
+      ],
+      "related": [
+        "equipment-hire-condition-report",
+        "car-detailing-before-and-after",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "heat-pump-installation-photos",
+      "ct": "u-heat-pump",
+      "shot": "report-editor",
+      "title": "Wärmepumpe Installation Dokumentation – Übergabebericht | Provaro",
+      "description": "Außengerät, Fundament, Leitungen, Dämmung, Speicher, Regelung und Inbetriebnahmewerte im PDF mit Ihrem Logo dokumentieren, bei Fertigstellung übergeben.",
+      "card": "Gerät, Leitungen, Speicher und Inbetriebnahmewerte in einem Übergabe-PDF.",
+      "eyebrow": "Wärmepumpen- und Klimainstallateure",
+      "h1": [
+        "Der Kunde sieht einen Kasten draußen.",
+        "Zeigen Sie ihm den Rest."
+      ],
+      "lede": "Eine Wärmepumpeninstallation besteht aus Fundament, Rohrleitungen, Dämmung, Speicher, Regelung und einer Reihe Werte aus der Inbetriebnahme. Ein Fotobericht bei der Übergabe zeigt dem Kunden – und dem nächsten Techniker –, wie alles eingebaut wurde.",
+      "problem": {
+        "h2": "Ist die Rechnung hoch, fragt man zuerst, wie installiert wurde",
+        "p": [
+          "Der erste kalte Monat kommt, die Stromrechnung ist höher, als der Kunde gehofft hat, und jemand meint, die Anlage sei schlecht eingebaut. Sind die Leitungen durchgehend gedämmt? Hat das Gerät genug Abstand zur Wand? Auf welche Vorlauftemperatur ist sie eingestellt? Ohne Nachweis fahren Sie wieder hin, um Fragen zu beantworten, die ein Foto beantworten könnte.",
+          "Installateure von Luft-Luft-Wärmepumpen hören dasselbe zu Kondensatablauf und Kältemittelleitungen in der Wand. Ein Übergabebericht, erstellt, solange Dämmung und Befestigungen noch sichtbar sind, beantwortet diese Fragen, bevor jemand sie stellt – und zeigt dem Kunden, wofür er bezahlt hat."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Außen, bevor die Leitungsabdeckung drauf ist",
+          "p": "Fundament oder Wandkonsolen, Abstände, Schwingungsdämpfer, die Wanddurchführung und der Kondensatweg. Pfeile zeigen die Abstände, Bildunterschriften nennen die Maße."
+        },
+        {
+          "h3": "Innen, bevor der Schrank zu ist",
+          "p": "Speicher, Pufferspeicher, Ventile, Filter, Ausdehnungsgefäße und Rohrdämmung, bei Luft-Luft dann die Innengeräte und Kältemittelleitungen. Einkreisen, was der Kunde finden muss."
+        },
+        {
+          "h3": "Inbetriebnahme und Übergabe",
+          "p": "Reglereinstellungen und Ihre Inbetriebnahmewerte fotografieren. Das PDF mit Ihren Unterlagen senden, damit der Kunde den ganzen Auftrag in einer Datei hat."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Übergabebericht zur Wärmepumpe zeigen sollte",
+        "intro": "Alles, was verdeckt wird, und alles, was der Eigentümer oder der nächste Techniker finden muss.",
+        "items": [
+          "Das Außengerät auf Fundament oder Konsolen, mit Abständen zu Wänden und Fenstern.",
+          "Rohrleitungen und Dämmung vom Gerät bis zum Technikraum, inklusive Verbindungen.",
+          "Speicher, Pufferspeicher, Ventile, Filter und Ausdehnungsgefäß, mit Typenschildern.",
+          "Weg des Kondensatablaufs und wohin er abläuft.",
+          "Regler- und Thermostateinstellungen: Vorlauftemperatur, Zeitprogramme, Heizkurve.",
+          "Inbetriebnahmewerte, in eine Bildunterschrift geschrieben oder vom Messgerät fotografiert."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ersetzt das das Inbetriebnahmeprotokoll oder die Förderunterlagen?",
+          "a": "Nein. Es ist die Fotodokumentation, die neben Ihren Bescheinigungen und Inbetriebnahmeprotokollen steht."
+        },
+        {
+          "q": "Funktioniert das auch für Luft-Luft-Anlagen?",
+          "a": "Ja. Innengeräte, Kältemittelleitungen, Wanddurchführung und Kondensatweg genauso fotografieren."
+        },
+        {
+          "q": "Kann ich bei jeder Installation denselben Aufbau verwenden?",
+          "a": "Ja. Einen fertigen Bericht als Vorlage duplizieren, die Bildunterschriften behalten und beim nächsten Auftrag die Fotos ersetzen."
+        }
+      ],
+      "related": [
+        "solar-installation-photo-report",
+        "hidden-work-photo-documentation",
+        "ev-charger-installation-photos"
+      ]
+    },
+    {
+      "slug": "window-door-installation-photos",
+      "ct": "u-windows",
+      "shot": "markup",
+      "title": "Fenstermontage und Türmontage – Fotobericht | Provaro",
+      "description": "Alte Rahmen, Befestigung, Klötze, Dichtbänder und das fertige Fenster fotografieren. Ein PDF mit Logo gegen spätere Beschwerden über Zugluft und Nässe.",
+      "card": "Alte Rahmen, Befestigung, Dichtbänder und Abdichtung fotografiert, bevor die Leisten drauf sind.",
+      "eyebrow": "Fenster- und Türmonteure",
+      "h1": [
+        "Sind die Leisten drauf,",
+        "sieht keiner, wie montiert wurde."
+      ],
+      "lede": "Befestigung, Klötze, Folien, Montageschaum und Dichtstoff entscheiden, ob ein Fenster das Wetter draußen hält. Ein Fotobericht vom Aufmaß bis zur Beiputzarbeit zeigt dem Kunden, wie jede Öffnung gemacht wurde.",
+      "problem": {
+        "h2": "Zugluft im Januar wird zur Beschwerde über Ihre Montage",
+        "p": [
+          "Zwei Winter nach dem Auftrag spürt der Kunde kalte Luft an der Terrassentür und sieht einen feuchten Fleck unter dem Schlafzimmerfenster. Leisten und Putz verdecken alles, was Sie gemacht haben, und zeigen, dass die Dichtbänder da sind, können Sie nur, wenn Sie alles aufreißen.",
+          "Es geht auch am Anfang schief. Der alte Rahmen war morsch, die Laibung ist beim Ausbau zerbröselt, und der Kunde erinnert sich an eine saubere Öffnung. Fotos der alten Rahmen beim Aufmaß, der leeren Öffnung und jedes Montageschritts halten beide Enden des Auftrags fest."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Die alten Rahmen aufnehmen",
+          "p": "Jede Öffnung fotografieren, bevor Sie ein Angebot machen: Fäulnis, gesprungene Fensterbänke, beschädigte Laibungen und vorhandene Feuchtigkeit. Einkreisen, was beigeputzt werden muss."
+        },
+        {
+          "h3": "Jeden Montageschritt fotografieren",
+          "p": "Die leere Öffnung, Befestigung und Klötze, Folien oder Dichtbänder, Schaum und Dichtstoff. Pfeile markieren die Befestigungspunkte, eine Bildunterschrift nennt das Material."
+        },
+        {
+          "h3": "Fertigstellen und übergeben",
+          "p": "Das fertige Fenster innen und außen, die Beiputzarbeiten, Fensterfalzlüfter und Griffe. Senden Sie das PDF an den Kunden, bevor Sie den Transporter beladen."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Bericht zur Fenstermontage zeigen sollte",
+        "intro": "Die Details, die Leisten und Putz verdecken.",
+        "items": [
+          "Alter Rahmen und Laibung vor dem Ausbau, auch Fäulnis oder Feuchtigkeit.",
+          "Die leere Öffnung, nachdem der alte Rahmen raus ist.",
+          "Befestigungspunkte und Klötze an den Ecken und entlang des Rahmens.",
+          "Folien, Dichtbänder oder Schaum, bevor Leisten und Putz sie verdecken.",
+          "Abdichtung außen und innen, Fensterbank und Tropfkante.",
+          "Das fertige Ergebnis und die Beiputzarbeiten, Raum für Raum."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich einen Bericht für alle Fenster eines Hauses nutzen?",
+          "a": "Ja. Benennen Sie jedes Fenster in der Bildunterschrift – „Schlafzimmer 2, hinten“ –, und das Raster-Layout bringt ein Dutzend Öffnungen auf wenige Seiten."
+        },
+        {
+          "q": "Sieht der Kunde das Montagedatum?",
+          "a": "Ja. Der Bericht trägt das Datum und, wenn Sie sie eintragen, die Adresse des Auftrags und eine Karte."
+        },
+        {
+          "q": "Kostet das etwas?",
+          "a": "Berichte erstellen und senden ist kostenlos. Einmal {pro}, und Ihr Logo, Ihre Firmendaten und Ihr Bewertungslink stehen auf jeder Seite."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "warranty-callback-photos",
+        "site-survey-report"
+      ]
+    },
+    {
+      "slug": "flooring-tiling-photo-report",
+      "ct": "u-flooring",
+      "shot": "markup",
+      "title": "Bodenleger und Fliesenleger – Fotobericht als PDF | Provaro",
+      "description": "Untergrund, Ebenheit, Feuchtemesswerte und Abdichtung im Nassbereich fotografieren, bevor Sie verlegen. Ein datiertes PDF für Boden- und Fliesenleger.",
+      "card": "Der Untergrund, die Messwerte und der verlegte Boden, in einem datierten Bericht.",
+      "eyebrow": "Boden- und Fliesenleger",
+      "h1": [
+        "Der Boden ist nur so eben",
+        "wie das, was darunter liegt."
+      ],
+      "lede": "Die meisten Beschwerden über einen neuen Boden fangen darunter an: ein Estrich, der noch feucht war, ein Balken, der durchhängt, eine Diele, die sich bewegt. Fotografieren Sie Untergrund und Messwerte, bevor Sie verlegen, und der Bericht zeigt, womit Sie angefangen haben.",
+      "problem": {
+        "h2": "„Die Fliesen sind gesprungen“ liegt selten an den Fliesen",
+        "p": [
+          "Drei Monate nach der Fertigstellung reißt eine Fuge quer durch die Küche, oder das Laminat klackt an der Tür. Der Kunde sieht Ihren Boden. Sie vermuten die alten Dielen, für deren Überplattung niemand zahlen wollte, aber die liegen jetzt unter 40 Quadratmetern Feinsteinzeug.",
+          "Haben Sie den Untergrund, das Messgerät auf dem Estrich und die Richtlatte mit dem Spalt darunter fotografiert und das vor dem Verlegen an den Kunden geschickt, geht das Gespräch um Fakten. Ohne das steht Ihre Erinnerung gegen seine."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Zuerst den Untergrund fotografieren",
+          "p": "Bevor Grundierung oder Kleber aufgetragen werden: die Dielen, der Estrich, die Risse, alter Kleber. Messgerät oder Richtlatte ins Bild nehmen und den Messwert aufs Foto schreiben."
+        },
+        {
+          "h3": "Festhalten, was unter den Belag kommt",
+          "p": "Ausgleichsmasse, Entkopplungsmatte, Heizkreise der Fußbodenheizung, Abdichtung und Dichtbänder im Nassbereich. Pfeile zeigen, wo das Gefälle zum Ablauf läuft."
+        },
+        {
+          "h3": "Den verlegten Boden ergänzen und senden",
+          "p": "Zum Schluss den verlegten und verfugten Boden. Senden Sie das PDF vor der Abfahrt, damit der Kunde die ganze Geschichte ab dem ersten Tag hat."
+        }
+      ],
+      "list": {
+        "h2": "Was ein Bodenbericht zeigen sollte",
+        "intro": "Das meiste ist am Ende des ersten Tages schon nicht mehr zu sehen.",
+        "items": [
+          "Der Untergrund, wie Sie ihn vorgefunden haben: lose Dielen, Risse, alte Fliesen oder Kleberreste und jede gemessene Senke.",
+          "Feuchtemesswerte auf Estrich oder Beton, mit dem Messgerät im Foto und dem Wert in der Bildunterschrift.",
+          "Ausgleich, Überplattung oder Entkopplungsmatte, und wo sie verlegt wurde.",
+          "Rohre oder Matten der Fußbodenheizung, bevor sie verdeckt werden, mit Heizkreisverteiler und Verlegeplan.",
+          "Abdichtung im Nassbereich: Ecken, Rohrmanschetten, der Ablauf und das Gefälle.",
+          "Der fertige Boden, inklusive Übergänge, Bewegungsfugen und Ränder an der Wand."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich Feuchte- und Ebenheitswerte in den Bericht schreiben?",
+          "a": "Ja, als Textfeld auf dem Foto oder in der Bildunterschrift. Provaro ist nicht mit Ihrem Messgerät verbunden; Sie tippen den abgelesenen Wert ein."
+        },
+        {
+          "q": "Sollte ich ihn senden, bevor ich verlege?",
+          "a": "Wenn der Untergrund zweifelhaft ist, ja. Senden Sie zuerst die Seiten zum Untergrund, damit der Kunde das Problem sieht, solange noch Zeit für eine Entscheidung ist, und am Ende den fertigen Bericht."
+        },
+        {
+          "q": "Kostet das etwas?",
+          "a": "Berichte erstellen, markieren und senden ist kostenlos. Einmal {pro}, und Ihr Logo und Ihre Firmendaten stehen auf jeder Seite, dazu kommt die iCloud-Synchronisierung zwischen iPhone und iPad."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "kitchen-bathroom-fitting-report",
+        "warranty-callback-photos"
+      ]
+    },
+    {
+      "slug": "kitchen-bathroom-fitting-report",
+      "ct": "u-kitchen-bath",
+      "shot": "report-library",
+      "title": "Küchenmontage und Badsanierung – Fotobericht | Provaro",
+      "description": "Rückbau, was hinter den alten Schränken war, Rohinstallation, Abdichtung und der fertige Raum in einem PDF für Kunde und Küchenstudio.",
+      "card": "Ein Bericht pro Montage, vom Rückbau bis zum fertigen Raum.",
+      "eyebrow": "Küchen- und Badmonteure",
+      "h1": [
+        "Von den alten Schränken im Container",
+        "bis zur letzten Silikonfuge."
+      ],
+      "lede": "Eine Küchen- oder Badmontage geht durch viele Hände: das Studio, das sie verkauft hat, der Kunde, der sie bezahlt hat, Installateur und Elektriker. Ein Fotobericht über das ganze Projekt zeigt jedem von ihnen, was gemacht und was gefunden wurde.",
+      "problem": {
+        "h2": "Hinter der alten Küche wartet immer eine Überraschung",
+        "p": [
+          "Die alten Schränke kommen raus, und die Wand dahinter ist 20 Millimeter aus dem Winkel, das Abflussrohr liegt genau dort, wo der Geschirrspüler hin soll, und der Boden unter der Wanne ist weich. Sie kümmern sich darum, der Auftrag dauert einen Tag länger, und der Kunde erinnert sich an den zusätzlichen Tag.",
+          "Dann hängt eine Tür der neuen Küche schief, und das Studio will wissen, ob es am Schrank oder an der Montage liegt. Fotos der Wand, bevor Sie die Arbeitsplatte angepasst haben, und der Wasserwaage auf dem Korpus beantworten das mit einer E-Mail."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Den Raum nach dem Rückbau fotografieren",
+          "p": "Wenn alte Schränke, Fliesen und Sanitärobjekte raus sind, jede Wand und den Boden fotografieren. Fäulnis, alte Leitungen, die schiefe Wand einkreisen. Das ist die Seite, die den zusätzlichen Tag erklärt."
+        },
+        {
+          "h3": "Rohinstallation und Abdichtung ergänzen",
+          "p": "Rohre, Abflüsse und Leitungen, bevor die Platten drauf sind, die Abdichtung in der Dusche vor dem Fliesen. Jedes Foto kommt in denselben Bericht, so wächst das Projekt der Reihe nach."
+        },
+        {
+          "h3": "Mit dem fertigen Raum abschließen",
+          "p": "Übersichtsfotos, dann die Details: Arbeitsplattenverbindungen, die Wasserwaage auf dem Korpus, die Duschabdichtung. Ein PDF an den Kunden, dieselbe Datei an Küchenstudio oder Händler."
+        }
+      ],
+      "list": {
+        "h2": "Momente, die bei einer Montage ein Foto wert sind",
+        "intro": "Die, die Sie brauchen, wenn Monate später jemand eine Frage stellt.",
+        "items": [
+          "Der Raum vor dem Rückbau, damit der Ausgangszustand festgehalten ist.",
+          "Was hinter den alten Schränken und Sanitärobjekten war: Feuchtigkeit, Fäulnis, alte Leitungen, schiefe Wände.",
+          "Rohinstallation von Sanitär und Elektro, mit markierten Positionen vor dem Beplanken.",
+          "Abdichtung in Dusche oder Nassbereich vor dem Fliesen.",
+          "Geräteanschlüsse, Absperrventile und Revisionsöffnungen.",
+          "Der fertige Raum, und Nahaufnahmen von Schäden an gelieferten Schränken, die Sie vor der Montage gefunden haben."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann das Küchenstudio den Bericht auch bekommen?",
+          "a": "Ja. Es ist ein normales PDF. Senden Sie es an den Kunden und an den Händler, der die Küche verkauft hat; keiner von beiden braucht die App."
+        },
+        {
+          "q": "Kann ich über eine zweiwöchige Montage einen Bericht führen?",
+          "a": "Ja. Fügen Sie jeden Tag Fotos zum selben Bericht hinzu. Das Archiv speichert ihn mit der Adresse, so finden Sie ihn leicht wieder, wenn Sie zurückkommen."
+        },
+        {
+          "q": "Kann der Kunde ihn in der App abzeichnen?",
+          "a": "Nein. Unterschriften gibt es nicht. Es ist die Fotodokumentation des Auftrags; nutzen Sie Ihr übliches Übergabe- oder Abnahmeprotokoll daneben."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "change-order-photos",
+        "flooring-tiling-photo-report"
+      ]
+    },
+    {
+      "slug": "alarm-cctv-installation-report",
+      "ct": "u-alarm",
+      "shot": "report-editor",
+      "title": "Alarmanlage und Videoüberwachung Installation – Fotos | Provaro",
+      "description": "Melderpositionen, Kabelwege, die Zentrale und jede Kameraansicht in einem PDF für Kunde, Versicherung oder Wachdienst.",
+      "card": "Jeder Melder, jede Kameraansicht und jeder Kabelweg bei der Übergabe festgehalten.",
+      "eyebrow": "Errichter von Alarm- und Videoanlagen",
+      "h1": [
+        "Wo jeder Melder sitzt,",
+        "und wo jedes Kabel läuft."
+      ],
+      "lede": "Einbruchmeldeanlagen, Videoüberwachung, Zutrittskontrolle, Smart Home und Netzwerktechnik verschwinden am Ende in Decken, hinter Kabelkanälen und in Schränken. Ein Fotobericht bei der Übergabe zeigt dem Kunden, wofür er bezahlt hat, und dem nächsten Techniker, wo er suchen muss.",
+      "problem": {
+        "h2": "Ein Jahr später weiß keiner, wo das Kabel hinläuft",
+        "p": [
+          "Eine Meldelinie löst um zwei Uhr nachts Fehlalarm aus. Der Techniker, der rausfährt, war bei der Installation nicht dabei, das Kabel verschwindet auf einem Dachboden, der inzwischen beplankt ist, und an der Zentrale steht „Z4“. Eine Stunde geht fürs Suchen drauf.",
+          "Der Kunde hat eine andere Frage: Die Versicherung will wissen, was wo installiert ist, oder der Wachdienst fragt, welche Kamera die Hintertür abdeckt. Ein Bericht mit jedem Gerät fotografiert, beschriftet und auf dem Foto markiert beantwortet beides."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Zentrale und Beschriftungen fotografieren",
+          "p": "Die Zentrale, den Rekorder oder den Netzwerkschrank, offen und geschlossen. Achten Sie darauf, dass Linienbeschriftungen und Kabelmarkierungen im Bild lesbar sind."
+        },
+        {
+          "h3": "Das Gebäude Gerät für Gerät abgehen",
+          "p": "Jeden Melder, Kontakt, jede Kamera und jedes Lesegerät, mit einer Bildunterschrift passend zur Beschriftung an der Zentrale. Pfeile zeigen den Kabelweg über der Decke oder durch die Wand."
+        },
+        {
+          "h3": "Kameraansichten ergänzen und übergeben",
+          "p": "Screenshots der Ansicht jeder Kamera aus der Rekorder-App importieren, damit der Kunde sieht, was abgedeckt ist. Das PDF vor der Abfahrt senden."
+        }
+      ],
+      "list": {
+        "h2": "Was in einen Installationsbericht gehört",
+        "intro": "So viel, dass jemand, der nicht dabei war, alles findet.",
+        "items": [
+          "Zentrale, Rekorder oder Hub, mit lesbaren Linien- und Kabelbeschriftungen.",
+          "Jeder Melder, Kontakt, Signalgeber und jede Kamera, beschriftet mit Linie oder Kanalname.",
+          "Kabelwege, bevor Decken, Kabelkanäle oder Verkleidungen sie verdecken.",
+          "Kameraansichten aus dem Rekorder, damit die Abdeckung auf Papier sichtbar ist.",
+          "Außensirenen, Blitzleuchten und Außenkameras, mit markierter Montagehöhe.",
+          "Standorte von Netzwerktechnik, Netzteilen und Notstromakkus."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich Screenshots aus der Rekorder- oder Alarm-App einfügen?",
+          "a": "Ja. Importieren Sie jedes Bild aus der Fotomediathek in den Bericht und markieren Sie es wie ein Foto."
+        },
+        {
+          "q": "Ersetzt das ein Attest oder die Unterlagen, die der Wachdienst verlangt?",
+          "a": "Nein. Es ist die Fotodokumentation neben Ihrem Attest, Ihrem Inbetriebnahmeprotokoll und allen Formularen von Versicherung oder Wachdienst."
+        },
+        {
+          "q": "Ist es mit meiner Alarm- oder Videoplattform verbunden?",
+          "a": "Nein. Provaro hat keine Schnittstellen. Es erstellt ein PDF, das Sie selbst senden, per E-Mail, WhatsApp, iMessage oder AirDrop."
+        }
+      ],
+      "related": [
+        "ev-charger-installation-photos",
+        "hidden-work-photo-documentation",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "renovation-photo-record",
+      "ct": "u-renovation",
+      "shot": "report-library",
+      "title": "Renovierung dokumentieren – Fotos, bevor alles zu ist | Provaro",
+      "description": "Fotografieren Sie, was hinter Wänden und unter Böden ist, solange die Handwerker da sind. Ein datierter Nachweis für Reparaturen, Versicherung und Verkauf.",
+      "card": "Was hinter Ihren Wänden ist, festgehalten, solange die Wände noch offen sind.",
+      "eyebrow": "Hausbesitzer, die renovieren",
+      "h1": [
+        "Ihre Wände sind ein paar Wochen offen.",
+        "Nutzen Sie das."
+      ],
+      "lede": "Bei einer Renovierung oder einem Neubau sehen Sie Dinge, die Sie nie wieder sehen werden: wo die Rohre laufen, welche Dämmung drin ist, welcher Balken den Boden trägt. Fotografieren Sie sie jetzt, dann haben Sie die Antwort, wenn Sie das nächste Mal ein Regal aufhängen oder einen Installateur rufen.",
+      "problem": {
+        "h2": "Zehn Jahre später weiß das Haus nichts mehr",
+        "p": [
+          "Sie wollen einen Fernseher an die Wand hängen und fragen sich, ob dort ein Kabel liegt. Der Heizungsmonteur fragt, wo der Vorlauf unter dem Boden verläuft. Der Gutachter des Käufers fragt, was am Dach gemacht wurde und von wem. Der Bauunternehmer ist längst weiter, und die Fotos sind irgendwo auf einem Handy, das Sie zweimal ersetzt haben.",
+          "Ein kurzer Bericht pro Bauabschnitt, mit Raum, Datum, Firma und Produktnamen in den Bildunterschriften, macht aus einer Fotomediathek eine Dokumentation des Hauses. Sie erstellen sie, während die Arbeit läuft – der einzige Zeitpunkt, an dem das geht."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Jeden Abschnitt fotografieren, bevor er zu ist",
+          "p": "Wenn der Boden offen ist, wenn die Ständerwand noch offen ist, bevor der Putzer kommt. Übersichtsfotos zeigen wo, Nahaufnahmen zeigen was. Von einer Ecke oder einem Fenster aus messen."
+        },
+        {
+          "h3": "Beschriften, wer was gemacht hat",
+          "p": "Firma, Datum und Produkt notieren: die Dämmstoffmarke, das Heizungsmodell, den Fensterhersteller. Gespeicherte Textbausteine halten die Namen, die Sie oft tippen, einen Tipp entfernt."
+        },
+        {
+          "h3": "Ein Bericht pro Raum oder Abschnitt",
+          "p": "Das Archiv speichert sie unter Ihrer Adresse, und Sie können es durchsuchen. Exportieren Sie die PDFs in die Dateien-App oder mailen Sie sie sich selbst, damit sie dieses Handy überdauern."
+        }
+      ],
+      "list": {
+        "h2": "Was bei einer Renovierung ein Foto wert ist",
+        "intro": "Alles, was Sie nicht mehr sehen können, wenn der Auftrag fertig ist.",
+        "items": [
+          "Rohre, Leitungen und Dosen in offenen Wänden, mit Maßband im Bild.",
+          "Fußbodenheizung, Abflüsse und Rohrleitungen, bevor Estrich oder Dielen draufkommen.",
+          "Dämmung, Folien und Dachkonstruktion, bevor Decke oder Dach geschlossen werden.",
+          "Stahlträger, Stürze und neue tragende Bauteile.",
+          "Produktetiketten und Typenschilder an Heizung, Wärmepumpe, Fenstern und Sicherungskasten.",
+          "Schäden oder Probleme, die die Handwerker gefunden haben, und wie sie behoben wurden."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Muss ich als Hausbesitzer dafür bezahlen?",
+          "a": "Nein. Die kostenlose Version erstellt, markiert, exportiert und teilt den kompletten Bericht. Pro ist für Firmen, die ihr Logo auf den Seiten haben wollen, oder für alle, die ihre Berichte zwischen eigenem iPhone und iPad synchronisieren wollen."
+        },
+        {
+          "q": "Hilft das beim Verkauf des Hauses?",
+          "a": "Das kann es. Ein Käufer, sein Gutachter oder Ihr Notar sieht, was wann gemacht wurde. Es ersetzt keine Bauabnahme, Bescheinigungen oder Garantien; bewahren Sie die zusammen damit auf."
+        },
+        {
+          "q": "Kann mein Bauunternehmer es auch nutzen?",
+          "a": "Ja. Viele Handwerker nutzen Provaro für ihre eigenen Berichte. Bitten Sie sie, Ihnen das PDF zu schicken, und bewahren Sie es bei Ihren auf."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "construction-progress-report",
+        "home-buyer-walkthrough"
+      ]
+    },
+    {
+      "slug": "tenant-repair-request-photos",
+      "ct": "u-tenant-repair",
+      "shot": "document-preview",
+      "title": "Mangel dem Vermieter melden – mit Fotos als PDF | Provaro",
+      "description": "Wasserschaden, kaputte Heizung, Schimmel oder Ungeziefer: Senden Sie Ihrem Vermieter einen datierten Fotobericht. Kostenlos auf dem iPhone, ohne Konto.",
+      "card": "Eine klare, datierte Mängelanzeige, die Ihr Vermieter nicht falsch verstehen kann.",
+      "eyebrow": "Mieter",
+      "h1": [
+        "Einmal melden, klar",
+        "und schriftlich."
+      ],
+      "lede": "Eine Nachricht wie „Die Heizung ist schon wieder kaputt“ lässt sich leicht ignorieren. Ein kurzes PDF mit Fotos des Problems, dem Mangel eingekreist und dem Datum darauf ist eine klare Meldung – und ein Nachweis, dass Sie sie gemacht haben.",
+      "problem": {
+        "h2": "Anrufe hinterlassen keine Spur",
+        "p": [
+          "An der Badezimmerdecke ist ein brauner Fleck, der nach jeder Dusche oben größer wird. Sie haben es im September am Telefon der Hausverwaltung gesagt und im Oktober an der Tür dem Vermieter. Im Januar hängt die Decke durch, und jemand fragt, wann es zuerst gemeldet wurde.",
+          "Eine schriftliche Mängelanzeige mit Fotos und Datum räumt den Zweifel aus. Sie zeigt, was das Problem war, wie schlimm es war und wann Sie Bescheid gesagt haben. Wird es repariert, gut. Wenn nicht, haben Sie einen Nachweis, den Sie dem Mieterverein oder einer Beratungsstelle zeigen können."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Das Problem fotografieren",
+          "p": "Ein Übersichtsfoto, das den Raum zeigt, dann Nahaufnahmen. Das Leck, den Riss, den Schimmel oder den Kot einkreisen. Geht es um die Heizung, das Display der Therme und den kalten Heizkörper fotografieren."
+        },
+        {
+          "h3": "In einfachen Worten sagen, was los ist",
+          "p": "Eine Bildunterschrift pro Foto: was es ist, seit wann, was Sie dadurch nicht tun können. „Kein Warmwasser seit 3. März. Therme zeigt Fehler F28.“ Die Adresse hinzufügen, damit der Bericht zu Ihrer Wohnung gehört."
+        },
+        {
+          "h3": "Schriftlich senden und eine Kopie behalten",
+          "p": "Das PDF per E-Mail an Vermieter, Hausverwaltung oder Wohnungsgesellschaft senden oder an deren Reparaturformular hängen. Der Bericht bleibt mit seinem Datum in Ihrem Archiv."
+        }
+      ],
+      "list": {
+        "h2": "Was in eine Mängelanzeige gehört",
+        "intro": "Keine Rechtsberatung – nur das, was eine Meldung schwer missverständlich macht.",
+        "items": [
+          "Das Problem selbst, aus der Nähe, und ein Übersichtsfoto, das zeigt, in welchem Raum es ist.",
+          "Seit wann es besteht und ob es schlimmer wird.",
+          "Was es beeinträchtigt: keine Heizung, kein Warmwasser, ein Raum, den Sie nicht nutzen können, beschädigte Sachen.",
+          "Was Sie schon getan haben, zum Beispiel das Wasser abgedreht oder einen Eimer aufgestellt.",
+          "Adresse und Datum auf dem Bericht.",
+          "Einen Folgebericht von denselben Standpunkten, wenn nichts repariert wurde."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ist es für Mieter kostenlos?",
+          "a": "Ja. Berichte erstellen, markieren und senden ist kostenlos und läuft nicht ab. Sie brauchen kein Konto, und Ihr Vermieter braucht keine App, um das PDF zu öffnen."
+        },
+        {
+          "q": "Ist das Rechtsberatung?",
+          "a": "Nein. Provaro erstellt den Fotobericht. Zu Ihren Rechten und den Pflichten Ihres Vermieters fragen Sie einen Mieterverein, Ihre Kommune oder eine Mieterberatung vor Ort."
+        },
+        {
+          "q": "Was, wenn der Vermieter nichts tut?",
+          "a": "Den Bericht duplizieren, dieselben Stellen neu fotografieren und mit neuem Datum noch einmal senden. Jeder Bericht zeigt, wie sich das Problem seit dem letzten verändert hat."
+        }
+      ],
+      "related": [
+        "damp-and-mould-report",
+        "rental-inspection-report",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "party-wall-condition-photos",
+      "ct": "u-party-wall",
+      "shot": "markup",
+      "title": "Beweissicherung Nachbargebäude vor Baubeginn – Fotos | Provaro",
+      "description": "Risse, Decken und Wände nebenan fotografieren, bevor Anbau, Unterkellerung oder Abriss beginnen. Ein datierter Nachweis, fair für beide Seiten.",
+      "card": "Die Risse beim Nachbarn festgehalten, bevor der Bagger kommt.",
+      "eyebrow": "Vor Bauarbeiten nebenan",
+      "h1": [
+        "Jeder Riss nebenan,",
+        "fotografiert vor dem ersten Tag."
+      ],
+      "lede": "Beginnt nebenan ein Anbau, eine Unterkellerung oder ein Abriss, wird jeder Riss zur Frage: War der schon da? Eine datierte Fotodokumentation von Wänden, Decken und Gartenmauern, erstellt vor Baubeginn, beantwortet sie für beide Seiten.",
+      "problem": {
+        "h2": "War der Riss schon vorher da?",
+        "p": [
+          "Zwei Monate nach Beginn des Anbaus beim Nachbarn bemerken Sie einen Riss, der von der Ecke des Schlafzimmerfensters ausgeht. Die Baufirma des Nachbarn sagt, der war immer schon da. Sie sind ziemlich sicher, dass nicht. Keiner von Ihnen hat ein Foto.",
+          "Umgekehrt genauso. Bauen Sie selbst, kann ein alter Riss nebenan Ihren Pfahlgründungsarbeiten angelastet werden. Eine schnelle, datierte Dokumentation beider Häuser, erstellt, bevor der erste Lkw kommt, hält das Gespräch bei dem, was sich tatsächlich verändert hat."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Die Räume an der gemeinsamen Wand abgehen",
+          "p": "Mit Erlaubnis Raum für Raum auf der Seite, die den Arbeiten am nächsten ist: Wände, Decken, Stuck, Fensterlaibungen, Böden. Erst Übersichtsfotos, dann Nahaufnahmen von jedem vorhandenen Riss."
+        },
+        {
+          "h3": "Risse markieren und messen",
+          "p": "Jeden Riss einkreisen und ein Lineal oder eine Münze daneben legen, als Maßstab. Breite und Länge aufs Foto schreiben und Raum und Wand in der Bildunterschrift notieren."
+        },
+        {
+          "h3": "Vor Baubeginn teilen",
+          "p": "Adresse hinzufügen und das PDF an den Nachbarn senden, und an Baufirma oder Sachverständigen, falls es einen gibt. Alle haben dieselbe datierte Kopie."
+        }
+      ],
+      "list": {
+        "h2": "Was Sie vor Bauarbeiten nebenan fotografieren sollten",
+        "intro": "Die Stellen, an denen sich Bewegung und Erschütterung zuerst zeigen.",
+        "items": [
+          "Wände und Decken in den Räumen an der gemeinsamen Wand, auch vorhandene Risse.",
+          "Ecken von Fenster- und Türöffnungen, wo Risse meistens anfangen.",
+          "Türen und Fenster, die schon jetzt klemmen oder nicht richtig schließen.",
+          "Böden und Fliesen nahe der Baustelle, vor allem in Küchen und Bädern.",
+          "Gartenmauern, Wege, Terrassen, Zäune und Nebengebäude an der Grundstücksgrenze.",
+          "Schornsteine, Dachlinie und Außenputz, von der Straße oder vom Garten aus gesehen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ist das ein förmliches Beweissicherungsgutachten?",
+          "a": "Nein. Ein förmliches Beweissicherungsgutachten erstellt ein Sachverständiger. Das hier ist die schnelle Fotodokumentation, die jeder Nachbar selbst machen kann, und sie ist auch dann nützlich, wenn zusätzlich ein Sachverständiger beteiligt ist."
+        },
+        {
+          "q": "Kann ich auch nach den Arbeiten fotografieren?",
+          "a": "Ja. Den Bericht duplizieren und jeden Riss vom selben Standpunkt neu fotografieren. Mit zwei Fotos pro Seite stehen Vorher und Nachher nebeneinander."
+        },
+        {
+          "q": "Kostet das etwas?",
+          "a": "Nein. Die kostenlose Version erstellt, markiert und exportiert den kompletten Bericht, mit Datum und, wenn Sie sie eintragen, Adresse und Karte."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "property-inspection-report",
+        "insurance-damage-report"
+      ]
+    }
+  ]
+}
