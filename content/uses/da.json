@@ -59,10 +59,22 @@
       "name": "Dokumentér det arbejde, du har lavet",
       "slugs": [
         "before-and-after-photo-report",
+        "job-completion-report",
         "hidden-work-photo-documentation",
         "construction-progress-report",
         "service-report-app",
-        "cleaning-report"
+        "pest-control-report"
+      ]
+    },
+    {
+      "name": "Før og efter, udendørs og på vejen",
+      "slugs": [
+        "cleaning-report",
+        "exterior-cleaning-before-and-after",
+        "landscaping-photo-report",
+        "tree-survey-photos",
+        "graffiti-removal-report",
+        "car-detailing-before-and-after"
       ]
     },
     {
@@ -70,7 +82,9 @@
       "slugs": [
         "punch-list-app",
         "snagging-list-app",
-        "change-order-photos"
+        "change-order-photos",
+        "warranty-callback-photos",
+        "quality-control-documentation"
       ]
     },
     {
@@ -79,21 +93,41 @@
         "site-survey-report",
         "roof-inspection-report",
         "damp-and-mould-report",
-        "rental-inspection-report"
+        "property-inspection-report",
+        "facility-inspection-report",
+        "fire-door-inspection-photos"
       ]
     },
     {
-      "name": "Skader og forsikring",
+      "name": "Skader, depositum og erstatning",
       "slugs": [
         "insurance-damage-report",
-        "airbnb-damage-claim-photos"
+        "rental-inspection-report",
+        "airbnb-damage-claim-photos",
+        "moving-inventory-photos",
+        "equipment-hire-condition-report",
+        "vehicle-damage-photos"
       ]
     },
     {
       "name": "Installatører",
       "slugs": [
         "solar-installation-photo-report",
-        "ev-charger-installation-photos"
+        "ev-charger-installation-photos",
+        "heat-pump-installation-photos",
+        "window-door-installation-photos",
+        "flooring-tiling-photo-report",
+        "kitchen-bathroom-fitting-report",
+        "alarm-cctv-installation-report"
+      ]
+    },
+    {
+      "name": "Boligejere, købere og lejere",
+      "slugs": [
+        "home-buyer-walkthrough",
+        "renovation-photo-record",
+        "tenant-repair-request-photos",
+        "party-wall-condition-photos"
       ]
     }
   ],
@@ -1145,6 +1179,1590 @@
         "solar-installation-photo-report",
         "hidden-work-photo-documentation",
         "service-report-app"
+      ]
+    },
+    {
+      "slug": "job-completion-report",
+      "ct": "u-completion",
+      "shot": "document-preview",
+      "title": "Afslutningsrapport med billeder – til fakturaen | Provaro",
+      "description": "Send en fotorapport af den færdige opgave med fakturaen: hvad du lavede, hvor, og hvordan det ser ud nu. Kunder betaler det, de kan se.",
+      "card": "Billeder af det færdige arbejde, der følger med fakturaen og svarer på spørgsmålene først.",
+      "eyebrow": "Afslutningsrapporter",
+      "h1": [
+        "Fakturaen siger, hvad det koster.",
+        "Rapporten viser, hvad det købte."
+      ],
+      "lede": "En afslutningsrapport er den side, der går med din faktura: det færdige arbejde, fotograferet og med tekst, med adresse og dato. Kunden ser, hvad de betaler for, og fakturaen er ikke længere bare et tal.",
+      "problem": {
+        "h2": "Spørgsmål til en faktura er spørgsmål til arbejdet",
+        "p": [
+          "Du bliver færdig en torsdag, sender fakturaen fredag, og mandag spørger kunden, hvad dag to gik med. De var på arbejde, eller opgaven var på loftet, eller det var en ejendom, de aldrig har set. Nu forklarer du opgaven på sms, efter hukommelsen, mens betalingen venter.",
+          "En afslutningsrapport svarer, før nogen spørger. Seks-otte billeder af det færdige arbejde, én linje under hver, sendt i samme besked som fakturaen. Kunden, partneren eller bogholderiet kan se, hvad der blev lavet, uden at ringe til dig."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografér den færdige opgave, før du pakker sammen",
+          "p": "Et oversigtsbillede af hvert område og så de detaljer, der tog tid. Arbejde, der bliver skjult senere, kommer også med."
+        },
+        {
+          "h3": "Skriv teksterne, som fakturaen er skrevet",
+          "p": "Én linje pr. billede, der passer til en linje på fakturaen: „Udskiftet køkkenarmatur og begge afspærringsventiler.“ Gemte vendinger udfylder dem, du skriver hver uge."
+        },
+        {
+          "h3": "Send den med fakturaen",
+          "p": "Tjek PDF’en og dens filstørrelse, og vedhæft den til samme mail eller WhatsApp-besked som din faktura."
+        }
+      ],
+      "list": {
+        "h2": "Det skal en afslutningsrapport vise",
+        "intro": "Nok til, at en, der aldrig så opgaven, kunne godkende fakturaen.",
+        "items": [
+          "Adresse og dato, så rapporten hører til én opgave.",
+          "Hvert område, du arbejdede i, færdigt og ryddet.",
+          "Nærbilleder af det arbejde, der begrunder timerne: samlinger, befæstigelser, finish.",
+          "Alt, du fandt og udbedrede, som ikke stod i tilbuddet, med et billede af hvorfor.",
+          "Gamle dele ved siden af de nye, hvor du har skiftet noget.",
+          "Det, du anbefaler at få lavet senere, markeret med en cirkel, så det står sort på hvidt, at du sagde det."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Laver Provaro fakturaen?",
+          "a": "Nej. Den laver fotorapporten. Send den sammen med fakturaen fra dit regnskabsprogram, i samme mail eller besked."
+        },
+        {
+          "q": "Hvilke fag sender afslutningsrapporter?",
+          "a": "VVS’ere, elektrikere, tømrere og murere, malere, tagdækkere, altmuligmænd, installatører og alle, der fakturerer en kunde, som ikke var der og så arbejdet."
+        },
+        {
+          "q": "Kan rapporten have mine firmaoplysninger?",
+          "a": "Ja, med Pro: {pro} én gang. Dit logo og firmanavn står øverst på hver side, med CVR-nummer, kontaktoplysninger og link til anmeldelser nederst."
+        }
+      ],
+      "related": [
+        "service-report-app",
+        "before-and-after-photo-report",
+        "hidden-work-photo-documentation"
+      ]
+    },
+    {
+      "slug": "pest-control-report",
+      "ct": "u-pest",
+      "shot": "markup",
+      "title": "Skadedyrsbekæmpelse – servicerapport med billeder | Provaro",
+      "description": "Servicerapport med billeder til skadedyrsbekæmpelse: giftkasser, ekskrementer, indgange og rottespærre, markeret og sendt, før du kører.",
+      "card": "Giftkasser, indgange og sikring, fotograferet og markeret ved hvert besøg.",
+      "eyebrow": "Skadedyrsbekæmpelse",
+      "h1": [
+        "Hvor de kommer ind,",
+        "og hvad du gjorde ved det."
+      ],
+      "lede": "Et besøg af skadedyrsbekæmpelsen er mest arbejde, ingen ser: under køkkenskabene, bag affaldscontainerne, på loftet, nede i kloakken. En fotorapport viser kunden den aktivitet, du fandt, de kasser, du tjekkede, og de huller, du lukkede.",
+      "problem": {
+        "h2": "Kunden ser en varevogn komme og køre igen",
+        "p": [
+          "På en månedlig aftale med en restaurant eller et lager går lederen sjældent runden med dig. De kvitterer for besøget, og efter et par stille måneder begynder de at undre sig over, hvad de betaler for. Så bliver der set en rotte i restauranten, og spørgsmålet er, om du overhovedet lavede noget.",
+          "En kort rapport fra hvert besøg er svaret. Kassen, du fandt gnavet i, ekskrementerne bag opvaskemaskinen, hullet om røret, du lukkede med stålull og fugemasse, børstelisten på døren, der skal skiftes. Er der aktivitet, kan kunden se den. Er der ingen, kan de se, at du kiggede efter."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Gå runden med kameraet åbent",
+          "p": "Fotografér hver kasse, hvert tegn på aktivitet og hver indgang, når du når til den. Gemte vendinger udfylder de tekster, du skriver ved hvert besøg: „Kasse tjekket, intet ædt.“"
+        },
+        {
+          "h3": "Sæt cirkel om sporene",
+          "p": "En cirkel om ekskrementerne, en pil på sprækken under døren, en tekstboks med kassens nummer. Kunden ser præcis hvor."
+        },
+        {
+          "h3": "Send den, før du kører",
+          "p": "PDF’en går til lederen eller den driftsansvarlige. Næste måned duplikerer du den og går samme runde."
+        }
+      ],
+      "list": {
+        "h2": "Det skal du fotografere ved skadedyrsbekæmpelse",
+        "intro": "Det, kunden skal se for at kunne følge dit råd.",
+        "items": [
+          "Gift- og kontrolkasser, mærket med nummer og hvad du fandt.",
+          "Tegn på aktivitet: ekskrementer, gnav, fedtmærker, redemateriale.",
+          "Indgange: huller om rør, ødelagte ventilationsriste, slidte tætningslister ved døre.",
+          "Sikring før og efter, også rottespærrer monteret i kloakken.",
+          "Hygiejneforhold, der giver næring til problemet: spildt mad, åbne affaldsspande, opbevaret affald.",
+          "Anbefalinger, markeret med en cirkel på billedet, så det står sort på hvidt, at du nævnte dem."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg genbruge samme rapport på en månedlig aftale?",
+          "a": "Ja. Duplikér sidste måneds rapport, så beholder du kunde, adresse og layout, og fotografér de samme kasser igen."
+        },
+        {
+          "q": "Erstatter det den dokumentation, min aftale eller fødevarekontrollen kræver?",
+          "a": "Nej. Det er fotodokumentationen, der ligger ved siden af dine serviceskemaer og papirerne til kontrollen, så kunden kan se det, papirerne beskriver."
+        },
+        {
+          "q": "Kan jeg se, hvad jeg fandt på en adresse sidst?",
+          "a": "Ja. Søg i rapportarkivet på adresse eller titel, så kommer alle tidligere besøg frem."
+        }
+      ],
+      "related": [
+        "service-report-app",
+        "facility-inspection-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "exterior-cleaning-before-and-after",
+      "ct": "u-ext-clean",
+      "shot": "document-preview",
+      "title": "Fliserens og tagrenderens – før og efter billeder | Provaro",
+      "description": "Før og efter billeder af tagrenderens, fliserens, algebehandling af tag og facaderens, side om side i en PDF, der er sendt, når du kører.",
+      "card": "Indkørsler, tagrender, tage og facader, før og efter, til kunder der ikke var hjemme.",
+      "eyebrow": "Udendørs rengøring",
+      "h1": [
+        "De var på arbejde, da du kom.",
+        "Vis dem, hvad de kom hjem til."
+      ],
+      "lede": "Tagrender, indkørsler, terrasser, tage og facader bliver som regel renset, mens kunden er ude. En før og efter rapport, side om side på hver side, viser dem den forskel, de ellers måtte tage på tro.",
+      "problem": {
+        "h2": "En ren tagrende ligner præcis en tom tagrende",
+        "p": [
+          "Tagrenderens er det tydelige eksempel: kunden kan ikke se ned i tagrenden, hverken før eller efter. De ved kun, at det er gjort, hvis de stoler på dig, og en fremmed, der banker på næste måned og tilbyder samme opgave, lyder lige så overbevisende.",
+          "Indkørsler og terrasser har det modsatte problem. Resultatet er så tydeligt, at kunden en uge efter har glemt, hvor grønne fliserne var. En rapport med „før“ ved siden af „efter“ holder forskellen synlig, og det er den side, de sender videre til naboen, der spørger, hvem der rensede indkørslen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Tag før-billederne, mens du stiller op",
+          "p": "Hvert stykke tagrende fra stangkameraet eller stigen, hvert stykke af indkørslen, mosset på taget. Billeder fra et stangkamera henter du direkte fra kamerarullen."
+        },
+        {
+          "h3": "Tag efter-billederne samme sted fra",
+          "p": "Ram samme vinkel, så sammenligningen er fair. Sæt cirkel om det, du fandt i tagrenden, eller den revnede tagsten, du så, mens du var deroppe."
+        },
+        {
+          "h3": "Send rapporten med to billeder pr. side, når du kører",
+          "p": "To billeder pr. side sætter før og efter ved siden af hinanden. Kunden har den på WhatsApp eller mail, før de er hjemme."
+        }
+      ],
+      "list": {
+        "h2": "Billeder, der gør en udendørs rengøring overbevisende",
+        "intro": "Vælg de steder, hvor forskellen er størst, og dem, kunden ikke selv kan se.",
+        "items": [
+          "Inde i tagrenderne, fulde og så rene, med udløbene til nedløbsrørene.",
+          "Indkørsler og terrasser i stående højde, hele arealet i ét billede.",
+          "En halvt renset stribe, renset ved siden af urenset, for den ærligste sammenligning.",
+          "Mos på taget før fjernelse, og så de rene tagsten og algebehandlingen.",
+          "Puds og facadebeklædning før og efter lavtryksrens.",
+          "Alt, du lagde mærke til og ikke rørte: løse tagsten, revnede fliser, et knækket beslag."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg bruge billeder fra mit tagrendekamera?",
+          "a": "Ja. Hent dem fra kamerarullen ind i rapporten, og markér dem som alle andre billeder."
+        },
+        {
+          "q": "Kan jeg sætte mit link til anmeldelser på rapporten?",
+          "a": "Ja, med Pro: {pro} én gang. Linket til anmeldelser står nederst på hver side sammen med dit logo og dine kontaktoplysninger, så en glad kunde er ét tryk fra en anmeldelse."
+        },
+        {
+          "q": "Skal jeg have dækning på taget eller bag huset?",
+          "a": "Nej. Billeder, markering og PDF sker alt sammen på telefonen. Send den, når du har dækning."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "cleaning-report",
+        "roof-inspection-report"
+      ]
+    },
+    {
+      "slug": "landscaping-photo-report",
+      "ct": "u-landscape",
+      "shot": "report-editor",
+      "title": "Fotorapport til anlægsgartnere og haveservice | Provaro",
+      "description": "Før og efter billeder af haveanlæg og pasningsbesøg i en PDF med dit logo. Til anlægsgartnere og gartnere med fraværende ejere og erhvervsarealer.",
+      "card": "Haveanlæg og pasningsbesøg, fotograferet til ejere, der sjældent er der.",
+      "eyebrow": "Anlægsgartnere og haveservice",
+      "h1": [
+        "Haver ændrer sig langsomt.",
+        "Billeder viser, hvor langt de er nået."
+      ],
+      "lede": "Et nyt haveanlæg tager uger, og en pasningsaftale løber i årevis, men ejeren er sjældent i haven, når du er. En fotorapport fra hvert besøg viser, hvad der blev klippet, plantet og ryddet, og gemmer en historik over, hvordan haven har udviklet sig.",
+      "problem": {
+        "h2": "Ingen husker, hvordan haven så ud i marts",
+        "p": [
+          "Et nyt haveanlæg er det tydeligste før og efter i noget fag, og det letteste at glemme. Når græsset har sat sig, og bedene er vokset til, har ejeren glemt brombærkrattet og det væltede hegn. De billeder, der kunne minde dem om det, ligger i din kamerarulle.",
+          "Pasning har det modsatte problem. Et besøg hver 14. dag ved et sommerhus, en boligblok eller en kontorparkering efterlader stedet pænt, og pænt er det, kunden forventer. En kort rapport pr. besøg viser hækken, du klippede, bedene, du lugede, og træet, der væltede i blæsten, så aftalen bevarer sin værdi."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografér haven, som du finder den",
+          "p": "Oversigtsbilleder fra faste steder: bagdøren, det fjerneste hjørne, lågen. Brug de samme steder ved hvert besøg."
+        },
+        {
+          "h3": "Fotografér arbejdet, når du er færdig",
+          "p": "Den klippede hæk, de nye planter, det ryddede bed. Sæt cirkel om en busk, der er ved at gå ud, eller et hegnsfelt, der hælder, som ejeren bør kende til."
+        },
+        {
+          "h3": "Send rapporten, eller byg videre på den",
+          "p": "Ved et nyt anlæg sender du før og efter rapporten ved afleveringen. Ved pasning duplikerer du sidste besøgs rapport og går samme rute."
+        }
+      ],
+      "list": {
+        "h2": "Det skal du fotografere på en haveopgave",
+        "intro": "De billeder, der viser arbejdet, og dem, der viser, hvad ejeren skal tage stilling til.",
+        "items": [
+          "Hele haven fra de samme faste steder, før og efter.",
+          "Hække og træer før og efter klipning, fra samme vinkel.",
+          "Nye planter, græs og belægning, når det lægges, og igen, når det har sat sig.",
+          "Stormskader, nedfaldne grene og ødelagt hegn ved en ubeboet ejendom.",
+          "Planter, der har det dårligt, med en note om, hvad du anbefaler.",
+          "Haveaffald fjernet og stedet efterladt ryddeligt."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Hvem bruger fotorapporter fra haven?",
+          "a": "Anlægsgartnere, gartnere og firmaer med grøn drift, der arbejder for sommerhusejere, udlejere, godser, administratorer, skoler og kontorer."
+        },
+        {
+          "q": "Kan jeg se, hvordan en have har ændret sig over et år?",
+          "a": "Ja. Hvert besøg er sin egen daterede rapport i arkivet. Søg på adressen for at få dem alle frem, eller hent ældre billeder ind i en ny rapport for at sætte dem side om side."
+        },
+        {
+          "q": "Kan mine folk lave rapporter på deres telefoner?",
+          "a": "Hver person kan lave rapporter gratis på sin egen iPhone og sende PDF’en til dig. Der er ingen teamkonto; Pro synkroniserer rapporter mellem din egen iPhone og iPad."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "tree-survey-photos",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "car-detailing-before-and-after",
+      "ct": "u-detailing",
+      "shot": "markup",
+      "title": "Bilpleje – før og efter billeder af bilen | Provaro",
+      "description": "Registrér eksisterende ridser og buler, før du rører bilen, og vis resultatet bagefter. En markeret PDF til mobil bilpleje, klargøring og smart repair.",
+      "card": "Eksisterende skader markeret, før du går i gang, og resultatet vist, når du er færdig.",
+      "eyebrow": "Bilpleje",
+      "h1": [
+        "Hver ridse på bilen",
+        "var der, før du startede."
+      ],
+      "lede": "En bilplejeopgave har to øjeblikke, der er værd at dokumentere: bilen, som den kom, skader og det hele, og bilen, som du afleverer den. En markeret rapport af begge beskytter dig mod skylden og viser ejeren, hvad pengene gik til.",
+      "problem": {
+        "h2": "Når du har poleret den, er hvert mærke dit",
+        "p": [
+          "Lakkorrektion får lakken til at se ny ud, og en bil, der ser ny ud, får ejeren til at kigge nøje efter. Stenslaget på motorhjelmen, den kantstensramte alufælg, bulen i bagdøren: de var der, da bilen kom, men ingen skrev dem ned. Nu spørger ejeren, om det var dig.",
+          "En runde om bilen, før du går i gang, afgør det. Sæt cirkel om de eksisterende skader på hvert panel, og send rapporten til ejeren før første vask, så de ser den, mens bilen stadig er beskidt. Til sidst kommer efter-billederne i samme rapport og viser resultatet i godt lys."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Gå rundt om bilen, før du rører den",
+          "p": "Hvert panel, hvert hjul, kabinen. Sæt cirkel om hver ridse, hvert stenslag og hver bule, og send den del til ejeren, hvis du vil have den godkendt."
+        },
+        {
+          "h3": "Fotografér arbejdet undervejs",
+          "p": "Et 50/50-billede af et korrigeret panel, swirls under inspektionslampen, kabinen før og efter rensning."
+        },
+        {
+          "h3": "Aflevér med før og efter",
+          "p": "Sider med to billeder sætter det matte panel ved siden af det korrigerede. Send den, når ejeren henter bilen, eller når de kommer tilbage til den."
+        }
+      ],
+      "list": {
+        "h2": "Det skal du fotografere ved bilpleje",
+        "intro": "Først de skader, der allerede var der, så den forskel, du gjorde.",
+        "items": [
+          "Hvert panel ved ankomst, med eksisterende ridser, stenslag og buler markeret med en cirkel.",
+          "Hjul og dæk, især kantstensskader på alufælgene.",
+          "Lakken under en inspektionslampe før og efter korrektion.",
+          "Et 50/50-panel, halvt korrigeret og halvt ikke, for den tydeligste sammenligning.",
+          "Sæder, tæpper og loftbeklædning før og efter rensning.",
+          "Den færdige bil i dagslys – billedet, ejeren vil dele."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Er det kun til bilpleje?",
+          "a": "Nej. Klargøring, keramisk coating og lakbeskyttelsesfolie, og smart repair af kofangere, fælge og buler bruger samme rapport: skaden registreret før, reparationen vist efter."
+        },
+        {
+          "q": "Kan ejeren skrive under på skaderne, før jeg starter?",
+          "a": "Nej, der er ingen underskrifter i Provaro. Send dem rapporten, før du begynder, og bed dem svare for at bekræfte; beskedtråden er din dokumentation for, at de så den."
+        },
+        {
+          "q": "Kan jeg finde en bils rapport på nummerpladen?",
+          "a": "Ja, hvis du skriver nummerpladen i rapportens titel. Rapportarkivet søger i titler og adresser."
+        }
+      ],
+      "related": [
+        "vehicle-damage-photos",
+        "before-and-after-photo-report",
+        "exterior-cleaning-before-and-after"
+      ]
+    },
+    {
+      "slug": "graffiti-removal-report",
+      "ct": "u-graffiti",
+      "shot": "report-editor",
+      "title": "Graffitifjernelse – før og efter rapport | Provaro",
+      "description": "Fotografér hvert tag før og efter fjernelse eller antigraffitibehandling, med adresse og kort, i en PDF til kommunen eller ejendomsadministratoren.",
+      "card": "Før og efter fra hvert sted, du renser, med adresse og kort på rapporten.",
+      "eyebrow": "Graffitifjernelse",
+      "h1": [
+        "Væk, når de kigger.",
+        "Dokumenteret, at du gjorde det."
+      ],
+      "lede": "Graffitifjernelse er arbejde, der skal få noget til at forsvinde. Kommuner, administratorer og butiksejere ser ofte aldrig tagget. En rapport pr. sted, med før og efter side om side og adressen på, viser, hvad du fjernede, og hvor.",
+      "problem": {
+        "h2": "En ren mur beviser intet om, hvem der rensede den",
+        "p": [
+          "Du renser seks steder på en dag rundt i bydelen, og kunden ser ingen af dem. Driftslederen godkender en månedsfaktura med fyrre adresser på, og et byrådsmedlem spørger, om tunnelen virkelig blev renset i sidste uge. En ren mur kan ikke svare på det.",
+          "Det kan en rapport pr. sted. Tagget, som du fandt det, muren efter fjernelse, behandlingen påført, adressen og et kort. Når samme mur bliver ramt igen, har du historikken, og kunden kan se, hvor tit det kommer igen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Start en rapport på hvert sted",
+          "p": "Tilføj adressen med ét tryk, så kan rapporten have et kort. Fotografér hvert tag på afstand, så man kan se, hvor det er, og tæt på, så man kan se overfladen."
+        },
+        {
+          "h3": "Fotografér det efter fjernelse",
+          "p": "Samme sted fra. Sæt cirkel om skygger, der er tilbage i porøse mursten, og notér antigraffitibehandlingen, hvis du påførte en."
+        },
+        {
+          "h3": "Send den, og kør til næste sted",
+          "p": "Send hvert steds rapport, når du er færdig, eller send dem samlet sidst på dagen til kommunens medarbejder eller administratoren."
+        }
+      ],
+      "list": {
+        "h2": "Det skal en rapport om graffitifjernelse vise",
+        "intro": "Nok til, at kunden kan tjekke opgaven uden at køre ud til stedet.",
+        "items": [
+          "Stedets adresse og et kort, så hver rapport peger på én mur.",
+          "Hvert tag før fjernelse, på afstand for placeringen og tæt på for overfladen.",
+          "Samme udsnit efter fjernelse, fra samme sted.",
+          "Skygger eller misfarvning, der er tilbage, markeret med en cirkel og en tekst, der forklarer hvorfor.",
+          "Antigraffiti- eller offerbehandling påført, og på hvilket område.",
+          "Skader på overfladen, som du fandt, før du gik i gang."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg lave en rapport for hvert sted på samme dag?",
+          "a": "Ja. Hvert sted får sin egen rapport med sin egen adresse. Rapportarkivet viser dem alle, og du kan søge på adresse eller titel."
+        },
+        {
+          "q": "Kan jeg koble rapporten til kommunens system?",
+          "a": "Nej. Provaro har ingen integrationer. Send PDF’en til medarbejderen, eller vedhæft den selv til opgaven i deres system."
+        },
+        {
+          "q": "Er der et gebyr pr. sted?",
+          "a": "Nej. Det er gratis at lave og sende rapporter, uanset hvor mange steder du tager. {pro} én gang sætter dit logo og dine firmaoplysninger på hver side."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "exterior-cleaning-before-and-after",
+        "facility-inspection-report"
+      ]
+    },
+    {
+      "slug": "warranty-callback-photos",
+      "ct": "u-warranty",
+      "shot": "report-library",
+      "title": "Reklamation og garantisag – billeder fra opgaven | Provaro",
+      "description": "Når kunden ringer måneder efter, viser rapporten fra opgaven, hvad du monterede og hvordan. Dokumentér så reklamationsbesøget: årsag og udbedring.",
+      "card": "Rapporten fra installationen svarer på reklamationen, og besøget får sin egen rapport.",
+      "eyebrow": "Reklamationer og garanti",
+      "h1": [
+        "Reklamationen kommer måneder efter.",
+        "Rapporten fra opgaven ligger klar."
+      ],
+      "lede": "En kunde ringer i foråret om den kedel, du satte op i efteråret. Søg på adressen, åbn rapporten fra den dag, du blev færdig, og du ved, hvad der blev sat ind, og hvordan det blev efterladt. Fotografér så også reklamationsbesøget, så årsagen og udbedringen er dokumenteret.",
+      "problem": {
+        "h2": "En reklamation er et spørgsmål om en dag, ingen husker",
+        "p": [
+          "„Det drypper igen.“ „Det holdt op med at virke i sidste uge.“ Når telefonen ringer, har du lavet fyrre opgaver siden, og kunden husker kun din som den ting, der gik galt. Var det en defekt del, en samling, der har flyttet sig, eller noget, der skete, efter du gik?",
+          "Uden dokumentation udbedrer du det enten gratis for husfredens skyld eller argumenterer ud fra hukommelsen. Med den oprindelige rapport og en ny fra reklamationsbesøget – årsagen markeret, typeskiltet fotograferet, reparationen vist – kan du skelne en fejl fra en skade eller forkert brug og sige det med billedet foran dig. De samme billeder er det, en producent beder om, når et produkt svigter inden for garantien."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Find den oprindelige opgave",
+          "p": "Søg i rapportarkivet på adresse eller titel. Billederne fra den dag, du blev færdig, viser, hvad der blev monteret, hvor, og hvordan det blev efterladt."
+        },
+        {
+          "h3": "Fotografér det, du finder, før du rører det",
+          "p": "Duplikér den oprindelige rapport, så beholder du kunde og adresse, og fotografér fejlen, som den er. Sæt cirkel om årsagen: den flækkede pakning, det klemte kabel, slagmærket, det tilstoppede filter."
+        },
+        {
+          "h3": "Vis udbedringen, og send den",
+          "p": "Fotografér reparationen, skriv én linje om, hvad der gav fejlen, og send PDF’en til kunden. Ved et defekt produkt går samme rapport med din reklamation til leverandøren eller producenten."
+        }
+      ],
+      "list": {
+        "h2": "Det skal en rapport fra et reklamationsbesøg registrere",
+        "intro": "Nok til, at en, der ikke var der, kan se, hvorfor det gik galt.",
+        "items": [
+          "Fejlen, som du fandt den, før du flyttede noget.",
+          "Årsagen, markeret med en cirkel: en defekt del, en samling, der har løsnet sig, eller en skade, der kom senere.",
+          "Typeskilte, serienumre og batchmærker på det defekte produkt.",
+          "Ydre årsager – et slag, et tilstoppet afløb, en gør det selv-ændring – fotograferet nøgternt og med en tekst, der holder sig til fakta.",
+          "Reparationen, og den defekte del ved siden af den nye.",
+          "De oprindelige billeder fra installationen, når spørgsmålet er, hvordan det blev monteret."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg finde en opgave fra sidste år?",
+          "a": "Ja. Hver rapport bliver i arkivet på din telefon og kan søges på adresse og titel. Med Pro har du samme arkiv på din iPad, via din egen iCloud."
+        },
+        {
+          "q": "Får jeg en garantisag hos producenten godkendt med den?",
+          "a": "Det afgør producenten, og Provaro indsender ikke sager for dig. Men tydelige billeder af det defekte produkt, typeskiltet og monteringen er det, de fleste reklamationsskemaer beder om, og PDF’en eller billederne kan sendes direkte med sagen."
+        },
+        {
+          "q": "Viser hvert billede, hvornår det blev taget?",
+          "a": "Nej. Rapporten har sin dato og, hvis du tilføjer dem, adressen og et kort. Hold rapporten fra installationen og rapporten fra reklamationen som to separate rapporter, så har hver sin egen dato."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "quality-control-documentation",
+      "ct": "u-qc",
+      "shot": "report-editor",
+      "title": "KS-dokumentation og egenkontrol med billeder | Provaro",
+      "description": "KS og egenkontrol med billeder fra hver fase af opgaven, markeret og med tekst, i en PDF du afleverer til bygherren eller hovedentreprenøren.",
+      "card": "Kvalitetsbilleder fase for fase, klar til aflevering, når opgaven er færdig.",
+      "eyebrow": "Kvalitetssikring",
+      "h1": [
+        "Hovedentreprenøren vil se dokumentation.",
+        "Tag den, mens du arbejder."
+      ],
+      "lede": "Bygherrer, hovedentreprenører og kunder beder flere og flere fag om KS-dokumentation: billeder af hver fase, kontrolleret før den lukkes, afleveret til sidst. Provaro laver den dokumentation på pladsen, fase for fase, uden bærbar og uden et system at logge ind i.",
+      "problem": {
+        "h2": "KS-mappen bliver lavet aftenen før afleveringen",
+        "p": [
+          "Kontrakten siger egenkontrol med fotodokumentation. På pladsen betyder det en kamerarulle fuld af billeder fra seks opgaver og en aften til sidst, hvor du prøver at regne ud, hvilken membran der var i hvilket badeværelse, og hvilket billede der hører til hvilken etage.",
+          "Billeder taget i den fase, de hører til, med tekst skrevet på stedet og samlet i én rapport pr. opgave, gør den aften til et par minutter. Hovedentreprenøren får et dokument, de kan arkivere. Du har dokumentation for, hvad du afleverede, og i hvilken stand."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Én rapport pr. opgave, et afsnit pr. fase",
+          "p": "Start rapporten, når du starter opgaven, og tilføj afsnit undervejs: rør og el, vådrumssikring, før lukning, færdigt. Etager eller lejligheder kan også få deres egne afsnit."
+        },
+        {
+          "h3": "Fotografér hver kontrol, når du laver den",
+          "p": "Fotografér den detalje, kontrollen handler om, med tommestokken eller vaterpasset i billedet. Markér den med en pil, og skriv teksten med en gemt vending: „Membran overlappet 50 mm, hjørner forstærket.“"
+        },
+        {
+          "h3": "Aflevér den ved afslutningen",
+          "p": "Se PDF’en igennem, tjek filstørrelsen, og send den til byggelederen. Bruger de en projektplatform, uploader du selv PDF’en der."
+        }
+      ],
+      "list": {
+        "h2": "Det skal KS-dokumentation typisk vise",
+        "intro": "Din kontrakt eller hovedentreprenørens kontrolplan siger præcis hvad. Det er de billeder, de fleste beder om.",
+        "items": [
+          "Arbejde, der bliver lukket inde: rør, kabler, isolering, membraner, befæstigelser.",
+          "Mål, der betyder noget, med tommestok eller vaterpas i billedet: fald, dybder, afstande, overlæg.",
+          "Produktetiketter og datablade på pladsen, så dokumentationen viser, hvad der blev brugt.",
+          "Hver fase på hver etage eller i hver lejlighed, med tekst, så den kan findes igen.",
+          "Mangler, du fandt og udbedrede, før og efter.",
+          "Det færdige arbejde ved aflevering, fra de samme steder."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Har Provaro KS-skemaer og tjeklister?",
+          "a": "Nej. Der er ingen tjeklister, skemaer eller godkendt/ikke godkendt-felter. Du arbejder efter den kontrolplan, din kontrakt eller hovedentreprenøren giver dig, og Provaro laver fotodokumentationen, der hører til."
+        },
+        {
+          "q": "Tæller rapporten som officiel KS-dokumentation?",
+          "a": "Det afgør bygherren, hovedentreprenøren eller myndigheden. Provaro laver fotodokumentationen, der ligger ved siden af de officielle papirer, og mange fag vedhæfter den til deres egne egenkontrolskemaer."
+        },
+        {
+          "q": "Kan jeg starte næste opgave ud fra denne?",
+          "a": "Ja. Duplikér en rapport som skabelon, og læg de nye billeder ind. Dine gemte vendinger er der på hver opgave."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "construction-progress-report",
+        "snagging-list-app"
+      ]
+    },
+    {
+      "slug": "property-inspection-report",
+      "ct": "u-property",
+      "shot": "document-preview",
+      "title": "Eftersyn af lejemål med billeder – til udlejere | Provaro",
+      "description": "Løbende eftersyn i lejeperioden: stand, reparationer, røgalarmer og skader fra lejeren. Fotografér de samme steder hver gang, og send en dateret PDF.",
+      "card": "Kvartals- og årseftersyn, fotograferet fra de samme steder hver gang.",
+      "eyebrow": "Løbende eftersyn af lejemål",
+      "h1": [
+        "Tyve minutter i lejligheden.",
+        "En rapport, før du er tilbage i bilen."
+      ],
+      "lede": "Et løbende eftersyn er der, hvor du fanger vandlåsen, der drypper, før den bliver til en rådden skabsbund. Fotografér hvert rum fra samme sted som sidst, sæt cirkel om det, der skal ses på, og send ejeren og lejeren en dateret rapport samme dag.",
+      "problem": {
+        "h2": "En hurtig runde efterlader ingenting",
+        "p": [
+          "De fleste eftersyn i lejeperioden ender med et par noter og en vag erindring. Tre besøg senere kan ingen sige, om pletten under vasken er ny, om udsugningen allerede var i stykker, eller hvornår lejeren første gang fik besked om skimmelen bag klædeskabet.",
+          "En fotorapport fra hvert besøg, taget fra de samme steder, gør ændringerne synlige. Den fortæller ejeren, hvad der skal udbedres, før det bliver værre, og den fortæller lejeren, skriftligt, hvad de blev bedt om at tage sig af."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Start fra sidste eftersyn",
+          "p": "Duplikér den forrige rapport for ejendommen. Adresse og layout er der allerede; du lægger dagens billeder ind."
+        },
+        {
+          "h3": "Samme steder, samme rækkefølge",
+          "p": "Gå rummene igennem i den rækkefølge, du altid gør, og fotografér fra hvor du stod sidst. Sæt cirkel om alt nyt: en utæthed, en revne, et knækket håndtag, en røgalarm, der hænger ned fra loftet."
+        },
+        {
+          "h3": "Send den til ejeren og lejeren",
+          "p": "Skriv, hvad der skal gøres, og hvem der skal gøre det, se PDF’en igennem, og send den samme dag på mail eller WhatsApp."
+        }
+      ],
+      "list": {
+        "h2": "Det skal et løbende eftersyn dække",
+        "intro": "Det, der bliver værre, når ingen kigger.",
+        "items": [
+          "Utætheder og vandmærker under vaske, omkring badekar og under vinduer.",
+          "Fugt, kondens og skimmel, især i soveværelser og badeværelser.",
+          "Røgalarmer og CO-alarmer, fotograferet, hvor de sidder.",
+          "Skader eller slid, lejeren har forårsaget, registreret nøgternt med en tekst.",
+          "Udenfor: tagrender, tagfod, hegn, stier og affaldsskure.",
+          "Reparationer, der er meldt siden sidste besøg, og om de blev lavet."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg sammenligne dette besøg med det sidste?",
+          "a": "Ja. Duplikér sidste kvartals rapport, og fotografér fra de samme steder. I layoutet med to billeder kan sidste gangs billede og dagens dele en side."
+        },
+        {
+          "q": "Kan jeg have en historik for hver ejendom?",
+          "a": "Søg i rapportarkivet på adressen, så kommer alle eftersyn af ejendommen frem. Der er ingen database over ejendomme eller lejere; rapporterne er selv historikken."
+        },
+        {
+          "q": "Er det et administrationssystem til udlejning?",
+          "a": "Nej. Der er ingen lejerregistre, huslejeopfølgning, underskrifter eller påmindelser. Den laver eftersynsrapporten hurtigt og overlader resten til det, du allerede bruger."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "damp-and-mould-report",
+        "tenant-repair-request-photos"
+      ]
+    },
+    {
+      "slug": "facility-inspection-report",
+      "ct": "u-facility",
+      "shot": "markup",
+      "title": "Driftsrunder og bygningseftersyn – fotorapport | Provaro",
+      "description": "Ugentlige og månedlige runder på kontorer, skoler og boligblokke: fotografér hver fejl, markér den, og send PDF’en til den håndværker, der udbedrer.",
+      "card": "Fejl fundet på runden, sendt til håndværkeren med billedet, der viser hvor.",
+      "eyebrow": "Driftsrunder",
+      "h1": [
+        "Find det på runden.",
+        "Send det til den, der udbedrer det."
+      ],
+      "lede": "Viceværter, ejendomsfunktionærer og driftsledere går de samme bygninger igennem hver uge: den revnede rude i opgangen, nødbelysningen, der er gået, døren, der ikke længere lukker. Fotografér hver fejl, markér, hvor den er, og send håndværkeren en rapport, de kan handle på uden at ringe til dig.",
+      "problem": {
+        "h2": "„Tredje sal, ved elevatoren“ er ikke nok for en håndværker",
+        "p": [
+          "En fejl noteret på en blok bliver til en mail, så et telefonopkald, så en håndværker, der vandrer rundt i bygningen og leder efter den rigtige radiator. Halvdelen af gangene kommer de uden reservedelen, fordi ingen viste dem, hvad de ledte efter.",
+          "Et nærbillede med fejlen markeret, et oversigtsbillede, der viser, hvor den er, og én linjes tekst løser det. Sendt samme dag er rapporten også en dateret dokumentation for, hvornår problemet blev meldt – til næste gang nogen spørger, hvorfor det tog så lang tid."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Gå runden med kameraet åbent",
+          "p": "Én rapport pr. bygning eller pr. runde. Tag et oversigtsbillede, så det er tydeligt, hvor du er, og så nærbilledet af fejlen."
+        },
+        {
+          "h3": "Markér det, så ingen behøver spørge",
+          "p": "Sæt cirkel om fejlen, en pil på den rigtige ventil, skriv rumnummeret i en tekstboks. Gemte vendinger dækker de tekster, du skriver hver uge."
+        },
+        {
+          "h3": "Send den til de rette",
+          "p": "Lav en kort rapport pr. fag til elektrikeren, VVS’eren og glarmesteren, eller send hele runden til bygningsejeren. Alle telefoner og computere kan åbne PDF’en."
+        }
+      ],
+      "list": {
+        "h2": "Det dukker op på en driftsrunde",
+        "intro": "De små fejl, der bliver store, når ingen melder dem.",
+        "items": [
+          "Lys og nødbelysning, der er gået, i opgange, gange og parkeringskældre.",
+          "Døre, der ikke lukker eller går i lås, ødelagte dørpumper og skadede låse.",
+          "Utætheder, misfarvede loftsplader og tilstoppede riste.",
+          "Revnede ruder, snublefælder i gulve og løse gelændere.",
+          "Graffiti, hærværk og efterladt affald ved affaldsskure og indgange.",
+          "Sidste rundes reparationer, fotograferet, når de er udført."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Skal håndværkerne have appen?",
+          "a": "Nej. De får en almindelig PDF på mail, WhatsApp, iMessage eller AirDrop. Mange viceværter laver én kort rapport pr. fag, så hver håndværker kun ser sine egne opgaver."
+        },
+        {
+          "q": "Holder den styr på, om reparationen er lavet?",
+          "a": "Nej. Der er ingen statusser, ansvarlige eller frister. Fotografér udbedringen på din næste runde, og læg den i den rundes rapport, så dokumentationen viser, hvornår den blev udbedret."
+        },
+        {
+          "q": "Kan hele driftsteamet bruge den?",
+          "a": "Hver person kan bruge den gratis på sin egen iPhone og sende rapporter til dem, der skal have dem. Pro synkroniserer én persons rapporter mellem vedkommendes egen iPhone og iPad; der er ingen teamkonto."
+        }
+      ],
+      "related": [
+        "service-report-app",
+        "property-inspection-report",
+        "graffiti-removal-report"
+      ]
+    },
+    {
+      "slug": "fire-door-inspection-photos",
+      "ct": "u-fire-door",
+      "shot": "markup",
+      "title": "Branddøre og brandlukninger – fotodokumentation | Provaro",
+      "description": "Fotodokumentation til eftersyn af branddøre og brandlukninger: spalter, lister, dørpumper, skilte og gennemføringer, markeret og med tekst.",
+      "card": "Fotodokumentationen, der hører til dine fund på branddøre og brandlukninger.",
+      "eyebrow": "Branddøre og brandlukninger",
+      "h1": [
+        "Hver spalte, liste og dørpumpe,",
+        "fotograferet, hvor den sad."
+      ],
+      "lede": "Eftersyn af branddøre og brandlukninger giver fund, som en anden skal handle på: spalten øverst ved døren, den manglende brandliste, kabelbundtet gennem en væg, der ikke er tætnet. Provaro sætter et billede af hvert fund ved siden af dine noter, i en PDF, som både bygningsejeren og montøren kan læse.",
+      "problem": {
+        "h2": "Et fund uden billede bliver til en diskussion",
+        "p": [
+          "„Spalte over tolerance i hængselsiden“ siger ikke en bygningsejer meget, og tømreren, der skal udbedre det, kan ikke se, hvilken af fyrre døre du mente. Måneder efter, når nogen spørger, hvilken stand en dør var i den dag, du kiggede på den, er en linje i et regneark alt, der er.",
+          "Et billede af hver dør, med placeringen, spaltelæren i spalten og fejlen markeret, gør fundet tydeligt. Provaro er ikke et eftersynssystem og certificerer intet. Det er fotodokumentationen, der hører til dine egne fund og din egen rapport."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Et afsnit pr. etage eller skakt",
+          "p": "Start en rapport for bygningen, og tilføj et afsnit pr. etage. Fotografér dørnummeret eller placeringsskiltet først, så hvert billede bagefter kan spores til en dør."
+        },
+        {
+          "h3": "Fotografér detaljen med læren i billedet",
+          "p": "Spalter ved overkant, hængselside, lukkekant og bundstykke; lister og tætninger; dørpumpen og hængslerne; skiltningen. Sæt cirkel om fejlen, og skriv målet i en tekstboks."
+        },
+        {
+          "h3": "Send den med dine fund",
+          "p": "Se PDF’en igennem, og send den til bygningsejeren, driftslederen eller montøren sammen med dit eget eftersynsskema."
+        }
+      ],
+      "list": {
+        "h2": "Det skal du fotografere ved eftersyn af branddøre og brandlukninger",
+        "intro": "Hvert punkt, dine fund henviser til, så ingen skal tilbage og kigge.",
+        "items": [
+          "Dørens placeringsskilt eller nummer, og eventuel mærkning eller prop på dørbladet eller karmen.",
+          "Spalter ved overkant, hængselside, lukkekant og bundstykke, med spaltelære eller tommestok i billedet.",
+          "Brandlister og røgtætninger, der mangler, er malet over eller er skadede.",
+          "Dørpumper, hængsler og fallåse, og døren lukket i fallen.",
+          "Skilte, glasfelter og glaslister.",
+          "Installationsgennemføringer i brandklassificerede vægge og dæk, åbne og derefter tætnede."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Er Provaro et certificeret system til eftersyn af branddøre?",
+          "a": "Nej. Den har ingen eftersynskriterier, godkendt/ikke godkendt-resultater, underskrifter eller certifikater. Den laver fotodokumentationen; fundene og en eventuel godkendelse ligger hos den kvalificerede person, der laver eftersynet."
+        },
+        {
+          "q": "Kan montører af brandlukninger bruge den?",
+          "a": "Ja. Fotografér hver gennemføring åben og derefter tætnet, med produktetiketten i billedet. Layoutet med to billeder sætter begge på én side, som fotodokumentationen ved siden af dine egne installationspapirer."
+        },
+        {
+          "q": "Virker det i et teknikrum i kælderen uden dækning?",
+          "a": "Ja. Alt kører på telefonen. Send rapporten, når du er oppe igen."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "facility-inspection-report",
+        "quality-control-documentation"
+      ]
+    },
+    {
+      "slug": "tree-survey-photos",
+      "ct": "u-tree",
+      "shot": "document-preview",
+      "title": "Træpleje og træfældning – fotorapport | Provaro",
+      "description": "Til arborister og træplejere: billeder af træets tilstand til tilbuddet, og så beskæring, fældning eller stubfræsning og stedet efterladt rent.",
+      "card": "Træet før, arbejdet udført og stedet efterladt rent, i én rapport til kunden.",
+      "eyebrow": "Arborister og træplejere",
+      "h1": [
+        "Træet er nede til frokost.",
+        "Rapporten viser hvorfor, og hvordan."
+      ],
+      "lede": "Når et træ er beskåret eller fældet, kan ingen se, hvordan det var før: det døde ved, den flækkede grenvinkel, svampen ved foden. Fotografér det til tilbuddet, igen når arbejdet er gjort, og giv husejeren eller kommunen én rapport med begge dele.",
+      "problem": {
+        "h2": "Efter arbejdet er grunden til det røget gennem flishuggeren",
+        "p": [
+          "En husejer kigger på en beskåret krone og spekulerer på, om du tog for meget. En nabo spørger, hvorfor et træ, der så sundt ud, blev fældet. En medarbejder fra kommunen vil se, at arbejdet svarede til det aftalte. Beviserne for alle tre sad i træet, og træet har ændret sig.",
+          "Billeder taget, før du starter, med fejlene markeret, svarer på de spørgsmål. Taget igen fra de samme steder bagefter, med stubben fræset væk og indkørslen fejet, viser de også den del, kunden vil huske: du efterlod stedet pænere, end du fandt det."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografér det til tilbuddet",
+          "p": "Fotografér hele træet, hvorfra kunden står, og så detaljerne: hulheden, konsolsvampen, grenen over taget. Sæt cirkel om hver, og skriv i teksten, hvad du foreslår."
+        },
+        {
+          "h3": "Duplikér den, når du får opgaven",
+          "p": "Besigtigelsen bliver starten på rapporten for opgaven, med før-billederne og adressen allerede i."
+        },
+        {
+          "h3": "Vis arbejdet og det rene sted",
+          "p": "Fotografér igen fra de samme steder efter beskæring, fældning eller stubfræsning. Layoutet med to billeder sætter før og efter side om side. Send PDF’en, før du kører."
+        }
+      ],
+      "list": {
+        "h2": "Det skal en rapport om træarbejde vise",
+        "intro": "Det, kunden, naboen eller kommunen vil spørge om senere.",
+        "items": [
+          "Hele træet fra et fast punkt, med noget, der viser størrelsen: et hus, et hegn, en person.",
+          "Fejlene bag arbejdet: dødt ved, revner, hulheder, råd, svamp, en svag grenvinkel.",
+          "Grene tæt på tage, ledninger, vinduer og skel, med en pil på konflikten.",
+          "Kronen efter beskæring eller udtynding, fra samme sted som før.",
+          "Stubben fræset væk og hullet fyldt.",
+          "Stedet til sidst: græsplæne, indkørsel og bede ryddet for flis og kvas."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg bruge den til en formel træregistrering?",
+          "a": "Den laver fotodokumentationen, der hører til. Den laver ikke træregistre, vitalitetsvurderinger eller planer for rodbeskyttelse; læg billederne ved den registrering, du skriver i dit eget format."
+        },
+        {
+          "q": "Kan jeg tilføje billeder taget oppe i træet eller fra en drone?",
+          "a": "Ja. Alle billeder i kamerarullen kan komme med i rapporten, også dronebilleder og de billeder, en klatrer sender dig på AirDrop fra kronen."
+        },
+        {
+          "q": "Er der et abonnement?",
+          "a": "Nej. Det er gratis at lave og sende rapporter. {pro} én gang sætter dit logo, firmanavn og link til anmeldelser på hver side, og det er tit der, den næste opgave kommer fra."
+        }
+      ],
+      "related": [
+        "landscaping-photo-report",
+        "before-and-after-photo-report",
+        "site-survey-report"
+      ]
+    },
+    {
+      "slug": "home-buyer-walkthrough",
+      "ct": "u-buyer",
+      "shot": "markup",
+      "title": "Husfremvisning og overtagelse – billeder af fejl | Provaro",
+      "description": "Fotografér fejl ved en fremvisning eller ved overtagelsen, sæt cirkel om dem, og gem en dateret PDF med de spørgsmål, du vil stille, før du skriver under.",
+      "card": "Fejl og spørgsmål fra en fremvisning, markeret og samlet i én PDF, før du skriver under.",
+      "eyebrow": "Når du køber bolig",
+      "h1": [
+        "Skriv ned, hvad du så,",
+        "før du skriver under på det."
+      ],
+      "lede": "En fremvisning varer en halv time, og du lægger mærke til tyve ting. En fotorapport med revnerne, pletterne og spørgsmålene gør dem til én fil, du kan sende til ejendomsmægleren, din byggesagkyndige rådgiver eller sælgeren – og kigge på igen den dag, du får nøglerne.",
+      "problem": {
+        "h2": "Ved anden fremvisning kan du ikke huske, hvilket hus der havde fugtpletten",
+        "p": [
+          "Du ser fire huse en lørdag. Din ven, der er tømrer, peger på en overligger, der hænger, en blød vindueskarm og et fyr, der ser ældre ud, end mægleren sagde. Mandag er billederne en kamerarulle fuld af køkkener, og ingen ved, hvilket hus der havde revnen over bagdøren.",
+          "Ved overtagelsen vender problemet: tog sælgeren gardinstængerne, og var den skramme på trappen der, før flyttebilen kom? En rapport fra fremvisningen, med mærkerne markeret, lader dig sammenligne det hus, du købte, med det hus, du får overdraget."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Én rapport pr. hus",
+          "p": "Opret en rapport med adressen, før du går ind. Hvert billede, du tager, hører til det hus, så fire fremvisninger forbliver fire separate filer."
+        },
+        {
+          "h3": "Sæt cirkel om det, og skriv spørgsmålet",
+          "p": "En cirkel om revnen, en pil på vandpletten og en tekst med spørgsmålet: „Hvor gammelt er taget?“ „Er tilbygningen færdigmeldt?“ Gemte vendinger gør de almindelige til ét tryk."
+        },
+        {
+          "h3": "Send den, og tag den med igen",
+          "p": "Send PDF’en til din partner, mægleren eller din byggesagkyndige. Før overtagelsen duplikerer du den og går huset igennem igen fra de samme steder."
+        }
+      ],
+      "list": {
+        "h2": "Det skal du fotografere ved en fremvisning",
+        "intro": "Det, der koster penge senere, eller som du vil have et skriftligt svar på.",
+        "items": [
+          "Revner over døre og vinduer, og hvor tilbygninger møder det gamle hus.",
+          "Pletter i lofter, under vinduer og omkring badekarret – og ethvert hjørne, der lugter muggent.",
+          "Fyret, eltavlen og hovedhanen, med mærkerne i billedet.",
+          "Vinduer: rådne karme, punkterede termoruder, låse, der ikke kan drejes.",
+          "Tag, tagrender og skorsten set fra gaden og haven.",
+          "Ting, du regner med bliver i huset: gardinstænger, lamper, skuret, ovnen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Erstatter det en tilstandsrapport eller en byggesagkyndig gennemgang?",
+          "a": "Nej. En byggesagkyndig gennemgår huset ordentligt og sætter sit navn på. Det her er din egen dokumentation af, hvad du lagde mærke til, og hvad du vil spørge om – tit den liste, du giver videre til dem."
+        },
+        {
+          "q": "Kan jeg bruge den ved overtagelsen?",
+          "a": "Ja. Duplikér rapporten fra fremvisningen, og fotografér de samme rum igen, så er alt, der er ændret eller forsvundet, let at pege på."
+        },
+        {
+          "q": "Skal jeg betale for at bruge den til ét hus?",
+          "a": "Nej. Det er gratis at lave, markere og sende rapporter. Pro er til håndværkere, der vil have deres logo på siden."
+        }
+      ],
+      "related": [
+        "snagging-list-app",
+        "property-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "moving-inventory-photos",
+      "ct": "u-moving",
+      "shot": "report-editor",
+      "title": "Flytning – billeder af møbler og skader før og efter | Provaro",
+      "description": "Fotografér møbler, vægge, gulve og dørkarme før og efter flytningen. En dateret PDF, der afgør skadessager for flyttefirmaer og flyttemænd.",
+      "card": "Møbler og boligens stand før og efter flytningen, i én dateret PDF.",
+      "eyebrow": "Flytning og flyttefirmaer",
+      "h1": [
+        "Var ridsen der,",
+        "før den kom i flyttebilen?"
+      ],
+      "lede": "En flytning går galt på små måder: et ben på spisebordet, en flænge i entréen, en dørkarm ramt af et klædeskab. En fotorapport, før den første kasse flyttes, og efter den sidste er sat på plads, viser, hvad der ændrede sig på vejen.",
+      "problem": {
+        "h2": "Skader bliver anmeldt en uge efter, ud fra hukommelsen",
+        "p": [
+          "Kunden pakker ud i en uge og finder så en revne i spejlet og en bule i skænken. Holdet, der lavede opgaven, har flyttet tre andre familier siden. Ingen kan sige, om bulen var der i forvejen.",
+          "Udlejere gør det samme på den gamle adresse ved fraflytning: en skrammet opgang, en afslået dørkarm og et fradrag i flytteopgørelsen. Få minutters billeder i begge ender af flytningen, sendt til kunden samme dag, gør diskussionen til en sammenligning."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Før noget bliver løftet",
+          "p": "Gå rummene igennem med kunden. Fotografér de værdifulde og skrøbelige ting, og sæt cirkel om hvert eksisterende skår, hver ridse og hvert løst ben."
+        },
+        {
+          "h3": "Vejen ud og ind",
+          "p": "Gange, trapper, gelændere, dørkarme og gulve på begge adresser. Det er her, skaderne sker, og her ingen kigger, før bagefter."
+        },
+        {
+          "h3": "Når den sidste ting er sat på plads",
+          "p": "Fotografér de samme ting i deres nye rum, og send PDF’en til kunden, før flyttebilen kører."
+        }
+      ],
+      "list": {
+        "h2": "Det skal du fotografere på flyttedagen",
+        "intro": "De ting og overflader, de fleste krav handler om.",
+        "items": [
+          "Træmøbler: bordplader, ben, hjørner og skuffefronter.",
+          "Spejle, glasborde, billeder og tv, forfra og bagfra.",
+          "Sofaer og madrasser, også eksisterende flænger og pletter.",
+          "Dørkarme, gelændere og vægge langs bærevejen.",
+          "Gulve ved indgangen og på trappen, før afdækningen lægges.",
+          "Hvidevarer, der bliver koblet fra: vaskemaskine, køleskab, komfur."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan man bruge den, når man selv flytter, ikke kun som flyttefirma?",
+          "a": "Ja. Fotografér selv dine møbler og de tomme rum, så har du dokumentation til flyttefirmaet og til udlejeren på den gamle adresse."
+        },
+        {
+          "q": "Kan kunden skrive under på opgørelsen i appen?",
+          "a": "Nej, der er ingen underskrifter. Send PDF’en til kunden samme dag; en rapport, de fik på dagen, er dokumentationen."
+        },
+        {
+          "q": "Kan mine folk lave rapporter på deres egne telefoner?",
+          "a": "Ja. Det er gratis at lave og sende rapporter på enhver iPhone. Med Pro, {pro} én gang, kommer dit firmanavn og logo på hver side."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "insurance-damage-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "equipment-hire-condition-report",
+      "ct": "u-hire",
+      "shot": "report-editor",
+      "title": "Maskinudlejning – stand ved udlevering og retur | Provaro",
+      "description": "Fotografér lejet udstyr ved udlevering og retur, sæt cirkel om skader, og notér manglende dele. En dateret PDF til maskin-, værktøjs- og festudlejning.",
+      "card": "Lejet udstyr fotograferet ved udlevering og retur, til når depositummet bliver diskuteret.",
+      "eyebrow": "Udlejning af maskiner, værktøj og festudstyr",
+      "h1": [
+        "Sådan forlod det pladsen.",
+        "Sådan kom det tilbage."
+      ],
+      "lede": "En minigraver med en revnet skovl, et festtelt med en flænget væg, en kasse stole, der mangler fire. En tilstandsrapport ved udlevering og ved retur viser begge parter, hvordan udstyret var, da det skiftede hænder.",
+      "problem": {
+        "h2": "Hver strid om udlejning starter med „sådan var det i forvejen“",
+        "p": [
+          "Nedbrydningshammeren kommer tilbage med en bøjet mejsel, og kunden siger, den var bøjet, da de hentede den. Måske var den. Der var travlt ved disken fredag morgen, og ingen kiggede ordentligt, så enten æder du udgiften, eller du mister kunden.",
+          "Det virker også den anden vej for den, der lejer. Henter du en trailer med en revnet lygte, og ingen skrev det ned, betaler du for den mandag. Et par billeder ved disken, sendt til den anden part, før udstyret kører, afgør depositummet, før det bliver diskuteret."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ved udlevering",
+          "p": "Fotografér udstyret fra hver side og så sliddelene. Sæt cirkel om eksisterende skader, og skriv timetæller, brændstofniveau eller antal dele i teksten."
+        },
+        {
+          "h3": "Send den, før det kører",
+          "p": "Del PDF’en med kunden på WhatsApp eller mail ved disken. Begge parter har nu den samme dokumentation."
+        },
+        {
+          "h3": "Ved retur",
+          "p": "Duplikér rapporten fra udleveringen, og fotografér de samme udsnit. Nye skader og manglende dele springer i øjnene ved siden af de gamle billeder."
+        }
+      ],
+      "list": {
+        "h2": "Det skal en tilstandsrapport ved udlejning vise",
+        "intro": "Det, et fradrag i depositummet som regel handler om.",
+        "items": [
+          "Hver side af udstyret, med serienummer eller maskinnummer i ét billede.",
+          "Sliddele: skovle, klinger, mejsler, dæk, bælter og slanger.",
+          "Timetæller og brændstofmåler, fotograferet i stedet for skrevet ned.",
+          "Tilbehør og dele talt op: opladere, nøgler, stænger, pløkke, stole.",
+          "Fest- og lokaleudlejning: gulve, vægge, duge og møbler, før og efter.",
+          "Rengøring ved retur, hvis du tager betaling for rengøring."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Er det et system til udlejning eller booking?",
+          "a": "Nej. Der er ingen bookinger, lagerstatus, kontrakter eller underskrifter. Den laver fotodokumentationen af standen – den del, en strid om depositum afgøres på."
+        },
+        {
+          "q": "Kan kunder bruge den, når de lejer noget?",
+          "a": "Ja. Fotografér udstyret ved afhentning, og mail rapporten til udlejningsfirmaet, før du kører. Det er gratis."
+        },
+        {
+          "q": "Kan jeg finde rapporten for én maskine senere?",
+          "a": "Ja. Arkivet kan søges, så skriv maskinnummeret eller kundens navn i rapportens titel, og find den på få sekunder."
+        }
+      ],
+      "related": [
+        "vehicle-damage-photos",
+        "rental-inspection-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "vehicle-damage-photos",
+      "ct": "u-vehicle",
+      "shot": "markup",
+      "title": "Lejebil skader – billeder af ridser og buler | Provaro",
+      "description": "Sæt cirkel om hver ridse og bule, før du kører. Billeder af bilens stand i en dateret PDF til lejebiler, firmabiler, indbytning og autoværksteder.",
+      "card": "Hver ridse og bule markeret, før du kører, i én dateret PDF.",
+      "eyebrow": "Bilens stand",
+      "h1": [
+        "Sæt cirkel om hver ridse,",
+        "før du kører."
+      ],
+      "lede": "Lejebiler, firmavarebiler, indbytningsbiler, en bil inde for en bule: hver af dem skifter hænder med mærker, ingen skrev ned. Gå rundt om den, sæt cirkel om det, der allerede er der, og gem en dateret PDF med bilens nummerplade i titlen.",
+      "problem": {
+        "h2": "Skadesskemaet har en tegning af en bil. Din telefon har bilen.",
+        "p": [
+          "Ved udlejningsskranken får du et ark med omridset af en bil og tre krydser på. Ridsen på den bageste kofanger er ikke et af dem, det er mørkt på parkeringspladsen, og du er sent på den. Når du afleverer bilen en uge efter, finder en med en lommelygte ridsen.",
+          "Flådeansvarlige har samme problem med varebiler: en ny bule dukker op, tre chauffører har brugt bilen den måned, og ingen ved, hvornår det skete. En kort rapport ved hver overdragelse, med de eksisterende mærker markeret, viser, hvornår skaden først dukker op."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Gå rundt om den i fast rækkefølge",
+          "p": "Forfra, førersiden, bagfra, passagersiden, taget, hvis du kan se det. Så nærbilleder af hvert mærke, hjulene, forruden og kabinen."
+        },
+        {
+          "h3": "Sæt cirkel om mærkerne",
+          "p": "En cirkel om hver ridse og bule, en tekst med, hvor den er: „Bageste kofanger, venstre hjørne, skramme.“ Fotografér instrumentbrættet for kilometertal og brændstof."
+        },
+        {
+          "h3": "Send den, før du kører",
+          "p": "Mail PDF’en til udlejningsfirmaet eller den flådeansvarlige fra parkeringspladsen. Den er dokumenteret før første kilometer."
+        }
+      ],
+      "list": {
+        "h2": "Det skal du fotografere på hver bil",
+        "intro": "De steder, hvor skader bliver fundet – og diskuteret – ved aflevering.",
+        "items": [
+          "Alle fire hjørner og begge sider, med nummerpladen med i mindst ét billede.",
+          "Kofangere, dørkanter og spejle: de sædvanlige parkeringsskader.",
+          "Hjul og alufælge for kantstensskader, og dækkene.",
+          "Forruden, for stenslag, der bliver til revner.",
+          "Instrumentbrættet med kilometertal, brændstofniveau og eventuelle advarselslamper.",
+          "Sæder, bagagerum og lastrum – især på varebiler."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Sætter den et tidsstempel på hvert billede?",
+          "a": "Nej. Rapporten har den dato, den blev lavet, og billederne ligger i den rækkefølge, du tog dem. Send den til den anden part med det samme, så viser deres kopi, hvornår den kom frem."
+        },
+        {
+          "q": "Kan autoværksteder bruge den til overslag?",
+          "a": "Ja. Sæt cirkel om skaden, skriv paneler og dele i teksterne, og send rapporten med dit tilbud. Med Pro står dit logo og dine kontaktoplysninger på hver side."
+        },
+        {
+          "q": "Er den forbundet med udlejningsfirmaets eller flådens software?",
+          "a": "Nej. Den laver PDF’en; du mailer den eller vedhæfter den, hvor den skal hen."
+        }
+      ],
+      "related": [
+        "equipment-hire-condition-report",
+        "car-detailing-before-and-after",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "heat-pump-installation-photos",
+      "ct": "u-heat-pump",
+      "shot": "report-editor",
+      "title": "Varmepumpe installation – fotos og afleveringsrapport | Provaro",
+      "description": "Dokumentér udedel, fundament, rør, isolering, beholder, styring og værdier fra idriftsættelsen i en PDF med dit logo, afleveret ved afslutning.",
+      "card": "Udedel, rør, beholder og værdier fra idriftsættelsen i én afleveringsrapport.",
+      "eyebrow": "Installatører af varmepumper",
+      "h1": [
+        "Kunden ser en kasse udenfor.",
+        "Vis dem resten."
+      ],
+      "lede": "En varmepumpeinstallation er et fundament, en rørføring, isolering, en beholder, styring og en række tal fra idriftsættelsen. En fotorapport ved aflevering viser kunden – og den næste montør – hvordan det hele blev sat op.",
+      "problem": {
+        "h2": "Når regningen er høj, er første spørgsmål, hvordan den blev installeret",
+        "p": [
+          "Den første kolde måned kommer, elregningen er større, end kunden havde håbet, og nogen foreslår, at anlægget blev sat dårligt op. Var rørene isoleret hele vejen? Står udedelen fri af væggen? Hvad blev fremløbstemperaturen sat til? Uden dokumentation er du tilbage i huset for at svare på spørgsmål, et billede kunne have besvaret.",
+          "Installatører af luft til luft-varmepumper hører det samme om kondensafløb og kølerør inde i væggen. En afleveringsrapport lavet, mens isoleringen og beslagene stadig kan ses, svarer på spørgsmålene, før nogen stiller dem, og viser kunden, hvad de betalte for."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Udenfor, før rørskjulet kommer på",
+          "p": "Fundament eller vægkonsoller, afstande, vibrationsdæmpere, rørgennemføringen og kondensvandets vej. Pile viser afstandene; teksterne giver tallene."
+        },
+        {
+          "h3": "Indenfor, før skabet lukkes",
+          "p": "Beholder, buffertank, ventiler, filtre, ekspansionsbeholdere og rørisolering, og så indedele og kølerør ved luft til luft. Sæt cirkel om det, kunden skal kunne finde."
+        },
+        {
+          "h3": "Idriftsættelse og aflevering",
+          "p": "Fotografér styringens indstillinger og dine målinger fra idriftsættelsen. Send PDF’en med dine papirer, så kunden har hele opgaven i én fil."
+        }
+      ],
+      "list": {
+        "h2": "Det skal en afleveringsrapport for en varmepumpe vise",
+        "intro": "Alt, der bliver dækket til, og alt, ejeren eller den næste montør skal kunne finde.",
+        "items": [
+          "Udedelen på fundament eller konsoller, med afstande til vægge og vinduer.",
+          "Rør og isolering fra udedelen til teknikrummet, samlinger inklusive.",
+          "Beholder, buffertank, ventiler, filtre og ekspansionsbeholder, med typeskilte.",
+          "Kondensafløbets føring, og hvor det ender.",
+          "Indstillinger på styring og termostat: fremløbstemperatur, tidsprogrammer, vejrkompensering.",
+          "Værdier fra idriftsættelsen, skrevet i en tekst eller fotograferet fra dit måleinstrument."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Erstatter det idriftsættelsesrapporten eller papirerne til en tilskudsordning?",
+          "a": "Nej. Det er fotodokumentationen, der ligger ved siden af dine certifikater og idriftsættelsesskemaer."
+        },
+        {
+          "q": "Virker det også til luft til luft-anlæg?",
+          "a": "Ja. Fotografér indedele, kølerør, vægigennemføringen og kondensvandets vej på samme måde."
+        },
+        {
+          "q": "Kan jeg genbruge samme opbygning på hver installation?",
+          "a": "Ja. Duplikér en færdig rapport som skabelon, behold teksterne, og udskift billederne på næste opgave."
+        }
+      ],
+      "related": [
+        "solar-installation-photo-report",
+        "hidden-work-photo-documentation",
+        "ev-charger-installation-photos"
+      ]
+    },
+    {
+      "slug": "window-door-installation-photos",
+      "ct": "u-windows",
+      "shot": "markup",
+      "title": "Montering af vinduer og døre – fotorapport | Provaro",
+      "description": "Fotografér de gamle karme, befæstigelser, klodser, tape og fuger og det færdige vindue. En PDF med dit logo, der svarer på klager over træk og utætheder.",
+      "card": "Gamle karme, befæstigelser, tape og fuger fotograferet, før listerne kommer på.",
+      "eyebrow": "Vindues- og dørmontører",
+      "h1": [
+        "Når listerne er på,",
+        "ser ingen, hvordan det blev monteret."
+      ],
+      "lede": "Befæstigelser, klodser, membraner, fugeskum og fugemasse afgør, om et vindue holder vejret ude. En fotorapport fra besigtigelsen til efterreparationen viser kunden, hvordan hvert hul blev lavet.",
+      "problem": {
+        "h2": "Træk i januar bliver til en klage over din montering",
+        "p": [
+          "To vintre efter opgaven mærker kunden kold luft ved terrassedøren og ser en fugtplet under soveværelsesvinduet. Lister og puds skjuler alt, du lavede, og den eneste måde at vise, at tapen er der, er at skille det ad.",
+          "Det går også galt i starten. Den gamle karm var rådden, lysningen smuldrede, da den kom ud, og kunden husker et pænt hul. Billeder af de eksisterende karme ved besigtigelsen, det tomme hul og hver fase af befæstigelsen holder begge ender af opgaven dokumenteret."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Besigtig de eksisterende karme",
+          "p": "Fotografér hvert hul, før du giver tilbud: råd, revnede sålbænke, skadede lysninger og eksisterende fugt. Sæt cirkel om det, der skal repareres bagefter."
+        },
+        {
+          "h3": "Fotografér hver fase af monteringen",
+          "p": "Det tomme hul, befæstigelser og klodser, membraner eller tape, skummet og fugemassen. Pile markerer befæstigelsespunkterne, og en tekst noterer, hvad der blev brugt."
+        },
+        {
+          "h3": "Gør færdig og aflevér",
+          "p": "Det færdige vindue indefra og udefra, efterreparationen, friskluftventiler og greb. Send PDF’en til kunden, før du læsser bilen."
+        }
+      ],
+      "list": {
+        "h2": "Det skal en rapport om vinduesmontering vise",
+        "intro": "De detaljer, der bliver skjult af lister og puds.",
+        "items": [
+          "Den eksisterende karm og lysning før udtagning, også råd og fugt.",
+          "Det tomme hul, efter den gamle karm er ude.",
+          "Befæstigelsespunkter og klodser i hjørnerne og langs karmen.",
+          "Membraner, tape eller skum, før lister og puds dækker dem.",
+          "Fuger udvendigt og indvendigt, og sålbænk og drypnæse.",
+          "Det færdige resultat og efterreparationen, rum for rum."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg bruge én rapport til et helt hus med vinduer?",
+          "a": "Ja. Navngiv hvert vindue i teksterne – „Værelse 2, bagside“ – og gitterlayoutet holder et dusin vinduer på få sider."
+        },
+        {
+          "q": "Viser den kunden monteringsdatoen?",
+          "a": "Ja. Rapporten har datoen og, hvis du tilføjer dem, opgavens adresse og et kort."
+        },
+        {
+          "q": "Koster det noget?",
+          "a": "Det er gratis at lave og sende rapporter. {pro} én gang sætter dit logo, dine firmaoplysninger og dit link til anmeldelser på hver side."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "warranty-callback-photos",
+        "site-survey-report"
+      ]
+    },
+    {
+      "slug": "flooring-tiling-photo-report",
+      "ct": "u-flooring",
+      "shot": "markup",
+      "title": "Gulvlægning og fliser – fotorapport fra underlaget | Provaro",
+      "description": "Fotografér undergulvet, niveauer, fugtmålinger og vådrumssikring, før du lægger. En dateret PDF til gulvlæggere og flisemurere, lavet på stedet.",
+      "card": "Undergulvet, målingerne og det færdige gulv, i én dateret rapport.",
+      "eyebrow": "Gulvlæggere og flisemurere",
+      "h1": [
+        "Gulvet er kun så plant",
+        "som det, der er under det."
+      ],
+      "lede": "De fleste klager over et nyt gulv starter nedenunder: et afretningslag, der stadig var vådt, et bjælkelag, der giver sig, en plade, der bevæger sig. Fotografér undergulvet og dine målinger, før du lægger, så viser rapporten, hvad du startede med.",
+      "problem": {
+        "h2": "„Fliserne er revnet“ handler sjældent om fliserne",
+        "p": [
+          "Tre måneder efter, du blev færdig, åbner en fuge sig tværs over køkkenet, eller laminatet begynder at klikke ved døren. Kunden ser dit gulv. Du har mistanke til de gamle gulvbrædder, som ingen ville betale for at få pladebeklædt, men de ligger nu under 40 kvadratmeter porcelænsfliser.",
+          "Fotograferede du undergulvet, fugtmåleren på betonen og retholtet med spalten under, og sendte det til kunden, før du lagde, handler snakken om fakta. Uden det er det din hukommelse mod deres."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografér undergulvet først",
+          "p": "Før primer eller klæber kommer på: brædderne, afretningslaget, revnerne, den gamle klæber. Hav måleren eller retholtet med i billedet, og skriv målingen på billedet."
+        },
+        {
+          "h3": "Dokumentér det, der kommer under gulvet",
+          "p": "Flydespartel, afkoblingsmembran, gulvvarmeslanger, vådrumssikring og tapede samlinger i vådrummet. Pile viser, hvor faldet løber mod afløbet."
+        },
+        {
+          "h3": "Tilføj det færdige gulv, og send",
+          "p": "Slut af med gulvet lagt og fuget. Send PDF’en, før du kører, så kunden har hele historien fra den dag, du startede."
+        }
+      ],
+      "list": {
+        "h2": "Det skal en rapport om gulv og fliser vise",
+        "intro": "Det meste er ude af syne, før den første dag er omme.",
+        "items": [
+          "Undergulvet, som du fandt det: løse brædder, revner, gamle fliser eller klæber og de lavninger, du målte.",
+          "Fugtmålinger i afretningslag eller beton, med måleren i billedet og tallet i teksten.",
+          "Afretning, pladebeklædning eller afkoblingsmembran, og hvor den blev lagt.",
+          "Gulvvarmeslanger eller -måtter, før de dækkes, med fordelerrør og kredsenes placering.",
+          "Vådrumssikring: hjørner, rørmanchetter, afløbet og faldet.",
+          "Det færdige gulv, også overgange, dilatationsfuger og kanterne mod væggen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg skrive fugt- og nivellementsmålinger i rapporten?",
+          "a": "Ja, som tekst på billedet eller i billedteksten. Provaro forbinder ikke til din måler; du skriver selv det tal, du aflæser."
+        },
+        {
+          "q": "Skal jeg sende den, før jeg lægger gulvet?",
+          "a": "Hvis undergulvet er tvivlsomt, ja. Send siderne om undergulvet først, så kunden ser problemet, mens der stadig er tid til at beslutte sig, og send den færdige rapport til sidst."
+        },
+        {
+          "q": "Koster det noget?",
+          "a": "Det er gratis at lave, markere og sende rapporter. {pro} én gang sætter dit logo og dine firmaoplysninger på hver side og slår iCloud-synkronisering til mellem din iPhone og iPad."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "kitchen-bathroom-fitting-report",
+        "warranty-callback-photos"
+      ]
+    },
+    {
+      "slug": "kitchen-bathroom-fitting-report",
+      "ct": "u-kitchen-bath",
+      "shot": "report-library",
+      "title": "Køkken- og badeværelsesmontering – fotorapport | Provaro",
+      "description": "Nedrivning, det du fandt bag de gamle skabe, rør og el, vådrumssikring og det færdige rum i én PDF til kunden og køkkenforretningen.",
+      "card": "Én rapport pr. montering, fra nedrivning til det færdige rum.",
+      "eyebrow": "Køkken- og badeværelsesmontører",
+      "h1": [
+        "Fra de gamle skabe i containeren",
+        "til den sidste silikonefuge."
+      ],
+      "lede": "En køkken- eller badeværelsesmontering går gennem mange hænder: forretningen, der solgte det, kunden, der betalte for det, VVS’eren og elektrikeren. Én fotorapport for hele projektet fortæller hver af dem, hvad der blev lavet, og hvad der blev fundet.",
+      "problem": {
+        "h2": "Bag det gamle køkken venter der altid en overraskelse",
+        "p": [
+          "De gamle skabe kommer ud, og væggen bag dem er 20 millimeter ude af vinkel, afløbsrøret løber, hvor opvaskemaskinen skal stå, og gulvet under badekarret er blødt. Du klarer det, opgaven tager en dag ekstra, og kunden husker den ekstra dag.",
+          "Så hænger en låge på det nye køkken skævt, og forretningen vil vide, om det var skabet eller monteringen. Billeder af væggen, før du tilpassede bordpladen, og af vaterpasset på skabet svarer på det i én mail."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografér rummet efter nedrivningen",
+          "p": "Når de gamle skabe, fliser og sanitet er væk, fotograferer du hver væg og gulvet. Sæt cirkel om råddet, de gamle rør, væggen, der hælder. Det er siden, der forklarer den ekstra dag."
+        },
+        {
+          "h3": "Tilføj rør, el og vådrumssikring",
+          "p": "Rør, afløb og kabler, før pladerne kommer op, vådrumssikring i bruseren før fliserne. Hvert billede kommer i samme rapport, så projektet bygges op i rækkefølge."
+        },
+        {
+          "h3": "Slut af med det færdige rum",
+          "p": "Oversigtsbilleder og så detaljerne: samlinger i bordpladen, vaterpasset på skabet, tætningen ved bruseren. Send én PDF til kunden og samme fil til forretningen eller forhandleren."
+        }
+      ],
+      "list": {
+        "h2": "Øjeblikke, der er værd at fotografere ved en montering",
+        "intro": "Dem, du får brug for, når nogen stiller et spørgsmål måneder efter.",
+        "items": [
+          "Rummet før nedrivning, så udgangspunktet er dokumenteret.",
+          "Det, der var bag de gamle skabe og den gamle sanitet: fugt, råd, gamle rør, vægge ude af vinkel.",
+          "Rør- og elinstallationer med placeringer markeret, før pladerne kommer op.",
+          "Vådrumssikring og membran i bruseren eller vådzonen før flisearbejdet.",
+          "Tilslutning af hvidevarer, afspærringsventiler og inspektionslemme.",
+          "Det færdige rum, og nærbilleder af skader, du fandt på leverede skabe før montering."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan køkkenforretningen også få rapporten?",
+          "a": "Ja. Det er en almindelig PDF. Send den til kunden og til forhandleren, der solgte køkkenet; ingen af dem skal have appen."
+        },
+        {
+          "q": "Kan jeg bygge én rapport op over en montering på to uger?",
+          "a": "Ja. Bliv ved med at lægge billeder i samme rapport hver dag. Arkivet gemmer den under adressen, så den er let at finde, når du kommer tilbage."
+        },
+        {
+          "q": "Kan kunden skrive under på den i appen?",
+          "a": "Nej. Der er ingen underskrifter. Det er fotodokumentationen af opgaven; brug dit sædvanlige afleveringsskema ved siden af."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "change-order-photos",
+        "flooring-tiling-photo-report"
+      ]
+    },
+    {
+      "slug": "alarm-cctv-installation-report",
+      "ct": "u-alarm",
+      "shot": "report-editor",
+      "title": "Alarm og videoovervågning – installationsrapport | Provaro",
+      "description": "Placering af detektorer, kabelføring, centralen og hvert kamerabillede i én PDF til kunden, forsikringen eller vagtcentralen.",
+      "card": "Hver detektor, hvert kamerabillede og hver kabelføring dokumenteret ved aflevering.",
+      "eyebrow": "Alarm- og overvågningsinstallatører",
+      "h1": [
+        "Hvor hver sensor sidder,",
+        "og hvor hvert kabel løber."
+      ],
+      "lede": "Tyverialarmer, videoovervågning, adgangskontrol, smart home og netværksudstyr ender alle skjult i lofter, bag kabelkanaler og i skabe. En fotorapport ved aflevering viser kunden, hvad de betalte for, og viser den næste tekniker, hvor der skal kigges.",
+      "problem": {
+        "h2": "Et år efter ved ingen, hvor kablet løber",
+        "p": [
+          "En zone begynder at give falske alarmer klokken to om natten. Teknikeren, der kører ud, var ikke med til installationen, kablet forsvinder op på et loft, der nu er beklædt, og mærket på centralen siger „Z4“. Der går en time med at finde det.",
+          "Kunden har et andet spørgsmål: forsikringen vil vide, hvad der er monteret og hvor, eller vagtcentralen spørger, hvilket kamera der dækker bagdøren. En rapport med hver enhed fotograferet, mærket og markeret på billedet svarer på begge."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografér centralen og mærkningen",
+          "p": "Alarmcentralen, optageren eller netværksskabet, åben og lukket. Sørg for, at zonemærker og kabelmærker kan læses på billedet."
+        },
+        {
+          "h3": "Gå bygningen igennem enhed for enhed",
+          "p": "Hver detektor, magnetkontakt, kamera og læser, med en tekst, der svarer til mærket på centralen. Pile viser kabelføringen over loftet eller gennem væggen."
+        },
+        {
+          "h3": "Tilføj kamerabillederne, og aflevér",
+          "p": "Hent skærmbilleder af hvert kameras billede fra optagerens app, så kunden ser, hvad der er dækket. Send PDF’en, før du forlader stedet."
+        }
+      ],
+      "list": {
+        "h2": "Det hører med i en installationsrapport",
+        "intro": "Nok til, at en, der ikke var der, kan finde det hele.",
+        "items": [
+          "Centralen, optageren eller hubben, med læselige zone- og kabelmærker.",
+          "Hver detektor, kontakt, sirene og kamera, med zone- eller kanalnavn i teksten.",
+          "Kabelføringer, før lofter, kabelkanaler eller indbygning lukker dem inde.",
+          "Kamerabilleder fra optageren, så dækningen kan ses på papiret.",
+          "Udvendige klokker, sirener og kameraer, med monteringshøjden markeret.",
+          "Netværksudstyr, strømforsyninger og placering af backupbatterier."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg tilføje skærmbilleder fra optageren eller alarmappen?",
+          "a": "Ja. Hent alle billeder fra kamerarullen ind i rapporten, og markér dem som et foto."
+        },
+        {
+          "q": "Erstatter det et certifikat eller de papirer, vagtcentralen beder om?",
+          "a": "Nej. Det er fotodokumentationen, der ligger ved siden af dit certifikat, dit idriftsættelsesskema og de skemaer, forsikringen eller vagtcentralen bruger."
+        },
+        {
+          "q": "Er den forbundet med min alarm- eller overvågningsplatform?",
+          "a": "Nej. Provaro har ingen integrationer. Den laver en PDF, du selv sender, på mail, WhatsApp, iMessage eller AirDrop."
+        }
+      ],
+      "related": [
+        "ev-charger-installation-photos",
+        "hidden-work-photo-documentation",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "renovation-photo-record",
+      "ct": "u-renovation",
+      "shot": "report-library",
+      "title": "Renovering – fotodokumentation, før det lukkes | Provaro",
+      "description": "Fotografér det bag dine vægge og under dine gulve, mens håndværkerne er der. Dateret dokumentation til reparationer, forsikring og salg.",
+      "card": "Det, der er bag dine vægge, dokumenteret, mens væggene stadig er åbne.",
+      "eyebrow": "Boligejere, der renoverer",
+      "h1": [
+        "Dine vægge er åbne",
+        "i et par uger. Brug det."
+      ],
+      "lede": "Under en renovering eller et nybyggeri kan du se ting, du aldrig ser igen: hvor rørene løber, hvilken isolering der er, hvilken bjælke der bærer gulvet. Fotografér dem nu, så har du svaret, næste gang du hænger en hylde op eller ringer efter en VVS’er.",
+      "problem": {
+        "h2": "Ti år efter husker huset ingenting",
+        "p": [
+          "Du vil hænge et tv op på væggen og spekulerer på, om der er et kabel i den. Varmemontøren spørger, hvor fremløbsrøret løber under gulvet. Køberens byggesagkyndige spørger, hvad der blev lavet på taget, og hvem der lavede det. Håndværkeren er videre, og billederne ligger et sted i en telefon, du har skiftet to gange.",
+          "En kort rapport for hver fase, med rummet, datoen, håndværkeren og produktnavnene i teksterne, gør en kamerarulle til en dokumentation af huset. Du laver den, mens arbejdet sker, og det er det eneste tidspunkt, den kan laves."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografér hver fase, før den lukkes",
+          "p": "Når gulvet er oppe, når skillevæggen stadig er åben, før pudseren kommer. Oversigtsbilleder viser hvor, nærbilleder viser hvad. Mål fra et hjørne eller et vindue."
+        },
+        {
+          "h3": "Skriv, hvem der lavede hvad",
+          "p": "Notér håndværkeren, datoen og produktet: isoleringens mærke, fyrets model, vinduesproducenten. Gemte vendinger holder de navne, du tit skriver, ét tryk væk."
+        },
+        {
+          "h3": "Hav én rapport pr. rum eller fase",
+          "p": "Arkivet gemmer dem under din adresse, og du kan søge i det. Eksportér PDF’erne til Filer, eller mail dem til dig selv, så de overlever denne telefon."
+        }
+      ],
+      "list": {
+        "h2": "Værd at fotografere under en renovering",
+        "intro": "Alt det, du ikke kan se, når opgaven er færdig.",
+        "items": [
+          "Rør, kabler og stikkontakter i åbne vægge, med en tommestok i billedet.",
+          "Gulvvarme, afløb og rørføringer, før støbning eller gulvbrædder kommer på.",
+          "Isolering, membraner og tagkonstruktion, før loft eller tag lukkes.",
+          "Stålbjælker, overliggere og nyt bærende arbejde.",
+          "Produktetiketter og typeskilte på fyr, varmepumpe, vinduer og eltavle.",
+          "Skader eller problemer, håndværkeren fandt, og hvordan de blev udbedret."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Skal jeg betale for den som boligejer?",
+          "a": "Nej. Den gratis version laver, markerer, eksporterer og deler hele rapporten. Pro er til firmaer, der vil have deres logo på siderne, eller til alle, der vil have rapporterne synkroniseret mellem deres egen iPhone og iPad."
+        },
+        {
+          "q": "Hjælper det, når jeg skal sælge huset?",
+          "a": "Det kan det. En køber, deres byggesagkyndige eller din advokat kan se, hvad der blev lavet og hvornår. Det erstatter ikke færdigmelding til kommunen, certifikater eller garantier; gem dem sammen med den."
+        },
+        {
+          "q": "Kan min håndværker også bruge den?",
+          "a": "Ja. Mange fag bruger Provaro til deres egne rapporter. Bed dem sende dig PDF’en, og gem den sammen med dine."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "construction-progress-report",
+        "home-buyer-walkthrough"
+      ]
+    },
+    {
+      "slug": "tenant-repair-request-photos",
+      "ct": "u-tenant-repair",
+      "shot": "document-preview",
+      "title": "Lejer: meld fejl og mangler til udlejer med billeder | Provaro",
+      "description": "Utætheder, varme der ikke virker, skimmel eller skadedyr: send din udlejer en dateret fotorapport skriftligt. Gratis på iPhone, ingen konto.",
+      "card": "En tydelig, dateret anmodning om reparation, som din udlejer ikke kan misforstå.",
+      "eyebrow": "Lejere",
+      "h1": [
+        "Meld det én gang, tydeligt",
+        "og skriftligt."
+      ],
+      "lede": "En sms, der siger „varmen virker ikke igen“, er let at overse. En kort PDF med billeder af problemet, det, der er galt, markeret med en cirkel, og datoen på er en tydelig anmodning – og dokumentation for, at du sendte den.",
+      "problem": {
+        "h2": "Telefonopkald efterlader ingen spor",
+        "p": [
+          "Loftet på badeværelset har en brun plet, der vokser efter hvert bad ovenpå. Du nævnte det for administratoren i telefonen i september og for udlejeren i døren i oktober. I januar hænger loftet, og nogen spørger, hvornår det først blev meldt.",
+          "En anmodning om reparation sendt skriftligt, med billeder og en dato, fjerner tvivlen. Den viser, hvad problemet var, hvor slemt det var, og hvornår du sagde det til dem. Bliver det udbedret, godt. Bliver det ikke, har du dokumentation at vise lejerforeningen eller huslejenævnet."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografér problemet",
+          "p": "Et oversigtsbillede, der viser rummet, og så nærbilleder. Sæt cirkel om utætheden, revnen, skimmelen eller ekskrementerne. Er det varmen, så fotografér fyrets display og den kolde radiator."
+        },
+        {
+          "h3": "Sig, hvad der er galt, med almindelige ord",
+          "p": "Én tekst pr. billede: hvad det er, hvornår det startede, hvad det forhindrer dig i. „Intet varmt vand siden 3. marts. Fyret viser fejl F28.“ Tilføj adressen, så rapporten hører til din bolig."
+        },
+        {
+          "h3": "Send den skriftligt, og behold en kopi",
+          "p": "Mail PDF’en til din udlejer, administrator eller boligforening, eller vedhæft den til deres skema til reparationer. Rapporten bliver i dit arkiv med sin dato."
+        }
+      ],
+      "list": {
+        "h2": "Det skal en anmodning om reparation indeholde",
+        "intro": "Ikke juridisk rådgivning – bare det, der gør en anmodning svær at misforstå.",
+        "items": [
+          "Selve problemet, tæt på, og et oversigtsbillede, der viser, hvilket rum det er i.",
+          "Hvornår det startede, og om det bliver værre.",
+          "Hvad det påvirker: ingen varme, intet varmt vand, et rum du ikke kan bruge, skadede ejendele.",
+          "Det, du allerede har gjort, fx lukket for vandet eller sat en spand under.",
+          "Adressen og datoen på rapporten.",
+          "En opfølgende rapport fra de samme steder, hvis intet er blevet udbedret."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Er det gratis for lejere?",
+          "a": "Ja. Det er gratis at lave, markere og sende rapporter, og det udløber ikke. Du skal ikke have en konto, og din udlejer skal ikke have appen for at åbne PDF’en."
+        },
+        {
+          "q": "Er det juridisk rådgivning?",
+          "a": "Nej. Provaro laver fotorapporten. Om dine rettigheder og din udlejers pligter kan du spørge en lejerforening, din kommune eller en anden lejerrådgivning."
+        },
+        {
+          "q": "Hvad hvis udlejeren ikke gør noget?",
+          "a": "Duplikér rapporten, fotografér de samme steder igen, og send den igen med en ny dato. Hver rapport viser, hvordan problemet har ændret sig siden sidst."
+        }
+      ],
+      "related": [
+        "damp-and-mould-report",
+        "rental-inspection-report",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "party-wall-condition-photos",
+      "ct": "u-party-wall",
+      "shot": "markup",
+      "title": "Fotoregistrering af nabobygning før byggeri | Provaro",
+      "description": "Fotografér revner, lofter og vægge hos naboen, før en tilbygning, kælder eller nedrivning går i gang. En dateret registrering, der er fair for begge parter.",
+      "card": "Naboens revner dokumenteret, før gravemaskinen kommer.",
+      "eyebrow": "Før byggeri ved siden af",
+      "h1": [
+        "Hver revne hos naboen,",
+        "fotograferet før dag ét."
+      ],
+      "lede": "Når en tilbygning, en kældergravning eller en nedrivning går i gang ved siden af, bliver hver revne et spørgsmål: var den der før? En dateret fotoregistrering af vægge, lofter og havemure, lavet før arbejdet begynder, svarer på det for begge parter.",
+      "problem": {
+        "h2": "Var den revne der før?",
+        "p": [
+          "To måneder inde i naboens tilbygning opdager du en revne, der løber fra hjørnet af soveværelsesvinduet. Naboens håndværker siger, den altid har været der. Du er ret sikker på, at den ikke har. Ingen af jer har et billede.",
+          "Det gælder også den anden vej. Er det dig, der bygger, kan en gammel revne hos naboen blive lagt din pæleramning til last. En hurtig, dateret registrering af begge ejendomme, lavet før den første lastbil kommer, holder snakken på det, der faktisk har ændret sig."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Gå rummene igennem langs den fælles væg",
+          "p": "Med tilladelse går du rum for rum på den side, der er nærmest arbejdet: vægge, lofter, gesimser, vindueslysninger, gulve. Fotografér på afstand og så tæt på hver eksisterende revne."
+        },
+        {
+          "h3": "Markér og mål revnerne",
+          "p": "Sæt cirkel om hver revne, og læg en lineal eller en mønt ved siden af for størrelsen. Skriv bredde og længde på billedet, og notér rum og væg i teksten."
+        },
+        {
+          "h3": "Del den, før arbejdet starter",
+          "p": "Tilføj adressen, og send PDF’en til naboen og til bygherren eller den byggesagkyndige, hvis der er en. Alle har den samme daterede kopi."
+        }
+      ],
+      "list": {
+        "h2": "Det skal du fotografere før byggeri ved siden af",
+        "intro": "De steder, hvor sætninger og vibrationer viser sig først.",
+        "items": [
+          "Vægge og lofter i rum langs den fælles væg, også eksisterende revner.",
+          "Hjørner ved vindues- og døråbninger, hvor revner som regel starter.",
+          "Døre og vinduer, der allerede binder eller ikke lukker ordentligt.",
+          "Gulve og fliser tæt på arbejdet, især i køkkener og badeværelser.",
+          "Havemure, stier, terrasser, hegn og udhuse i skellet.",
+          "Skorsten, taglinje og udvendig puds set fra gaden eller haven."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Er det en formel fotoregistrering fra en byggesagkyndig?",
+          "a": "Nej. En formel registrering af nabobygninger laves af en byggesagkyndig eller rådgiver, ofte på bygherrens foranledning. Det her er den hurtige fotodokumentation, som hver nabo selv kan lave, og den er nyttig, også når en sagkyndig er med."
+        },
+        {
+          "q": "Kan jeg også fotografere efter arbejdet?",
+          "a": "Ja. Duplikér rapporten, og fotografér hver revne igen fra samme sted. Layoutet med to billeder sætter før og efter side om side."
+        },
+        {
+          "q": "Koster det noget?",
+          "a": "Nej. Den gratis version laver, markerer og eksporterer hele rapporten, med datoen og, hvis du tilføjer dem, adressen og et kort."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "property-inspection-report",
+        "insurance-damage-report"
       ]
     }
   ]

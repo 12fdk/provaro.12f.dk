@@ -59,10 +59,22 @@
       "name": "Dimostrare il lavoro fatto",
       "slugs": [
         "before-and-after-photo-report",
+        "job-completion-report",
         "hidden-work-photo-documentation",
         "construction-progress-report",
         "service-report-app",
-        "cleaning-report"
+        "pest-control-report"
+      ]
+    },
+    {
+      "name": "Prima e dopo, all’aperto e su strada",
+      "slugs": [
+        "cleaning-report",
+        "exterior-cleaning-before-and-after",
+        "landscaping-photo-report",
+        "tree-survey-photos",
+        "graffiti-removal-report",
+        "car-detailing-before-and-after"
       ]
     },
     {
@@ -70,7 +82,9 @@
       "slugs": [
         "punch-list-app",
         "snagging-list-app",
-        "change-order-photos"
+        "change-order-photos",
+        "warranty-callback-photos",
+        "quality-control-documentation"
       ]
     },
     {
@@ -79,21 +93,41 @@
         "site-survey-report",
         "roof-inspection-report",
         "damp-and-mould-report",
-        "rental-inspection-report"
+        "property-inspection-report",
+        "facility-inspection-report",
+        "fire-door-inspection-photos"
       ]
     },
     {
-      "name": "Danni e sinistri",
+      "name": "Danni, cauzioni e sinistri",
       "slugs": [
         "insurance-damage-report",
-        "airbnb-damage-claim-photos"
+        "rental-inspection-report",
+        "airbnb-damage-claim-photos",
+        "moving-inventory-photos",
+        "equipment-hire-condition-report",
+        "vehicle-damage-photos"
       ]
     },
     {
       "name": "Installatori",
       "slugs": [
         "solar-installation-photo-report",
-        "ev-charger-installation-photos"
+        "ev-charger-installation-photos",
+        "heat-pump-installation-photos",
+        "window-door-installation-photos",
+        "flooring-tiling-photo-report",
+        "kitchen-bathroom-fitting-report",
+        "alarm-cctv-installation-report"
+      ]
+    },
+    {
+      "name": "Proprietari, acquirenti e inquilini",
+      "slugs": [
+        "home-buyer-walkthrough",
+        "renovation-photo-record",
+        "tenant-repair-request-photos",
+        "party-wall-condition-photos"
       ]
     }
   ],
@@ -1145,6 +1179,1590 @@
         "solar-installation-photo-report",
         "hidden-work-photo-documentation",
         "service-report-app"
+      ]
+    },
+    {
+      "slug": "job-completion-report",
+      "ct": "u-completion",
+      "shot": "document-preview",
+      "title": "Rapportino di fine lavori con foto, da iPhone — Provaro",
+      "description": "Manda un report fotografico del lavoro finito insieme alla fattura: cosa hai fatto, dove e com’è adesso. Il cliente paga quello che vede.",
+      "card": "Foto del lavoro finito che viaggiano con la fattura e rispondono alle domande prima che arrivino.",
+      "eyebrow": "Rapportini di fine lavori",
+      "h1": [
+        "La fattura dice quanto costa.",
+        "Il report mostra cosa ha comprato."
+      ],
+      "lede": "Un rapportino di fine lavori è la pagina che parte insieme alla fattura: il lavoro finito, fotografato e con didascalia, con indirizzo e data. Il cliente vede cosa sta pagando, e la fattura smette di essere solo un numero.",
+      "problem": {
+        "h2": "Le domande su una fattura sono domande sul lavoro",
+        "p": [
+          "Finisci di giovedì, mandi la fattura di venerdì e lunedì il cliente chiede a cosa è servito il secondo giorno. Era al lavoro, o il lavoro era in soffitta, o è un immobile dove non è mai stato. Adesso spieghi il lavoro per messaggio, a memoria, mentre il pagamento aspetta.",
+          "Un rapportino di fine lavori risponde prima che qualcuno chieda. Sei o otto foto del lavoro finito, una riga sotto ognuna, inviate nello stesso messaggio della fattura. Il cliente, il suo partner o la sua amministrazione vedono cosa è stato fatto senza chiamarti."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografa il lavoro finito prima di sbaraccare",
+          "p": "Una foto larga di ogni zona, poi i dettagli che hanno richiesto tempo. Dentro va anche il lavoro che poi resterà nascosto."
+        },
+        {
+          "h3": "Scrivi le didascalie come le righe della fattura",
+          "p": "Una riga per foto che corrisponde a una riga della fattura: «Sostituito miscelatore cucina e i due rubinetti di arresto.» Le frasi salvate compilano quelle che scrivi ogni settimana."
+        },
+        {
+          "h3": "Invialo con la fattura",
+          "p": "Controlla il PDF e la dimensione del file, poi allegalo alla stessa email o allo stesso messaggio WhatsApp della fattura."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve mostrare un rapportino di fine lavori",
+        "intro": "Abbastanza perché chi non ha mai visto il lavoro possa approvare la fattura.",
+        "items": [
+          "Indirizzo e data, così il report appartiene a un solo lavoro.",
+          "Ogni zona in cui hai lavorato, finita e in ordine.",
+          "Primi piani del lavoro che giustifica il tempo: giunzioni, fissaggi, finiture.",
+          "Qualsiasi cosa trovata e sistemata che non era nel preventivo, con una foto del perché.",
+          "I pezzi vecchi accanto ai nuovi, dove hai sostituito qualcosa.",
+          "Quello che consigli di fare più avanti, cerchiato, così resta scritto che l’hai detto."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Provaro fa la fattura?",
+          "a": "No. Fa il report fotografico. Mandalo insieme alla fattura del tuo programma di contabilità, nella stessa email o nello stesso messaggio."
+        },
+        {
+          "q": "Quali mestieri mandano rapportini di fine lavori?",
+          "a": "Idraulici, elettricisti, imprese edili, imbianchini, lattonieri, tuttofare, installatori e chiunque fatturi a un cliente che non c’era a vedere il lavoro."
+        },
+        {
+          "q": "Il report può riportare i dati della mia ditta?",
+          "a": "Sì, con Pro: {pro} una tantum. Logo e nome della ditta in alto su ogni pagina, con partita IVA, contatti e link alle recensioni in fondo."
+        }
+      ],
+      "related": [
+        "service-report-app",
+        "before-and-after-photo-report",
+        "hidden-work-photo-documentation"
+      ]
+    },
+    {
+      "slug": "pest-control-report",
+      "ct": "u-pest",
+      "shot": "markup",
+      "title": "Report disinfestazione e derattizzazione con foto — Provaro",
+      "description": "Un rapporto di intervento fotografico per disinfestazioni: postazioni esca, escrementi, punti di ingresso e chiusure, annotati e inviati prima di andartene.",
+      "card": "Postazioni esca, punti di ingresso e chiusure, fotografati e segnati a ogni visita.",
+      "eyebrow": "Disinfestazione",
+      "h1": [
+        "Da dove entrano,",
+        "e cosa hai fatto per fermarli."
+      ],
+      "lede": "Una visita di disinfestazione è quasi tutta lavoro che nessuno vede: sotto i mobili della cucina, dietro i bidoni, in soffitta, nello scarico. Un report fotografico mostra al cliente le tracce che hai trovato, le postazioni che hai controllato e i varchi che hai chiuso.",
+      "problem": {
+        "h2": "Il cliente vede un furgone che arriva e riparte",
+        "p": [
+          "Con un contratto mensile per un ristorante o un magazzino, il responsabile raramente fa il giro con te. Firma la visita, e dopo qualche mese tranquillo comincia a chiedersi cosa paga. Poi un avvistamento in sala e la domanda è se stavi facendo qualcosa.",
+          "Un breve report a ogni visita è la risposta. La postazione rosicchiata, gli escrementi dietro la lavastoviglie, il buco intorno al tubo chiuso con lana d’acciaio e sigillante, lo spazzolino paraspifferi della porta da sostituire. Quando c’è attività, il cliente la vede. Quando non c’è, vede che hai controllato."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fai il giro con la fotocamera aperta",
+          "p": "Fotografa ogni postazione, ogni segno di attività e ogni punto di ingresso man mano che ci arrivi. Le frasi salvate compilano le didascalie che scrivi a ogni visita: «Postazione controllata, nessun consumo.»"
+        },
+        {
+          "h3": "Cerchia le prove",
+          "p": "Un cerchio intorno agli escrementi, una freccia sul varco sotto la porta, un testo con il numero della postazione. Il cliente vede esattamente dove."
+        },
+        {
+          "h3": "Invialo prima di andartene",
+          "p": "Il PDF va al responsabile del sito o al referente della manutenzione. Il mese dopo duplicalo e rifai lo stesso giro."
+        }
+      ],
+      "list": {
+        "h2": "Cosa fotografare in una visita di disinfestazione",
+        "intro": "Le cose che il cliente deve vedere per seguire i tuoi consigli.",
+        "items": [
+          "Postazioni esca e di monitoraggio, con il numero e cosa hai trovato.",
+          "Segni di attività: escrementi, rosicchiature, tracce di sporco, materiale da nido.",
+          "Punti di ingresso: varchi intorno ai tubi, griglie di aerazione rotte, guarnizioni delle porte consumate.",
+          "Lavori di chiusura prima e dopo, comprese le barriere antiratto montate negli scarichi.",
+          "Problemi di igiene che alimentano il problema: cibo rovesciato, bidoni aperti, rifiuti accumulati.",
+          "Consigli, cerchiati sulla foto, così resta scritto che li hai segnalati."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso riusare lo stesso report per un contratto mensile?",
+          "a": "Sì. Duplica il report del mese scorso per tenere cliente, indirizzo e layout, poi rifotografa le stesse postazioni."
+        },
+        {
+          "q": "Sostituisce i registri che chiede il contratto o un audit HACCP?",
+          "a": "No. È la documentazione fotografica che affianca le tue schede di intervento e le carte dell’audit, così il cliente vede ciò che le carte descrivono."
+        },
+        {
+          "q": "Posso ritrovare cosa avevo trovato in un sito l’ultima volta?",
+          "a": "Sì. Cerca nell’archivio dei report per indirizzo o titolo e ritrovi tutte le visite precedenti."
+        }
+      ],
+      "related": [
+        "service-report-app",
+        "facility-inspection-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "exterior-cleaning-before-and-after",
+      "ct": "u-ext-clean",
+      "shot": "document-preview",
+      "title": "Idropulitura prima e dopo, report con foto — Provaro",
+      "description": "Foto prima e dopo di pulizia grondaie, idropulitura di vialetti e terrazzi, rimozione muschio dal tetto e lavaggi a bassa pressione, affiancate in un PDF.",
+      "card": "Vialetti, grondaie, tetti e intonaci, prima e dopo, per i clienti che non erano in casa.",
+      "eyebrow": "Pulizia esterni",
+      "h1": [
+        "Quando sei arrivato erano al lavoro.",
+        "Mostragli cosa hanno trovato al ritorno."
+      ],
+      "lede": "Grondaie, vialetti, terrazzi, tetti e facciate si puliscono di solito mentre il cliente è fuori. Un report prima e dopo, affiancati su ogni pagina, gli mostra la differenza che altrimenti dovrebbe prendere sulla fiducia.",
+      "problem": {
+        "h2": "Una grondaia pulita sembra identica a una vuota",
+        "p": [
+          "La pulizia delle grondaie è il caso più evidente: il cliente non vede dentro la grondaia, né prima né dopo. Sa che è stata fatta solo se si fida di te, e lo sconosciuto che bussa il mese dopo offrendo lo stesso lavoro sembra altrettanto convincente.",
+          "Vialetti e terrazzi hanno il problema opposto. Il risultato è così netto che dopo una settimana il cliente dimentica quanto erano verdi le lastre. Un report con il «prima» accanto al «dopo» tiene visibile la differenza, ed è la pagina che inoltra al vicino che chiede chi gli ha fatto il vialetto."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Scatta il prima mentre prepari",
+          "p": "Ogni tratto di grondaia dall’asta telescopica o dalla scala, ogni parte del vialetto, il muschio sul tetto. Le foto della camera su asta si importano direttamente dal rullino."
+        },
+        {
+          "h3": "Scatta il dopo dallo stesso punto",
+          "p": "Riprendi la stessa angolazione, così il confronto è onesto. Cerchia cosa hai trovato nella grondaia, o la tegola crepata che hai visto mentre eri lassù."
+        },
+        {
+          "h3": "Invia il report a due foto mentre riparti",
+          "p": "Con due foto per pagina il prima e il dopo stanno affiancati. Il cliente lo riceve su WhatsApp o per email prima di tornare a casa."
+        }
+      ],
+      "list": {
+        "h2": "Le foto che rendono convincente una pulizia esterna",
+        "intro": "Scegli i punti dove la differenza è più grande, e quelli che il cliente non può vedere.",
+        "items": [
+          "L’interno delle grondaie, piene e poi pulite, con gli imbocchi dei pluviali.",
+          "Vialetti e terrazzi ad altezza d’uomo, tutta la superficie in una foto.",
+          "Una striscia pulita a metà, lavato accanto a non lavato, per il confronto più onesto.",
+          "Il muschio sul tetto prima della rimozione, poi le tegole pulite e il trattamento biocida applicato.",
+          "Intonaci e rivestimenti prima e dopo il lavaggio a bassa pressione.",
+          "Tutto ciò che hai notato e non hai toccato: tegole smosse, lastre crepate, una staffa rotta."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso usare le foto della mia camera per grondaie?",
+          "a": "Sì. Importale dal rullino nel report e annotale come qualsiasi altra foto."
+        },
+        {
+          "q": "Posso mettere il link alle recensioni sul report?",
+          "a": "Sì, con Pro: {pro} una tantum. Il link alle recensioni sta in fondo a ogni pagina con logo e contatti, così un cliente soddisfatto è a un tocco da una recensione."
+        },
+        {
+          "q": "Serve campo sul tetto o sul retro della casa?",
+          "a": "No. Foto, annotazioni e PDF funzionano tutti sul telefono. Invialo quando hai campo."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "cleaning-report",
+        "roof-inspection-report"
+      ]
+    },
+    {
+      "slug": "landscaping-photo-report",
+      "ct": "u-landscape",
+      "shot": "report-editor",
+      "title": "Manutenzione giardini, report fotografico — Provaro",
+      "description": "Foto prima e dopo di rifacimenti e manutenzioni del giardino in un PDF col tuo marchio. Per giardinieri con proprietari lontani e aree verdi aziendali.",
+      "card": "Rifacimenti e manutenzioni del giardino, fotografati per proprietari che non ci sono quasi mai.",
+      "eyebrow": "Giardini e aree verdi",
+      "h1": [
+        "I giardini cambiano piano.",
+        "Le foto mostrano quanta strada hanno fatto."
+      ],
+      "lede": "Un rifacimento del giardino dura settimane e un contratto di manutenzione anni, e il proprietario raramente è in giardino quando ci sei tu. Un report fotografico a ogni visita mostra cosa è stato tagliato, piantato e ripulito, e tiene traccia di come è cresciuto il giardino.",
+      "problem": {
+        "h2": "Nessuno ricorda com’era il giardino a marzo",
+        "p": [
+          "Un rifacimento del giardino è il prima e dopo più chiaro di qualsiasi mestiere, e quello che si dimentica più in fretta. Quando il prato ha attecchito e le aiuole si sono riempite, il proprietario ha dimenticato i rovi e la recinzione rotta. Le foto che glieli ricorderebbero stanno nel tuo rullino.",
+          "La manutenzione ha il problema opposto. Una visita ogni due settimane a una casa vacanze, a un condominio o al parcheggio di un ufficio lascia il posto in ordine, ed è proprio l’ordine che il cliente si aspetta. Un breve report per visita mostra la siepe che hai tagliato, le aiuole che hai diserbato e l’albero caduto col vento, così il contratto mantiene il suo valore."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografa il giardino come lo trovi",
+          "p": "Foto larghe da punti fissi: la porta sul retro, l’angolo in fondo, il cancello. Usa gli stessi punti a ogni visita."
+        },
+        {
+          "h3": "Fotografa il lavoro quando finisci",
+          "p": "La siepe tagliata, le piante nuove, l’aiuola ripulita. Cerchia un arbusto che sta morendo o un pannello della recinzione inclinato che il proprietario deve conoscere."
+        },
+        {
+          "h3": "Invia il report, o continua ad aggiungere",
+          "p": "Per un rifacimento, manda il report prima e dopo alla consegna. Per la manutenzione, duplica il report dell’ultima visita e rifai lo stesso giro."
+        }
+      ],
+      "list": {
+        "h2": "Cosa fotografare in un lavoro di giardinaggio",
+        "intro": "Le foto che mostrano il lavoro, e quelle che mostrano cosa deve decidere il proprietario.",
+        "items": [
+          "Tutto il giardino dagli stessi punti fissi, prima e dopo.",
+          "Siepi e alberi prima e dopo il taglio, dalla stessa angolazione.",
+          "Piante nuove, prato e pavimentazioni mentre vengono posati, poi di nuovo quando hanno attecchito.",
+          "Danni da maltempo, rami caduti e recinzioni rotte in un immobile disabitato.",
+          "Piante che stanno soffrendo, con una nota su cosa consigli.",
+          "Gli sfalci portati via e l’area lasciata in ordine."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Chi usa i report fotografici per i giardini?",
+          "a": "Giardinieri, paesaggisti e ditte di manutenzione del verde che lavorano per proprietari di seconde case, locatori, tenute, amministratori, scuole e uffici."
+        },
+        {
+          "q": "Posso vedere come è cambiato un giardino in un anno?",
+          "a": "Sì. Ogni visita è un report datato a sé nell’archivio. Cerca per indirizzo per vederli tutti, o importa foto più vecchie in un report nuovo per metterle affiancate."
+        },
+        {
+          "q": "La mia squadra può fare i report sui propri telefoni?",
+          "a": "Ognuno può fare report gratis sul proprio iPhone e mandarti il PDF. Non c’è un account per la squadra; Pro sincronizza i report tra il tuo iPhone e il tuo iPad."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "tree-survey-photos",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "car-detailing-before-and-after",
+      "ct": "u-detailing",
+      "shot": "markup",
+      "title": "Detailing auto prima e dopo, app per le foto — Provaro",
+      "description": "Registra graffi e ammaccature esistenti prima di toccare l’auto, poi mostra il risultato. Un PDF annotato per detailer, autolavaggi a domicilio e smart repair.",
+      "card": "I danni esistenti segnati prima di iniziare, il risultato mostrato a lavoro finito.",
+      "eyebrow": "Detailing auto",
+      "h1": [
+        "Ogni graffio sull’auto",
+        "c’era già prima che iniziassi."
+      ],
+      "lede": "Un lavoro di detailing ha due momenti da registrare: l’auto com’è arrivata, danni compresi, e l’auto come la riconsegni. Un report annotato di entrambi ti protegge dalle colpe e mostra al proprietario cosa ha comprato con i suoi soldi.",
+      "problem": {
+        "h2": "Dopo la lucidatura, ogni segno è colpa tua",
+        "p": [
+          "La correzione della vernice fa sembrare nuova la carrozzeria, e un’auto che sembra nuova fa guardare il proprietario da vicino. La scheggiatura sul cofano, il cerchio strisciato sul marciapiede, l’ammaccatura sulla portiera posteriore: c’erano quando l’auto è arrivata, ma nessuno li ha scritti. Ora il proprietario chiede se sei stato tu.",
+          "Un giro intorno all’auto prima di iniziare chiude la questione. Cerchia i danni esistenti su ogni pannello e manda il report al proprietario prima del primo lavaggio, così li vede mentre l’auto è ancora sporca. Alla fine le foto del dopo vanno nello stesso report e mostrano il risultato sotto una buona luce."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Gira intorno all’auto prima di toccarla",
+          "p": "Ogni pannello, ogni ruota, l’interno. Cerchia ogni graffio, scheggiatura e ammaccatura, e manda quella parte al proprietario se vuoi che la confermi."
+        },
+        {
+          "h3": "Fotografa il lavoro mentre procedi",
+          "p": "Una foto 50/50 di un pannello corretto, gli aloni sotto la lampada d’ispezione, l’interno prima e dopo il lavaggio a estrazione."
+        },
+        {
+          "h3": "Riconsegna con il prima e dopo",
+          "p": "Le pagine a due foto mettono il pannello opaco accanto a quello corretto. Invialo quando il proprietario ritira l’auto, o quando ci torna."
+        }
+      ],
+      "list": {
+        "h2": "Cosa fotografare in un lavoro di detailing",
+        "intro": "Prima i danni che c’erano già, poi la differenza che hai fatto.",
+        "items": [
+          "Ogni pannello all’arrivo, con graffi, scheggiature e ammaccature esistenti cerchiati.",
+          "Cerchi e pneumatici, soprattutto i segni dei marciapiedi sui cerchi in lega.",
+          "La vernice sotto la lampada d’ispezione prima e dopo la correzione.",
+          "Un pannello 50/50, metà corretto e metà no, per il confronto più chiaro.",
+          "Sedili, tappezzeria e cielo dell’abitacolo prima e dopo la pulizia.",
+          "L’auto finita alla luce del giorno, la foto che il proprietario vorrà condividere."
+        ]
+      },
+      "faq": [
+        {
+          "q": "È solo per i detailer?",
+          "a": "No. Autolavaggi a domicilio, chi applica trattamenti ceramici e pellicole PPF, e chi fa smart repair su paraurti, cerchi e ammaccature usano lo stesso report: danni registrati prima, riparazione mostrata dopo."
+        },
+        {
+          "q": "Il proprietario può firmare i danni prima che inizi?",
+          "a": "No, in Provaro non ci sono firme. Mandagli il report prima di iniziare e chiedigli di rispondere per conferma; la conversazione è la tua prova che l’ha visto."
+        },
+        {
+          "q": "Posso ritrovare il report di un’auto dalla targa?",
+          "a": "Sì, se metti la targa nel titolo del report. L’archivio cerca per titolo e indirizzo."
+        }
+      ],
+      "related": [
+        "vehicle-damage-photos",
+        "before-and-after-photo-report",
+        "exterior-cleaning-before-and-after"
+      ]
+    },
+    {
+      "slug": "graffiti-removal-report",
+      "ct": "u-graffiti",
+      "shot": "report-editor",
+      "title": "Rimozione graffiti, report fotografico prima e dopo — Provaro",
+      "description": "Fotografa ogni scritta prima e dopo la rimozione o il trattamento antigraffiti, con indirizzo e mappa, in un PDF per il Comune o l’amministratore.",
+      "card": "Prima e dopo per ogni sito che pulisci, con indirizzo e mappa sul report.",
+      "eyebrow": "Rimozione graffiti",
+      "h1": [
+        "Sparito quando guardano.",
+        "Messo agli atti che l’hai fatto tu."
+      ],
+      "lede": "Rimuovere graffiti è un lavoro fatto per far sparire qualcosa. Comuni, amministratori e negozianti spesso la scritta non la vedono mai. Un report per sito, con prima e dopo affiancati e l’indirizzo sopra, mostra cosa hai rimosso e dove.",
+      "problem": {
+        "h2": "Un muro pulito non dice niente su chi l’ha pulito",
+        "p": [
+          "Pulisci sei siti in un giorno in tutto un quartiere, e il cliente non ne vede nessuno. Il responsabile della manutenzione approva una fattura mensile con quaranta indirizzi, e un consigliere comunale chiede se il sottopasso è stato fatto davvero la settimana scorsa. Un muro pulito non può rispondere.",
+          "Un report per sito sì. La scritta come l’hai trovata, il muro dopo la rimozione, il trattamento applicato, l’indirizzo e una mappa. Quando lo stesso muro viene colpito di nuovo, hai lo storico, e il cliente vede quanto spesso ritorna."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Apri un report a ogni sito",
+          "p": "Aggiungi l’indirizzo con un tocco e il report può riportare una mappa. Fotografa ogni scritta da lontano, per mostrare dov’è, e da vicino, per mostrare la superficie."
+        },
+        {
+          "h3": "Fotografala dopo la rimozione",
+          "p": "Dallo stesso punto. Cerchia l’eventuale alone rimasto sul mattone poroso e annota il trattamento antigraffiti, se l’hai applicato."
+        },
+        {
+          "h3": "Invialo, poi vai al sito successivo",
+          "p": "Manda il report di ogni sito appena finisci, oppure mandali tutti insieme a fine giornata al funzionario del Comune o all’amministratore."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve mostrare un report di rimozione graffiti",
+        "intro": "Quanto basta perché il cliente controlli il lavoro senza andare sul posto.",
+        "items": [
+          "L’indirizzo del sito e una mappa, così ogni report indica un solo muro.",
+          "Ogni scritta prima della rimozione, da lontano per la posizione e da vicino per la superficie.",
+          "La stessa vista dopo la rimozione, dallo stesso punto.",
+          "Aloni o macchie rimasti, cerchiati, con una didascalia che spiega perché.",
+          "Il trattamento antigraffiti o sacrificale applicato, e su quale zona.",
+          "I danni alla superficie che hai trovato prima di iniziare."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso fare un report per ogni sito nella stessa giornata?",
+          "a": "Sì. Ogni sito ha il suo report con il suo indirizzo. L’archivio li elenca tutti, e puoi cercare per indirizzo o titolo."
+        },
+        {
+          "q": "Posso collegare il report al sistema di segnalazioni del Comune?",
+          "a": "No. Provaro non ha integrazioni. Manda il PDF al funzionario o allegalo tu alla pratica nel loro sistema."
+        },
+        {
+          "q": "C’è un costo per sito?",
+          "a": "No. Creare e inviare report è gratis, qualunque sia il numero di siti. Con {pro} una tantum aggiungi logo e dati della ditta su ogni pagina."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "exterior-cleaning-before-and-after",
+        "facility-inspection-report"
+      ]
+    },
+    {
+      "slug": "warranty-callback-photos",
+      "ct": "u-warranty",
+      "shot": "report-library",
+      "title": "Intervento in garanzia, foto e report — Provaro",
+      "description": "Quando il cliente richiama mesi dopo, il report del lavoro mostra cosa hai montato e come. Poi documenta l’intervento: la causa trovata, la riparazione fatta.",
+      "card": "Il report dell’installazione risponde alla chiamata, e l’intervento in garanzia ha il suo report.",
+      "eyebrow": "Garanzia e richiami",
+      "h1": [
+        "La chiamata arriva mesi dopo.",
+        "Il report dell’installazione è già lì."
+      ],
+      "lede": "In primavera un cliente ti chiama per la caldaia che hai montato in autunno. Cerchi l’indirizzo, apri il report del giorno in cui hai finito e sai cosa è stato installato e come è stato lasciato. Poi fotografi anche l’intervento in garanzia, così la causa e la riparazione restano documentate.",
+      "problem": {
+        "h2": "Una chiamata in garanzia è una domanda su un giorno che nessuno ricorda",
+        "p": [
+          "«Perde di nuovo.» «Ha smesso di funzionare la settimana scorsa.» Quando squilla il telefono hai fatto altri quaranta lavori, e il cliente ricorda il tuo solo come la cosa che si è rotta. Era un pezzo difettoso, un raccordo che si è mosso, o qualcosa successo dopo che sei andato via?",
+          "Senza documentazione o ripari gratis per stare in pace o discuti a memoria. Con il report originale e un secondo report dell’intervento, la causa cerchiata, la targhetta fotografata, la riparazione mostrata, distingui un difetto da un danno o da un uso scorretto, e lo dici con la foto davanti. Sono le stesse foto che chiede un produttore quando un prodotto si guasta in garanzia."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Trova il lavoro originale",
+          "p": "Cerca nell’archivio dei report per indirizzo o titolo. Le foto del giorno in cui hai finito mostrano cosa è stato montato, dove e come è stato lasciato."
+        },
+        {
+          "h3": "Fotografa cosa trovi prima di toccarlo",
+          "p": "Duplica il report originale per tenere cliente e indirizzo, poi fotografa il guasto così com’è. Cerchia la causa: la guarnizione spaccata, il cavo schiacciato, il segno dell’urto, il filtro intasato."
+        },
+        {
+          "h3": "Mostra la riparazione e invialo",
+          "p": "Fotografa la riparazione, aggiungi una riga sulla causa del guasto e manda il PDF al cliente. Per un prodotto guasto, lo stesso report accompagna la tua richiesta al fornitore o al produttore."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve registrare un report di intervento in garanzia",
+        "intro": "Quanto basta perché chi non c’era veda perché si è guastato.",
+        "items": [
+          "Il guasto come l’hai trovato, prima di spostare qualsiasi cosa.",
+          "La causa, cerchiata: un pezzo difettoso, un raccordo che si è allentato o un danno arrivato dopo.",
+          "Targhette, numeri di serie ed etichette di lotto del prodotto guasto.",
+          "Cause esterne, un urto, uno scarico intasato, una modifica fai da te, fotografate in modo chiaro e con una didascalia che riporta i fatti.",
+          "La riparazione, e il pezzo guasto accanto al ricambio.",
+          "Le foto dell’installazione originale, quando la domanda è come è stato montato."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso ritrovare un lavoro dell’anno scorso?",
+          "a": "Sì. Ogni report resta nell’archivio sul telefono, ricercabile per indirizzo e titolo. Con Pro lo stesso archivio è anche sull’iPad, tramite il tuo iCloud."
+        },
+        {
+          "q": "Farà accettare una richiesta di garanzia al produttore?",
+          "a": "Lo decide il produttore, e Provaro non presenta richieste al posto tuo. Ma foto chiare del prodotto guasto, della targhetta e di come è stato installato sono ciò che chiede la maggior parte dei moduli, e il PDF o le foto possono andare direttamente con la richiesta."
+        },
+        {
+          "q": "Ogni foto mostra l’ora in cui è stata scattata?",
+          "a": "No. Il report riporta la sua data, e l’indirizzo e una mappa se li aggiungi. Tieni il report dell’installazione e quello dell’intervento come due report separati, e ognuno ha la sua data."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "quality-control-documentation",
+      "ct": "u-qc",
+      "shot": "report-editor",
+      "title": "Controllo qualità, documentazione fotografica — Provaro",
+      "description": "Foto di controllo qualità e autocontrollo per ogni fase del lavoro, annotate e con didascalia, in un PDF da consegnare all’impresa o al general contractor.",
+      "card": "Foto di qualità fase per fase, pronte da consegnare a fine lavori.",
+      "eyebrow": "Controllo qualità",
+      "h1": [
+        "L’impresa principale vuole le prove.",
+        "Raccoglile mentre lavori."
+      ],
+      "lede": "Imprese, general contractor e committenti chiedono a sempre più ditte una documentazione di qualità: foto di ogni fase, controllata prima di essere chiusa, consegnate alla fine. Provaro crea quella documentazione in cantiere, fase per fase, senza portatile e senza nessun sistema in cui fare l’accesso.",
+      "problem": {
+        "h2": "Il fascicolo qualità si fa la sera prima della consegna",
+        "p": [
+          "Il contratto dice autocontrollo con documentazione fotografica. In cantiere vuol dire un rullino pieno di foto di sei lavori, e una serata alla fine a capire quale guaina era in quale bagno e quale foto appartiene a quale piano.",
+          "Foto scattate nella fase a cui appartengono, con la didascalia scritta sul posto e tenute in un report per lavoro, trasformano quella serata in pochi minuti. L’impresa principale riceve un documento da archiviare. Tu tieni traccia di cosa hai consegnato, e in che stato."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Un report per lavoro, una sezione per fase",
+          "p": "Apri il report quando inizi il lavoro e aggiungi sezioni man mano: impianti a vista, impermeabilizzazione, prima della chiusura, finito. Anche piani o unità possono avere le loro sezioni."
+        },
+        {
+          "h3": "Fotografa ogni controllo mentre lo fai",
+          "p": "Inquadra il dettaglio del controllo, con il metro o la livella nella foto. Segnalo con una freccia e scrivi la didascalia con una frase salvata: «Guaina sormontata 50 mm, angoli rinforzati.»"
+        },
+        {
+          "h3": "Consegnalo a fine lavori",
+          "p": "Guarda l’anteprima del PDF, controlla la dimensione del file e mandalo al capocantiere. Se usano una piattaforma di progetto, carica tu il PDF lì."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve mostrare di solito la documentazione di qualità",
+        "intro": "Il tuo contratto o la checklist dell’impresa principale dice esattamente cosa. Queste sono le foto che chiede la maggior parte.",
+        "items": [
+          "Il lavoro che verrà chiuso: tubi, cavi, isolamento, guaine, fissaggi.",
+          "Le misure che contano, con metro o livella nella foto: pendenze, profondità, interassi, sormonti.",
+          "Etichette dei prodotti e schede tecniche in cantiere, così la documentazione mostra cosa è stato usato.",
+          "Ogni fase su ogni piano o unità, con la didascalia per ritrovarla.",
+          "I difetti trovati e sistemati, prima e dopo.",
+          "Il lavoro finito alla consegna, dagli stessi punti."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Provaro ha checklist per il controllo qualità?",
+          "a": "No. Non ci sono checklist, moduli o campi conforme/non conforme. Lavori sulla checklist che ti dà il contratto o l’impresa principale, e Provaro crea la documentazione fotografica che la accompagna."
+        },
+        {
+          "q": "Il report vale come documentazione di qualità ufficiale?",
+          "a": "Lo decidono l’impresa, il general contractor o l’ente. Provaro crea la documentazione fotografica che affianca le carte ufficiali, e molte ditte la allegano ai propri moduli di autocontrollo."
+        },
+        {
+          "q": "Posso partire da questo lavoro per il prossimo?",
+          "a": "Sì. Duplica un report come modello e aggiungi le foto nuove. Le tue frasi salvate per le didascalie sono lì a ogni lavoro."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "construction-progress-report",
+        "snagging-list-app"
+      ]
+    },
+    {
+      "slug": "property-inspection-report",
+      "ct": "u-property",
+      "shot": "document-preview",
+      "title": "Ispezione immobile in affitto, report con foto — Provaro",
+      "description": "Ispezioni periodiche durante l’affitto: stato, riparazioni, sicurezza e danni dell’inquilino. Fotografa dagli stessi punti a ogni visita e invia un PDF datato.",
+      "card": "Ispezioni trimestrali e annuali, fotografate ogni volta dagli stessi punti.",
+      "eyebrow": "Ispezioni periodiche",
+      "h1": [
+        "Venti minuti nell’appartamento.",
+        "Il report prima di arrivare all’auto."
+      ],
+      "lede": "Un’ispezione periodica è il momento in cui scopri il sifone che gocciola prima che marcisca il fondo del mobile. Fotografa ogni stanza dallo stesso punto dell’ultima volta, cerchia cosa va sistemato e manda al proprietario e all’inquilino un report datato il giorno stesso.",
+      "problem": {
+        "h2": "Un’occhiata veloce non lascia niente",
+        "p": [
+          "La maggior parte delle ispezioni a metà contratto finisce con qualche appunto e un ricordo vago. Tre visite dopo nessuno sa dire se la macchia sotto il lavello è nuova, se l’aspiratore era già rotto o quando l’inquilino è stato avvisato la prima volta della muffa dietro l’armadio.",
+          "Un report fotografico a ogni visita, scattato dagli stessi punti, rende visibili i cambiamenti. Dice al proprietario cosa va sistemato prima che peggiori, e dice all’inquilino, per iscritto, di cosa gli è stato chiesto di occuparsi."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Parti dall’ultima ispezione",
+          "p": "Duplica il report precedente dell’immobile. Indirizzo e layout sono già lì; aggiungi le foto di oggi."
+        },
+        {
+          "h3": "Stessi punti, stesso ordine",
+          "p": "Fai le stanze nell’ordine di sempre e scatta da dove eri l’ultima volta. Cerchia tutto ciò che è nuovo: una perdita, una crepa, una maniglia rotta, un rilevatore che pende dal soffitto."
+        },
+        {
+          "h3": "Mandalo al proprietario e all’inquilino",
+          "p": "Scrivi nella didascalia cosa va fatto e chi deve farlo, guarda l’anteprima del PDF e invialo il giorno stesso per email o WhatsApp."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve coprire un’ispezione periodica",
+        "intro": "Le cose che peggiorano quando nessuno guarda.",
+        "items": [
+          "Perdite e segni d’acqua sotto i lavelli, intorno alla vasca e sotto le finestre.",
+          "Umidità, condensa e muffa, soprattutto in camere e bagni.",
+          "Rilevatori di fumo e di monossido di carbonio, fotografati al loro posto.",
+          "Danni o usura causati dall’inquilino, registrati in modo chiaro con una didascalia.",
+          "Esterno: grondaie, bordi del tetto, recinzioni, vialetti e zona bidoni.",
+          "Le riparazioni segnalate dall’ultima visita, e se sono state fatte."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso confrontare questa visita con l’ultima?",
+          "a": "Sì. Duplica il report del trimestre scorso e scatta dagli stessi punti. Con il layout a due foto, la foto dell’ultima volta e quella di oggi stanno sulla stessa pagina."
+        },
+        {
+          "q": "Posso tenere uno storico per ogni immobile?",
+          "a": "Cerca nell’archivio dei report per indirizzo e compaiono tutte le ispezioni di quell’immobile. Non c’è un database di immobili o inquilini; lo storico sono i report stessi."
+        },
+        {
+          "q": "È un gestionale per immobili?",
+          "a": "No. Non ci sono schede inquilino, gestione affitti, firme o promemoria. Crea il report d’ispezione in fretta e lascia il resto a quello che usi già."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "damp-and-mould-report",
+        "tenant-repair-request-photos"
+      ]
+    },
+    {
+      "slug": "facility-inspection-report",
+      "ct": "u-facility",
+      "shot": "markup",
+      "title": "Giro ispettivo manutenzione edifici, report foto — Provaro",
+      "description": "Giri settimanali e mensili di uffici, scuole e condomini: fotografa ogni guasto, annotalo e manda il PDF alla ditta che lo ripara.",
+      "card": "I guasti trovati nel giro, mandati alla ditta con la foto che mostra dove.",
+      "eyebrow": "Giri ispettivi",
+      "h1": [
+        "Lo trovi nel giro.",
+        "Lo mandi a chi lo ripara."
+      ],
+      "lede": "Custodi e responsabili della manutenzione girano gli stessi edifici ogni settimana: il vetro crepato nella tromba delle scale, la luce di emergenza spenta, la porta che non si chiude più. Fotografa ognuno, segna dov’è e manda alla ditta un report su cui può lavorare senza chiamarti.",
+      "problem": {
+        "h2": "«Terzo piano, vicino all’ascensore» a una ditta non basta",
+        "p": [
+          "Un guasto annotato su un foglio diventa una email, poi una telefonata, poi un tecnico che gira per l’edificio cercando il termosifone giusto. Metà delle volte arriva senza il pezzo, perché nessuno gli ha mostrato cosa cercare.",
+          "Un primo piano con il guasto cerchiato, una foto larga che mostra dov’è e una riga di didascalia risolvono. Inviato il giorno stesso, il report è anche una prova datata di quando il problema è stato segnalato, per la prossima volta che qualcuno chiede perché ci è voluto tanto."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fai il giro con la fotocamera aperta",
+          "p": "Un report per edificio o per giro. Scatta una foto larga così si capisce dove sei, poi il primo piano del guasto."
+        },
+        {
+          "h3": "Segnalo in modo che nessuno debba chiedere",
+          "p": "Cerchia il guasto, metti una freccia sulla valvola giusta, scrivi il numero della stanza in un testo. Le frasi salvate coprono le didascalie che scrivi ogni settimana."
+        },
+        {
+          "h3": "Mandalo alle persone giuste",
+          "p": "Fai un breve report per mestiere per l’elettricista, l’idraulico e il vetraio, oppure manda tutto il giro al proprietario dell’edificio. Il PDF si apre su qualsiasi telefono o computer."
+        }
+      ],
+      "list": {
+        "h2": "Cosa salta fuori in un giro ispettivo",
+        "intro": "I piccoli guasti che diventano grandi quando nessuno li segnala.",
+        "items": [
+          "Luci e illuminazione di emergenza spente in scale, corridoi e parcheggi.",
+          "Porte che non si chiudono o non scattano, chiudiporta rotti e serrature danneggiate.",
+          "Perdite, pannelli del controsoffitto macchiati e caditoie intasate.",
+          "Vetri crepati, pavimenti in cui si inciampa e corrimano che ballano.",
+          "Graffiti, atti vandalici e rifiuti abbandonati vicino ai bidoni e agli ingressi.",
+          "Le riparazioni del giro precedente, fotografate una volta fatte."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Le ditte devono avere l’app?",
+          "a": "No. Ricevono un normale PDF per email, WhatsApp, iMessage o AirDrop. Molti custodi fanno un breve report per mestiere, così ogni ditta vede solo i propri lavori."
+        },
+        {
+          "q": "Tiene traccia di quando la riparazione è stata fatta?",
+          "a": "No. Non ci sono stati, assegnatari o scadenze. Fotografa la riparazione al giro successivo e aggiungila al report di quel giro, così la documentazione mostra quando è stata sistemata."
+        },
+        {
+          "q": "Può usarla tutto il team della manutenzione?",
+          "a": "Ognuno può usarla gratis sul proprio iPhone e mandare i report a chi servono. Pro sincronizza i report di una persona tra il suo iPhone e il suo iPad; non c’è un account per il team."
+        }
+      ],
+      "related": [
+        "service-report-app",
+        "property-inspection-report",
+        "graffiti-removal-report"
+      ]
+    },
+    {
+      "slug": "fire-door-inspection-photos",
+      "ct": "u-fire-door",
+      "shot": "markup",
+      "title": "Controllo porte tagliafuoco con foto, report — Provaro",
+      "description": "Documentazione fotografica per controlli di porte tagliafuoco e compartimentazioni: fessure, guarnizioni, chiudiporta, segnaletica, attraversamenti.",
+      "card": "La documentazione fotografica che accompagna i tuoi rilievi su porte tagliafuoco e compartimentazioni.",
+      "eyebrow": "Porte tagliafuoco e compartimentazioni",
+      "h1": [
+        "Ogni fessura, guarnizione e chiudiporta,",
+        "fotografati dove erano."
+      ],
+      "lede": "I controlli delle porte tagliafuoco e delle compartimentazioni producono rilievi su cui deve intervenire qualcun altro: la fessura in testa alla porta, la guarnizione intumescente mancante, il fascio di cavi in un muro non sigillato. Provaro mette una foto di ognuno accanto ai tuoi appunti, in un PDF che capiscono sia il proprietario dell’edificio sia l’installatore.",
+      "problem": {
+        "h2": "Un rilievo senza foto diventa una discussione",
+        "p": [
+          "«Fessura oltre la tolleranza lato cerniere» dice poco al proprietario dell’edificio, e il falegname mandato a sistemarla non sa quale delle quaranta porte intendevi. Mesi dopo, quando qualcuno chiede in che stato era una porta il giorno del controllo, c’è solo una riga in un foglio di calcolo.",
+          "Una foto di ogni porta, con la posizione, lo spessimetro nella fessura e il difetto cerchiato, rende chiaro il rilievo. Provaro non è un sistema di ispezione e non certifica niente. È la documentazione fotografica che accompagna i tuoi rilievi e il tuo verbale."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Una sezione per piano o per cavedio",
+          "p": "Apri un report per l’edificio e aggiungi una sezione per piano. Fotografa prima il numero della porta o il cartello di posizione, così ogni foto successiva si ricollega a una porta."
+        },
+        {
+          "h3": "Fotografa il dettaglio, con lo spessimetro nella foto",
+          "p": "Fessure in testa, lato cerniere, lato battuta e soglia; guarnizioni; chiudiporta e cerniere; segnaletica. Cerchia il difetto e scrivi la misura in un testo."
+        },
+        {
+          "h3": "Invialo con i tuoi rilievi",
+          "p": "Guarda l’anteprima del PDF e mandalo al proprietario dell’edificio, al responsabile della manutenzione o all’installatore, insieme alla tua scheda di controllo."
+        }
+      ],
+      "list": {
+        "h2": "Cosa fotografare nel controllo di porte tagliafuoco e compartimentazioni",
+        "intro": "Ogni elemento a cui si riferiscono i tuoi rilievi, così nessuno deve tornare a guardare.",
+        "items": [
+          "Il cartello o il numero della porta, ed eventuali targhette sull’anta o sul telaio.",
+          "Fessure in testa, lato cerniere, lato battuta e soglia, con spessimetro o metro nella foto.",
+          "Guarnizioni intumescenti e autoespandenti mancanti, verniciate sopra o danneggiate.",
+          "Chiudiporta, cerniere e serrature, e la porta chiusa sullo scrocco.",
+          "Segnaletica, oblò e fermavetri.",
+          "Attraversamenti di impianti in muri e solai resistenti al fuoco, aperti e poi sigillati."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Provaro è un sistema certificato per il controllo delle porte tagliafuoco?",
+          "a": "No. Non ha criteri di ispezione, esiti conforme/non conforme, firme o certificati. Crea la documentazione fotografica; i rilievi e qualsiasi approvazione restano al tecnico abilitato che fa il controllo."
+        },
+        {
+          "q": "Possono usarla gli installatori di sigillature antincendio?",
+          "a": "Sì. Fotografa ogni attraversamento aperto, poi sigillato, con l’etichetta del prodotto nella foto. Il layout a due foto li mette sulla stessa pagina, come documentazione fotografica accanto alle tue carte di installazione."
+        },
+        {
+          "q": "Funziona in un locale tecnico interrato senza campo?",
+          "a": "Sì. Tutto funziona sul telefono. Invia il report quando torni in superficie."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "facility-inspection-report",
+        "quality-control-documentation"
+      ]
+    },
+    {
+      "slug": "tree-survey-photos",
+      "ct": "u-tree",
+      "shot": "document-preview",
+      "title": "Valutazione alberi e potatura, report con foto — Provaro",
+      "description": "Per arboricoltori e tree climber: foto dello stato dell’albero per il preventivo, poi la riduzione, l’abbattimento o la fresatura ceppaie e l’area pulita.",
+      "card": "L’albero prima, il lavoro fatto e l’area lasciata pulita, in un solo report per il cliente.",
+      "eyebrow": "Arboricoltori e potatori",
+      "h1": [
+        "Per pranzo l’albero è giù.",
+        "Il report mostra perché, e come."
+      ],
+      "lede": "Una volta ridotto o abbattuto un albero, nessuno vede più com’era prima: il secco, la biforcazione spaccata, il fungo alla base. Fotografalo per il preventivo, di nuovo a lavoro finito, e consegna al proprietario o al Comune un solo report con entrambi.",
+      "problem": {
+        "h2": "Dopo il lavoro, il motivo è finito nella cippatrice",
+        "p": [
+          "Un proprietario guarda una chioma ridotta e si chiede se hai tagliato troppo. Un vicino chiede perché è stato abbattuto un albero che sembrava sano. Un funzionario del Comune vuole vedere che il lavoro corrisponde a quanto concordato. Le prove per tutti e tre erano nell’albero, e l’albero è cambiato.",
+          "Le foto scattate prima di iniziare, con i difetti segnati, rispondono a queste domande. Rifatte dagli stessi punti dopo, con la ceppaia fresata e il vialetto spazzato, mostrano anche la parte che il cliente ricorderà: hai lasciato il posto più in ordine di come l’hai trovato."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografalo per il preventivo",
+          "p": "Scatta tutto l’albero da dove sta il cliente, poi i dettagli: la cavità, il fungo a mensola, la branca sopra il tetto. Cerchia ognuno e scrivi nella didascalia cosa proponi."
+        },
+        {
+          "h3": "Duplicalo quando prendi il lavoro",
+          "p": "La valutazione diventa l’inizio del report del lavoro, con le foto del prima e l’indirizzo già dentro."
+        },
+        {
+          "h3": "Mostra il lavoro e l’area pulita",
+          "p": "Rifotografa dagli stessi punti dopo la riduzione, l’abbattimento o la fresatura della ceppaia. Il layout a due foto mette prima e dopo affiancati. Invia il PDF prima di andartene."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve mostrare un report di lavori sugli alberi",
+        "intro": "Quello che il cliente, il vicino o il Comune chiederanno più avanti.",
+        "items": [
+          "Tutto l’albero da un punto fisso, con qualcosa per la scala: una casa, una recinzione, una persona.",
+          "I difetti che giustificano il lavoro: secco, crepe, cavità, carie, funghi, una biforcazione debole.",
+          "Branche vicine a tetti, cavi, finestre e confini, con una freccia sul punto di conflitto.",
+          "La chioma dopo la riduzione o il diradamento, dallo stesso punto di prima.",
+          "La ceppaia fresata e la buca riempita.",
+          "L’area alla fine: prato, vialetto e aiuole liberi da trucioli e ramaglie."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso usarla per una valutazione formale degli alberi?",
+          "a": "Crea la documentazione fotografica che la accompagna. Non produce schede degli alberi, classi di propensione al cedimento o piani di protezione delle radici; metti le foto accanto alla valutazione che scrivi nel tuo formato."
+        },
+        {
+          "q": "Posso aggiungere foto scattate sull’albero o col drone?",
+          "a": "Sì. Qualsiasi foto del rullino può entrare nel report, comprese le foto col drone e quelle che un tree climber ti manda via AirDrop dalla chioma."
+        },
+        {
+          "q": "C’è un abbonamento?",
+          "a": "No. Creare e inviare report è gratis. Con {pro} una tantum metti logo, nome della ditta e link alle recensioni su ogni pagina, che è spesso da dove arriva il lavoro successivo."
+        }
+      ],
+      "related": [
+        "landscaping-photo-report",
+        "before-and-after-photo-report",
+        "site-survey-report"
+      ]
+    },
+    {
+      "slug": "home-buyer-walkthrough",
+      "ct": "u-buyer",
+      "shot": "markup",
+      "title": "Visita casa prima dell’acquisto, foto dei difetti — Provaro",
+      "description": "Fotografa i difetti alla visita della casa o al sopralluogo finale, cerchiali e tieni un PDF datato delle domande da fare prima di firmare.",
+      "card": "Difetti e domande dalla visita, cerchiati e in un solo PDF prima di firmare.",
+      "eyebrow": "Comprare casa",
+      "h1": [
+        "Metti per iscritto cosa hai visto",
+        "prima di firmare."
+      ],
+      "lede": "Una visita dura mezz’ora e noti venti cose. Un report fotografico di crepe, macchie e domande le trasforma in un solo file da mandare all’agenzia, al tuo tecnico o al venditore, e da riguardare il giorno in cui ricevi le chiavi.",
+      "problem": {
+        "h2": "Alla seconda visita non ricordi più quale casa aveva la macchia di umidità",
+        "p": [
+          "Il sabato vedi quattro case. Il tuo amico muratore ti indica un architrave che cede, un davanzale marcio e una caldaia che sembra più vecchia di quanto ha detto l’agenzia. Il lunedì le foto sono un rullino di cucine, e nessuno sa quale aveva la crepa sopra la porta sul retro.",
+          "Al sopralluogo finale il problema si rovescia: il venditore si è portato via i bastoni delle tende, quel graffio sulle scale c’era prima del camion del trasloco? Un report della visita, con i segni cerchiati, ti fa confrontare la casa che hai deciso di comprare con la casa che ti consegnano."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Un report per casa",
+          "p": "Apri un report con l’indirizzo prima di entrare. Ogni foto che scatti appartiene a quella casa, così quattro visite restano quattro file separati."
+        },
+        {
+          "h3": "Cerchia e scrivi la domanda",
+          "p": "Un cerchio sulla crepa, una freccia sulla macchia d’acqua e una didascalia con la domanda: «Quanti anni ha il tetto?» «L’ampliamento è in regola?» Con le frasi salvate quelle più comuni diventano un tocco."
+        },
+        {
+          "h3": "Invialo, poi riportalo con te",
+          "p": "Manda il PDF al tuo partner, all’agenzia o al tuo tecnico. Prima del rogito duplicalo e rifai il giro della casa dagli stessi punti."
+        }
+      ],
+      "list": {
+        "h2": "Cosa fotografare a una visita",
+        "intro": "Le cose che costano soldi dopo, o su cui vuoi una risposta per iscritto.",
+        "items": [
+          "Crepe sopra porte e finestre, e dove gli ampliamenti si attaccano alla casa vecchia.",
+          "Macchie sui soffitti, sotto le finestre e intorno alla vasca, e qualsiasi angolo che sa di muffa.",
+          "La caldaia, il quadro elettrico e il rubinetto generale dell’acqua, con le etichette nella foto.",
+          "Finestre: davanzali marci, doppi vetri appannati, serrature che non girano.",
+          "Tetto, grondaie e camino dalla strada e dal giardino.",
+          "Gli arredi che ti aspetti restino: bastoni delle tende, lampadari, la casetta degli attrezzi, il forno."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Sostituisce una perizia o un’ispezione tecnica della casa?",
+          "a": "No. Un tecnico controlla la casa come si deve e ci mette la firma. Questa è la tua documentazione di ciò che hai notato e di cosa vuoi chiedere, spesso la lista che gli consegni."
+        },
+        {
+          "q": "Posso usarla per il sopralluogo finale prima del rogito?",
+          "a": "Sì. Duplica il report della visita, rifotografa le stesse stanze, e tutto ciò che è cambiato o sparito è facile da indicare."
+        },
+        {
+          "q": "Devo pagare per usarla per una sola casa?",
+          "a": "No. Creare, annotare e inviare report è gratis. Pro è per gli artigiani che vogliono il proprio logo sulla pagina."
+        }
+      ],
+      "related": [
+        "snagging-list-app",
+        "property-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "moving-inventory-photos",
+      "ct": "u-moving",
+      "shot": "report-editor",
+      "title": "Inventario trasloco con foto di mobili e danni — Provaro",
+      "description": "Fotografa mobili, pareti, pavimenti e stipiti prima e dopo il trasloco. Un PDF datato che chiude le contestazioni sui danni per ditte di traslochi.",
+      "card": "Lo stato di mobili e immobile prima e dopo il trasloco, in un solo PDF datato.",
+      "eyebrow": "Traslochi",
+      "h1": [
+        "Il graffio c’era già",
+        "prima che salisse sul camion?"
+      ],
+      "lede": "Un trasloco va storto in piccole cose: una gamba del tavolo da pranzo, un solco nel corridoio, uno stipite urtato da un armadio. Un report fotografico prima che si muova il primo scatolone e dopo che è stato posato l’ultimo mostra cosa è cambiato per strada.",
+      "problem": {
+        "h2": "Le contestazioni per danni arrivano una settimana dopo, a memoria",
+        "p": [
+          "Il cliente disfa gli scatoloni per una settimana, poi trova una crepa nello specchio e un’ammaccatura nella credenza. La squadra che ha fatto il lavoro ha già traslocato altre tre famiglie. Nessuno sa dire se l’ammaccatura c’era già.",
+          "I proprietari fanno lo stesso al vecchio indirizzo: una tromba delle scale strisciata, uno stipite scheggiato e una trattenuta sulla cauzione. Pochi minuti di foto ai due capi del trasloco, mandate al cliente il giorno stesso, trasformano la discussione in un confronto."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Prima di sollevare qualsiasi cosa",
+          "p": "Fai il giro delle stanze con il cliente. Fotografa i pezzi di valore e quelli fragili, e cerchia ogni scheggiatura, graffio e gamba traballante già presenti."
+        },
+        {
+          "h3": "Il percorso in uscita e in entrata",
+          "p": "Corridoi, scale, ringhiere, stipiti e pavimenti ai due indirizzi. È lì che succedono i danni, ed è lì che nessuno guarda fino a dopo."
+        },
+        {
+          "h3": "Dopo aver sistemato l’ultimo pezzo",
+          "p": "Fotografa gli stessi pezzi nelle stanze nuove e manda il PDF al cliente prima che parta il camion."
+        }
+      ],
+      "list": {
+        "h2": "Cosa fotografare il giorno del trasloco",
+        "intro": "Gli oggetti e le superfici su cui verte la maggior parte delle contestazioni.",
+        "items": [
+          "Mobili in legno: piani dei tavoli, gambe, spigoli e frontali dei cassetti.",
+          "Specchi, piani in vetro, quadri e TV, davanti e dietro.",
+          "Divani e materassi, compresi strappi o macchie già presenti.",
+          "Stipiti, ringhiere e pareti lungo il percorso di trasporto.",
+          "Pavimenti all’ingresso e sulle scale, prima di stendere le protezioni.",
+          "Elettrodomestici staccati: lavatrice, frigorifero, cucina."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Può usarla chi trasloca, non solo le ditte di traslochi?",
+          "a": "Sì. Fotografa da solo i tuoi mobili e le stanze vuote e hai una documentazione per la ditta di traslochi e per il proprietario del vecchio appartamento."
+        },
+        {
+          "q": "Il cliente può firmare l’inventario nell’app?",
+          "a": "No, non ci sono firme. Manda il PDF al cliente il giorno stesso; un report ricevuto in quel momento è la documentazione."
+        },
+        {
+          "q": "La mia squadra può fare i report sui propri telefoni?",
+          "a": "Sì. Creare e inviare report è gratis su qualsiasi iPhone. Con Pro, {pro} una tantum, il nome e il logo della ditta vanno su ogni pagina."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "insurance-damage-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "equipment-hire-condition-report",
+      "ct": "u-hire",
+      "shot": "report-editor",
+      "title": "Noleggio attrezzature, stato alla consegna e al rientro — Provaro",
+      "description": "Fotografa le attrezzature a noleggio alla consegna e al rientro, cerchia i danni e annota i pezzi mancanti. Un PDF datato per la cauzione del noleggio.",
+      "card": "Attrezzature a noleggio fotografate alla consegna e al rientro, per quando si discute della cauzione.",
+      "eyebrow": "Noleggio macchine, attrezzi ed eventi",
+      "h1": [
+        "È uscito dal piazzale così.",
+        "È tornato così."
+      ],
+      "lede": "Un miniescavatore con la benna crepata, un gazebo con una parete strappata, una cassa di sedie con quattro sedie in meno. Un verbale di stato alla consegna e al rientro mostra a entrambe le parti com’era l’attrezzatura quando è passata di mano.",
+      "problem": {
+        "h2": "Ogni lite sul noleggio comincia con «era già così»",
+        "p": [
+          "Il martello demolitore torna con lo scalpello piegato e il cliente dice che era piegato quando l’ha ritirato. Forse è vero. Il venerdì mattina al banco c’era la fila e nessuno ha guardato bene, quindi o ti accolli il costo o perdi il cliente.",
+          "Vale anche al contrario per chi noleggia. Se ritiri un rimorchio con un fanale crepato e nessuno lo scrive, il lunedì lo paghi tu. Poche foto al banco, mandate all’altra parte prima che l’attrezzatura esca, chiudono la questione della cauzione prima che si discuta."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Alla consegna",
+          "p": "Fotografa l’attrezzatura da ogni lato, poi i punti di usura. Cerchia i danni esistenti e scrivi nella didascalia il contaore, il livello del carburante o il numero di pezzi."
+        },
+        {
+          "h3": "Invialo prima che esca",
+          "p": "Condividi il PDF con il cliente su WhatsApp o per email al banco. Ora entrambe le parti hanno la stessa documentazione."
+        },
+        {
+          "h3": "Al rientro",
+          "p": "Duplica il report della consegna e scatta le stesse viste. Danni nuovi e pezzi mancanti saltano all’occhio accanto alle foto vecchie."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve mostrare un verbale di stato del noleggio",
+        "intro": "Le cose su cui di solito verte una trattenuta sulla cauzione.",
+        "items": [
+          "Ogni lato dell’attrezzatura, con il numero di serie o di flotta in almeno una foto.",
+          "Parti soggette a usura: benne, lame, scalpelli, pneumatici, cingoli e tubi.",
+          "Contaore e indicatore del carburante, fotografati invece che scritti.",
+          "Accessori e pezzi contati: caricabatterie, chiavi, pali, picchetti, sedie.",
+          "Noleggi per eventi e location: pavimenti, pareti, tovagliato e arredi, prima e dopo.",
+          "La pulizia al rientro, se fai pagare la pulizia."
+        ]
+      },
+      "faq": [
+        {
+          "q": "È un gestionale per noleggi o prenotazioni?",
+          "a": "No. Non ci sono prenotazioni, giacenze, contratti o firme. Crea la documentazione fotografica dello stato, la parte su cui si decide una lite sulla cauzione."
+        },
+        {
+          "q": "Possono usarla i clienti quando noleggiano qualcosa?",
+          "a": "Sì. Fotografa l’attrezzatura al ritiro e manda il report per email alla ditta di noleggio prima di partire. È gratis."
+        },
+        {
+          "q": "Posso ritrovare dopo il report di una macchina?",
+          "a": "Sì. L’archivio si può cercare, quindi metti il numero di flotta o il nome del cliente nel titolo del report e lo trovi in pochi secondi."
+        }
+      ],
+      "related": [
+        "vehicle-damage-photos",
+        "rental-inspection-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "vehicle-damage-photos",
+      "ct": "u-vehicle",
+      "shot": "markup",
+      "title": "Danni auto a noleggio, furgoni e flotte: foto — Provaro",
+      "description": "Cerchia ogni graffio e ammaccatura prima di partire. Foto del veicolo in un PDF datato per auto a noleggio, furgoni aziendali, permute e carrozzerie.",
+      "card": "Ogni graffio e ammaccatura cerchiati prima di partire, in un solo PDF datato.",
+      "eyebrow": "Stato del veicolo",
+      "h1": [
+        "Cerchia ogni graffio",
+        "prima di partire."
+      ],
+      "lede": "Auto a noleggio, furgoni aziendali, permute, un’auto in carrozzeria per un’ammaccatura: ognuna passa di mano con segni che nessuno ha scritto. Girale intorno, cerchia ciò che c’è già e tieni un PDF datato con la targa del veicolo nel titolo.",
+      "problem": {
+        "h2": "Il modulo danni ha il disegno di un’auto. Il tuo telefono ha l’auto.",
+        "p": [
+          "Al banco del noleggio ricevi un foglio con la sagoma di un’auto e tre crocette. Il graffio sul paraurti posteriore non è tra quelle, nel parcheggio è buio e sei in ritardo. Quando la riporti una settimana dopo, qualcuno con una torcia lo trova.",
+          "I responsabili di flotta hanno lo stesso problema con i furgoni: compare un’ammaccatura nuova, quel mese l’hanno usato tre autisti e nessuno sa quando è successo. Un breve report a ogni passaggio di consegne, con i segni esistenti cerchiati, mostra quando il danno compare la prima volta."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Giraci intorno con un ordine",
+          "p": "Davanti, lato guida, dietro, lato passeggero, tetto se lo vedi. Poi i primi piani di ogni segno, ruote, parabrezza e interni."
+        },
+        {
+          "h3": "Cerchia i segni",
+          "p": "Un cerchio su ogni graffio e ammaccatura, una didascalia che dice dov’è: «Paraurti posteriore, angolo sinistro, strisciata.» Fotografa il cruscotto per chilometri e carburante."
+        },
+        {
+          "h3": "Invialo prima di partire",
+          "p": "Manda il PDF per email alla ditta di noleggio o al responsabile di flotta dal parcheggio. È documentato prima del primo chilometro."
+        }
+      ],
+      "list": {
+        "h2": "Cosa fotografare su ogni veicolo",
+        "intro": "I punti dove i danni vengono trovati, e contestati, alla riconsegna.",
+        "items": [
+          "I quattro angoli e i due lati, con la targa in almeno una foto.",
+          "Paraurti, bordi delle portiere e specchietti: i soliti danni da parcheggio.",
+          "Ruote e cerchi in lega per i segni dei marciapiedi, e gli pneumatici.",
+          "Il parabrezza, per le scheggiature che diventano crepe.",
+          "Il cruscotto con chilometri, livello del carburante ed eventuali spie accese.",
+          "Sedili, bagagliaio e vano di carico, soprattutto nei furgoni."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Mette data e ora su ogni foto?",
+          "a": "No. Il report riporta la data in cui è stato creato, e le foto sono nell’ordine in cui le hai scattate. Mandalo subito all’altra parte e la sua copia riporta l’ora in cui è arrivata."
+        },
+        {
+          "q": "Le carrozzerie possono usarla per i preventivi?",
+          "a": "Sì. Cerchia il danno, scrivi nelle didascalie pannelli e pezzi, e manda il report con il tuo preventivo. Con Pro logo e contatti sono su ogni pagina."
+        },
+        {
+          "q": "È collegata ai software di noleggio o di gestione flotte?",
+          "a": "No. Crea il PDF; lo mandi tu per email o lo alleghi dove serve."
+        }
+      ],
+      "related": [
+        "equipment-hire-condition-report",
+        "car-detailing-before-and-after",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "heat-pump-installation-photos",
+      "ct": "u-heat-pump",
+      "shot": "report-editor",
+      "title": "Installazione pompa di calore, foto e report — Provaro",
+      "description": "Documenta unità esterna, basamento, tubazioni, isolamento, accumulo, comandi e valori di collaudo in un PDF col tuo marchio consegnato a fine lavori.",
+      "card": "Unità, tubazioni, accumulo e valori di collaudo in un solo PDF di consegna.",
+      "eyebrow": "Installatori di pompe di calore e clima",
+      "h1": [
+        "Il cliente vede una scatola fuori.",
+        "Mostragli il resto."
+      ],
+      "lede": "L’installazione di una pompa di calore è un basamento, un percorso di tubazioni, l’isolamento, un accumulo, i comandi e una serie di numeri del collaudo. Un report fotografico alla consegna mostra al cliente, e al prossimo tecnico, come è stato montato tutto.",
+      "problem": {
+        "h2": "Quando la bolletta è alta, la prima domanda è come è stato installato",
+        "p": [
+          "Arriva il primo mese freddo, la bolletta della luce è più alta di quanto sperava il cliente e qualcuno insinua che l’impianto è stato montato male. Le tubazioni erano isolate fino in fondo? L’unità è abbastanza distante dal muro? A quanto erano impostate le temperature di mandata? Senza documentazione torni a casa sua per rispondere a domande a cui risponderebbe una foto.",
+          "Chi installa climatizzatori sente le stesse domande sullo scarico della condensa e sulle linee frigorifere dentro il muro. Un report di consegna fatto mentre isolamento e fissaggi si vedono ancora risponde prima che qualcuno chieda, e mostra al cliente cosa ha pagato."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fuori, prima di montare i copritubo",
+          "p": "Il basamento o le staffe a muro, le distanze, i piedini antivibranti, il passaggio dei tubi e il percorso della condensa. Le frecce mostrano le distanze; le didascalie danno i numeri."
+        },
+        {
+          "h3": "Dentro, prima di chiudere il vano",
+          "p": "Accumulo, puffer, valvole, filtri, vasi di espansione e isolamento dei tubi, poi le unità interne e le linee per i sistemi aria-aria. Cerchia ciò che il cliente dovrà saper trovare."
+        },
+        {
+          "h3": "Collaudo e consegna",
+          "p": "Fotografa le impostazioni della centralina e le tue misure di collaudo. Manda il PDF con le tue carte, così il cliente ha tutto il lavoro in un unico file."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve mostrare un report di consegna della pompa di calore",
+        "intro": "Tutto ciò che verrà coperto, e tutto ciò che il proprietario o il prossimo tecnico deve trovare.",
+        "items": [
+          "L’unità esterna sul basamento o sulle staffe, con le distanze da muri e finestre.",
+          "Tubazioni e isolamento dall’unità al locale tecnico, giunzioni comprese.",
+          "Accumulo, puffer, valvole, filtri e vaso di espansione, con le targhette.",
+          "Il percorso dello scarico condensa e dove scarica.",
+          "Impostazioni di centralina e termostato: temperatura di mandata, programmi, curva climatica.",
+          "I valori di collaudo scritti in una didascalia o fotografati dallo strumento."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Sostituisce il rapporto di collaudo o le carte per gli incentivi?",
+          "a": "No. È la documentazione fotografica che affianca i tuoi certificati e le schede di collaudo."
+        },
+        {
+          "q": "Funziona anche per i sistemi aria-aria?",
+          "a": "Sì. Fotografa allo stesso modo le unità interne, le linee frigorifere, il passaggio nel muro e il percorso della condensa."
+        },
+        {
+          "q": "Posso riusare la stessa struttura a ogni installazione?",
+          "a": "Sì. Duplica un report finito come modello, tieni le didascalie e sostituisci le foto al lavoro successivo."
+        }
+      ],
+      "related": [
+        "solar-installation-photo-report",
+        "hidden-work-photo-documentation",
+        "ev-charger-installation-photos"
+      ]
+    },
+    {
+      "slug": "window-door-installation-photos",
+      "ct": "u-windows",
+      "shot": "markup",
+      "title": "Posa serramenti, report fotografico di finestre e porte — Provaro",
+      "description": "Fotografa i vecchi telai, fissaggi, spessori, nastri e sigillature, e il serramento finito. Un PDF col tuo marchio che risponde dopo a spifferi e infiltrazioni.",
+      "card": "Vecchi telai, fissaggi, nastri e sigillature fotografati prima delle coprifili.",
+      "eyebrow": "Posatori di serramenti",
+      "h1": [
+        "Montate le coprifili,",
+        "nessuno vede più com’è stato posato."
+      ],
+      "lede": "Fissaggi, spessori, membrane, schiuma e sigillante decidono se una finestra tiene fuori il tempo. Un report fotografico dal sopralluogo alle finiture mostra al cliente come è stato fatto ogni vano.",
+      "problem": {
+        "h2": "Uno spiffero a gennaio diventa un reclamo sulla tua posa",
+        "p": [
+          "Due inverni dopo il lavoro, il cliente sente aria fredda intorno alla portafinestra e vede una macchia di umidità sotto la finestra della camera. Coprifili e intonaco nascondono tutto ciò che hai fatto, e l’unico modo per dimostrare che i nastri ci sono è smontare.",
+          "Va storto anche all’inizio. Il vecchio telaio era marcio, la spalletta si è sbriciolata quando è uscito, e il cliente ricorda un vano in ordine. Le foto dei telai esistenti al sopralluogo, del vano nudo e di ogni fase di fissaggio tengono documentati entrambi i capi del lavoro."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografa i telai esistenti al sopralluogo",
+          "p": "Fotografa ogni vano prima del preventivo: marcio, davanzali crepati, spallette danneggiate e umidità già presente. Cerchia ciò che andrà ripristinato."
+        },
+        {
+          "h3": "Fotografa ogni fase della posa",
+          "p": "Il vano nudo, fissaggi e spessori, membrane o nastri, schiuma e sigillante. Le frecce segnano i punti di fissaggio e una didascalia annota cosa è stato usato."
+        },
+        {
+          "h3": "Finisci e consegna",
+          "p": "La finestra finita dentro e fuori, i ripristini, gli aeratori e le maniglie. Manda il PDF al cliente prima di caricare il furgone."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve mostrare un report di posa serramenti",
+        "intro": "I dettagli che coprifili e intonaco nascondono.",
+        "items": [
+          "Il telaio esistente e la spalletta prima della rimozione, compreso marcio o umidità.",
+          "Il vano nudo dopo aver tolto il vecchio telaio.",
+          "Posizione dei fissaggi e degli spessori agli angoli e lungo il telaio.",
+          "Membrane, nastri o schiuma, prima che coprifili e intonaco li coprano.",
+          "Sigillatura esterna e interna, e i dettagli di davanzale e gocciolatoio.",
+          "Il risultato finito e i ripristini, stanza per stanza."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso usare un solo report per tutte le finestre di una casa?",
+          "a": "Sì. Dai un nome a ogni finestra nelle didascalie, «Camera 2, retro», e il layout a griglia fa stare una dozzina di vani in poche pagine."
+        },
+        {
+          "q": "Mostra al cliente la data di posa?",
+          "a": "Sì. Il report riporta la data, e l’indirizzo del lavoro e una mappa se li aggiungi."
+        },
+        {
+          "q": "Costa qualcosa?",
+          "a": "Creare e inviare report è gratis. Con {pro} una tantum metti logo, dati della ditta e link alle recensioni su ogni pagina."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "warranty-callback-photos",
+        "site-survey-report"
+      ]
+    },
+    {
+      "slug": "flooring-tiling-photo-report",
+      "ct": "u-flooring",
+      "shot": "markup",
+      "title": "Posatore pavimenti e piastrellista, report con foto — Provaro",
+      "description": "Fotografa sottofondo, livelli, misure di umidità e impermeabilizzazione del bagno prima della posa. Un PDF datato per posatori e piastrellisti, fatto sul posto.",
+      "card": "Il sottofondo, le misure e il pavimento posato, in un solo report datato.",
+      "eyebrow": "Posatori e piastrellisti",
+      "h1": [
+        "Il pavimento è piano solo quanto",
+        "ciò che ci sta sotto."
+      ],
+      "lede": "La maggior parte dei reclami su un pavimento nuovo nasce sotto: un massetto ancora umido, un travetto che cede, un’asse che si muove. Fotografa il sottofondo e le tue misure prima della posa, e il report mostra da cosa sei partito.",
+      "problem": {
+        "h2": "«Le piastrelle si sono crepate» raramente dipende dalle piastrelle",
+        "p": [
+          "Tre mesi dopo la fine del lavoro, una fuga si apre attraverso la cucina, o il laminato comincia a scricchiolare vicino alla porta. Il cliente vede il tuo pavimento. Tu sospetti il vecchio tavolato che nessuno ha voluto pagare per ricoprire, ma ora è sotto 40 metri quadri di gres.",
+          "Se hai fotografato il sottofondo, l’igrometro sul massetto e la staggia con la luce sotto, e l’hai mandato al cliente prima di posare, si parla di fatti. Senza, è la tua memoria contro la sua."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografa prima il sottofondo",
+          "p": "Prima di primer o colla: le assi, il massetto, le crepe, la vecchia colla. Metti lo strumento o la staggia nella foto e scrivi la misura sull’immagine."
+        },
+        {
+          "h3": "Registra cosa va sotto la finitura",
+          "p": "Autolivellante, membrana desolidarizzante, circuiti del riscaldamento a pavimento, impermeabilizzazione e giunti nastrati nel bagno. Le frecce mostrano dove vanno le pendenze verso lo scarico."
+        },
+        {
+          "h3": "Aggiungi il pavimento posato e invia",
+          "p": "Chiudi con il pavimento posato e stuccato. Manda il PDF prima di andartene, così il cliente ha tutta la storia dal giorno in cui hai iniziato."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve mostrare un report di posa pavimenti",
+        "intro": "Quasi tutto sparisce alla vista entro la fine del primo giorno.",
+        "items": [
+          "Il sottofondo come l’hai trovato: assi che si muovono, crepe, vecchie piastrelle o colla, e gli avvallamenti che hai misurato.",
+          "Misure di umidità su massetto o calcestruzzo, con lo strumento nella foto e il valore nella didascalia.",
+          "Autolivellante, sovrapposizione di pannelli o membrana desolidarizzante, e dove è stata posata.",
+          "Tubi o tappetini del riscaldamento a pavimento prima di essere coperti, con il collettore e lo schema dei circuiti.",
+          "Impermeabilizzazione nei bagni: angoli, collari dei tubi, lo scarico e le pendenze.",
+          "Il pavimento finito, compresi soglie, giunti di dilatazione e i bordi dove incontra il muro."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso mettere nel report le misure di umidità e di livello?",
+          "a": "Sì, come testo sulla foto o nella didascalia. Provaro non si collega al tuo strumento; scrivi tu il valore che leggi."
+        },
+        {
+          "q": "Devo mandarlo prima di posare il pavimento?",
+          "a": "Se il sottofondo è dubbio, sì. Manda prima le pagine del sottofondo, così il cliente vede il problema quando c’è ancora tempo per decidere, poi manda il report finito alla fine."
+        },
+        {
+          "q": "Costa qualcosa?",
+          "a": "Creare, annotare e inviare report è gratis. Con {pro} una tantum aggiungi logo e dati della ditta su ogni pagina e attivi la sincronizzazione iCloud tra iPhone e iPad."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "kitchen-bathroom-fitting-report",
+        "warranty-callback-photos"
+      ]
+    },
+    {
+      "slug": "kitchen-bathroom-fitting-report",
+      "ct": "u-kitchen-bath",
+      "shot": "report-library",
+      "title": "Montaggio cucina e bagno, report fotografico — Provaro",
+      "description": "Smontaggio, cosa hai trovato dietro i vecchi mobili, impianti a vista, impermeabilizzazione e la stanza finita in un PDF per il cliente e lo showroom.",
+      "card": "Un report per montaggio, dallo smontaggio alla stanza finita.",
+      "eyebrow": "Montatori di cucine e bagni",
+      "h1": [
+        "Dai vecchi mobili nel cassone",
+        "all’ultimo cordone di silicone."
+      ],
+      "lede": "Il montaggio di una cucina o di un bagno passa per tante mani: lo showroom che l’ha venduta, il cliente che l’ha pagata, l’idraulico e l’elettricista. Un solo report fotografico di tutto il progetto dice a ognuno cosa è stato fatto e cosa è stato trovato.",
+      "problem": {
+        "h2": "Dietro la vecchia cucina c’è sempre una sorpresa",
+        "p": [
+          "Escono i vecchi mobili e il muro dietro è fuori squadra di 20 millimetri, lo scarico passa dove dovrebbe andare la lavastoviglie e il pavimento sotto la vasca è molle. Lo risolvi, il lavoro dura un giorno in più, e il cliente ricorda il giorno in più.",
+          "Poi un’anta della cucina nuova è storta, e lo showroom vuole sapere se è colpa del mobile o del montaggio. Le foto del muro prima di sagomare il piano, e della livella sulla struttura, rispondono in una sola email."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografa la stanza dopo lo smontaggio",
+          "p": "Tolti i vecchi mobili, le piastrelle e i sanitari, fotografa ogni parete e il pavimento. Cerchia il marcio, le vecchie tubazioni, il muro che pende. È la pagina che spiega il giorno in più."
+        },
+        {
+          "h3": "Aggiungi impianti a vista e impermeabilizzazione",
+          "p": "Tubi, scarichi e cavi prima delle lastre, l’impermeabilizzazione della doccia prima delle piastrelle. Ogni foto va nello stesso report, così il progetto si costruisce in ordine."
+        },
+        {
+          "h3": "Chiudi con la stanza montata",
+          "p": "Foto larghe, poi i dettagli: giunzioni del piano, la livella sulla struttura, la sigillatura della doccia. Manda un PDF al cliente e lo stesso file allo showroom o al rivenditore."
+        }
+      ],
+      "list": {
+        "h2": "I momenti da fotografare in un montaggio",
+        "intro": "Quelli che vorrai avere quando qualcuno fa una domanda mesi dopo.",
+        "items": [
+          "La stanza prima dello smontaggio, così il punto di partenza è documentato.",
+          "Cosa c’era dietro i vecchi mobili e sanitari: umidità, marcio, vecchie tubazioni, muri fuori squadra.",
+          "Impianti idraulici ed elettrici a vista, con le posizioni segnate prima della chiusura.",
+          "Impermeabilizzazione della doccia o della zona bagnata prima delle piastrelle.",
+          "Allacci degli elettrodomestici, rubinetti di arresto e botole d’ispezione.",
+          "La stanza finita, e i primi piani di eventuali danni trovati sui mobili consegnati prima del montaggio."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Anche lo showroom può avere il report?",
+          "a": "Sì. È un normale PDF. Mandalo al cliente e al rivenditore che ha venduto la cucina; nessuno dei due ha bisogno dell’app."
+        },
+        {
+          "q": "Posso costruire un solo report in un montaggio di due settimane?",
+          "a": "Sì. Continua ad aggiungere foto allo stesso report ogni giorno. L’archivio lo tiene con l’indirizzo, così lo ritrovi facilmente quando torni."
+        },
+        {
+          "q": "Il cliente può approvarlo nell’app?",
+          "a": "No. Non ci sono firme. È la documentazione fotografica del lavoro; affiancala al tuo solito verbale di consegna."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "change-order-photos",
+        "flooring-tiling-photo-report"
+      ]
+    },
+    {
+      "slug": "alarm-cctv-installation-report",
+      "ct": "u-alarm",
+      "shot": "report-editor",
+      "title": "Installazione allarme e videosorveglianza, report foto — Provaro",
+      "description": "Posizione dei sensori, percorsi dei cavi, la centrale e ogni inquadratura delle telecamere in un PDF per il cliente, l’assicurazione o la vigilanza.",
+      "card": "Ogni sensore, inquadratura e percorso dei cavi documentato alla consegna.",
+      "eyebrow": "Installatori di allarmi e videosorveglianza",
+      "h1": [
+        "Dov’è ogni sensore,",
+        "e dove passa ogni cavo."
+      ],
+      "lede": "Antifurti, videosorveglianza, controllo accessi, domotica e apparati di rete finiscono tutti nascosti nei controsoffitti, dietro le canaline e negli armadi. Un report fotografico alla consegna mostra al cliente cosa ha pagato e mostra al prossimo tecnico dove guardare.",
+      "problem": {
+        "h2": "Un anno dopo, nessuno sa dove va il cavo",
+        "p": [
+          "Una zona comincia a dare falsi allarmi alle due di notte. Il tecnico che esce non c’era all’installazione, il cavo sparisce in una soffitta ormai chiusa con il tavolato e l’etichetta sulla centrale dice «Z4». Per trovarlo se ne va un’ora.",
+          "Il cliente ha un’altra domanda: l’assicurazione vuole sapere cosa è installato e dove, o la vigilanza chiede quale telecamera copre la porta sul retro. Un report con ogni dispositivo fotografato, etichettato e segnato sulla foto risponde a entrambi."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografa la centrale e le etichette",
+          "p": "La centrale d’allarme, il videoregistratore o l’armadio di rete, aperti e chiusi. Controlla che le etichette delle zone e dei cavi si leggano nella foto."
+        },
+        {
+          "h3": "Fai il giro dell’edificio dispositivo per dispositivo",
+          "p": "Ogni rilevatore, contatto, telecamera e lettore, con una didascalia che corrisponde all’etichetta in centrale. Le frecce mostrano il percorso del cavo sopra il controsoffitto o nel muro."
+        },
+        {
+          "h3": "Aggiungi le inquadrature e consegna",
+          "p": "Importa gli screenshot dell’inquadratura di ogni telecamera dall’app del videoregistratore, così il cliente vede cosa è coperto. Manda il PDF prima di lasciare il sito."
+        }
+      ],
+      "list": {
+        "h2": "Cosa va in un report di installazione",
+        "intro": "Quanto basta perché chi non c’era trovi tutto.",
+        "items": [
+          "La centrale, il videoregistratore o l’hub, con le etichette di zone e cavi leggibili.",
+          "Ogni rilevatore, contatto, sirena e telecamera, con il nome della zona o del canale in didascalia.",
+          "I percorsi dei cavi prima che controsoffitti, canaline o cassonetti li chiudano.",
+          "Le inquadrature delle telecamere dal videoregistratore, così la copertura si vede sulla carta.",
+          "Sirene e telecamere esterne, con l’altezza di montaggio segnata.",
+          "Apparati di rete, alimentatori e posizione delle batterie tampone."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso aggiungere screenshot dal videoregistratore o dall’app dell’allarme?",
+          "a": "Sì. Importa qualsiasi immagine dal rullino nel report e annotala come una foto."
+        },
+        {
+          "q": "Sostituisce la dichiarazione di conformità o le carte che chiede la vigilanza?",
+          "a": "No. È la documentazione fotografica che affianca il tuo certificato, la scheda di collaudo e i moduli dell’assicurazione o della vigilanza."
+        },
+        {
+          "q": "È collegata alla mia piattaforma di allarme o videosorveglianza?",
+          "a": "No. Provaro non ha integrazioni. Crea un PDF che mandi tu, per email, WhatsApp, iMessage o AirDrop."
+        }
+      ],
+      "related": [
+        "ev-charger-installation-photos",
+        "hidden-work-photo-documentation",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "renovation-photo-record",
+      "ct": "u-renovation",
+      "shot": "report-library",
+      "title": "Documentare una ristrutturazione con foto — Provaro",
+      "description": "Fotografa cosa c’è dietro i muri e sotto i pavimenti mentre ci sono gli operai. Una documentazione datata per riparazioni, assicurazione e vendita.",
+      "card": "Cosa c’è dietro i tuoi muri, documentato finché sono ancora aperti.",
+      "eyebrow": "Chi ristruttura casa",
+      "h1": [
+        "I tuoi muri restano aperti",
+        "per qualche settimana. Approfittane."
+      ],
+      "lede": "Durante una ristrutturazione o una nuova costruzione vedi cose che non vedrai mai più: dove passano i tubi, che isolamento c’è, quale trave regge il solaio. Fotografale adesso, e avrai la risposta la prossima volta che appendi una mensola o chiami un idraulico.",
+      "problem": {
+        "h2": "Dieci anni dopo, la casa non ricorda niente",
+        "p": [
+          "Vuoi fissare una TV al muro e ti chiedi se dentro c’è un cavo. Il tecnico della caldaia chiede dove passa il tubo di mandata sotto il pavimento. Il tecnico dell’acquirente chiede cosa è stato fatto al tetto e da chi. L’impresa non c’è più, e le foto sono da qualche parte in un telefono che hai cambiato due volte.",
+          "Un breve report per ogni fase, con stanza, data, ditta e nomi dei prodotti nelle didascalie, trasforma un rullino in una documentazione della casa. Lo fai mentre il lavoro procede, che è l’unico momento in cui si può fare."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografa ogni fase prima che si chiuda",
+          "p": "Quando il pavimento è alzato, quando la parete in cartongesso è ancora aperta, prima che arrivi l’intonacatore. Foto larghe per mostrare dove, primi piani per mostrare cosa. Prendi le misure da un angolo o da una finestra."
+        },
+        {
+          "h3": "Scrivi chi ha fatto cosa",
+          "p": "Annota la ditta, la data e il prodotto: la marca dell’isolante, il modello della caldaia, il produttore delle finestre. Le frasi salvate tengono a un tocco i nomi che scrivi spesso."
+        },
+        {
+          "h3": "Tieni un report per stanza o per fase",
+          "p": "L’archivio li tiene sotto il tuo indirizzo e puoi cercarli. Esporta i PDF in File o inviali a te stesso per email, così sopravvivono a questo telefono."
+        }
+      ],
+      "list": {
+        "h2": "Cosa vale la pena fotografare durante una ristrutturazione",
+        "intro": "Tutto ciò che non potrai più vedere a lavoro finito.",
+        "items": [
+          "Tubi, cavi e prese nei muri aperti, con un metro nella foto.",
+          "Riscaldamento a pavimento, scarichi e tubazioni prima del massetto o del parquet.",
+          "Isolamento, membrane e struttura del tetto prima di chiudere soffitto o copertura.",
+          "Travi in acciaio, architravi e nuove opere strutturali.",
+          "Etichette e targhette di caldaia, pompa di calore, finestre e quadro elettrico.",
+          "Danni o problemi trovati dall’impresa, e come sono stati risolti."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Da privato devo pagarla?",
+          "a": "No. La versione gratuita crea, annota, esporta e condivide tutto il report. Pro è per le ditte che vogliono il proprio logo sulle pagine, o per chi vuole i report sincronizzati tra il proprio iPhone e iPad."
+        },
+        {
+          "q": "Mi aiuterà quando vendo casa?",
+          "a": "Può aiutare. Un acquirente, il suo tecnico o il notaio possono vedere cosa è stato fatto e quando. Non sostituisce pratiche edilizie, certificati o garanzie; tienili insieme."
+        },
+        {
+          "q": "Può usarla anche la mia impresa?",
+          "a": "Sì. Molti artigiani usano Provaro per i propri report. Chiedi di mandarti il PDF e tienilo con i tuoi."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "construction-progress-report",
+        "home-buyer-walkthrough"
+      ]
+    },
+    {
+      "slug": "tenant-repair-request-photos",
+      "ct": "u-tenant-repair",
+      "shot": "document-preview",
+      "title": "Segnalare un guasto al proprietario con foto — Provaro",
+      "description": "Perdite, riscaldamento rotto, muffa o infestanti: manda al proprietario una segnalazione scritta con foto e data. Gratis su iPhone, senza account.",
+      "card": "Una richiesta di riparazione chiara e datata che il proprietario non può fraintendere.",
+      "eyebrow": "Inquilini",
+      "h1": [
+        "Segnalalo una volta, chiaramente,",
+        "e per iscritto."
+      ],
+      "lede": "Un messaggio che dice «il riscaldamento è di nuovo rotto» è facile da ignorare. Un breve PDF con le foto del problema, il guasto cerchiato e la data sopra è una richiesta chiara, e la prova che l’hai fatta.",
+      "problem": {
+        "h2": "Le telefonate non lasciano traccia",
+        "p": [
+          "Il soffitto del bagno ha una macchia marrone che si allarga dopo ogni doccia al piano di sopra. L’hai detto all’agenzia per telefono a settembre e al proprietario sulla porta a ottobre. A gennaio il soffitto si incurva, e qualcuno chiede quando è stato segnalato la prima volta.",
+          "Una richiesta di riparazione mandata per iscritto, con foto e data, toglie il dubbio. Mostra qual era il problema, quanto era grave e quando l’hai detto. Se viene sistemato, bene. Se no, hai una documentazione da mostrare a un’associazione inquilini o a un consulente."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografa il problema",
+          "p": "Una foto larga per mostrare la stanza, poi i primi piani. Cerchia la perdita, la crepa, la muffa o gli escrementi. Se è il riscaldamento, fotografa il display della caldaia e il termosifone freddo."
+        },
+        {
+          "h3": "Scrivi cosa non va in parole semplici",
+          "p": "Una didascalia per foto: cos’è, quando è iniziato, cosa ti impedisce di fare. «Niente acqua calda dal 3 marzo. La caldaia segna errore F28.» Aggiungi l’indirizzo così il report appartiene a casa tua."
+        },
+        {
+          "h3": "Invialo per iscritto e tieni una copia",
+          "p": "Manda il PDF per email al proprietario, all’agenzia o all’ente gestore, o allegalo al loro modulo di segnalazione. Il report resta nel tuo archivio con la sua data."
+        }
+      ],
+      "list": {
+        "h2": "Cosa deve contenere una richiesta di riparazione",
+        "intro": "Non è una consulenza legale, solo ciò che rende una richiesta difficile da fraintendere.",
+        "items": [
+          "Il problema stesso, da vicino, e una foto larga che mostra in quale stanza si trova.",
+          "Quando è iniziato e se sta peggiorando.",
+          "Cosa comporta: niente riscaldamento, niente acqua calda, una stanza che non puoi usare, oggetti danneggiati.",
+          "Quello che hai già fatto, come chiudere l’acqua o mettere un secchio.",
+          "L’indirizzo e la data sul report.",
+          "Un report di sollecito dagli stessi punti se non è stato sistemato niente."
+        ]
+      },
+      "faq": [
+        {
+          "q": "È gratis per gli inquilini?",
+          "a": "Sì. Creare, annotare e inviare report è gratis e non scade. Non ti serve un account, e il proprietario non ha bisogno dell’app per aprire il PDF."
+        },
+        {
+          "q": "È una consulenza legale?",
+          "a": "No. Provaro crea il report fotografico. Per i tuoi diritti e i doveri del proprietario, chiedi a un’associazione inquilini, al tuo Comune o a uno sportello casa della tua zona."
+        },
+        {
+          "q": "E se il proprietario non fa niente?",
+          "a": "Duplica il report, rifotografa gli stessi punti e rimandalo con una data nuova. Ogni report mostra come è cambiato il problema dall’ultimo."
+        }
+      ],
+      "related": [
+        "damp-and-mould-report",
+        "rental-inspection-report",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "party-wall-condition-photos",
+      "ct": "u-party-wall",
+      "shot": "markup",
+      "title": "Testimoniale di stato edificio vicino prima dei lavori — Provaro",
+      "description": "Fotografa crepe, soffitti e muri del vicino prima di un ampliamento, uno scavo o una demolizione. Una documentazione datata, equa per entrambe le parti.",
+      "card": "Le crepe del vicino documentate prima che arrivi l’escavatore.",
+      "eyebrow": "Prima dei lavori accanto",
+      "h1": [
+        "Ogni crepa della casa accanto,",
+        "fotografata prima del primo giorno."
+      ],
+      "lede": "Quando nella casa accanto inizia un ampliamento, uno scavo per un interrato o una demolizione, ogni crepa diventa una domanda: c’era già prima? Una documentazione fotografica datata di muri, soffitti e muri di cinta, fatta prima che inizino i lavori, risponde per entrambe le parti.",
+      "problem": {
+        "h2": "Quella crepa c’era già?",
+        "p": [
+          "Dopo due mesi di lavori all’ampliamento del vicino, noti una crepa che parte dall’angolo della finestra della camera. L’impresa del vicino dice che c’è sempre stata. Tu sei abbastanza sicuro di no. Nessuno dei due ha una foto.",
+          "Vale anche al contrario. Se sei tu a costruire, una vecchia crepa nella casa accanto può essere attribuita ai tuoi pali di fondazione. Una documentazione rapida e datata di entrambi gli immobili, fatta prima che arrivi il primo camion, tiene la discussione su ciò che è cambiato davvero."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fai il giro delle stanze lungo il muro in comune",
+          "p": "Con il permesso, stanza per stanza sul lato più vicino ai lavori: pareti, soffitti, cornici, spallette delle finestre, pavimenti. Scatta largo, poi da vicino su ogni crepa esistente."
+        },
+        {
+          "h3": "Segna e misura le crepe",
+          "p": "Cerchia ogni crepa e mettici accanto un righello o una moneta per la scala. Scrivi larghezza e lunghezza sulla foto, e annota stanza e parete nella didascalia."
+        },
+        {
+          "h3": "Condividilo prima che inizino i lavori",
+          "p": "Aggiungi l’indirizzo e manda il PDF al vicino, e all’impresa o al tecnico se ci sono. Tutti hanno la stessa copia datata."
+        }
+      ],
+      "list": {
+        "h2": "Cosa fotografare prima dei lavori accanto",
+        "intro": "I punti dove assestamenti e vibrazioni si vedono per primi.",
+        "items": [
+          "Pareti e soffitti nelle stanze lungo il muro in comune, comprese le crepe esistenti.",
+          "Gli angoli di finestre e porte, dove di solito iniziano le crepe.",
+          "Porte e finestre che già si incastrano o non si chiudono bene.",
+          "Pavimenti e piastrelle vicino ai lavori, soprattutto in cucine e bagni.",
+          "Muri del giardino, vialetti, terrazzi, recinzioni e costruzioni accessorie sul confine.",
+          "Canne fumarie, linea del tetto e intonaco esterno visti dalla strada o dal giardino."
+        ]
+      },
+      "faq": [
+        {
+          "q": "È un testimoniale di stato ufficiale?",
+          "a": "No. Un testimoniale di stato formale lo redige un tecnico incaricato, nell’ambito dei lavori. Questa è la documentazione fotografica rapida che ogni vicino può fare da solo, ed è utile anche quando c’è un tecnico."
+        },
+        {
+          "q": "Posso fotografare anche dopo i lavori?",
+          "a": "Sì. Duplica il report e rifotografa ogni crepa dallo stesso punto. Il layout a due foto mette prima e dopo affiancati."
+        },
+        {
+          "q": "Costa qualcosa?",
+          "a": "No. La versione gratuita crea, annota ed esporta tutto il report, con la data e, se li aggiungi, l’indirizzo e una mappa."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "property-inspection-report",
+        "insurance-damage-report"
       ]
     }
   ]
