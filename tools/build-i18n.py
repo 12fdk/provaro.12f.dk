@@ -469,6 +469,9 @@ def render(extraction, catalogue, lang, prices):
     doc = re.sub(r'\b(src|href|poster)="(?!https?://|//|/|#|mailto:|tel:|data:)',
                  r'\1="../', doc)
     doc = doc.replace("'assets/data/pricing.json", "'../assets/data/pricing.json")
+    # The use-case pages exist in every language (tools/build-uses.py), so a
+    # reader of /de/ is sent to /de/uses/, not to the English hub.
+    doc = doc.replace('href="/uses/"', 'href="/%s/uses/"' % lang["dirname"])
     return doc, missing
 
 

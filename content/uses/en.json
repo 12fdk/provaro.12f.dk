@@ -1,0 +1,1151 @@
+{
+  "@meta": {
+    "language": "en",
+    "note": "Source for the use-case pages; tools/build-uses.py renders /<slug>/ and /uses/ from it, and /<lang>/... from content/uses/<lang>.json. Translators: translate every string value except slug, ct, shot, related, slugs and the @meta block; keep {pro} exactly as it is. Claims must stay true of the app: the PDF carries the report date, not a time per photo; there are no signatures, checklists or weather. Use the words a tradesperson in that market actually types into a search box (e.g. Danish 'mangelliste', German 'Mängelliste'/'Abnahmeprotokoll', Dutch 'opleverpunten')."
+  },
+  "ui": {
+    "nav_how": "How it works",
+    "nav_report": "The report",
+    "nav_pricing": "Pricing",
+    "nav_uses": "Use cases",
+    "cta_start": "Start a report",
+    "badge_alt": "Download on the App Store",
+    "lang_aria": "Language",
+    "sections_aria": "Sections",
+    "breadcrumb_aria": "Breadcrumb",
+    "ticks": [
+      "One payment",
+      "No account",
+      "Works offline"
+    ],
+    "sample": "Open a sample report",
+    "hub_second": "How it works",
+    "how_eyebrow": "With Provaro",
+    "how_h2": "Three moves, on site, in under a minute",
+    "faq_eyebrow": "Questions",
+    "faq_h2": "The things people ask first",
+    "related_eyebrow": "Also used for",
+    "related_h2": "The same report, other jobs",
+    "all_link": "See every use case",
+    "photo_alt": "A job photo with a red circle and arrow marking the detail that matters",
+    "photo_caption": "Marked up on site. The original photo stays untouched.",
+    "shot_alt": {
+      "markup": "Provaro’s mark-up screen: arrows and circles drawn on a job photo",
+      "document-preview": "Provaro’s PDF preview, showing the finished report and its file size",
+      "report-editor": "Provaro’s report editor: photos grouped into sections with captions",
+      "report-library": "Provaro’s library of reports, searchable by address"
+    },
+    "close_h2": "The job ends when the paperwork does.",
+    "close_lede": "iPhone and iPad. Free to make, mark up and send reports — it does not expire. {pro} once puts your own branding on every page. No subscription, no account, works with no signal.",
+    "fineprint": "Nothing on this page is an ad. Visits are counted on our own server, without cookies.",
+    "footer_tag": "Job photo reports for tradespeople",
+    "footer_home": "Home",
+    "footer_faq": "Questions",
+    "footer_privacy": "Privacy policy"
+  },
+  "hub": {
+    "title": "Job photo report use cases — Provaro",
+    "description": "Before-and-after reports, punch lists, snagging, rental inspections, damage reports, service visits and more — made on an iPhone in a minute.",
+    "eyebrow": "Use cases",
+    "h1": [
+      "One app.",
+      "Every job that needs proof."
+    ],
+    "lede": "Anywhere someone will later ask “what did it look like?”, a dated PDF with your photos, your arrows and your name on it answers the question. These are the jobs people use Provaro for.",
+    "shot": "document-preview"
+  },
+  "groups": [
+    {
+      "name": "Proving the work you did",
+      "slugs": [
+        "before-and-after-photo-report",
+        "hidden-work-photo-documentation",
+        "construction-progress-report",
+        "service-report-app",
+        "cleaning-report"
+      ]
+    },
+    {
+      "name": "Handover and defects",
+      "slugs": [
+        "punch-list-app",
+        "snagging-list-app",
+        "change-order-photos"
+      ]
+    },
+    {
+      "name": "Inspections and surveys",
+      "slugs": [
+        "site-survey-report",
+        "roof-inspection-report",
+        "damp-and-mould-report",
+        "rental-inspection-report"
+      ]
+    },
+    {
+      "name": "Damage and claims",
+      "slugs": [
+        "insurance-damage-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "name": "Installers",
+      "slugs": [
+        "solar-installation-photo-report",
+        "ev-charger-installation-photos"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "slug": "before-and-after-photo-report",
+      "ct": "u-before-after",
+      "shot": "document-preview",
+      "title": "Before and after photo report app — Provaro",
+      "description": "Before and after photos side by side in a branded PDF, made on site in under a minute. For painters, cleaners, landscapers and every trade.",
+      "card": "Two-up pages that show the change at a glance, with your name on every page.",
+      "eyebrow": "Before and after photos",
+      "h1": [
+        "Show them what it looked like.",
+        "Then show them what you did."
+      ],
+      "lede": "A customer forgets the state of the place the moment you have fixed it. A before-and-after report keeps it in front of them: the two photos side by side on one page, captioned, dated and carrying your logo.",
+      "problem": {
+        "h2": "The “after” only impresses next to the “before”",
+        "p": [
+          "A freshly painted room, a cleared garden, a degreased oven: the result looks normal, and normal is invisible. The work that went into it is only visible against what was there before you arrived.",
+          "The photos usually exist. They sit in a camera roll between a holiday and a screenshot of a parts number. Nobody scrolls through them, and the customer never sees them side by side."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Shoot the “before” when you arrive",
+          "p": "Open a new report and work through the room without leaving the camera. Each shot lands in the job, ready for a caption."
+        },
+        {
+          "h3": "Shoot the “after” from the same spot",
+          "p": "Stand where you stood, match the angle, and add the finished shots to the same job. An arrow or a circle points at the detail that changed."
+        },
+        {
+          "h3": "Pick the two-up layout and send",
+          "p": "Two photos per page puts before and after next to each other. Check the PDF, then send it over WhatsApp, iMessage or email before you leave."
+        }
+      ],
+      "list": {
+        "h2": "What makes a before-and-after report convincing",
+        "intro": "The comparison does the selling, so make it a fair one.",
+        "items": [
+          "The same angle and the same framing for both shots, taken from where you stood the first time.",
+          "Wide shots for the whole room or garden, then close-ups of the details that took the time.",
+          "A caption that says what changed, in plain words: “Two coats, ceiling and walls, cracks filled.”",
+          "One pair per page, so the customer can forward a single page to a neighbour.",
+          "Your company name and review link at the foot of the page, where the recommendation starts."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can I put before and after photos on the same page?",
+          "a": "Yes. The two-up layout puts two photos on each page, side by side, so a before and its after sit together. There is also one photo per page and a grid."
+        },
+        {
+          "q": "Which trades use before-and-after reports?",
+          "a": "Painters and decorators, cleaners, landscapers and gardeners, pressure-washing and gutter firms, tilers, carpet and upholstery cleaners, car detailers, and anyone whose result looks ordinary once it is done."
+        },
+        {
+          "q": "Does it cost anything?",
+          "a": "Making, marking up and sending reports is free and does not expire. {pro} once adds your logo and company details to every page and turns on iCloud sync."
+        }
+      ],
+      "related": [
+        "cleaning-report",
+        "construction-progress-report",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "punch-list-app",
+      "ct": "u-punch-list",
+      "shot": "markup",
+      "title": "Punch list app with photos and PDF — Provaro",
+      "description": "Walk the job, photograph each open item, circle it and send the punch list as a PDF before you leave. iPhone and iPad, offline, pay once.",
+      "card": "Walk the job, circle every open item, send one PDF the crew and the client both read.",
+      "eyebrow": "Punch lists",
+      "h1": [
+        "Walk the job once.",
+        "Leave with the punch list sent."
+      ],
+      "lede": "Every open item photographed, circled and captioned, in one PDF the crew and the client both understand. No clipboard to transcribe in the truck and no list that only makes sense to the person who wrote it.",
+      "problem": {
+        "h2": "A punch list written in words gets argued about in words",
+        "p": [
+          "“Touch up paint, hallway” means one scuff to the painter and the whole wall to the homeowner. A list of sentences leaves every item open to interpretation, and the last ten percent of the job drags on while people discuss what was meant.",
+          "A photo with a circle on it ends the discussion. It shows exactly which scuff, which outlet cover, which gap in the caulk — and the same document shows, a week later, that it was done."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Walk the job with the camera open",
+          "p": "Room by room, shoot every item that is still open. Group the shots into sections so the list follows the house."
+        },
+        {
+          "h3": "Circle it and say it in a line",
+          "p": "An arrow or a circle on the exact spot, a caption in your own words. Saved phrases turn “Caulk gap at tub” into one tap."
+        },
+        {
+          "h3": "Send it to whoever has to close it",
+          "p": "One PDF to the sub, the same PDF to the client. When the items are done, duplicate the report and photograph the fixes."
+        }
+      ],
+      "list": {
+        "h2": "What belongs on a photo punch list",
+        "intro": "The point is that nobody has to come back and ask which one you meant.",
+        "items": [
+          "One item per photo, with the defect circled rather than described.",
+          "A wide shot first when the item is hard to find, then the close-up.",
+          "Sections that follow the walk: kitchen, main bath, exterior, garage.",
+          "A short caption that names the fix, not the problem: “Replace cracked cover plate.”",
+          "The address and date on the cover, so the list belongs to one job on one day."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is Provaro a full punch list manager?",
+          "a": "No. There are no assignees, statuses or due dates. It makes the document: photographed, marked-up items in a PDF you can send to anyone. For a solo contractor or a small crew that is usually the part that was missing."
+        },
+        {
+          "q": "Does it work in a house with no Wi-Fi yet?",
+          "a": "Yes. Capture, mark-up and the PDF all run on the phone. Send the list when you are back in range."
+        },
+        {
+          "q": "Do the sub and the client need the app?",
+          "a": "No. They get an ordinary PDF that opens on any phone or computer."
+        }
+      ],
+      "related": [
+        "snagging-list-app",
+        "change-order-photos",
+        "construction-progress-report"
+      ]
+    },
+    {
+      "slug": "snagging-list-app",
+      "ct": "u-snagging",
+      "shot": "markup",
+      "title": "Snagging list app with photos and PDF — Provaro",
+      "description": "Photograph every snag, circle it and hand over a dated PDF snagging report for new builds and refurbishments. Offline, no account, pay once.",
+      "card": "A dated snagging report with every defect circled, ready for handover.",
+      "eyebrow": "Snagging",
+      "h1": [
+        "Every snag circled.",
+        "One report at handover."
+      ],
+      "lede": "Whether you are the builder closing out a refurbishment or the homeowner walking a new build, a snagging list with the defect circled on the photo is the version nobody can misread.",
+      "problem": {
+        "h2": "A snag nobody can find is a snag nobody fixes",
+        "p": [
+          "“Paint on skirting, bedroom 2” sends the decorator round the room looking for it. Multiply that by forty items and the snagging visit becomes a second job.",
+          "A dated report also matters after the keys change hands. If a snag was recorded at handover, it was there before the owner moved in — and the report says so."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Walk it room by room",
+          "p": "Create a section per room and shoot every defect without leaving the camera. Pull in photos from the camera roll if you took them earlier."
+        },
+        {
+          "h3": "Circle the defect, name the fix",
+          "p": "Arrows, circles and text callouts land exactly on the scratch, the gap or the chip. Your original photo stays untouched underneath."
+        },
+        {
+          "h3": "Hand over a dated PDF",
+          "p": "A cover page with the address and date, then one or more snags per page. Send it at the door, or print it."
+        }
+      ],
+      "list": {
+        "h2": "What to look for on a snagging walk",
+        "intro": "The usual suspects, room by room.",
+        "items": [
+          "Paint: drips, misses, overspray on sockets, glass and skirting.",
+          "Joinery: doors that catch or will not latch, gaps at architraves, damaged worktops.",
+          "Tiling and sealant: cracked tiles, uneven grout, missing or messy silicone.",
+          "Windows and doors: scratched glass, stiff handles, failed seals.",
+          "Services: loose sockets, missing cover plates, leaks under sinks, radiators that stay cold.",
+          "Outside: damaged brickwork, blocked gutters, unfinished paths and fences."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can a homeowner use it for a new-build snagging list?",
+          "a": "Yes. Nothing in the app assumes you are a tradesperson. The free version makes the whole report; you just will not have a logo to put on it."
+        },
+        {
+          "q": "Is the snagging report dated?",
+          "a": "Yes. The report carries its date and, if you add it, the property address and a map."
+        },
+        {
+          "q": "Can I record the fixes later?",
+          "a": "Duplicate the report, rephotograph each item once it has been put right, and send the closed-out version."
+        }
+      ],
+      "related": [
+        "punch-list-app",
+        "rental-inspection-report",
+        "construction-progress-report"
+      ]
+    },
+    {
+      "slug": "rental-inspection-report",
+      "ct": "u-rental",
+      "shot": "report-editor",
+      "title": "Rental inspection report app: move-in, move-out — Provaro",
+      "description": "Photograph a rental at check-in and check-out, circle existing damage and keep a dated PDF for the deposit. For landlords, agents and tenants.",
+      "card": "Check-in and check-out photos in a dated PDF, for when the deposit is discussed.",
+      "eyebrow": "Rental inspections",
+      "h1": [
+        "The deposit conversation,",
+        "settled by a photo."
+      ],
+      "lede": "Photograph the property at move-in, circle the marks that are already there, and keep a dated PDF. At move-out you do it again — and the two reports say what changed.",
+      "problem": {
+        "h2": "Every deposit dispute is an argument about what it used to look like",
+        "p": [
+          "A year later nobody remembers whether the burn on the worktop was there when the tenant arrived. Without a record, the landlord guesses and the tenant objects, or the other way round.",
+          "A check-in report with the existing marks circled, sent to the other side on the day, removes the guess. It works for whoever makes it: a landlord protecting the property, or a tenant protecting the deposit."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Room by room at move-in",
+          "p": "A section per room. Shoot the overview, then every existing mark, stain and chip, and circle it so it can be found again."
+        },
+        {
+          "h3": "Send it to the other side the same day",
+          "p": "Share the PDF with the tenant or landlord straight away. A report both sides received on day one is hard to dispute."
+        },
+        {
+          "h3": "Repeat at move-out",
+          "p": "Duplicate the check-in report and rephotograph each room from the same spot. New damage stands out next to the old."
+        }
+      ],
+      "list": {
+        "h2": "What a check-in inventory should photograph",
+        "intro": "Most disputes are about the same handful of things.",
+        "items": [
+          "Walls and ceilings: marks, holes, scuffs and any signs of damp.",
+          "Floors and carpets: stains, burns, wear in doorways.",
+          "Kitchen: worktops, hob, oven inside, fridge seals, cupboard doors.",
+          "Bathroom: sealant, grout, limescale, the condition of the toilet and bath.",
+          "Windows and doors: cracked glass, broken locks and handles.",
+          "Meter readings and smoke alarms, with the photo as the record."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can tenants use it, not only landlords?",
+          "a": "Yes. A tenant who photographs the place at move-in and emails the report to the landlord has the same protection a letting agent does."
+        },
+        {
+          "q": "Does the report show the property address?",
+          "a": "Yes. Add the address in a tap and the report can carry a map of the location too."
+        },
+        {
+          "q": "Is this a full inventory system for letting agents?",
+          "a": "No. There are no templates, signatures or tenant portals. It is the fastest way to a clear, dated photo record — which is the part a dispute turns on."
+        }
+      ],
+      "related": [
+        "airbnb-damage-claim-photos",
+        "damp-and-mould-report",
+        "snagging-list-app"
+      ]
+    },
+    {
+      "slug": "insurance-damage-report",
+      "ct": "u-damage",
+      "shot": "markup",
+      "title": "Damage report app for insurance claims — Provaro",
+      "description": "Document water, storm, fire or impact damage with marked-up photos in a dated PDF the insurer can read. Made on site, offline, in minutes.",
+      "card": "Storm, leak or impact damage in one dated PDF the insurer can read.",
+      "eyebrow": "Damage reports",
+      "h1": [
+        "Photograph the damage",
+        "before anything gets cleared up."
+      ],
+      "lede": "An insurer, a loss adjuster or a landlord wants to see what happened before the repair starts. A damage report with the cause and the extent circled on the photos gives them that in one file.",
+      "problem": {
+        "h2": "The evidence disappears the moment the repair begins",
+        "p": [
+          "The ceiling comes down, the wet plaster goes in a skip, the broken tiles are swept up. Once the make-safe is done, the only record of the damage is whatever got photographed — and how clearly.",
+          "Forty unlabelled photos in an email slow a claim down. A short, ordered report — where it came from, what it reached, what had to be removed — lets the person on the other end understand the claim without phoning you."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Start with the cause",
+          "p": "The burst pipe, the missing tiles, the failed seal. Circle it, caption it, and it becomes page one of the report."
+        },
+        {
+          "h3": "Then the extent",
+          "p": "Work outward room by room. Arrows show how far the water ran; a text callout notes the depth or the damp reading you took."
+        },
+        {
+          "h3": "Then the make-safe",
+          "p": "Photograph what you did to stop it getting worse. Send the PDF to the customer, who forwards it to their insurer."
+        }
+      ],
+      "list": {
+        "h2": "What an insurer usually wants to see",
+        "intro": "Not legal advice — just what makes a claim easy to follow.",
+        "items": [
+          "The cause of the damage, close up, before it is repaired.",
+          "The extent: every affected room, wall, ceiling and floor.",
+          "Damaged belongings or fittings, with something in shot for scale.",
+          "Any temporary repair or make-safe work, and why it was needed.",
+          "The address and date on the report, so it belongs to one event."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can homeowners use it for their own claim?",
+          "a": "Yes. The free version makes, marks up and exports the whole report."
+        },
+        {
+          "q": "Does the report include a location?",
+          "a": "If you add the job address, the report can carry a map of where the damage is."
+        },
+        {
+          "q": "Are my original photos changed by the mark-up?",
+          "a": "No. Arrows and circles are drawn on top for the PDF; the original photo stays exactly as the camera saved it."
+        }
+      ],
+      "related": [
+        "damp-and-mould-report",
+        "roof-inspection-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "hidden-work-photo-documentation",
+      "ct": "u-hidden-work",
+      "shot": "markup",
+      "title": "Photos of hidden work before it’s covered — Provaro",
+      "description": "Document pipes, wiring, insulation and waterproofing before the plaster or floor goes on. A dated PDF that proves what is behind the wall.",
+      "card": "Pipes, cables and membranes photographed before the plaster goes on.",
+      "eyebrow": "Before it is covered",
+      "h1": [
+        "Once the plaster is on,",
+        "the photo is all there is."
+      ],
+      "lede": "Pipework, cable runs, insulation, waterproofing, fixings: the most important work on a job is the work nobody will see again. Photograph it before it disappears, and hand the customer a report that shows what is behind the wall.",
+      "problem": {
+        "h2": "Six months on, you are arguing from memory",
+        "p": [
+          "A leak appears and someone asks whether the joint was done properly. A socket fails and someone asks how the cable was run. Without a record, the only way to answer is to open the wall.",
+          "A dated photo report taken the day before the boards went up answers the question for you. It also tells the next tradesperson where the pipe runs before they drill through it."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Shoot it the moment it is finished",
+          "p": "Before the plasterer arrives, before the screed goes down. Wide shots to show where, close-ups to show how."
+        },
+        {
+          "h3": "Mark what matters",
+          "p": "Arrows along the cable run, a circle on the joint, a text callout with the depth or the pipe size. Measure against something fixed in the room."
+        },
+        {
+          "h3": "Hand it over with the job",
+          "p": "Send the report to the customer at the end of the day. It sits in their phone the next time anyone wonders what is in that wall."
+        }
+      ],
+      "list": {
+        "h2": "Work worth photographing before it is covered",
+        "intro": "If it will be behind a board, under a floor or inside a wall, it belongs in the report.",
+        "items": [
+          "Water and heating pipes, joints and isolation valves.",
+          "Cable runs, back boxes, junction boxes and safe zones.",
+          "Underfloor heating loops before the screed.",
+          "Waterproofing and tanking in wet rooms and showers.",
+          "Insulation, vapour barriers and fire stopping.",
+          "Structural fixings, lintels and steel before boarding."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Who is this for?",
+          "a": "Plumbers, electricians, heating engineers, builders, wet-room installers and anyone whose best work ends up out of sight."
+        },
+        {
+          "q": "Can I add the photos to the same report as the finished job?",
+          "a": "Yes. Put the first-fix photos in one section and the finished room in another, so one report tells the whole story."
+        },
+        {
+          "q": "Does it work in a building with no signal?",
+          "a": "Yes. Everything runs on the phone; nothing waits on an upload."
+        }
+      ],
+      "related": [
+        "construction-progress-report",
+        "before-and-after-photo-report",
+        "solar-installation-photo-report"
+      ]
+    },
+    {
+      "slug": "construction-progress-report",
+      "ct": "u-progress",
+      "shot": "report-library",
+      "title": "Construction progress report app with photos — Provaro",
+      "description": "Send clients a photo progress report each day or week: what got done and what is next, with your name on every page. Works offline.",
+      "card": "A daily or weekly photo update, so the client never has to ring and ask.",
+      "eyebrow": "Progress reports",
+      "h1": [
+        "Answer “how is it going?”",
+        "before they ask."
+      ],
+      "lede": "A client who is paying for a renovation wants to see it happen, especially when they are not there. A short photo report at the end of the day or the week does that, and it takes you less time than the phone call it replaces.",
+      "problem": {
+        "h2": "Silence makes clients nervous",
+        "p": [
+          "When the client works all day and you are on their site, they come home to dust and no idea what they are paying for. The worry turns into calls, texts and unannounced visits.",
+          "A regular report changes the relationship. The client sees progress, sees care, and has something to show their partner — and you have a dated record of the job, stage by stage."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "One report per visit or week",
+          "p": "Duplicate last week’s report as a template and the address, cover and layout are already in place."
+        },
+        {
+          "h3": "Shoot what changed",
+          "p": "The new wall, the first fix, the delivery that arrived. A caption each, saved phrases for the ones you write every time."
+        },
+        {
+          "h3": "Send it as you lock up",
+          "p": "A grid layout keeps a busy day to a page or two. Send it on WhatsApp before you drive home."
+        }
+      ],
+      "list": {
+        "h2": "What to put in a progress update",
+        "intro": "Short is fine. Regular matters more than long.",
+        "items": [
+          "What was done today, with one photo per task.",
+          "Anything you found that changes the plan — photographed, not just mentioned.",
+          "Deliveries and materials on site.",
+          "What happens next, and when you are back.",
+          "Work that will be covered next, photographed before it is."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can I reuse a report as a template?",
+          "a": "Yes. Duplicate a report and keep the customer, address and layout, then fill in the new photos."
+        },
+        {
+          "q": "Can I find old progress reports for a job?",
+          "a": "The report library is searchable by address and title, and you can sort and archive jobs."
+        },
+        {
+          "q": "Can I start on the phone and finish on the iPad?",
+          "a": "With Pro, reports sync through your own iCloud between your iPhone and iPad."
+        }
+      ],
+      "related": [
+        "hidden-work-photo-documentation",
+        "change-order-photos",
+        "punch-list-app"
+      ]
+    },
+    {
+      "slug": "service-report-app",
+      "ct": "u-service",
+      "shot": "document-preview",
+      "title": "Service report app with photos — Provaro",
+      "description": "End every service or maintenance visit with a branded photo report: what you checked, found and did. Sent before you leave. No subscription.",
+      "card": "What you checked, what you found and what you did — sent before you drive off.",
+      "eyebrow": "Service reports",
+      "h1": [
+        "The visit took an hour.",
+        "The report takes a minute."
+      ],
+      "lede": "Boiler services, HVAC maintenance, pest control rounds, gutter clears, alarm checks: the customer was not there to see the work. A service report with photos shows them what they paid for.",
+      "problem": {
+        "h2": "An invoice says what it cost. It does not say what you did.",
+        "p": [
+          "For recurring and maintenance work the customer often is not home. All they see is a bill, and over time a bill with nothing behind it starts to look like money for nothing.",
+          "A service report — the parts you checked, the wear you found, the part you replaced — makes the visit visible. It also gives you a history the next time you are called to the same address."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Photograph as you work",
+          "p": "Stay in the camera and shoot each step of the service. Saved phrases fill the routine captions."
+        },
+        {
+          "h3": "Mark what needs attention",
+          "p": "Circle the corroded fitting or the worn belt so the customer sees why you are recommending it."
+        },
+        {
+          "h3": "Send it before you drive off",
+          "p": "The PDF goes to the customer, the landlord or the facilities manager, the way they already talk to you."
+        }
+      ],
+      "list": {
+        "h2": "What a good service report shows",
+        "intro": "Enough that the customer could explain the visit to someone else.",
+        "items": [
+          "The equipment as you found it, with the model plate photographed.",
+          "Each check you made, one photo and one line.",
+          "Anything worn, damaged or close to failing, circled.",
+          "Parts replaced: the old one next to the new one.",
+          "A recommendation, if there is one, with the photo that justifies it."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Which services is this used for?",
+          "a": "Boiler and heat-pump servicing, HVAC maintenance, pest control, gutter and roof clearing, alarm and fire-equipment checks, pool servicing, appliance repair and facilities rounds."
+        },
+        {
+          "q": "Can I find the last report for the same address?",
+          "a": "Yes. Search the report library by address to see what you did last time."
+        },
+        {
+          "q": "Is there a monthly fee?",
+          "a": "No. Reports are free to make and send. {pro} once adds your branding and iCloud sync."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "cleaning-report",
+        "roof-inspection-report"
+      ]
+    },
+    {
+      "slug": "change-order-photos",
+      "ct": "u-change-order",
+      "shot": "markup",
+      "title": "Change order photos: show what you found — Provaro",
+      "description": "When the job finds something the quote did not cover, photograph it, mark it up and send it the same hour. Variations backed by a photo.",
+      "card": "The rot behind the tiles, photographed and sent before you quote the extra.",
+      "eyebrow": "Change orders and variations",
+      "h1": [
+        "The quote said one thing.",
+        "The wall said another."
+      ],
+      "lede": "Rotten joists under the floor, an old cable that has to go, a pipe in the wrong place. When the job finds something the quote did not cover, the customer needs to see it before they will agree to pay for it.",
+      "problem": {
+        "h2": "Extras are only a fight when they are explained weeks later",
+        "p": [
+          "You know the variation is fair. But by the time it appears on the final invoice, the floor is back down and the customer only has your word for what was underneath.",
+          "Photograph it the moment you find it, circle the problem, caption it in your own words and send it the same hour. The conversation is then about the photo, not about who remembers what."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Stop and photograph it",
+          "p": "Before you fix anything, shoot what you found, wide and close. Something in shot for scale."
+        },
+        {
+          "h3": "Explain it on the photo",
+          "p": "Arrows on the rot, a callout with the measurement, a caption that says what needs doing."
+        },
+        {
+          "h3": "Send it before you carry on",
+          "p": "The customer agrees with the photo in front of them. Keep the report; it is the record if the bill is questioned."
+        }
+      ],
+      "list": {
+        "h2": "What a variation report should make clear",
+        "intro": "The customer should be able to agree without coming to look.",
+        "items": [
+          "What you found, photographed before any work on it.",
+          "Why it matters, in one plain sentence.",
+          "What it means for the job: extra work, a different part, more time.",
+          "The original quoted work, for comparison, if it helps.",
+          "The date, so the extra belongs to the day it was found."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Does Provaro make the change order with prices?",
+          "a": "No. It makes the photo evidence. Send the report with your quote for the extra work, or put the price in a caption."
+        },
+        {
+          "q": "Can I add it to the job report I am already making?",
+          "a": "Yes. Add a section to the same report, or make a separate one just for the variation."
+        },
+        {
+          "q": "Does it work without signal, under a floor?",
+          "a": "Yes. Send it when you are back up in range."
+        }
+      ],
+      "related": [
+        "site-survey-report",
+        "construction-progress-report",
+        "hidden-work-photo-documentation"
+      ]
+    },
+    {
+      "slug": "site-survey-report",
+      "ct": "u-survey",
+      "shot": "report-editor",
+      "title": "Site survey report app for quotes — Provaro",
+      "description": "Turn a quoting visit into a photo survey the customer can read: what you saw, what needs doing and why. Send it with your quote.",
+      "card": "Turn a quoting visit into a survey the customer reads next to your price.",
+      "eyebrow": "Site surveys and quotes",
+      "h1": [
+        "Two firms quote.",
+        "One shows its work."
+      ],
+      "lede": "Most quotes are a number in an email. Send yours with a short photo survey of what you saw on the visit — the problem, circled, with the reason it needs doing — and the comparison stops being about price.",
+      "problem": {
+        "h2": "Customers cannot compare what they cannot see",
+        "p": [
+          "Three quotes arrive and they all say “replace roof valley” or “rewire kitchen”. The customer picks on price because nothing else tells the quotes apart.",
+          "A survey report shows that you looked properly. It explains the work in pictures, it answers the questions they were going to ring and ask, and it carries your name every time they forward it to a partner."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Photograph the visit",
+          "p": "Shoot what you are quoting to fix, in the order you would explain it at the door."
+        },
+        {
+          "h3": "Explain each photo",
+          "p": "Circle the problem and caption it with what you would do. Saved phrases keep it quick."
+        },
+        {
+          "h3": "Send it with the quote",
+          "p": "Attach the PDF to the email or WhatsApp with your price. It arrives while they still remember your visit."
+        }
+      ],
+      "list": {
+        "h2": "What a quoting survey should cover",
+        "intro": "Enough to understand the job, not a technical report.",
+        "items": [
+          "The current state, room by room or elevation by elevation.",
+          "Each problem you are quoting for, circled.",
+          "Measurements and access issues noted on the photo.",
+          "Options, if you are offering more than one.",
+          "Your company details on every page, so the PDF sells when it is forwarded."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Does Provaro write the quote?",
+          "a": "No. It makes the photo survey that goes with your quote."
+        },
+        {
+          "q": "Will the PDF be too big for email?",
+          "a": "The app shows the exact file size before you send. A few pages are typically a few hundred kilobytes."
+        },
+        {
+          "q": "Can I reuse the survey when I win the job?",
+          "a": "Duplicate it as the start of the job report, and the before photos are already there."
+        }
+      ],
+      "related": [
+        "change-order-photos",
+        "roof-inspection-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "roof-inspection-report",
+      "ct": "u-roof",
+      "shot": "markup",
+      "title": "Roof inspection report app — Provaro",
+      "description": "Show the homeowner what you saw on the roof — slipped tiles, failed flashing, blocked gutters — circled on the photo in a branded PDF.",
+      "card": "Show the homeowner what is on the roof they cannot climb onto.",
+      "eyebrow": "Roof inspections",
+      "h1": [
+        "They cannot climb up.",
+        "So bring the roof down to them."
+      ],
+      "lede": "A homeowner has never seen their own roof. A report with the slipped tile, the cracked flashing and the moss in the valley circled on the photo is the only way they will understand what you are recommending.",
+      "problem": {
+        "h2": "Roofing has a trust problem, and a photo solves it",
+        "p": [
+          "Everyone has heard about the roofer who found an expensive problem nobody could check. Honest roofers pay for that story every time they quote.",
+          "A photo report from the roof, with the problem marked and captioned, shows the customer exactly what you saw. It also protects you later, when someone asks what condition the roof was in before the storm."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Shoot it from up there",
+          "p": "Every elevation, then the details: ridge, valleys, flashings, chimney, gutters. Import drone shots from the camera roll too."
+        },
+        {
+          "h3": "Circle what needs doing",
+          "p": "Arrows on slipped tiles, circles on cracked mortar, a text callout on the soft spot."
+        },
+        {
+          "h3": "Hand it over at ground level",
+          "p": "Show the PDF on your phone at the door, then send it so they have it when they decide."
+        }
+      ],
+      "list": {
+        "h2": "What a roof inspection report should show",
+        "intro": "Each problem the homeowner is being asked to pay for.",
+        "items": [
+          "An overview of each roof elevation.",
+          "Slipped, cracked or missing tiles and slates.",
+          "Flashing, lead work and chimney pointing.",
+          "Valleys, gutters and downpipes, blocked or damaged.",
+          "Signs of water getting in, from the loft side if you can reach it.",
+          "After the repair: the same spots, put right."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can I use drone photos?",
+          "a": "Yes. Import any photos from the camera roll into the report and mark them up like the rest."
+        },
+        {
+          "q": "Does it help with storm-damage insurance claims?",
+          "a": "A dated report of the damage, before repairs, is the kind of record an insurer asks for."
+        },
+        {
+          "q": "Does it work on a roof with no signal?",
+          "a": "Yes. Everything runs on the phone."
+        }
+      ],
+      "related": [
+        "insurance-damage-report",
+        "site-survey-report",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "damp-and-mould-report",
+      "ct": "u-damp",
+      "shot": "markup",
+      "title": "Damp and mould report app with photos — Provaro",
+      "description": "Record damp, condensation and mould with marked-up photos and readings in a dated PDF. For damp specialists, landlords and tenants.",
+      "card": "Damp patches, readings and causes in one dated report for landlord or tenant.",
+      "eyebrow": "Damp and mould",
+      "h1": [
+        "Where it is, how bad it is,",
+        "and what is causing it."
+      ],
+      "lede": "Damp and mould cases turn on evidence: where the problem is, how far it has spread, what the readings were and what is causing it. A photo report with all of that, dated, is the document everyone in the conversation needs.",
+      "problem": {
+        "h2": "Mould is easy to deny when nobody wrote it down",
+        "p": [
+          "Landlords, tenants, housing providers and contractors all need to agree on the same facts: whether there is damp, how serious it is and whose job it is to fix. Without a record, the case stalls.",
+          "A dated report with the affected areas circled, readings written on the photo and the likely cause shown makes the situation hard to dispute — and the follow-up report shows whether the fix worked."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Survey room by room",
+          "p": "Photograph every affected wall, ceiling and window reveal, and the surroundings that explain it."
+        },
+        {
+          "h3": "Write the readings on the photo",
+          "p": "A text callout with the moisture reading where you took it, a circle around the extent of the mould."
+        },
+        {
+          "h3": "Send it to everyone involved",
+          "p": "The landlord, the tenant, the housing officer. Repeat after the treatment and compare."
+        }
+      ],
+      "list": {
+        "h2": "What a damp survey should record",
+        "intro": "Enough that someone else could act on it without visiting.",
+        "items": [
+          "Every affected area, wide and close, with the extent marked.",
+          "Moisture meter readings, written where they were taken.",
+          "Likely causes: failed gutters, bridged damp course, blocked vents, leaks.",
+          "Ventilation: extractor fans, trickle vents, window condition.",
+          "Damage to belongings or decoration.",
+          "A follow-up report after treatment, from the same spots."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can tenants document damp for their landlord?",
+          "a": "Yes. The free version makes the whole report, and a dated PDF sent to the landlord is a clear record that the problem was reported."
+        },
+        {
+          "q": "Can I add moisture readings?",
+          "a": "Add them as text callouts on the photo or in the caption."
+        },
+        {
+          "q": "Can I compare before and after treatment?",
+          "a": "Duplicate the report and rephotograph each area after treatment; the two-up layout puts them side by side."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "insurance-damage-report",
+        "service-report-app"
+      ]
+    },
+    {
+      "slug": "cleaning-report",
+      "ct": "u-cleaning",
+      "shot": "document-preview",
+      "title": "Cleaning report app: before and after proof — Provaro",
+      "description": "Give every client proof of the clean: before and after photos in a branded PDF, sent as you leave. End-of-tenancy, office and deep cleans.",
+      "card": "Proof of the clean, before and after, for clients who were not there to see it.",
+      "eyebrow": "Cleaning reports",
+      "h1": [
+        "Clean is invisible.",
+        "Before and after is not."
+      ],
+      "lede": "Most cleaning clients are not there when you work. A report with before-and-after photos, room by room, shows them what they paid for — and settles any complaint before it is made.",
+      "problem": {
+        "h2": "A clean room looks like nothing happened",
+        "p": [
+          "The client comes home to a tidy flat and has no idea it took four hours. When something is missed, the complaint is about the whole job, and you have no way to show what you did.",
+          "A short photo report fixes both. It shows the effort, and if a landlord or an agent questions an end-of-tenancy clean, the report is your record of the state you left it in."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Shoot the before on arrival",
+          "p": "Two minutes, room by room, without leaving the camera."
+        },
+        {
+          "h3": "Shoot the after from the same spot",
+          "p": "Match the angle. Circle the details that make the difference: the oven, the grout, the limescale."
+        },
+        {
+          "h3": "Send it as you lock up",
+          "p": "Two-up layout, before next to after. The client has it before you reach the next job."
+        }
+      ],
+      "list": {
+        "h2": "The shots that sell a clean",
+        "intro": "Pick the places where the difference is biggest.",
+        "items": [
+          "Oven, hob and extractor — the classic before and after.",
+          "Bathroom: limescale on taps and glass, grout, the toilet.",
+          "Kitchen surfaces, sink and inside the fridge.",
+          "Floors, skirting and behind furniture.",
+          "Windows and frames.",
+          "For end-of-tenancy: every room as you leave it, for the agent."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Which cleaning jobs is this for?",
+          "a": "End-of-tenancy and move-out cleans, holiday-let turnovers, commercial and office cleaning, deep cleans, carpet and upholstery cleaning, window cleaning and pressure washing."
+        },
+        {
+          "q": "Can I put my logo on the report?",
+          "a": "Yes, with Pro: {pro} once, no subscription. Logo and company name at the top of each page, contact details and review link at the foot."
+        },
+        {
+          "q": "Can a team share it?",
+          "a": "Reports sync through one person’s iCloud across their own devices. There is no team account."
+        }
+      ],
+      "related": [
+        "before-and-after-photo-report",
+        "airbnb-damage-claim-photos",
+        "rental-inspection-report"
+      ]
+    },
+    {
+      "slug": "airbnb-damage-claim-photos",
+      "ct": "u-holiday-let",
+      "shot": "report-editor",
+      "title": "Airbnb and holiday let damage photos — Provaro",
+      "description": "Photograph your short-term rental before and after each guest, circle any damage and keep a dated PDF to back up a damage claim.",
+      "card": "A dated condition report per guest, ready if you need to claim for damage.",
+      "eyebrow": "Holiday lets and short-term rentals",
+      "h1": [
+        "Before the guest,",
+        "after the guest, on record."
+      ],
+      "lede": "When a guest leaves damage behind, the platform asks for proof: what it looked like before, what it looks like now. A dated condition report from each turnover gives you both.",
+      "problem": {
+        "h2": "A damage claim without a “before” is a claim you lose",
+        "p": [
+          "Hosts usually notice the stain, the broken lamp or the burnt pan when the cleaner sends a blurry photo. Without a picture of the same spot before the stay, it is your word against the guest’s.",
+          "A short condition report at each turnover — the same rooms, from the same spots — makes the comparison obvious and gives you a clean, dated document to attach to the claim."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Make a template once",
+          "p": "Shoot every room as it should be and keep that report. Duplicate it at each turnover."
+        },
+        {
+          "h3": "Photograph the turnover",
+          "p": "You or your cleaner shoots the same views after check-out. Anything broken or stained gets circled."
+        },
+        {
+          "h3": "Keep or send the PDF",
+          "p": "File it under the address, and attach it to the claim if you need it."
+        }
+      ],
+      "list": {
+        "h2": "What to photograph at every turnover",
+        "intro": "The things guests break, stain or take.",
+        "items": [
+          "Sofas, mattresses and bedding — stains are the most common claim.",
+          "Walls and floors in the living areas.",
+          "Kitchen: pans, appliances, worktops.",
+          "Bathroom: towels, fittings, glass.",
+          "Electronics and anything portable: TVs, remotes, speakers, lamps.",
+          "Outdoor furniture, hot tubs and barbecues."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is Provaro connected to Airbnb or Vrbo?",
+          "a": "No. It makes the photo report; you attach the PDF or the photos to the claim yourself."
+        },
+        {
+          "q": "Can my cleaner make the reports?",
+          "a": "Yes, on their own iPhone — it is free to make and send reports. They send the PDF to you."
+        },
+        {
+          "q": "Does the report show the date?",
+          "a": "Yes, and the address and a map if you add them."
+        }
+      ],
+      "related": [
+        "rental-inspection-report",
+        "cleaning-report",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "solar-installation-photo-report",
+      "ct": "u-solar",
+      "shot": "report-editor",
+      "title": "Solar panel installation photo report — Provaro",
+      "description": "Document every solar PV install — roof fixings, cable runs, inverter, battery and labels — in a branded PDF handed over on completion.",
+      "card": "Fixings, cable runs, inverter and labels documented at handover.",
+      "eyebrow": "Solar PV installers",
+      "h1": [
+        "Under the panels is work",
+        "nobody will see again."
+      ],
+      "lede": "Roof hooks, flashings, cable entries, isolators, the inverter and the battery: a solar installation hides most of its quality. A photo report on completion shows the customer — and anyone who looks later — how it was done.",
+      "problem": {
+        "h2": "The customer sees panels. The quality is everywhere else.",
+        "p": [
+          "Once the array is on, the fixings and the roof penetrations are hidden for twenty years. If a leak or a fault appears, the first question is how it was installed.",
+          "A dated handover report answers it. It also gives the customer something better than a stack of certificates: their own system, explained in photos, with your name on it when the neighbours ask."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Photograph the roof before the panels",
+          "p": "Hooks, rails, flashings and cable entries, while you can still see them."
+        },
+        {
+          "h3": "Then the electrics",
+          "p": "Isolators, the inverter, the battery, the consumer unit and the labels. Circle what the customer needs to find."
+        },
+        {
+          "h3": "Hand it over on completion",
+          "p": "Send the PDF with your paperwork, so the customer has the whole job in one document."
+        }
+      ],
+      "list": {
+        "h2": "What a solar handover report should show",
+        "intro": "Everything that will be hidden, and everything the owner needs to find.",
+        "items": [
+          "Roof fixings, rails and flashings before the panels go on.",
+          "Cable routes and roof or wall entries.",
+          "The finished array from the ground and, if you can, from above.",
+          "Inverter, battery and isolators, with model plates.",
+          "Labels and the location of the isolation points.",
+          "The generation meter reading on the day of commissioning."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Does it replace the paperwork my scheme requires?",
+          "a": "No. It is the photo record that sits next to your certificates and commissioning documents."
+        },
+        {
+          "q": "Can I import photos from a drone or another phone?",
+          "a": "Yes. Pull in any photos from the camera roll and mark them up."
+        },
+        {
+          "q": "Does it work on a roof with no signal?",
+          "a": "Yes. Everything runs on the phone."
+        }
+      ],
+      "related": [
+        "ev-charger-installation-photos",
+        "hidden-work-photo-documentation",
+        "roof-inspection-report"
+      ]
+    },
+    {
+      "slug": "ev-charger-installation-photos",
+      "ct": "u-ev-charger",
+      "shot": "markup",
+      "title": "EV charger installation photo report — Provaro",
+      "description": "Photograph every EV charger install — supply, cable route, protection and the finished unit — in a branded PDF the customer keeps.",
+      "card": "Supply, cable route, protection and the finished unit, in one PDF per install.",
+      "eyebrow": "EV charger installers",
+      "h1": [
+        "Every install photographed.",
+        "Every customer gets the proof."
+      ],
+      "lede": "Charge-point installs are short jobs with a lot hidden in them: the supply, the earthing, the cable route through the house. A photo report per install shows the customer what was done and keeps your own record of every one.",
+      "problem": {
+        "h2": "Short jobs are easy to forget, and easy to question",
+        "p": [
+          "Ten installs a week blur together. When a customer calls about a trip or a manufacturer asks for evidence, you need the photos from that one house, not a camera roll of a hundred driveways.",
+          "One report per install, filed by address, keeps every job findable — and the customer gets a document that makes a five-hour job look as careful as it was."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Shoot the supply first",
+          "p": "The consumer unit and the meter before you start, then the protection you added."
+        },
+        {
+          "h3": "Follow the cable route",
+          "p": "Every wall entry, clip run and junction, before anything is boxed in. Arrows show the route."
+        },
+        {
+          "h3": "Finish with the charger",
+          "p": "The mounted unit, the labels and the car charging. Send the PDF before you leave the driveway."
+        }
+      ],
+      "list": {
+        "h2": "What a charger install report should contain",
+        "intro": "The photos that answer the questions that come later.",
+        "items": [
+          "Consumer unit and meter before and after.",
+          "Protective devices and earthing arrangement.",
+          "The full cable route, entries and fixings.",
+          "The mounted charger, with the serial plate.",
+          "Labels and isolation points.",
+          "The car on charge, as proof of commissioning."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Does it replace my certificate or a manufacturer’s photo requirements?",
+          "a": "No. It is your own photo record, which you can use to meet them and to hand to the customer."
+        },
+        {
+          "q": "Can I find an install months later?",
+          "a": "Search the report library by address."
+        },
+        {
+          "q": "Is there a per-user or per-install fee?",
+          "a": "No. Free to make and send; {pro} once for your branding and iCloud sync."
+        }
+      ],
+      "related": [
+        "solar-installation-photo-report",
+        "hidden-work-photo-documentation",
+        "service-report-app"
+      ]
+    }
+  ]
+}
