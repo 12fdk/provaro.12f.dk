@@ -511,6 +511,9 @@ def localise_ld(data, lang, store):
             free = offer["price"] in ("0", "0.00", 0)
             offer["price"] = "0" if free else ("%g" % store["proAmount"])
             offer["priceCurrency"] = store["currency"]
+    elif data.get("@type") == "WebSite":
+        data["url"] = SITE + lang["dirname"] + "/"
+        data["inLanguage"] = lang["tag"]
     elif data.get("@type") == "FAQPage":
         data["inLanguage"] = lang["tag"]
     elif data.get("@type") == "HowTo":

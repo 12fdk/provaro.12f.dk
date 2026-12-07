@@ -4,7 +4,7 @@
     "note": "Keys are the English source from i18n/en.json. Markup, {pro} and the data-price spans are structural — translate around them, never through them. Regenerate the pages with tools/build-i18n.py."
   },
   "units": {
-    "Job photo report app for trades — Provaro": "Dokumentacja fotograficzna i raport z budowy — Provaro",
+    "Provaro — job photo report app for trades": "Provaro — dokumentacja fotograficzna i raport z budowy",
     "Provaro turns job photos into a branded PDF on site, in under a minute — so you can prove what you did six months later. Works offline. Pay once.": "Provaro zamienia zdjęcia z budowy w PDF z Twoim nagłówkiem, na miejscu i w mniej niż minutę — żebyś za pół roku wciąż udowodnił, co zrobiłeś.",
     "Marked-up photos in a branded PDF, made on site, in under a minute. One payment. No subscription. No account. Works with no signal.": "Zdjęcia z zaznaczeniami w PDF-ie z Twoim logo, zrobionym na miejscu, w mniej niż minutę. Jedna płatność. Bez abonamentu. Bez konta. Działa bez zasięgu.",
     "Marked-up photos in a branded PDF, made on site, in under a minute. One payment. No subscription.": "Zdjęcia z zaznaczeniami w PDF-ie z Twoim logo, zrobionym na miejscu, w mniej niż minutę. Jedna płatność. Bez abonamentu.",
