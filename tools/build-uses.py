@@ -287,6 +287,8 @@ def use_page(pg, p, langs):
             <p>{esc(pg.fill(f['a']))}</p>
           </details>""" for f in p["faq"])
     related = "\n".join(card(pg, r) for r in p["related"])
+    # A trade page lists its jobs here, under its own heading.
+    rh = p.get("related_head", {"eyebrow": ui["related_eyebrow"], "h2": ui["related_h2"]})
     # The PDF itself is drawn by tools/build-templates.py from the same block.
     t = p.get("template")
     template = "" if not t else f"""
@@ -345,7 +347,7 @@ def use_page(pg, p, langs):
 
     <section class="section uses-related">
       <div class="wrap">
-        <div class="head"><span class="eyebrow">{esc(ui['related_eyebrow'])}</span><h2>{esc(ui['related_h2'])}</h2></div>
+        <div class="head"><span class="eyebrow">{esc(rh['eyebrow'])}</span><h2>{esc(rh['h2'])}</h2></div>
         <div class="uses-grid">
 {related}
         </div>
