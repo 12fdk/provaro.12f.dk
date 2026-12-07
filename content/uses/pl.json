@@ -310,6 +310,68 @@
           "Na zewnątrz: uszkodzona elewacja, zapchane rynny, niedokończone chodniki i ogrodzenia."
         ]
       },
+      "template": {
+        "file": "wzor-protokolu-odbioru-usterki",
+        "h2": "Darmowy wzór protokołu odbioru z listą usterek (PDF)",
+        "intro": "Pusta lista usterek na odbiór: dane inwestycji, numerowane wiersze na każdą usterkę z miejscem, terminem usunięcia i polem do zaznaczenia, gdy zostanie usunięta, oraz oba podpisy. Wydrukuj i wypełnij ręcznie. Za darmo, bez rejestracji.",
+        "link": "Pobierz wzór protokołu odbioru (PDF)",
+        "fine": "Lista kontrolna, a nie umowa ani porada prawna. Co odbiór oznacza dla płatności i gwarancji, zależy od umowy i obowiązujących przepisów.",
+        "form": {
+          "title": "Protokół odbioru – lista usterek",
+          "subtitle": "Usterki stwierdzone przy odbiorze",
+          "fields": [
+            "Inwestycja",
+            "Adres",
+            "Zamawiający",
+            "Wykonawca",
+            "Data odbioru",
+            "Obecni"
+          ],
+          "columns": [
+            {
+              "h": "Nr",
+              "w": 10
+            },
+            {
+              "h": "Pomieszczenie / miejsce",
+              "w": 40
+            },
+            {
+              "h": "Usterka",
+              "w": 0
+            },
+            {
+              "h": "Nr zdjęcia",
+              "w": 16
+            },
+            {
+              "h": "Termin",
+              "w": 20
+            },
+            {
+              "h": "Usunięta",
+              "w": 13,
+              "box": true
+            }
+          ],
+          "rows": 24,
+          "choices": {
+            "h": "Wynik",
+            "options": [
+              "Odebrano bez usterek",
+              "Odebrano, usterki powyżej do usunięcia",
+              "Nie odebrano"
+            ]
+          },
+          "notes": "Inne uwagi",
+          "signatures": [
+            "Zamawiający",
+            "Wykonawca"
+          ],
+          "sign": "Data i podpis",
+          "footer": "Darmowy wzór z provaro.12f.dk. W aplikacji Provaro zrobisz tę samą listę ze zdjęciami jako PDF na iPhonie i iPadzie."
+        }
+      },
       "faq": [
         {
           "q": "Czy właściciel może jej użyć przy odbiorze mieszkania od dewelopera?",
@@ -442,6 +504,122 @@
           "Liczniki i czujniki dymu: zdjęcie każdego stanu licznika w dniu wprowadzki."
         ]
       },
+      "template": {
+        "file": "wzor-protokolu-przy-wprowadzce",
+        "h2": "Darmowy wzór protokołu zdawczo-odbiorczego przy wprowadzce (PDF)",
+        "intro": "Pusty protokół do wydrukowania i wypełnienia ręcznie przy odbiorze mieszkania: pokój po pokoju, stany liczników, klucze i miejsce na oba podpisy. Za darmo, bez rejestracji i bez e-maila.",
+        "link": "Pobierz wzór protokołu przy wprowadzce (PDF)",
+        "fine": "Lista kontrolna, żeby niczego nie pominąć, a nie porada prawna. Jeśli umowa najmu lub wynajmujący przewiduje konkretny formularz, użyj go.",
+        "form": {
+          "title": "Protokół zdawczo-odbiorczy – wprowadzka",
+          "subtitle": "Stan mieszkania w dniu wprowadzenia się najemcy",
+          "fields": [
+            "Adres",
+            "Data wprowadzenia",
+            "Najemca",
+            "Wynajmujący",
+            "Obecni przy odbiorze",
+            "Otrzymane klucze (liczba)"
+          ],
+          "columns": [
+            {
+              "h": "Pomieszczenie / element",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Uszkodzenie lub uwaga",
+              "w": 0
+            },
+            {
+              "h": "Nr zdjęcia",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Przedpokój",
+              "items": [
+                "Drzwi wejściowe i zamek",
+                "Ściany i sufit",
+                "Podłoga",
+                "Włączniki i gniazdka"
+              ]
+            },
+            {
+              "name": "Pokój dzienny",
+              "items": [
+                "Ściany i sufit",
+                "Podłoga",
+                "Okna i parapety",
+                "Grzejniki",
+                "Włączniki i gniazdka"
+              ]
+            },
+            {
+              "name": "Sypialnia",
+              "items": [
+                "Ściany i sufit",
+                "Podłoga",
+                "Okna i parapety",
+                "Szafy",
+                "Grzejniki"
+              ]
+            },
+            {
+              "name": "Kuchnia",
+              "items": [
+                "Blat",
+                "Szafki i szuflady",
+                "Płyta i piekarnik",
+                "Lodówka i zamrażarka",
+                "Zlew i bateria",
+                "Okap"
+              ]
+            },
+            {
+              "name": "Łazienka",
+              "items": [
+                "Ściany i płytki",
+                "Podłoga",
+                "WC",
+                "Umywalka i bateria",
+                "Prysznic lub wanna",
+                "Silikon i fugi",
+                "Wentylator"
+              ]
+            },
+            {
+              "name": "Inne",
+              "items": [
+                "Balkon lub ogród",
+                "Piwnica lub komórka lokatorska",
+                "Czujniki dymu"
+              ]
+            },
+            {
+              "name": "Stany liczników (wpisz odczyt)",
+              "items": [
+                "Prąd",
+                "Woda",
+                "Ogrzewanie",
+                "Gaz"
+              ]
+            }
+          ],
+          "notes": "Inne uwagi",
+          "signatures": [
+            "Najemca",
+            "Wynajmujący"
+          ],
+          "sign": "Data i podpis",
+          "footer": "Darmowy wzór z provaro.12f.dk. W aplikacji Provaro zrobisz ten sam raport ze zdjęciami jako PDF na iPhonie i iPadzie."
+        }
+      },
       "faq": [
         {
           "q": "Kto powinien zrobić protokół przy wprowadzce: najemca czy wynajmujący?",
@@ -449,7 +627,7 @@
         },
         {
           "q": "Czy jest wzór protokołu zdawczo-odbiorczego?",
-          "a": "Nie ma sztywnego formularza. Raz zrób sekcję na każdy pokój, a raport stanie się twoim wzorem: zduplikuj go przy kolejnym mieszkaniu albo przy wyprowadzce."
+          "a": "Tak: darmowy wzór powyżej, pusty protokół do wydrukowania. W aplikacji nie ma sztywnego formularza. Raz zrób sekcję na każdy pokój, a raport stanie się twoim wzorem: zduplikuj go przy kolejnym mieszkaniu albo przy wyprowadzce."
         },
         {
           "q": "Czy taki protokół jest ważny prawnie?",
@@ -507,6 +685,122 @@
           "Stany liczników w dniu oddania kluczy.",
           "Same klucze, rozłożone, zanim je oddasz."
         ]
+      },
+      "template": {
+        "file": "wzor-protokolu-przy-wyprowadzce",
+        "h2": "Darmowy wzór protokołu zwrotu mieszkania (PDF)",
+        "intro": "Pusty protokół do wydrukowania i wypełnienia ręcznie przy zwrocie mieszkania: pokój po pokoju, stany liczników, zwrócone klucze i miejsce na oba podpisy. Za darmo, bez rejestracji i bez e-maila.",
+        "link": "Pobierz wzór protokołu przy wyprowadzce (PDF)",
+        "fine": "Lista kontrolna, żeby niczego nie pominąć, a nie porada prawna. To, co zostanie potrącone z kaucji, zależy od umowy najmu i obowiązujących przepisów.",
+        "form": {
+          "title": "Protokół zdawczo-odbiorczy – wyprowadzka",
+          "subtitle": "Stan mieszkania w dniu wyprowadzki najemcy",
+          "fields": [
+            "Adres",
+            "Data wyprowadzki",
+            "Najemca",
+            "Wynajmujący",
+            "Obecni przy zwrocie",
+            "Zwrócone klucze (liczba)"
+          ],
+          "columns": [
+            {
+              "h": "Pomieszczenie / element",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Nowe uszkodzenie lub uwaga",
+              "w": 0
+            },
+            {
+              "h": "Nr zdjęcia",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Przedpokój",
+              "items": [
+                "Drzwi wejściowe i zamek",
+                "Ściany i sufit",
+                "Podłoga",
+                "Włączniki i gniazdka"
+              ]
+            },
+            {
+              "name": "Pokój dzienny",
+              "items": [
+                "Ściany i sufit",
+                "Podłoga",
+                "Okna i parapety",
+                "Grzejniki",
+                "Włączniki i gniazdka"
+              ]
+            },
+            {
+              "name": "Sypialnia",
+              "items": [
+                "Ściany i sufit",
+                "Podłoga",
+                "Okna i parapety",
+                "Szafy",
+                "Grzejniki"
+              ]
+            },
+            {
+              "name": "Kuchnia",
+              "items": [
+                "Blat",
+                "Szafki i szuflady",
+                "Płyta i piekarnik, umyte",
+                "Lodówka i zamrażarka, umyte",
+                "Zlew i bateria",
+                "Okap i filtr"
+              ]
+            },
+            {
+              "name": "Łazienka",
+              "items": [
+                "Ściany i płytki",
+                "Podłoga",
+                "WC",
+                "Umywalka i bateria",
+                "Prysznic lub wanna",
+                "Silikon i fugi",
+                "Wentylator"
+              ]
+            },
+            {
+              "name": "Inne",
+              "items": [
+                "Balkon lub ogród",
+                "Piwnica lub komórka lokatorska",
+                "Czujniki dymu"
+              ]
+            },
+            {
+              "name": "Stany liczników (wpisz odczyt)",
+              "items": [
+                "Prąd",
+                "Woda",
+                "Ogrzewanie",
+                "Gaz"
+              ]
+            }
+          ],
+          "notes": "Inne uwagi i nowy adres najemcy",
+          "signatures": [
+            "Najemca",
+            "Wynajmujący"
+          ],
+          "sign": "Data i podpis",
+          "footer": "Darmowy wzór z provaro.12f.dk. W aplikacji Provaro zrobisz ten sam raport ze zdjęciami jako PDF na iPhonie i iPadzie."
+        }
       },
       "faq": [
         {
@@ -2020,6 +2314,108 @@
           "Oznakowanie, przeszklenia i listwy przyszybowe.",
           "Przepusty instalacyjne przez ściany i stropy o odporności ogniowej, otwarte, a potem uszczelnione."
         ]
+      },
+      "template": {
+        "file": "wzor-przegladu-drzwi-przeciwpozarowych",
+        "h2": "Darmowy wzór protokołu przeglądu drzwi przeciwpożarowych (PDF)",
+        "intro": "Pusta lista kontrolna, jeden arkusz na drzwi: skrzydło i ościeżnica, szczeliny, uszczelki, samozamykacz i okucia, przeszklenie, oznakowanie i ściana wokół drzwi, z polami OK i usterka oraz miejscem na pomiary. Za darmo, bez rejestracji.",
+        "link": "Pobierz wzór protokołu przeglądu (PDF)",
+        "fine": "Lista do zapisania tego, co widzisz, a nie norma przeglądu ani certyfikat. Kryteria i ewentualne zatwierdzenie należą do osoby uprawnionej i przepisów obowiązujących w budynku.",
+        "form": {
+          "title": "Przegląd drzwi przeciwpożarowych",
+          "subtitle": "Jeden arkusz na drzwi",
+          "fields": [
+            "Budynek / lokalizacja",
+            "Nr i położenie drzwi",
+            "Klasa odporności ogniowej",
+            "Producent / tabliczka",
+            "Sprawdził",
+            "Data"
+          ],
+          "columns": [
+            {
+              "h": "Punkt kontroli",
+              "w": 64
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Usterka",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Uwaga / pomiar",
+              "w": 0
+            },
+            {
+              "h": "Nr zdjęcia",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Skrzydło, ościeżnica i ściana",
+              "items": [
+                "Skrzydło nieuszkodzone, bez otworów i przeróbek",
+                "Ościeżnica zamocowana i nieuszkodzona",
+                "Tabliczka znamionowa obecna i czytelna",
+                "Szczelina między ościeżnicą a ścianą uszczelniona",
+                "Przejścia instalacyjne przy drzwiach uszczelnione"
+              ]
+            },
+            {
+              "name": "Szczeliny (wpisz pomiar)",
+              "items": [
+                "Góra",
+                "Strona zawiasów",
+                "Strona zamka",
+                "Dół"
+              ]
+            },
+            {
+              "name": "Uszczelki",
+              "items": [
+                "Uszczelki pęczniejące obecne i nieuszkodzone",
+                "Uszczelki dymoszczelne obecne, niezamalowane"
+              ]
+            },
+            {
+              "name": "Okucia",
+              "items": [
+                "Samozamykacz zamyka z pełnego otwarcia",
+                "Drzwi same się zatrzaskują",
+                "Zawiasy kompletne, śruby dokręcone",
+                "Elektrotrzymacz zwalnia (jeśli jest)",
+                "Zamknięcie antypaniczne działa (jeśli jest)"
+              ]
+            },
+            {
+              "name": "Przeszklenie i oznakowanie",
+              "items": [
+                "Szyba nieuszkodzona",
+                "Listwy przyszybowe i uszczelki kompletne",
+                "Oznakowanie drzwi ppoż. po obu stronach"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Wynik",
+            "options": [
+              "Nie stwierdzono usterek",
+              "Stwierdzono usterki, wymagana naprawa"
+            ]
+          },
+          "notes": "Wymagane działania",
+          "signatures": [
+            "Sprawdził"
+          ],
+          "sign": "Data i podpis",
+          "footer": "Darmowy wzór z provaro.12f.dk. W aplikacji Provaro zrobisz dokumentację zdjęciową każdych drzwi jako PDF na iPhonie i iPadzie."
+        }
       },
       "faq": [
         {

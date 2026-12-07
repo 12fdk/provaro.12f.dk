@@ -310,6 +310,68 @@
           "Exterior: fachada dañada, canalones atascados, caminos y vallas sin terminar."
         ]
       },
+      "template": {
+        "file": "plantilla-lista-de-repasos",
+        "h2": "Plantilla gratis de lista de repasos (PDF)",
+        "intro": "Una lista de repasos en blanco para la visita de entrega: datos de la obra, filas numeradas para cada defecto con su ubicación, una fecha límite y una casilla para marcar cuando esté reparado, y las dos firmas. Imprímela y rellénala a mano. Gratis, sin registro.",
+        "link": "Descargar la plantilla de lista de repasos (PDF)",
+        "fine": "Una lista de comprobación, no un contrato ni asesoramiento jurídico. Lo que supone la recepción para el pago y la garantía depende de tu contrato y de las normas aplicables.",
+        "form": {
+          "title": "Lista de repasos",
+          "subtitle": "Defectos encontrados en la visita de entrega",
+          "fields": [
+            "Obra",
+            "Dirección",
+            "Cliente",
+            "Constructor",
+            "Fecha de la visita",
+            "Presentes"
+          ],
+          "columns": [
+            {
+              "h": "N.º",
+              "w": 10
+            },
+            {
+              "h": "Estancia / ubicación",
+              "w": 40
+            },
+            {
+              "h": "Defecto",
+              "w": 0
+            },
+            {
+              "h": "N.º de foto",
+              "w": 16
+            },
+            {
+              "h": "Plazo",
+              "w": 20
+            },
+            {
+              "h": "Reparado",
+              "w": 13,
+              "box": true
+            }
+          ],
+          "rows": 24,
+          "choices": {
+            "h": "Resultado",
+            "options": [
+              "Entregado sin defectos",
+              "Entregado, defectos de arriba por reparar",
+              "No entregado"
+            ]
+          },
+          "notes": "Otras observaciones",
+          "signatures": [
+            "Cliente",
+            "Constructor"
+          ],
+          "sign": "Fecha y firma",
+          "footer": "Plantilla gratuita de provaro.12f.dk. Con la app Provaro haces la misma lista con fotos, en PDF, en iPhone y iPad."
+        }
+      },
       "faq": [
         {
           "q": "¿Puede usarlo un comprador para revisar su vivienda de obra nueva?",
@@ -442,6 +504,122 @@
           "Contadores y detectores de humo: una foto de cada lectura el día que entras."
         ]
       },
+      "template": {
+        "file": "plantilla-inventario-entrada",
+        "h2": "Plantilla gratis de inventario de entrada (PDF)",
+        "intro": "Un inventario de entrada en blanco para imprimir y rellenar a mano en la entrega de llaves: estancia por estancia, lecturas de contadores, llaves y espacio para las dos firmas. Gratis, sin registro y sin correo electrónico.",
+        "link": "Descargar la plantilla de inventario de entrada (PDF)",
+        "fine": "Una lista de comprobación para que no se te escape nada, no asesoramiento jurídico. Si tu contrato o el arrendador usan un formulario concreto, utiliza ese.",
+        "form": {
+          "title": "Inventario de entrada",
+          "subtitle": "Estado de la vivienda el día en que entra el inquilino",
+          "fields": [
+            "Dirección",
+            "Fecha de entrada",
+            "Inquilino",
+            "Arrendador",
+            "Presentes en la revisión",
+            "Llaves recibidas (número)"
+          ],
+          "columns": [
+            {
+              "h": "Estancia / elemento",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Daño u observación",
+              "w": 0
+            },
+            {
+              "h": "N.º de foto",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Recibidor",
+              "items": [
+                "Puerta de entrada y cerradura",
+                "Paredes y techo",
+                "Suelo",
+                "Interruptores y enchufes"
+              ]
+            },
+            {
+              "name": "Salón",
+              "items": [
+                "Paredes y techo",
+                "Suelo",
+                "Ventanas y alféizares",
+                "Radiadores",
+                "Interruptores y enchufes"
+              ]
+            },
+            {
+              "name": "Dormitorio",
+              "items": [
+                "Paredes y techo",
+                "Suelo",
+                "Ventanas y alféizares",
+                "Armarios",
+                "Radiadores"
+              ]
+            },
+            {
+              "name": "Cocina",
+              "items": [
+                "Encimera",
+                "Muebles y cajones",
+                "Placa y horno",
+                "Frigorífico y congelador",
+                "Fregadero y grifo",
+                "Campana extractora"
+              ]
+            },
+            {
+              "name": "Baño",
+              "items": [
+                "Paredes y azulejos",
+                "Suelo",
+                "Inodoro",
+                "Lavabo y grifo",
+                "Ducha o bañera",
+                "Silicona y juntas",
+                "Extractor"
+              ]
+            },
+            {
+              "name": "Otros",
+              "items": [
+                "Balcón o jardín",
+                "Trastero",
+                "Detectores de humo"
+              ]
+            },
+            {
+              "name": "Lecturas de contadores (anota la lectura)",
+              "items": [
+                "Electricidad",
+                "Agua",
+                "Calefacción",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Otras observaciones",
+          "signatures": [
+            "Inquilino",
+            "Arrendador"
+          ],
+          "sign": "Fecha y firma",
+          "footer": "Plantilla gratuita de provaro.12f.dk. Con la app Provaro haces el mismo informe con fotos, en PDF, en iPhone y iPad."
+        }
+      },
       "faq": [
         {
           "q": "¿Quién hace el inventario de entrada, el inquilino o el casero?",
@@ -449,7 +627,7 @@
         },
         {
           "q": "¿Hay una plantilla de inventario de entrada?",
-          "a": "No hay un formulario fijo. Crea una vez una sección por estancia y el informe pasa a ser tu plantilla: duplícalo para el siguiente piso o para la salida."
+          "a": "Sí: la plantilla gratuita de arriba, un inventario de entrada en blanco para imprimir. En la app no hay un formulario fijo. Crea una vez una sección por estancia y el informe pasa a ser tu plantilla: duplícalo para el siguiente piso o para la salida."
         },
         {
           "q": "¿Sustituye al acta de entrega de llaves o al contrato?",
@@ -507,6 +685,122 @@
           "Las lecturas de los contadores el día que devuelves las llaves.",
           "Las propias llaves, a la vista, antes de entregarlas."
         ]
+      },
+      "template": {
+        "file": "plantilla-inventario-salida",
+        "h2": "Plantilla gratis de inventario de salida (PDF)",
+        "intro": "Un inventario de salida en blanco para imprimir y rellenar a mano en la revisión final: estancia por estancia, lecturas de contadores, llaves devueltas y espacio para las dos firmas. Gratis, sin registro y sin correo electrónico.",
+        "link": "Descargar la plantilla de inventario de salida (PDF)",
+        "fine": "Una lista de comprobación para que no se te escape nada, no asesoramiento jurídico. Lo que se descuenta de la fianza depende del contrato y de las normas aplicables.",
+        "form": {
+          "title": "Inventario de salida",
+          "subtitle": "Estado de la vivienda el día en que sale el inquilino",
+          "fields": [
+            "Dirección",
+            "Fecha de salida",
+            "Inquilino",
+            "Arrendador",
+            "Presentes en la revisión",
+            "Llaves devueltas (número)"
+          ],
+          "columns": [
+            {
+              "h": "Estancia / elemento",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Daño nuevo u observación",
+              "w": 0
+            },
+            {
+              "h": "N.º de foto",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Recibidor",
+              "items": [
+                "Puerta de entrada y cerradura",
+                "Paredes y techo",
+                "Suelo",
+                "Interruptores y enchufes"
+              ]
+            },
+            {
+              "name": "Salón",
+              "items": [
+                "Paredes y techo",
+                "Suelo",
+                "Ventanas y alféizares",
+                "Radiadores",
+                "Interruptores y enchufes"
+              ]
+            },
+            {
+              "name": "Dormitorio",
+              "items": [
+                "Paredes y techo",
+                "Suelo",
+                "Ventanas y alféizares",
+                "Armarios",
+                "Radiadores"
+              ]
+            },
+            {
+              "name": "Cocina",
+              "items": [
+                "Encimera",
+                "Muebles y cajones",
+                "Placa y horno, limpios",
+                "Frigorífico y congelador, limpios",
+                "Fregadero y grifo",
+                "Campana extractora y filtro"
+              ]
+            },
+            {
+              "name": "Baño",
+              "items": [
+                "Paredes y azulejos",
+                "Suelo",
+                "Inodoro",
+                "Lavabo y grifo",
+                "Ducha o bañera",
+                "Silicona y juntas",
+                "Extractor"
+              ]
+            },
+            {
+              "name": "Otros",
+              "items": [
+                "Balcón o jardín",
+                "Trastero",
+                "Detectores de humo"
+              ]
+            },
+            {
+              "name": "Lecturas de contadores (anota la lectura)",
+              "items": [
+                "Electricidad",
+                "Agua",
+                "Calefacción",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Otras observaciones y nueva dirección del inquilino",
+          "signatures": [
+            "Inquilino",
+            "Arrendador"
+          ],
+          "sign": "Fecha y firma",
+          "footer": "Plantilla gratuita de provaro.12f.dk. Con la app Provaro haces el mismo informe con fotos, en PDF, en iPhone y iPad."
+        }
       },
       "faq": [
         {
@@ -2020,6 +2314,108 @@
           "Señalización, mirillas y junquillos.",
           "Pasos de instalaciones por muros y forjados resistentes al fuego, abiertos y luego sellados."
         ]
+      },
+      "template": {
+        "file": "plantilla-revision-puerta-cortafuegos",
+        "h2": "Plantilla gratis de revisión de puertas cortafuegos (PDF)",
+        "intro": "Una lista de comprobación en blanco, una hoja por puerta: hoja y marco, holguras, juntas, cierrapuertas y herrajes, vidrio, señalización y la pared alrededor de la puerta, con casillas de correcto y defecto y espacio para medidas. Imprime una por puerta. Gratis, sin registro.",
+        "link": "Descargar la plantilla de revisión (PDF)",
+        "fine": "Una lista para anotar lo que viste, no una norma de inspección ni un certificado. Los criterios y cualquier visto bueno corresponden a la persona competente y a las normas del edificio.",
+        "form": {
+          "title": "Revisión de puerta cortafuegos",
+          "subtitle": "Una hoja por puerta",
+          "fields": [
+            "Edificio / emplazamiento",
+            "N.º de puerta y ubicación",
+            "Resistencia al fuego",
+            "Fabricante / etiqueta",
+            "Revisado por",
+            "Fecha"
+          ],
+          "columns": [
+            {
+              "h": "Punto de control",
+              "w": 64
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Defecto",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Observación / medida",
+              "w": 0
+            },
+            {
+              "h": "N.º de foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Hoja, marco y pared",
+              "items": [
+                "Hoja sin daños, agujeros ni modificaciones",
+                "Marco fijo y sin daños",
+                "Etiqueta o placa presente y legible",
+                "Junta entre marco y pared sellada",
+                "Pasos de instalaciones junto a la puerta sellados"
+              ]
+            },
+            {
+              "name": "Holguras (anota la medida)",
+              "items": [
+                "Superior",
+                "Lado de bisagras",
+                "Lado de cierre",
+                "Inferior"
+              ]
+            },
+            {
+              "name": "Juntas",
+              "items": [
+                "Juntas intumescentes presentes y sin daños",
+                "Juntas de humo presentes, sin pintar"
+              ]
+            },
+            {
+              "name": "Herrajes",
+              "items": [
+                "El cierrapuertas cierra desde totalmente abierta",
+                "La puerta queda enclavada sola",
+                "Bisagras completas, tornillos apretados",
+                "El retenedor se libera (si existe)",
+                "La barra antipánico funciona (si existe)"
+              ]
+            },
+            {
+              "name": "Vidrio y señalización",
+              "items": [
+                "Vidrio sin daños",
+                "Junquillos y juntas completos",
+                "Señal de puerta cortafuegos en ambas caras"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultado",
+            "options": [
+              "Sin defectos",
+              "Defectos encontrados, reparación necesaria"
+            ]
+          },
+          "notes": "Acciones necesarias",
+          "signatures": [
+            "Revisado por"
+          ],
+          "sign": "Fecha y firma",
+          "footer": "Plantilla gratuita de provaro.12f.dk. Con la app Provaro haces el registro fotográfico de cada puerta, en PDF, en iPhone y iPad."
+        }
       },
       "faq": [
         {

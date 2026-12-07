@@ -4,8 +4,9 @@
     tools/check-uses-catalogue.py da     exit 1 and list every difference
 
 Same keys, same list lengths, the untranslatable fields (slug, ct, shot,
-related, slugs) identical, {pro} kept wherever English has it, and no string
-left in English by accident where the English is longer than a few words.
+related, slugs) and every number or flag identical, {pro} kept wherever English
+has it, and no string left in English by accident where the English is longer
+than a few words.
 """
 
 import json
@@ -43,6 +44,8 @@ def walk(en, xx, path, errors):
             errors.append(f"{path}: {{pro}} placeholder must be kept")
         elif en == xx and len(en.split()) > 3:
             errors.append(f"{path}: still in English")
+    elif en != xx:  # numbers and flags (template column widths, boxes, row counts) are layout
+        errors.append(f"{path}: must stay {en!r}")
 
 
 def main():

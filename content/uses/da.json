@@ -310,6 +310,68 @@
           "Udenfor: skadet murværk, tilstoppede tagrender, ufærdige stier og hegn."
         ]
       },
+      "template": {
+        "file": "mangelliste-skabelon",
+        "h2": "Gratis skabelon til mangelliste (PDF)",
+        "intro": "En tom mangelliste til afleveringsforretningen eller 1-års gennemgangen: sagens oplysninger, nummererede linjer til hver mangel med placering, frist og et felt at krydse af, når den er udbedret, og begge underskrifter. Print den og udfyld den i hånden. Gratis, uden tilmelding.",
+        "link": "Hent skabelonen til mangelliste (PDF)",
+        "fine": "En tjekliste, ikke en kontrakt eller juridisk rådgivning. Hvad afleveringen betyder for betaling og garanti, afhænger af jeres aftale og de regler, der gælder.",
+        "form": {
+          "title": "Mangelliste",
+          "subtitle": "Mangler fundet ved afleveringsforretningen eller gennemgangen",
+          "fields": [
+            "Sag",
+            "Adresse",
+            "Bygherre",
+            "Entreprenør",
+            "Dato for gennemgang",
+            "Til stede"
+          ],
+          "columns": [
+            {
+              "h": "Nr.",
+              "w": 10
+            },
+            {
+              "h": "Rum / placering",
+              "w": 40
+            },
+            {
+              "h": "Mangel",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            },
+            {
+              "h": "Frist",
+              "w": 20
+            },
+            {
+              "h": "Udbedret",
+              "w": 13,
+              "box": true
+            }
+          ],
+          "rows": 24,
+          "choices": {
+            "h": "Resultat",
+            "options": [
+              "Afleveret uden mangler",
+              "Afleveret, mangler ovenfor udbedres",
+              "Ikke afleveret"
+            ]
+          },
+          "notes": "Øvrige bemærkninger",
+          "signatures": [
+            "Bygherre",
+            "Entreprenør"
+          ],
+          "sign": "Dato og underskrift",
+          "footer": "Gratis skabelon fra provaro.12f.dk. Med appen Provaro laver du samme liste med billeder som PDF på iPhone og iPad."
+        }
+      },
       "faq": [
         {
           "q": "Kan en boligejer bruge den til 1-års gennemgangen af et nybyggeri?",
@@ -400,8 +462,8 @@
       "slug": "move-in-report",
       "ct": "u-movein",
       "shot": "markup",
-      "title": "Indflytningsrapport med billeder som PDF | Provaro",
-      "description": "Lav din indflytningsrapport på iPhone: fotografér hvert rum ved indflytningssynet, sæt cirkel om de skader, der allerede er der, og send en dateret PDF samme dag.",
+      "title": "Indflytningsrapport – gratis skabelon og app med billeder | Provaro",
+      "description": "Gratis skabelon til indflytningsrapport som PDF – eller lav den på iPhone: fotografér hvert rum ved indflytningssynet, sæt cirkel om skaderne og send en dateret PDF.",
       "card": "Lejemålet på dag ét, med hver eksisterende skade markeret, i en dateret PDF.",
       "eyebrow": "Indflytningsrapport",
       "h1": [
@@ -442,6 +504,122 @@
           "Målere og røgalarmer: et billede af hver måleraflæsning på indflytningsdagen."
         ]
       },
+      "template": {
+        "file": "indflytningsrapport-skabelon",
+        "h2": "Gratis skabelon til indflytningsrapport (PDF)",
+        "intro": "En tom indflytningsrapport at printe og udfylde i hånden ved indflytningssynet: rum for rum, målerstande, nøgler og plads til begge underskrifter. Gratis, uden tilmelding og uden e-mail.",
+        "link": "Hent skabelonen til indflytningsrapport (PDF)",
+        "fine": "En tjekliste, så du får set på det hele – ikke juridisk rådgivning. Hvis din lejekontrakt eller udlejer bruger en bestemt blanket, så brug den.",
+        "form": {
+          "title": "Indflytningsrapport",
+          "subtitle": "Lejemålets stand den dag, lejeren flytter ind",
+          "fields": [
+            "Adresse",
+            "Indflytningsdato",
+            "Lejer",
+            "Udlejer",
+            "Til stede ved synet",
+            "Udleverede nøgler (antal)"
+          ],
+          "columns": [
+            {
+              "h": "Rum / del",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Skade eller bemærkning",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Entré",
+              "items": [
+                "Hoveddør og lås",
+                "Vægge og loft",
+                "Gulv",
+                "Kontakter og stikkontakter"
+              ]
+            },
+            {
+              "name": "Stue",
+              "items": [
+                "Vægge og loft",
+                "Gulv",
+                "Vinduer og vindueskarme",
+                "Radiatorer",
+                "Kontakter og stikkontakter"
+              ]
+            },
+            {
+              "name": "Soveværelse",
+              "items": [
+                "Vægge og loft",
+                "Gulv",
+                "Vinduer og vindueskarme",
+                "Skabe",
+                "Radiatorer"
+              ]
+            },
+            {
+              "name": "Køkken",
+              "items": [
+                "Bordplader",
+                "Skabe og skuffer",
+                "Kogeplader og ovn",
+                "Køleskab og fryser",
+                "Vask og armatur",
+                "Emhætte"
+              ]
+            },
+            {
+              "name": "Badeværelse",
+              "items": [
+                "Vægge og fliser",
+                "Gulv",
+                "Toilet",
+                "Håndvask og armatur",
+                "Bruser eller badekar",
+                "Fuger og silikone",
+                "Udsugning"
+              ]
+            },
+            {
+              "name": "Andet",
+              "items": [
+                "Altan eller have",
+                "Pulterrum eller kælderrum",
+                "Røgalarmer"
+              ]
+            },
+            {
+              "name": "Målerstande (skriv aflæsningen)",
+              "items": [
+                "El",
+                "Vand",
+                "Varme",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Øvrige bemærkninger",
+          "signatures": [
+            "Lejer",
+            "Udlejer"
+          ],
+          "sign": "Dato og underskrift",
+          "footer": "Gratis skabelon fra provaro.12f.dk. Med appen Provaro laver du samme rapport med billeder som PDF på iPhone og iPad."
+        }
+      },
       "faq": [
         {
           "q": "Hvem laver indflytningsrapporten, lejer eller udlejer?",
@@ -449,7 +627,7 @@
         },
         {
           "q": "Findes der en gratis skabelon til indflytningsrapporten?",
-          "a": "Der er ingen fast blanket. Lav et afsnit pr. rum én gang, så er rapporten din skabelon: duplikér den til næste lejemål eller til fraflytningen. Det er gratis at lave og sende rapporter."
+          "a": "Ja: den gratis skabelon ovenfor, en tom indflytningsrapport at printe. I appen er der ingen fast blanket. Lav et afsnit pr. rum én gang, så er rapporten din skabelon: duplikér den til næste lejemål eller til fraflytningen. Det er gratis at lave og sende rapporter."
         },
         {
           "q": "Er rapporten juridisk gyldig?",
@@ -466,8 +644,8 @@
       "slug": "move-out-report",
       "ct": "u-moveout",
       "shot": "report-library",
-      "title": "Fraflytningsrapport med billeder som PDF | Provaro",
-      "description": "Lav din fraflytningsrapport på iPhone: fotografér hvert rum samme sted fra som ved indflytning, markér hvad der er ændret, og gem en dateret PDF til fraflytningssynet.",
+      "title": "Fraflytningsrapport – gratis skabelon og app med billeder | Provaro",
+      "description": "Gratis skabelon til fraflytningsrapport som PDF – eller lav den på iPhone: fotografér hvert rum samme sted fra som ved indflytning, markér hvad der er ændret, og gem en dateret PDF.",
       "card": "Lejemålet, som du afleverer det, rum for rum, ved siden af billederne fra indflytningen.",
       "eyebrow": "Fraflytningsrapport",
       "h1": [
@@ -507,6 +685,122 @@
           "Måleraflæsninger den dag, du afleverer nøglerne.",
           "Selve nøglerne, lagt frem, før du afleverer dem."
         ]
+      },
+      "template": {
+        "file": "fraflytningsrapport-skabelon",
+        "h2": "Gratis skabelon til fraflytningsrapport (PDF)",
+        "intro": "En tom fraflytningsrapport – en flytterapport-blanket at printe og udfylde i hånden ved fraflytningssynet: rum for rum, målerstande, afleverede nøgler og plads til begge underskrifter. Gratis, uden tilmelding og uden e-mail.",
+        "link": "Hent skabelonen til fraflytningsrapport (PDF)",
+        "fine": "En tjekliste, så du får set på det hele – ikke juridisk rådgivning. Hvad der trækkes fra depositum, afhænger af lejekontrakten og de regler, der gælder.",
+        "form": {
+          "title": "Fraflytningsrapport",
+          "subtitle": "Lejemålets stand den dag, lejeren flytter ud",
+          "fields": [
+            "Adresse",
+            "Fraflytningsdato",
+            "Lejer",
+            "Udlejer",
+            "Til stede ved synet",
+            "Afleverede nøgler (antal)"
+          ],
+          "columns": [
+            {
+              "h": "Rum / del",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Ny skade eller bemærkning",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Entré",
+              "items": [
+                "Hoveddør og lås",
+                "Vægge og loft",
+                "Gulv",
+                "Kontakter og stikkontakter"
+              ]
+            },
+            {
+              "name": "Stue",
+              "items": [
+                "Vægge og loft",
+                "Gulv",
+                "Vinduer og vindueskarme",
+                "Radiatorer",
+                "Kontakter og stikkontakter"
+              ]
+            },
+            {
+              "name": "Soveværelse",
+              "items": [
+                "Vægge og loft",
+                "Gulv",
+                "Vinduer og vindueskarme",
+                "Skabe",
+                "Radiatorer"
+              ]
+            },
+            {
+              "name": "Køkken",
+              "items": [
+                "Bordplader",
+                "Skabe og skuffer",
+                "Kogeplader og ovn, rengjort",
+                "Køleskab og fryser, rengjort",
+                "Vask og armatur",
+                "Emhætte og filter"
+              ]
+            },
+            {
+              "name": "Badeværelse",
+              "items": [
+                "Vægge og fliser",
+                "Gulv",
+                "Toilet",
+                "Håndvask og armatur",
+                "Bruser eller badekar",
+                "Fuger og silikone",
+                "Udsugning"
+              ]
+            },
+            {
+              "name": "Andet",
+              "items": [
+                "Altan eller have",
+                "Pulterrum eller kælderrum",
+                "Røgalarmer"
+              ]
+            },
+            {
+              "name": "Målerstande (skriv aflæsningen)",
+              "items": [
+                "El",
+                "Vand",
+                "Varme",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Øvrige bemærkninger og lejerens nye adresse",
+          "signatures": [
+            "Lejer",
+            "Udlejer"
+          ],
+          "sign": "Dato og underskrift",
+          "footer": "Gratis skabelon fra provaro.12f.dk. Med appen Provaro laver du samme rapport med billeder som PDF på iPhone og iPad."
+        }
       },
       "faq": [
         {
@@ -2020,6 +2314,108 @@
           "Skilte, glasfelter og glaslister.",
           "Installationsgennemføringer i brandklassificerede vægge og dæk, åbne og derefter tætnede."
         ]
+      },
+      "template": {
+        "file": "branddoer-tjekliste",
+        "h2": "Gratis tjekliste til eftersyn af branddøre (PDF)",
+        "intro": "En tom tjekliste, ét ark pr. dør: dørblad og karm, spalter, lister, dørpumpe og beslag, glas, skilte og væggen omkring døren, med felter til OK og fejl og plads til målinger. Print ét ark pr. dør. Gratis, uden tilmelding.",
+        "link": "Hent tjeklisten til branddøre (PDF)",
+        "fine": "En tjekliste til at notere, hvad du så – ikke en prøvningsstandard eller et certifikat. Kriterierne og en eventuel godkendelse ligger hos den sagkyndige og de regler, der gælder for bygningen.",
+        "form": {
+          "title": "Eftersyn af branddør",
+          "subtitle": "Ét ark pr. dør",
+          "fields": [
+            "Bygning / adresse",
+            "Dør nr. og placering",
+            "Brandklasse",
+            "Fabrikat / mærkning",
+            "Udført af",
+            "Dato"
+          ],
+          "columns": [
+            {
+              "h": "Kontrolpunkt",
+              "w": 64
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Fejl",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Bemærkning / måling",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Dørblad, karm og væg",
+              "items": [
+                "Dørblad uden skader, huller eller ændringer",
+                "Karm fast og uden skader",
+                "Mærkning til stede og læselig",
+                "Fuge mellem karm og væg tætnet",
+                "Gennemføringer ved døren tætnet"
+              ]
+            },
+            {
+              "name": "Spalter (skriv målet)",
+              "items": [
+                "Overkant",
+                "Hængselside",
+                "Lukkeside",
+                "Bund"
+              ]
+            },
+            {
+              "name": "Lister",
+              "items": [
+                "Brandlister til stede og hele",
+                "Røglister til stede, ikke overmalet"
+              ]
+            },
+            {
+              "name": "Beslag",
+              "items": [
+                "Dørpumpen lukker døren fra helt åben",
+                "Døren går i lås af sig selv",
+                "Hængsler komplette, skruer faste",
+                "Dørholder udløser (hvis monteret)",
+                "Panikbeslag virker (hvis monteret)"
+              ]
+            },
+            {
+              "name": "Glas og skilte",
+              "items": [
+                "Glas uden skader",
+                "Glaslister og tætninger komplette",
+                "Branddørsskilt på begge sider"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultat",
+            "options": [
+              "Ingen fejl fundet",
+              "Fejl fundet, skal udbedres"
+            ]
+          },
+          "notes": "Det skal gøres",
+          "signatures": [
+            "Udført af"
+          ],
+          "sign": "Dato og underskrift",
+          "footer": "Gratis skabelon fra provaro.12f.dk. Med appen Provaro laver du fotodokumentationen af hver dør som PDF på iPhone og iPad."
+        }
       },
       "faq": [
         {

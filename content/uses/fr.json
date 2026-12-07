@@ -310,6 +310,68 @@
           "Extérieur : maçonnerie abîmée, gouttières bouchées, allées et clôtures non terminées."
         ]
       },
+      "template": {
+        "file": "modele-liste-des-reserves",
+        "h2": "Modèle gratuit de liste des réserves (PDF)",
+        "intro": "Une liste des réserves vierge pour la visite de réception : informations du chantier, lignes numérotées pour chaque réserve avec son emplacement, un délai et une case à cocher une fois levée, et les deux signatures. À imprimer et à remplir à la main. Gratuit, sans inscription.",
+        "link": "Télécharger le modèle de liste des réserves (PDF)",
+        "fine": "Une liste de contrôle, ni un contrat ni un conseil juridique. Ce que la réception implique pour le paiement et les garanties dépend de votre contrat et des règles applicables.",
+        "form": {
+          "title": "Liste des réserves",
+          "subtitle": "Réserves constatées lors de la visite de réception",
+          "fields": [
+            "Chantier",
+            "Adresse",
+            "Maître d’ouvrage",
+            "Entreprise",
+            "Date de la visite",
+            "Présents"
+          ],
+          "columns": [
+            {
+              "h": "N°",
+              "w": 10
+            },
+            {
+              "h": "Pièce / emplacement",
+              "w": 40
+            },
+            {
+              "h": "Réserve",
+              "w": 0
+            },
+            {
+              "h": "N° photo",
+              "w": 16
+            },
+            {
+              "h": "Délai",
+              "w": 20
+            },
+            {
+              "h": "Levée",
+              "w": 13,
+              "box": true
+            }
+          ],
+          "rows": 24,
+          "choices": {
+            "h": "Résultat",
+            "options": [
+              "Réception sans réserve",
+              "Réception avec les réserves ci-dessus",
+              "Réception refusée"
+            ]
+          },
+          "notes": "Autres remarques",
+          "signatures": [
+            "Maître d’ouvrage",
+            "Entreprise"
+          ],
+          "sign": "Date et signature",
+          "footer": "Modèle gratuit de provaro.12f.dk. L’app Provaro fait la même liste avec photos, en PDF, sur iPhone et iPad."
+        }
+      },
       "faq": [
         {
           "q": "Un particulier peut-il l’utiliser pour la réception de son logement neuf ?",
@@ -442,6 +504,122 @@
           "Compteurs et détecteurs de fumée : une photo de chaque relevé le jour de l’entrée."
         ]
       },
+      "template": {
+        "file": "modele-etat-des-lieux-entree",
+        "h2": "Modèle d’état des lieux d’entrée gratuit (PDF)",
+        "intro": "Un état des lieux d’entrée vierge à imprimer et à remplir à la main lors de la visite : pièce par pièce, relevés de compteurs, clés et place pour les deux signatures. Gratuit, sans inscription, sans e-mail.",
+        "link": "Télécharger le modèle d’état des lieux d’entrée (PDF)",
+        "fine": "Une liste de contrôle pour ne rien oublier, pas un conseil juridique. Si votre bail ou votre bailleur prévoit un formulaire précis, utilisez celui-là.",
+        "form": {
+          "title": "État des lieux d’entrée",
+          "subtitle": "État du logement le jour de l’entrée du locataire",
+          "fields": [
+            "Adresse",
+            "Date d’entrée",
+            "Locataire",
+            "Bailleur",
+            "Présents lors de la visite",
+            "Clés remises (nombre)"
+          ],
+          "columns": [
+            {
+              "h": "Pièce / élément",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Dégât ou remarque",
+              "w": 0
+            },
+            {
+              "h": "N° photo",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Entrée",
+              "items": [
+                "Porte d’entrée et serrure",
+                "Murs et plafond",
+                "Sol",
+                "Interrupteurs et prises"
+              ]
+            },
+            {
+              "name": "Séjour",
+              "items": [
+                "Murs et plafond",
+                "Sol",
+                "Fenêtres et appuis",
+                "Radiateurs",
+                "Interrupteurs et prises"
+              ]
+            },
+            {
+              "name": "Chambre",
+              "items": [
+                "Murs et plafond",
+                "Sol",
+                "Fenêtres et appuis",
+                "Placards",
+                "Radiateurs"
+              ]
+            },
+            {
+              "name": "Cuisine",
+              "items": [
+                "Plan de travail",
+                "Placards et tiroirs",
+                "Plaques et four",
+                "Réfrigérateur et congélateur",
+                "Évier et robinet",
+                "Hotte"
+              ]
+            },
+            {
+              "name": "Salle de bains",
+              "items": [
+                "Murs et faïence",
+                "Sol",
+                "WC",
+                "Lavabo et robinet",
+                "Douche ou baignoire",
+                "Joints silicone et carrelage",
+                "VMC ou aérateur"
+              ]
+            },
+            {
+              "name": "Autres",
+              "items": [
+                "Balcon ou jardin",
+                "Cave ou cellier",
+                "Détecteurs de fumée"
+              ]
+            },
+            {
+              "name": "Relevés de compteurs (noter l’index)",
+              "items": [
+                "Électricité",
+                "Eau",
+                "Chauffage",
+                "Gaz"
+              ]
+            }
+          ],
+          "notes": "Autres remarques",
+          "signatures": [
+            "Locataire",
+            "Bailleur"
+          ],
+          "sign": "Date et signature",
+          "footer": "Modèle gratuit de provaro.12f.dk. L’app Provaro fait le même rapport avec photos, en PDF, sur iPhone et iPad."
+        }
+      },
       "faq": [
         {
           "q": "Qui doit faire l’état des lieux d’entrée, le locataire ou le bailleur ?",
@@ -449,7 +627,7 @@
         },
         {
           "q": "Existe-t-il un modèle d’état des lieux d’entrée ?",
-          "a": "Il n’y a pas de formulaire figé. Créez une section par pièce une fois, et le rapport devient votre modèle : dupliquez-le pour le logement suivant ou pour la sortie."
+          "a": "Oui : le modèle gratuit ci-dessus, un état des lieux d’entrée vierge à imprimer. Dans l’app, il n’y a pas de formulaire figé. Créez une section par pièce une fois, et le rapport devient votre modèle : dupliquez-le pour le logement suivant ou pour la sortie."
         },
         {
           "q": "L’état des lieux en photos a-t-il une valeur juridique ?",
@@ -507,6 +685,122 @@
           "Les relevés de compteurs le jour de la remise des clés.",
           "Les clés elles-mêmes, posées côte à côte, avant de les rendre."
         ]
+      },
+      "template": {
+        "file": "modele-etat-des-lieux-sortie",
+        "h2": "Modèle d’état des lieux de sortie gratuit (PDF)",
+        "intro": "Un état des lieux de sortie vierge à imprimer et à remplir à la main lors de la visite : pièce par pièce, relevés de compteurs, clés rendues et place pour les deux signatures. Gratuit, sans inscription, sans e-mail.",
+        "link": "Télécharger le modèle d’état des lieux de sortie (PDF)",
+        "fine": "Une liste de contrôle pour ne rien oublier, pas un conseil juridique. Ce qui est retenu sur le dépôt de garantie dépend du bail et des règles applicables.",
+        "form": {
+          "title": "État des lieux de sortie",
+          "subtitle": "État du logement le jour du départ du locataire",
+          "fields": [
+            "Adresse",
+            "Date de sortie",
+            "Locataire",
+            "Bailleur",
+            "Présents lors de la visite",
+            "Clés rendues (nombre)"
+          ],
+          "columns": [
+            {
+              "h": "Pièce / élément",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Nouveau dégât ou remarque",
+              "w": 0
+            },
+            {
+              "h": "N° photo",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Entrée",
+              "items": [
+                "Porte d’entrée et serrure",
+                "Murs et plafond",
+                "Sol",
+                "Interrupteurs et prises"
+              ]
+            },
+            {
+              "name": "Séjour",
+              "items": [
+                "Murs et plafond",
+                "Sol",
+                "Fenêtres et appuis",
+                "Radiateurs",
+                "Interrupteurs et prises"
+              ]
+            },
+            {
+              "name": "Chambre",
+              "items": [
+                "Murs et plafond",
+                "Sol",
+                "Fenêtres et appuis",
+                "Placards",
+                "Radiateurs"
+              ]
+            },
+            {
+              "name": "Cuisine",
+              "items": [
+                "Plan de travail",
+                "Placards et tiroirs",
+                "Plaques et four, nettoyés",
+                "Réfrigérateur et congélateur, nettoyés",
+                "Évier et robinet",
+                "Hotte et filtre"
+              ]
+            },
+            {
+              "name": "Salle de bains",
+              "items": [
+                "Murs et faïence",
+                "Sol",
+                "WC",
+                "Lavabo et robinet",
+                "Douche ou baignoire",
+                "Joints silicone et carrelage",
+                "VMC ou aérateur"
+              ]
+            },
+            {
+              "name": "Autres",
+              "items": [
+                "Balcon ou jardin",
+                "Cave ou cellier",
+                "Détecteurs de fumée"
+              ]
+            },
+            {
+              "name": "Relevés de compteurs (noter l’index)",
+              "items": [
+                "Électricité",
+                "Eau",
+                "Chauffage",
+                "Gaz"
+              ]
+            }
+          ],
+          "notes": "Autres remarques et nouvelle adresse du locataire",
+          "signatures": [
+            "Locataire",
+            "Bailleur"
+          ],
+          "sign": "Date et signature",
+          "footer": "Modèle gratuit de provaro.12f.dk. L’app Provaro fait le même rapport avec photos, en PDF, sur iPhone et iPad."
+        }
       },
       "faq": [
         {
@@ -2020,6 +2314,108 @@
           "La signalétique, les oculus et les parcloses.",
           "Les traversées de réseaux dans les murs et planchers coupe-feu, ouvertes puis calfeutrées."
         ]
+      },
+      "template": {
+        "file": "modele-controle-porte-coupe-feu",
+        "h2": "Modèle gratuit de contrôle de porte coupe-feu (PDF)",
+        "intro": "Une liste de contrôle vierge, une feuille par porte : vantail et huisserie, jeux, joints, ferme-porte et quincaillerie, vitrage, signalisation et la paroi autour de la porte, avec des cases conforme et défaut et de la place pour les mesures. Gratuit, sans inscription.",
+        "link": "Télécharger le modèle de contrôle (PDF)",
+        "fine": "Une liste pour noter ce que vous avez vu, pas une norme de contrôle ni un certificat. Les critères et toute validation restent l’affaire de la personne compétente et des règles applicables au bâtiment.",
+        "form": {
+          "title": "Contrôle de porte coupe-feu",
+          "subtitle": "Une feuille par porte",
+          "fields": [
+            "Bâtiment / site",
+            "N° et emplacement de la porte",
+            "Degré coupe-feu",
+            "Fabricant / étiquette",
+            "Contrôlé par",
+            "Date"
+          ],
+          "columns": [
+            {
+              "h": "Point de contrôle",
+              "w": 64
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Défaut",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Remarque / mesure",
+              "w": 0
+            },
+            {
+              "h": "N° photo",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Vantail, huisserie et paroi",
+              "items": [
+                "Vantail intact, sans trou ni modification",
+                "Huisserie fixée et intacte",
+                "Étiquette ou marquage présent et lisible",
+                "Joint entre huisserie et paroi calfeutré",
+                "Traversées près de la porte calfeutrées"
+              ]
+            },
+            {
+              "name": "Jeux (noter la mesure)",
+              "items": [
+                "En partie haute",
+                "Côté paumelles",
+                "Côté serrure",
+                "En partie basse"
+              ]
+            },
+            {
+              "name": "Joints",
+              "items": [
+                "Joints intumescents présents et intacts",
+                "Joints fumée présents, non peints"
+              ]
+            },
+            {
+              "name": "Quincaillerie",
+              "items": [
+                "Le ferme-porte ferme depuis la pleine ouverture",
+                "La porte s’enclenche seule",
+                "Paumelles complètes, vis serrées",
+                "Le dispositif de retenue se libère (si présent)",
+                "La barre antipanique fonctionne (si présente)"
+              ]
+            },
+            {
+              "name": "Vitrage et signalisation",
+              "items": [
+                "Vitrage intact",
+                "Parcloses et joints complets",
+                "Signalisation porte coupe-feu des deux côtés"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Résultat",
+            "options": [
+              "Aucun défaut constaté",
+              "Défauts constatés, réparation nécessaire"
+            ]
+          },
+          "notes": "Actions à mener",
+          "signatures": [
+            "Contrôlé par"
+          ],
+          "sign": "Date et signature",
+          "footer": "Modèle gratuit de provaro.12f.dk. L’app Provaro fait le relevé photo de chaque porte, en PDF, sur iPhone et iPad."
+        }
       },
       "faq": [
         {

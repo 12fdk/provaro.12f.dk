@@ -310,6 +310,68 @@
           "Esterno: muratura danneggiata, grondaie intasate, vialetti e recinzioni non finiti."
         ]
       },
+      "template": {
+        "file": "modello-lista-difetti-consegna-lavori",
+        "h2": "Modello gratuito di lista dei difetti alla consegna (PDF)",
+        "intro": "Una lista dei difetti vuota per il sopralluogo di consegna: dati del cantiere, righe numerate per ogni difetto con posizione, scadenza e una casella da spuntare quando è sistemato, e le due firme. Stampala e compilala a mano. Gratis, senza registrazione.",
+        "link": "Scarica il modello di lista dei difetti (PDF)",
+        "fine": "Una lista di controllo, non un contratto né una consulenza legale. Cosa comporta la consegna per pagamento e garanzia dipende dal contratto e dalle norme applicabili.",
+        "form": {
+          "title": "Lista dei difetti alla consegna",
+          "subtitle": "Difetti rilevati al sopralluogo di consegna",
+          "fields": [
+            "Cantiere",
+            "Indirizzo",
+            "Committente",
+            "Impresa",
+            "Data del sopralluogo",
+            "Presenti"
+          ],
+          "columns": [
+            {
+              "h": "N.",
+              "w": 10
+            },
+            {
+              "h": "Stanza / posizione",
+              "w": 40
+            },
+            {
+              "h": "Difetto",
+              "w": 0
+            },
+            {
+              "h": "N. foto",
+              "w": 16
+            },
+            {
+              "h": "Entro il",
+              "w": 20
+            },
+            {
+              "h": "Sistemato",
+              "w": 13,
+              "box": true
+            }
+          ],
+          "rows": 24,
+          "choices": {
+            "h": "Esito",
+            "options": [
+              "Consegnato senza difetti",
+              "Consegnato, difetti sopra da sistemare",
+              "Non consegnato"
+            ]
+          },
+          "notes": "Altre note",
+          "signatures": [
+            "Committente",
+            "Impresa"
+          ],
+          "sign": "Data e firma",
+          "footer": "Modello gratuito da provaro.12f.dk. Con l’app Provaro fai la stessa lista con foto, in PDF, su iPhone e iPad."
+        }
+      },
       "faq": [
         {
           "q": "Può usarla un proprietario per controllare una casa nuova?",
@@ -442,6 +504,122 @@
           "Contatori e rilevatori di fumo: una foto di ogni lettura il giorno dell’ingresso."
         ]
       },
+      "template": {
+        "file": "fac-simile-verbale-consegna-immobile",
+        "h2": "Fac-simile gratuito di verbale di consegna (PDF)",
+        "intro": "Un verbale di consegna vuoto da stampare e compilare a mano al sopralluogo: stanza per stanza, letture dei contatori, chiavi e spazio per entrambe le firme. Gratis, senza registrazione e senza email.",
+        "link": "Scarica il fac-simile del verbale di consegna (PDF)",
+        "fine": "Una lista di controllo per non dimenticare nulla, non una consulenza legale. Se il contratto o il proprietario prevedono un modulo preciso, usa quello.",
+        "form": {
+          "title": "Verbale di consegna immobile",
+          "subtitle": "Stato dell’immobile il giorno in cui entra l’inquilino",
+          "fields": [
+            "Indirizzo",
+            "Data di consegna",
+            "Inquilino",
+            "Proprietario",
+            "Presenti al sopralluogo",
+            "Chiavi ricevute (numero)"
+          ],
+          "columns": [
+            {
+              "h": "Stanza / elemento",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Danno o nota",
+              "w": 0
+            },
+            {
+              "h": "N. foto",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Ingresso",
+              "items": [
+                "Porta d’ingresso e serratura",
+                "Pareti e soffitto",
+                "Pavimento",
+                "Interruttori e prese"
+              ]
+            },
+            {
+              "name": "Soggiorno",
+              "items": [
+                "Pareti e soffitto",
+                "Pavimento",
+                "Finestre e davanzali",
+                "Termosifoni",
+                "Interruttori e prese"
+              ]
+            },
+            {
+              "name": "Camera da letto",
+              "items": [
+                "Pareti e soffitto",
+                "Pavimento",
+                "Finestre e davanzali",
+                "Armadi",
+                "Termosifoni"
+              ]
+            },
+            {
+              "name": "Cucina",
+              "items": [
+                "Piano di lavoro",
+                "Pensili e cassetti",
+                "Piano cottura e forno",
+                "Frigorifero e congelatore",
+                "Lavello e rubinetto",
+                "Cappa"
+              ]
+            },
+            {
+              "name": "Bagno",
+              "items": [
+                "Pareti e piastrelle",
+                "Pavimento",
+                "WC",
+                "Lavabo e rubinetto",
+                "Doccia o vasca",
+                "Silicone e fughe",
+                "Aspiratore"
+              ]
+            },
+            {
+              "name": "Altro",
+              "items": [
+                "Balcone o giardino",
+                "Cantina o ripostiglio",
+                "Rilevatori di fumo"
+              ]
+            },
+            {
+              "name": "Letture dei contatori (scrivi la lettura)",
+              "items": [
+                "Luce",
+                "Acqua",
+                "Riscaldamento",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Altre note",
+          "signatures": [
+            "Inquilino",
+            "Proprietario"
+          ],
+          "sign": "Data e firma",
+          "footer": "Modello gratuito da provaro.12f.dk. Con l’app Provaro fai lo stesso report con foto, in PDF, su iPhone e iPad."
+        }
+      },
       "faq": [
         {
           "q": "Chi deve fare il verbale di consegna, l’inquilino o il proprietario?",
@@ -449,7 +627,7 @@
         },
         {
           "q": "Esiste un fac-simile di verbale di consegna?",
-          "a": "Non c’è un modulo fisso. Crea una volta una sezione per stanza e il report diventa il tuo modello: duplicalo per il prossimo immobile o per la riconsegna."
+          "a": "Sì: il fac-simile gratuito qui sopra, un verbale di consegna vuoto da stampare. Nell’app non c’è un modulo fisso. Crea una volta una sezione per stanza e il report diventa il tuo modello: duplicalo per il prossimo immobile o per la riconsegna."
         },
         {
           "q": "Ha valore legale?",
@@ -507,6 +685,122 @@
           "Le letture dei contatori il giorno della riconsegna.",
           "Le chiavi stesse, ben in vista, prima di consegnarle."
         ]
+      },
+      "template": {
+        "file": "fac-simile-verbale-riconsegna-immobile",
+        "h2": "Fac-simile gratuito di verbale di riconsegna (PDF)",
+        "intro": "Un verbale di riconsegna vuoto da stampare e compilare a mano al sopralluogo finale: stanza per stanza, letture dei contatori, chiavi restituite e spazio per entrambe le firme. Gratis, senza registrazione e senza email.",
+        "link": "Scarica il fac-simile del verbale di riconsegna (PDF)",
+        "fine": "Una lista di controllo per non dimenticare nulla, non una consulenza legale. Cosa si trattiene dal deposito cauzionale dipende dal contratto e dalle norme applicabili.",
+        "form": {
+          "title": "Verbale di riconsegna immobile",
+          "subtitle": "Stato dell’immobile il giorno in cui esce l’inquilino",
+          "fields": [
+            "Indirizzo",
+            "Data di riconsegna",
+            "Inquilino",
+            "Proprietario",
+            "Presenti al sopralluogo",
+            "Chiavi restituite (numero)"
+          ],
+          "columns": [
+            {
+              "h": "Stanza / elemento",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Nuovo danno o nota",
+              "w": 0
+            },
+            {
+              "h": "N. foto",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Ingresso",
+              "items": [
+                "Porta d’ingresso e serratura",
+                "Pareti e soffitto",
+                "Pavimento",
+                "Interruttori e prese"
+              ]
+            },
+            {
+              "name": "Soggiorno",
+              "items": [
+                "Pareti e soffitto",
+                "Pavimento",
+                "Finestre e davanzali",
+                "Termosifoni",
+                "Interruttori e prese"
+              ]
+            },
+            {
+              "name": "Camera da letto",
+              "items": [
+                "Pareti e soffitto",
+                "Pavimento",
+                "Finestre e davanzali",
+                "Armadi",
+                "Termosifoni"
+              ]
+            },
+            {
+              "name": "Cucina",
+              "items": [
+                "Piano di lavoro",
+                "Pensili e cassetti",
+                "Piano cottura e forno, puliti",
+                "Frigorifero e congelatore, puliti",
+                "Lavello e rubinetto",
+                "Cappa e filtro"
+              ]
+            },
+            {
+              "name": "Bagno",
+              "items": [
+                "Pareti e piastrelle",
+                "Pavimento",
+                "WC",
+                "Lavabo e rubinetto",
+                "Doccia o vasca",
+                "Silicone e fughe",
+                "Aspiratore"
+              ]
+            },
+            {
+              "name": "Altro",
+              "items": [
+                "Balcone o giardino",
+                "Cantina o ripostiglio",
+                "Rilevatori di fumo"
+              ]
+            },
+            {
+              "name": "Letture dei contatori (scrivi la lettura)",
+              "items": [
+                "Luce",
+                "Acqua",
+                "Riscaldamento",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Altre note e nuovo indirizzo dell’inquilino",
+          "signatures": [
+            "Inquilino",
+            "Proprietario"
+          ],
+          "sign": "Data e firma",
+          "footer": "Modello gratuito da provaro.12f.dk. Con l’app Provaro fai lo stesso report con foto, in PDF, su iPhone e iPad."
+        }
       },
       "faq": [
         {
@@ -2020,6 +2314,108 @@
           "Segnaletica, oblò e fermavetri.",
           "Attraversamenti di impianti in muri e solai resistenti al fuoco, aperti e poi sigillati."
         ]
+      },
+      "template": {
+        "file": "modello-controllo-porte-tagliafuoco",
+        "h2": "Modello gratuito per il controllo delle porte tagliafuoco (PDF)",
+        "intro": "Una lista di controllo vuota, un foglio per porta: anta e telaio, fughe, guarnizioni, chiudiporta e ferramenta, vetri, segnaletica e la parete intorno alla porta, con caselle conforme e difetto e spazio per le misure. Stampa un foglio per porta. Gratis, senza registrazione.",
+        "link": "Scarica il modello di controllo (PDF)",
+        "fine": "Una lista per annotare ciò che hai visto, non una norma di controllo né un certificato. I criteri e l’eventuale approvazione restano alla persona competente e alle norme dell’edificio.",
+        "form": {
+          "title": "Controllo porta tagliafuoco",
+          "subtitle": "Un foglio per porta",
+          "fields": [
+            "Edificio / sito",
+            "N. porta e posizione",
+            "Classe di resistenza al fuoco",
+            "Produttore / targhetta",
+            "Controllato da",
+            "Data"
+          ],
+          "columns": [
+            {
+              "h": "Punto di controllo",
+              "w": 64
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Difetto",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Nota / misura",
+              "w": 0
+            },
+            {
+              "h": "N. foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Anta, telaio e parete",
+              "items": [
+                "Anta integra, senza fori né modifiche",
+                "Telaio fissato e integro",
+                "Targhetta presente e leggibile",
+                "Giunto tra telaio e parete sigillato",
+                "Attraversamenti vicino alla porta sigillati"
+              ]
+            },
+            {
+              "name": "Fughe (scrivi la misura)",
+              "items": [
+                "In alto",
+                "Lato cerniere",
+                "Lato serratura",
+                "In basso"
+              ]
+            },
+            {
+              "name": "Guarnizioni",
+              "items": [
+                "Guarnizioni termoespandenti presenti e integre",
+                "Guarnizioni fumo presenti, non verniciate"
+              ]
+            },
+            {
+              "name": "Ferramenta",
+              "items": [
+                "Il chiudiporta chiude da tutta apertura",
+                "La porta si chiude in battuta da sola",
+                "Cerniere complete, viti serrate",
+                "Il fermo elettromagnetico si sgancia (se presente)",
+                "Il maniglione antipanico funziona (se presente)"
+              ]
+            },
+            {
+              "name": "Vetri e segnaletica",
+              "items": [
+                "Vetro integro",
+                "Fermavetri e guarnizioni completi",
+                "Cartello porta tagliafuoco su entrambi i lati"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Esito",
+            "options": [
+              "Nessun difetto rilevato",
+              "Difetti rilevati, riparazione necessaria"
+            ]
+          },
+          "notes": "Interventi necessari",
+          "signatures": [
+            "Controllato da"
+          ],
+          "sign": "Data e firma",
+          "footer": "Modello gratuito da provaro.12f.dk. Con l’app Provaro fai la documentazione fotografica di ogni porta, in PDF, su iPhone e iPad."
+        }
       },
       "faq": [
         {

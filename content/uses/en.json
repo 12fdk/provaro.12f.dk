@@ -1,7 +1,7 @@
 {
   "@meta": {
     "language": "en",
-    "note": "Source for the use-case pages; tools/build-uses.py renders /<slug>/ and /uses/ from it, and /<lang>/... from content/uses/<lang>.json. Translators: translate every string value except slug, ct, shot, related, slugs and the @meta block; keep {pro} exactly as it is. Claims must stay true of the app: the PDF carries the report date, not a time per photo; there are no signatures, checklists or weather. Use the words a tradesperson in that market actually types into a search box (e.g. Danish 'mangelliste', German 'Mängelliste'/'Abnahmeprotokoll', Dutch 'opleverpunten')."
+    "note": "Source for the use-case pages; tools/build-uses.py renders /<slug>/ and /uses/ from it, and /<lang>/... from content/uses/<lang>.json. Translators: translate every string value except slug, ct, shot, related, slugs and the @meta block; keep {pro} exactly as it is. Claims must stay true of the app: the PDF carries the report date, not a time per photo; there are no signatures, checklists or weather. Use the words a tradesperson in that market actually types into a search box (e.g. Danish 'mangelliste', German 'Mängelliste'/'Abnahmeprotokoll', Dutch 'opleverpunten'). A page's optional 'template' block is a free printable blank form (tools/build-templates.py draws the PDF): it is paper, so it may have signature lines and check boxes, but it stays a checklist, never legal advice or a certified form; keep its numbers (column widths, boxes, rows) as in English."
   },
   "ui": {
     "nav_how": "How it works",
@@ -310,6 +310,68 @@
           "Outside: damaged brickwork, blocked gutters, unfinished paths and fences."
         ]
       },
+      "template": {
+        "file": "snagging-list-template",
+        "h2": "Free snagging list template (PDF)",
+        "intro": "A blank snag list for the handover walk: project details, numbered rows for each snag with its location, a fix-by date and a box to tick when it is put right, and both signatures. Print it and fill it in by hand. Free, no sign-up.",
+        "link": "Download the snagging list template (PDF)",
+        "fine": "A checklist, not a contract or legal advice. What the handover means for payment and warranty depends on your contract and local rules.",
+        "form": {
+          "title": "Snagging list",
+          "subtitle": "Snags found at the handover inspection",
+          "fields": [
+            "Project",
+            "Address",
+            "Client",
+            "Contractor",
+            "Date of inspection",
+            "Present"
+          ],
+          "columns": [
+            {
+              "h": "No.",
+              "w": 10
+            },
+            {
+              "h": "Room / location",
+              "w": 40
+            },
+            {
+              "h": "Snag",
+              "w": 0
+            },
+            {
+              "h": "Photo no.",
+              "w": 16
+            },
+            {
+              "h": "Fix by",
+              "w": 20
+            },
+            {
+              "h": "Fixed",
+              "w": 13,
+              "box": true
+            }
+          ],
+          "rows": 24,
+          "choices": {
+            "h": "Result",
+            "options": [
+              "Handed over, no snags",
+              "Handed over, snags above to be fixed",
+              "Not handed over"
+            ]
+          },
+          "notes": "Other remarks",
+          "signatures": [
+            "Client",
+            "Contractor"
+          ],
+          "sign": "Date and signature",
+          "footer": "Free template from provaro.12f.dk. The Provaro app makes the same list with photos, as a PDF, on iPhone and iPad."
+        }
+      },
       "faq": [
         {
           "q": "Can a homeowner use it for a new-build snagging list?",
@@ -442,6 +504,122 @@
           "Meters and smoke alarms: a photo of each reading on the day you move in."
         ]
       },
+      "template": {
+        "file": "move-in-report-template",
+        "h2": "Free move-in report template (PDF)",
+        "intro": "A blank move-in checklist to print and fill in by hand at the inspection: every room, meter readings, keys, and room for both signatures. Free, no sign-up, no email.",
+        "link": "Download the move-in report template (PDF)",
+        "fine": "A checklist to help you look at everything, not legal advice. If your lease or local rules ask for a particular form, use that one.",
+        "form": {
+          "title": "Move-in report",
+          "subtitle": "Condition of the property on the day the tenant moves in",
+          "fields": [
+            "Address",
+            "Move-in date",
+            "Tenant",
+            "Landlord",
+            "Present at the inspection",
+            "Keys received (number)"
+          ],
+          "columns": [
+            {
+              "h": "Room / item",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Damage or remark",
+              "w": 0
+            },
+            {
+              "h": "Photo no.",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Hall",
+              "items": [
+                "Front door and lock",
+                "Walls and ceiling",
+                "Floor",
+                "Switches and sockets"
+              ]
+            },
+            {
+              "name": "Living room",
+              "items": [
+                "Walls and ceiling",
+                "Floor",
+                "Windows and sills",
+                "Radiators",
+                "Switches and sockets"
+              ]
+            },
+            {
+              "name": "Bedroom",
+              "items": [
+                "Walls and ceiling",
+                "Floor",
+                "Windows and sills",
+                "Wardrobes",
+                "Radiators"
+              ]
+            },
+            {
+              "name": "Kitchen",
+              "items": [
+                "Worktops",
+                "Cupboards and drawers",
+                "Hob and oven",
+                "Fridge and freezer",
+                "Sink and taps",
+                "Extractor hood"
+              ]
+            },
+            {
+              "name": "Bathroom",
+              "items": [
+                "Walls and tiles",
+                "Floor",
+                "Toilet",
+                "Basin and taps",
+                "Shower or bath",
+                "Sealant and grout",
+                "Extractor fan"
+              ]
+            },
+            {
+              "name": "Other",
+              "items": [
+                "Balcony or garden",
+                "Storage room or cellar",
+                "Smoke alarms"
+              ]
+            },
+            {
+              "name": "Meter readings (write the reading)",
+              "items": [
+                "Electricity",
+                "Water",
+                "Heating",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Other remarks",
+          "signatures": [
+            "Tenant",
+            "Landlord"
+          ],
+          "sign": "Date and signature",
+          "footer": "Free template from provaro.12f.dk. The Provaro app makes the same report with photos, as a PDF, on iPhone and iPad."
+        }
+      },
       "faq": [
         {
           "q": "Who should make the move-in report, the tenant or the landlord?",
@@ -449,7 +627,7 @@
         },
         {
           "q": "Is there a move-in report template?",
-          "a": "There is no fixed form. Make a section per room once, and the report becomes your template: duplicate it for the next property or for the move-out."
+          "a": "Yes: the free move-in report template above, a blank checklist to print. In the app there is no fixed form. Make a section per room once, and the report becomes your template: duplicate it for the next property or for the move-out."
         },
         {
           "q": "Is the move-in report legally valid?",
@@ -507,6 +685,122 @@
           "Meter readings on the day you hand over the keys.",
           "The keys themselves, laid out, before you give them back."
         ]
+      },
+      "template": {
+        "file": "move-out-report-template",
+        "h2": "Free move-out report template (PDF)",
+        "intro": "A blank move-out checklist to print and fill in by hand at the inspection: every room, meter readings, keys returned, and room for both signatures. Free, no sign-up, no email.",
+        "link": "Download the move-out report template (PDF)",
+        "fine": "A checklist to help you look at everything, not legal advice. What is deducted from the deposit depends on the lease and local rules.",
+        "form": {
+          "title": "Move-out report",
+          "subtitle": "Condition of the property on the day the tenant moves out",
+          "fields": [
+            "Address",
+            "Move-out date",
+            "Tenant",
+            "Landlord",
+            "Present at the inspection",
+            "Keys returned (number)"
+          ],
+          "columns": [
+            {
+              "h": "Room / item",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "New damage or remark",
+              "w": 0
+            },
+            {
+              "h": "Photo no.",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Hall",
+              "items": [
+                "Front door and lock",
+                "Walls and ceiling",
+                "Floor",
+                "Switches and sockets"
+              ]
+            },
+            {
+              "name": "Living room",
+              "items": [
+                "Walls and ceiling",
+                "Floor",
+                "Windows and sills",
+                "Radiators",
+                "Switches and sockets"
+              ]
+            },
+            {
+              "name": "Bedroom",
+              "items": [
+                "Walls and ceiling",
+                "Floor",
+                "Windows and sills",
+                "Wardrobes",
+                "Radiators"
+              ]
+            },
+            {
+              "name": "Kitchen",
+              "items": [
+                "Worktops",
+                "Cupboards and drawers",
+                "Hob and oven, cleaned",
+                "Fridge and freezer, cleaned",
+                "Sink and taps",
+                "Extractor hood and filter"
+              ]
+            },
+            {
+              "name": "Bathroom",
+              "items": [
+                "Walls and tiles",
+                "Floor",
+                "Toilet",
+                "Basin and taps",
+                "Shower or bath",
+                "Sealant and grout",
+                "Extractor fan"
+              ]
+            },
+            {
+              "name": "Other",
+              "items": [
+                "Balcony or garden",
+                "Storage room or cellar",
+                "Smoke alarms"
+              ]
+            },
+            {
+              "name": "Meter readings (write the reading)",
+              "items": [
+                "Electricity",
+                "Water",
+                "Heating",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Other remarks, and the tenant’s new address",
+          "signatures": [
+            "Tenant",
+            "Landlord"
+          ],
+          "sign": "Date and signature",
+          "footer": "Free template from provaro.12f.dk. The Provaro app makes the same report with photos, as a PDF, on iPhone and iPad."
+        }
       },
       "faq": [
         {
@@ -2020,6 +2314,108 @@
           "Signage, vision panels and glazing beads.",
           "Service penetrations through fire-rated walls and floors, open and then sealed."
         ]
+      },
+      "template": {
+        "file": "fire-door-inspection-template",
+        "h2": "Free fire door inspection template (PDF)",
+        "intro": "A blank checklist, one sheet per door: leaf and frame, gaps, seals, closer and hardware, glazing, signage and the wall around the door, with OK and defect boxes and room for measurements. Print one per door. Free, no sign-up.",
+        "link": "Download the fire door inspection template (PDF)",
+        "fine": "A checklist to record what you saw, not an inspection standard or a certificate. The criteria and any sign-off stay with the competent person and the rules for the building.",
+        "form": {
+          "title": "Fire door inspection",
+          "subtitle": "One sheet per door",
+          "fields": [
+            "Building / site",
+            "Door no. and location",
+            "Fire rating",
+            "Manufacturer / label",
+            "Inspected by",
+            "Date"
+          ],
+          "columns": [
+            {
+              "h": "Check",
+              "w": 64
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Defect",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Remark / measurement",
+              "w": 0
+            },
+            {
+              "h": "Photo no.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Door leaf, frame and wall",
+              "items": [
+                "Leaf undamaged, no holes or alterations",
+                "Frame fixed and undamaged",
+                "Label or plug present and legible",
+                "Gap between frame and wall sealed",
+                "Service penetrations near the door sealed"
+              ]
+            },
+            {
+              "name": "Gaps (write the measurement)",
+              "items": [
+                "Head",
+                "Hinge side",
+                "Leading edge",
+                "Threshold"
+              ]
+            },
+            {
+              "name": "Seals",
+              "items": [
+                "Intumescent strips present and undamaged",
+                "Smoke seals present, not painted over"
+              ]
+            },
+            {
+              "name": "Hardware",
+              "items": [
+                "Closer shuts the door from fully open",
+                "Door latches by itself",
+                "Hinges complete, screws tight",
+                "Hold-open device releases (if fitted)",
+                "Escape hardware works (if fitted)"
+              ]
+            },
+            {
+              "name": "Glazing and signage",
+              "items": [
+                "Glass undamaged",
+                "Glazing beads and seals complete",
+                "Fire door sign on both sides"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Result",
+            "options": [
+              "No defects found",
+              "Defects found, repair needed"
+            ]
+          },
+          "notes": "Action required",
+          "signatures": [
+            "Inspected by"
+          ],
+          "sign": "Date and signature",
+          "footer": "Free template from provaro.12f.dk. The Provaro app makes the photo record of each door, as a PDF, on iPhone and iPad."
+        }
       },
       "faq": [
         {
