@@ -301,6 +301,30 @@ def use_page(pg, p, langs):
       </div>
     </section>
 """
+    # A comparison page's table reuses the landing page's .versus styles.
+    c = p.get("compare")
+    compare = "" if not c else f"""
+    <section class="section uses-compare" id="compare">
+      <div class="wrap narrow prose-inner">
+        <h2>{esc(c['h2'])}</h2>
+        <p class="lede">{esc(c['intro'])}</p>
+        <div class="versus">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only">{esc(c['cols'][0])}</span></th>
+{chr(10).join(f'                <th scope="col">{esc(h)}</th>' for h in c['cols'][1:])}
+              </tr>
+            </thead>
+            <tbody>
+{chr(10).join('              <tr>' + f'<th scope="row">{esc(r[0])}</th>' + ''.join(f'<td>{esc(pg.fill(x))}</td>' for x in r[1:]) + '</tr>' for r in c['rows'])}
+            </tbody>
+          </table>
+        </div>
+        <p><small>{esc(c['note'])}</small></p>
+      </div>
+    </section>
+"""
     body = f"""
     <nav class="wrap uses-crumbs" aria-label="{esc(ui['breadcrumb_aria'])}"><a href="{home}">Provaro</a> <span aria-hidden="true">/</span> <a href="{home}uses/">{esc(ui['nav_uses'])}</a> <span aria-hidden="true">/</span> <span aria-current="page">{esc(p['eyebrow'])}</span></nav>
 
@@ -316,7 +340,7 @@ def use_page(pg, p, langs):
         </figure>
       </div>
     </section>
-
+{compare}
     <section class="section uses-how">
       <div class="wrap">
         <div class="head"><span class="eyebrow">{esc(ui['how_eyebrow'])}</span><h2>{esc(ui['how_h2'])}</h2></div>
