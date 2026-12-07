@@ -426,25 +426,25 @@
       "slug": "rental-inspection-report",
       "ct": "u-rental",
       "shot": "report-editor",
-      "title": "Flytterapport med billeder til flyttesyn og depositum | Provaro",
-      "description": "Flytterapport med billeder: fotografér lejemålet ved indflytning og ved fraflytning, markér skaderne og gem to daterede PDF’er til depositummet. Til udlejere og lejere.",
-      "card": "Billeder fra ind- og fraflytning i en dateret PDF, til når depositummet skal gøres op.",
-      "eyebrow": "Ind- og fraflytning",
+      "title": "Flytterapport PDF – ind- og fraflytningsrapport med billeder | Provaro",
+      "description": "Flytterapport til flyttesynet: find gratis skabeloner til indflytningsrapport og fraflytningsrapport som PDF – eller lav flytterapporten med billeder på iPhone, rum for rum, i en dateret PDF.",
+      "card": "Flytterapporten ved ind- og fraflytning, med billeder i en dateret PDF, til når depositummet skal gøres op.",
+      "eyebrow": "Flytterapport",
       "h1": [
-        "Snakken om depositummet,",
+        "Flytterapporten,",
         "afgjort med et billede."
       ],
-      "lede": "Fotografér lejemålet ved indflytning, sæt cirkel om de mærker, der allerede er der, og gem en dateret PDF. Ved fraflytning gør du det igen – og de to rapporter viser, hvad der er ændret.",
+      "lede": "En flytterapport er to rapporter: indflytningsrapporten, når du får nøglerne, og fraflytningsrapporten ved flyttesynet, når du afleverer dem. Leder du efter en blanket som PDF, finder du gratis skabeloner til begge nederst på siden. Med billeder står de stærkere: fotografér hvert rum, sæt cirkel om skaderne, og gem en dateret PDF hver gang.",
       "problem": {
         "h2": "Hver strid om depositum handler om, hvordan der så ud før",
         "p": [
           "Et år senere husker ingen, om brændemærket på bordpladen var der, da lejeren flyttede ind. Uden dokumentation gætter udlejeren, og lejeren protesterer, eller omvendt.",
-          "En indflytningsrapport med de eksisterende mærker markeret, sendt til den anden part samme dag, fjerner gætteriet. Den virker for den, der laver den: en udlejer, der beskytter boligen, eller en lejer, der beskytter sit depositum."
+          "Derfor hører billederne til i flytterapporten. En indflytningsrapport med de eksisterende mærker markeret, sendt til den anden part samme dag, og en fraflytningsrapport fra de samme steder gør flyttesynet til en sammenligning. Den virker for den, der laver den: udlejeren, der beskytter boligen, eller lejeren, der beskytter sit depositum."
         ]
       },
       "steps": [
         {
-          "h3": "Rum for rum ved indflytning",
+          "h3": "Indflytning: rum for rum",
           "p": "Et afsnit pr. rum. Tag et oversigtsbillede og derefter hvert eksisterende mærke, plet og skår, og sæt en cirkel om, så det kan findes igen."
         },
         {
@@ -452,47 +452,48 @@
           "p": "Del PDF’en med lejeren eller udlejeren med det samme. En rapport, begge parter fik på dag ét, er svær at anfægte."
         },
         {
-          "h3": "Gentag ved fraflytning",
-          "p": "Duplikér indflytningsrapporten, og fotografér hvert rum igen samme sted fra. Nye skader springer i øjnene ved siden af de gamle."
+          "h3": "Fraflytning: samme sted, nyt billede",
+          "p": "Duplikér indflytningsrapporten, og fotografér hvert rum igen samme sted fra ved fraflytningssynet. Nye skader springer i øjnene ved siden af de gamle."
         }
       ],
       "list": {
-        "h2": "Det skal en indflytningsrapport have billeder af",
-        "intro": "De fleste uenigheder handler om de samme få ting.",
+        "h2": "Det skal en flytterapport have billeder af",
+        "intro": "Ved både indflytning og fraflytning handler de fleste uenigheder om de samme få ting.",
         "items": [
           "Vægge og lofter: mærker, huller, skrammer og tegn på fugt.",
           "Gulve og tæpper: pletter, brændemærker, slid ved døre.",
           "Køkken: bordplader, kogeplader, ovnen indvendig, køleskabets tætningslister, skabslåger.",
           "Badeværelse: silikone, fuger, kalk, toilettets og badekarrets stand.",
           "Vinduer og døre: revnet glas, ødelagte låse og håndtag.",
-          "Måleraflæsninger og røgalarmer, med billedet som dokumentation."
+          "Måleraflæsninger, røgalarmer og antal nøgler, med billedet som dokumentation."
         ]
       },
       "faq": [
+        {
+          "q": "Findes der en gratis flytterapport som PDF?",
+          "a": "Ja. Der er en gratis skabelon til indflytningsrapport og en til fraflytningsrapport: tomme PDF-blanketter at printe og udfylde ved flyttesynet, uden tilmelding. Du finder dem på siderne Indflytningsrapport og Fraflytningsrapport nederst på denne side."
+        },
         {
           "q": "Kan lejere bruge den, ikke kun udlejere?",
           "a": "Ja. En lejer, der fotograferer boligen ved indflytning og mailer rapporten til udlejeren, har samme beskyttelse som en administrator."
         },
         {
-          "q": "Viser rapporten boligens adresse?",
-          "a": "Ja. Tilføj adressen med ét tryk, så kan rapporten også have et kort over beliggenheden."
-        },
-        {
           "q": "Er det et komplet syns- og administrationssystem for udlejere?",
-          "a": "Nej. Der er ingen skabeloner, underskrifter eller lejerportaler. Det er den hurtigste vej til en klar, dateret fotodokumentation – og det er den, en uenighed afgøres på."
+          "a": "Nej. Appen har ingen faste blanketter, underskrifter eller lejerportaler. Det er den hurtigste vej til en klar, dateret fotodokumentation – og det er den, en uenighed afgøres på. Kræver lejekontrakten en underskrevet flytterapport, så brug den, og vedhæft PDF’en med billederne."
         }
       ],
       "related": [
         "move-in-report",
         "move-out-report",
-        "airbnb-damage-claim-photos"
+        "airbnb-damage-claim-photos",
+        "property-inspection-report"
       ]
     },
     {
       "slug": "move-in-report",
       "ct": "u-movein",
       "shot": "markup",
-      "title": "Indflytningsrapport – gratis skabelon og app med billeder | Provaro",
+      "title": "Indflytningsrapport PDF – gratis skabelon og app med billeder | Provaro",
       "description": "Gratis skabelon til indflytningsrapport som PDF – eller lav den på iPhone: fotografér hvert rum ved indflytningssynet, sæt cirkel om skaderne og send en dateret PDF.",
       "card": "Lejemålet på dag ét, med hver eksisterende skade markeret, i en dateret PDF.",
       "eyebrow": "Indflytningsrapport",
@@ -674,7 +675,7 @@
       "slug": "move-out-report",
       "ct": "u-moveout",
       "shot": "report-library",
-      "title": "Fraflytningsrapport – gratis skabelon og app med billeder | Provaro",
+      "title": "Fraflytningsrapport PDF – gratis skabelon og app med billeder | Provaro",
       "description": "Gratis skabelon til fraflytningsrapport som PDF – eller lav den på iPhone: fotografér hvert rum samme sted fra som ved indflytning, markér hvad der er ændret, og gem en dateret PDF.",
       "card": "Lejemålet, som du afleverer det, rum for rum, ved siden af billederne fra indflytningen.",
       "eyebrow": "Fraflytningsrapport",
@@ -980,7 +981,8 @@
       "related": [
         "construction-progress-report",
         "before-and-after-photo-report",
-        "solar-installation-photo-report"
+        "solar-installation-photo-report",
+        "renovation-photo-record"
       ]
     },
     {
@@ -1046,7 +1048,8 @@
         "construction-site-diary",
         "hidden-work-photo-documentation",
         "change-order-photos",
-        "app-for-builders"
+        "app-for-builders",
+        "snagging-list-app"
       ]
     },
     {
@@ -1120,15 +1123,15 @@
       "slug": "service-report-app",
       "ct": "u-service",
       "shot": "document-preview",
-      "title": "Servicerapport med billeder – til service og eftersyn | Provaro",
-      "description": "Afslut hvert servicebesøg med en fotorapport med dit logo: hvad du tjekkede, hvad du fandt, hvad du gjorde. Sendt, før du kører. Intet abonnement.",
+      "title": "Servicerapport app – servicerapporter med billeder som PDF | Provaro",
+      "description": "Servicerapport-app til iPhone og iPad: fotografér servicebesøget, sæt cirkel om fundene, og send servicerapporten som PDF med billeder, før du kører. Gratis at bruge. Intet abonnement.",
       "card": "Hvad du tjekkede, hvad du fandt, og hvad du gjorde – sendt, før du kører.",
       "eyebrow": "Servicerapporter",
       "h1": [
         "Besøget tog en time.",
         "Rapporten tager et minut."
       ],
-      "lede": "Kedelservice, ventilationseftersyn, skadedyrsbekæmpelse, tagrenderens, alarmtjek: kunden var ikke til stede og så arbejdet. En servicerapport med billeder viser dem, hvad de betalte for.",
+      "lede": "Provaro er en servicerapport-app til iPhone og iPad. Kedelservice, ventilationseftersyn, skadedyrsbekæmpelse, tagrenderens, alarmtjek: fotografér besøget, mens du arbejder, og send en servicerapport med billeder som PDF, før du kører. Kunden var ikke til stede – rapporten viser, hvad de betalte for.",
       "problem": {
         "h2": "En faktura siger, hvad det kostede. Ikke hvad du lavede.",
         "p": [
@@ -1151,7 +1154,7 @@
         }
       ],
       "list": {
-        "h2": "Det viser en god servicerapport",
+        "h2": "Det skal en servicerapport indeholde",
         "intro": "Nok til, at kunden kunne forklare besøget for en anden.",
         "items": [
           "Anlægget, som du fandt det, med typeskiltet fotograferet.",
@@ -1163,11 +1166,11 @@
       },
       "faq": [
         {
-          "q": "Hvilke serviceopgaver bruges det til?",
-          "a": "Service af kedler og varmepumper, ventilationseftersyn, skadedyrsbekæmpelse, rensning af tagrender og tag, tjek af alarmer og brandudstyr, poolservice, reparation af hvidevarer og driftsrunder."
+          "q": "Kan jeg bruge min egen servicerapport-skabelon?",
+          "a": "Der er ingen fast blanket. Lav en servicerapport med de afsnit, du altid bruger – fx anlæg, udførte tjek, fund, udskiftede dele og anbefaling – og duplikér den ved næste besøg. Gemte vendinger udfylder de faste tekster."
         },
         {
-          "q": "Kan jeg finde den sidste rapport for samme adresse?",
+          "q": "Kan jeg finde den sidste servicerapport for samme adresse?",
           "a": "Ja. Søg i rapportarkivet på adressen, og se hvad du gjorde sidst."
         },
         {
@@ -3211,15 +3214,15 @@
       "slug": "renovation-photo-record",
       "ct": "u-renovation",
       "shot": "report-library",
-      "title": "Renovering – fotodokumentation, før det lukkes | Provaro",
-      "description": "Fotografér det bag dine vægge og under dine gulve, mens håndværkerne er der. Dateret dokumentation til reparationer, forsikring og salg.",
+      "title": "Fotodokumentation af byggeri og renovering – før det lukkes | Provaro",
+      "description": "Fotodokumentation af dit byggeri eller din renovering: fotografér rør, kabler, isolering og konstruktion, før det lukkes, i daterede PDF’er til reparationer, forsikring og salg.",
       "card": "Det, der er bag dine vægge, dokumenteret, mens væggene stadig er åbne.",
       "eyebrow": "Boligejere, der renoverer",
       "h1": [
         "Dine vægge er åbne",
         "i et par uger. Brug det."
       ],
-      "lede": "Under en renovering eller et nybyggeri kan du se ting, du aldrig ser igen: hvor rørene løber, hvilken isolering der er, hvilken bjælke der bærer gulvet. Fotografér dem nu, så har du svaret, næste gang du hænger en hylde op eller ringer efter en VVS’er.",
+      "lede": "Fotodokumentation af et byggeri skal laves, mens det står åbent. Under en renovering eller et nybyggeri kan du se ting, du aldrig ser igen: hvor rørene løber, hvilken isolering der er, hvilken bjælke der bærer gulvet. Fotografér dem nu, så har du svaret, næste gang du hænger en hylde op eller ringer efter en VVS’er.",
       "problem": {
         "h2": "Ti år efter husker huset ingenting",
         "p": [
@@ -3263,14 +3266,15 @@
           "a": "Det kan det. En køber, deres byggesagkyndige eller din advokat kan se, hvad der blev lavet og hvornår. Det erstatter ikke færdigmelding til kommunen, certifikater eller garantier; gem dem sammen med den."
         },
         {
-          "q": "Kan min håndværker også bruge den?",
-          "a": "Ja. Mange fag bruger Provaro til deres egne rapporter. Bed dem sende dig PDF’en, og gem den sammen med dine."
+          "q": "Er det det samme som en fotoregistrering af bygninger?",
+          "a": "Ikke helt. En fotoregistrering af en bygning laves typisk, før der bygges, graves eller rives ned tæt på, så revner og skader er dokumenteret, inden arbejdet starter – se siden om fotoregistrering af nabobygning. Her dokumenterer du dit eget hus under arbejdet. Begge dele laver du i Provaro som en dateret PDF med billeder."
         }
       ],
       "related": [
         "hidden-work-photo-documentation",
         "construction-progress-report",
-        "home-buyer-walkthrough"
+        "home-buyer-walkthrough",
+        "party-wall-condition-photos"
       ]
     },
     {
@@ -3403,7 +3407,8 @@
       "related": [
         "before-and-after-photo-report",
         "property-inspection-report",
-        "insurance-damage-report"
+        "insurance-damage-report",
+        "renovation-photo-record"
       ]
     },
     {

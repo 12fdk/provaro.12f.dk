@@ -485,7 +485,8 @@
       "related": [
         "move-in-report",
         "move-out-report",
-        "airbnb-damage-claim-photos"
+        "airbnb-damage-claim-photos",
+        "property-inspection-report"
       ]
     },
     {
@@ -980,7 +981,8 @@
       "related": [
         "construction-progress-report",
         "before-and-after-photo-report",
-        "solar-installation-photo-report"
+        "solar-installation-photo-report",
+        "renovation-photo-record"
       ]
     },
     {
@@ -1046,7 +1048,8 @@
         "construction-site-diary",
         "hidden-work-photo-documentation",
         "change-order-photos",
-        "app-for-builders"
+        "app-for-builders",
+        "snagging-list-app"
       ]
     },
     {
@@ -2245,15 +2248,15 @@
       "slug": "property-inspection-report",
       "ct": "u-property",
       "shot": "document-preview",
-      "title": "Inspección de vivienda alquilada: app para caseros — Provaro",
-      "description": "Inspecciones periódicas durante el alquiler: estado, reparaciones, elementos de seguridad y daños del inquilino. Mismos puntos en cada visita y un PDF fechado.",
+      "title": "Informe de inspección de vivienda alquilada con fotos — Provaro",
+      "description": "Informe de inspección con fotos para pisos alquilados: estado, averías, reparaciones y daños del inquilino en cada visita, desde los mismos puntos, en un PDF fechado. Para caseros particulares y administradores.",
       "card": "Inspecciones trimestrales y anuales, fotografiadas siempre desde los mismos puntos.",
       "eyebrow": "Inspecciones periódicas de viviendas",
       "h1": [
         "Veinte minutos en el piso.",
         "El informe, antes de llegar al coche."
       ],
-      "lede": "En una inspección periódica es donde pillas el sifón que gotea antes de que pudra el fondo del mueble. Fotografía cada estancia desde el mismo sitio que la última vez, rodea lo que necesita atención y envía al propietario y al inquilino un informe fechado el mismo día.",
+      "lede": "Un informe de inspección de la vivienda alquilada, con fotos de cada visita, es el seguimiento de averías más sencillo que hay: pillas el sifón que gotea antes de que pudra el mueble. Fotografía cada estancia desde el mismo sitio que la última vez, rodea lo que necesita atención y envía al propietario y al inquilino un PDF fechado el mismo día.",
       "problem": {
         "h2": "Un vistazo rápido no deja nada",
         "p": [
@@ -2293,8 +2296,8 @@
           "a": "Sí. Duplica el informe del trimestre pasado y fotografía desde los mismos puntos. Con la maquetación a dos fotos, la foto de la última vez y la de hoy pueden compartir página."
         },
         {
-          "q": "¿Puedo llevar un historial de cada vivienda?",
-          "a": "Busca en la biblioteca de informes por dirección y aparecen todas las inspecciones de esa vivienda. No hay base de datos de viviendas ni de inquilinos; los propios informes son el historial."
+          "q": "¿Puedo llevar el seguimiento de las averías de cada piso?",
+          "a": "Sí. Busca en la biblioteca de informes por dirección y aparecen todas las inspecciones de esa vivienda, con cada avería fotografiada y fechada. No hay base de datos de viviendas ni de inquilinos; los propios informes son el historial."
         },
         {
           "q": "¿Es un programa de gestión de alquileres?",
@@ -3270,7 +3273,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "construction-progress-report",
-        "home-buyer-walkthrough"
+        "home-buyer-walkthrough",
+        "party-wall-condition-photos"
       ]
     },
     {
@@ -3403,7 +3407,8 @@
       "related": [
         "before-and-after-photo-report",
         "property-inspection-report",
-        "insurance-damage-report"
+        "insurance-damage-report",
+        "renovation-photo-record"
       ]
     },
     {

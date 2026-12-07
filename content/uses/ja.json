@@ -485,7 +485,8 @@
       "related": [
         "move-in-report",
         "move-out-report",
-        "airbnb-damage-claim-photos"
+        "airbnb-damage-claim-photos",
+        "property-inspection-report"
       ]
     },
     {
@@ -980,7 +981,8 @@
       "related": [
         "construction-progress-report",
         "before-and-after-photo-report",
-        "solar-installation-photo-report"
+        "solar-installation-photo-report",
+        "renovation-photo-record"
       ]
     },
     {
@@ -1046,7 +1048,8 @@
         "construction-site-diary",
         "hidden-work-photo-documentation",
         "change-order-photos",
-        "app-for-builders"
+        "app-for-builders",
+        "snagging-list-app"
       ]
     },
     {
@@ -1120,8 +1123,8 @@
       "slug": "service-report-app",
       "ct": "u-service",
       "shot": "document-preview",
-      "title": "写真付き作業報告書アプリ — 点検・メンテナンスに — Provaro",
-      "description": "点検やメンテナンスの訪問を、自社ロゴ入りの写真付き作業報告書で締めくくり。確認したこと、見つけたこと、やったことを帰る前に送信。サブスクなし。",
+      "title": "点検・作業報告書アプリ（写真付き・無料で作成）— Provaro",
+      "description": "点検やメンテナンスの作業報告書を、写真付きでiPhoneから。確認したこと、見つけたこと、やったことをPDFにして帰る前に送信。作成と送信は無料、サブスクなし。",
       "card": "確認したこと、見つけたこと、やったことを、車を出す前に送信。",
       "eyebrow": "作業報告書",
       "h1": [
@@ -1167,8 +1170,8 @@
           "a": "給湯器・ヒートポンプの点検、空調メンテナンス、害虫駆除、警報・消防設備の点検、プールの保守、家電修理、施設の巡回などです。清掃の仕事なら、ビフォーアフター写真で見せる清掃報告書のページをご覧ください。"
         },
         {
-          "q": "同じ住所の前回の報告書を探せますか？",
-          "a": "はい。報告書一覧を住所で検索すれば、前回やったことがわかります。"
+          "q": "報告書のテンプレートはありますか？",
+          "a": "決まった様式はありません。いつも使う項目（機器、確認内容、指摘事項、交換部品、提案）で報告書を一度作り、次回は複製すれば、それがテンプレートになります。前回の報告書は住所で検索して見つけられます。"
         },
         {
           "q": "月額料金はかかりますか？",
@@ -2312,7 +2315,7 @@
       "slug": "facility-inspection-report",
       "ct": "u-facility",
       "shot": "markup",
-      "title": "建物巡回点検の報告書アプリ — Provaro",
+      "title": "ビルメンテナンスの巡回点検報告書アプリ — Provaro",
       "description": "オフィス、学校、集合住宅の週次・月次巡回に。不具合を撮影して書き込み、直す業者にPDFで送信。",
       "card": "巡回で見つけた不具合を、場所がわかる写真付きで業者へ。",
       "eyebrow": "建物の巡回点検",
@@ -3270,7 +3273,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "construction-progress-report",
-        "home-buyer-walkthrough"
+        "home-buyer-walkthrough",
+        "party-wall-condition-photos"
       ]
     },
     {
@@ -3403,7 +3407,8 @@
       "related": [
         "before-and-after-photo-report",
         "property-inspection-report",
-        "insurance-damage-report"
+        "insurance-damage-report",
+        "renovation-photo-record"
       ]
     },
     {
