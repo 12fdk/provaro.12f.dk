@@ -4,8 +4,8 @@
     "note": "Keys are the English source from i18n/en.json. Markup, {pro} and the data-price spans are structural — translate around them, never through them. Regenerate the pages with tools/build-i18n.py."
   },
   "units": {
-    "Job photo report app for trades — Provaro": "工事写真の報告書アプリ — Provaro",
-    "Provaro turns job photos into a branded PDF on site, in under a minute — so you can prove what you did six months later. Works offline. Pay once.": "現場の写真を1分足らずで自社名入りのPDFに。半年後でも、やった仕事をきちんと証明できます。",
+    "Job photo report app for trades — Provaro": "写真報告書アプリ — 工事報告書を現場でPDFに — Provaro",
+    "Provaro turns job photos into a branded PDF on site, in under a minute — so you can prove what you did six months later. Works offline. Pay once.": "写真報告書アプリ Provaro。工事報告書や現場の写真を、1分足らずで自社名入りのPDFに。半年後でも、やった仕事をきちんと証明できます。",
     "Marked-up photos in a branded PDF, made on site, in under a minute. One payment. No subscription. No account. Works with no signal.": "マークアップした写真を自社ロゴ入りの PDF に。現場で、1分もかからずに。買い切り、サブスクなし、アカウントなし。電波がなくても動きます。",
     "Marked-up photos in a branded PDF, made on site, in under a minute. One payment. No subscription.": "マークアップした写真を自社ロゴ入りの PDF に。現場で、1分もかからずに。買い切り。サブスクなし。",
     "Turn a finished job into a professional photo report: marked-up photos in a branded PDF, made on site, in under a minute. Works offline, no account, no ads.": "終わった現場を、そのまま本格的な写真報告書に。マークアップした写真を自社ロゴ入りの PDF にまとめ、現場で1分もかからずに仕上げます。オフラインで動作し、アカウントも広告もありません。",
@@ -53,7 +53,7 @@
     "Use cases": "活用例",
     "Start a report": "報告書を作る",
     "Photo reports for trades &middot; iPhone &amp; iPad": "職人のための写真報告書 &middot; iPhone &amp; iPad",
-    "<span class=\"ln\">Photograph the job.</span> <span class=\"ln\">Hand over the proof.</span>": "<span class=\"ln\">現場を撮る。</span> <span class=\"ln\">証拠を渡す。</span>",
+    "<span class=\"ln\">Photograph the job.</span> <span class=\"ln\">Hand over the proof.</span>": "<span class=\"ln\">現場を撮る。</span> <span class=\"ln\">写真報告書で、証拠を渡す。</span>",
     "You already took the photos. Provaro turns them into a job photo report — a branded PDF with arrows on what matters, your logo at the head and your details at the foot. Made on site, in under a minute, with no signal and no account.": "写真はもう撮ってあります。Provaroはそれを現場写真報告書に変えます。要点に矢印、上に自社ロゴ、下に連絡先の入ったPDFです。現場で1分足らず、電波がなくても、アカウントがなくても作れます。",
     "Download on the App Store": "App Store からダウンロード",
     "See what your customer gets": "お客さまに届くものを見る",
