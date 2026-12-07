@@ -17,6 +17,7 @@
 - [Job completion reports](https://provaro.12f.dk/job-completion-report/): Send a photo report of the finished job with your invoice: what you did, where, and how it looks now. Customers pay what they can see.
 - [Before it is covered](https://provaro.12f.dk/hidden-work-photo-documentation/): Document pipes, wiring, insulation and waterproofing before the plaster or floor goes on. A dated PDF that proves what is behind the wall.
 - [Progress reports](https://provaro.12f.dk/construction-progress-report/): Send clients a photo progress report each day or week: what got done and what is next, with your name on every page. Works offline.
+- [Site diary](https://provaro.12f.dk/construction-site-diary/): Keep a photo site diary on your iPhone: one dated report per day or visit, captioned and marked up, filed under the job’s address. Works offline.
 - [Service reports](https://provaro.12f.dk/service-report-app/): End every service or maintenance visit with a branded photo report: what you checked, found and did. Sent before you leave. No subscription.
 - [Pest control](https://provaro.12f.dk/pest-control-report/): A photo service report for pest control visits: bait stations, droppings, entry points and proofing work, marked up and sent before you leave site.
 

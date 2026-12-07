@@ -62,6 +62,7 @@
         "job-completion-report",
         "hidden-work-photo-documentation",
         "construction-progress-report",
+        "construction-site-diary",
         "service-report-app",
         "pest-control-report"
       ]
@@ -1013,9 +1014,75 @@
         }
       ],
       "related": [
+        "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos",
-        "punch-list-app"
+        "change-order-photos"
+      ]
+    },
+    {
+      "slug": "construction-site-diary",
+      "ct": "u-site-diary",
+      "shot": "report-library",
+      "title": "Construction site diary app with photos — Provaro",
+      "description": "Keep a photo site diary on your iPhone: one dated report per day or visit, captioned and marked up, filed under the job’s address. Works offline.",
+      "card": "A dated photo record of the site, day by day, filed under the job’s address.",
+      "eyebrow": "Site diary",
+      "h1": [
+        "The whole job, day by day,",
+        "in dated photos."
+      ],
+      "lede": "Months into a job, someone will ask when the slab was poured, what the wall looked like before the plasterer came, or whether the delivery really arrived on Tuesday. A short photo report at the end of each day or visit, kept under the job’s address, lets you answer with a picture instead of a memory.",
+      "problem": {
+        "h2": "Memory makes a poor site diary",
+        "p": [
+          "Site photos get lost in the camera roll between holidays and screenshots: no address, no caption, no order. Notes end up on the back of a delivery note. When a question or a dispute comes, finding the right day takes an evening — if the photo is there at all.",
+          "One dated report per day, filed under the job, keeps it all in one place: what was done, what arrived, what changed. Provaro is the photo record. It is not a formal site diary and does not replace one where the contract, the client or the rules require it; it is the photos that go with it."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "One report per day or visit",
+          "p": "Duplicate the last report and the customer, address and layout are already in place. Then add today’s photos."
+        },
+        {
+          "h3": "Shoot what happened",
+          "p": "Work done, deliveries, changes, and what is about to be covered up. A caption each, saved phrases for the lines you write every day. Circle what matters."
+        },
+        {
+          "h3": "File it under the job",
+          "p": "Every report sits in the library under its address. Search by address or title and the whole job comes up, day by day. Any day can go out as a PDF."
+        }
+      ],
+      "list": {
+        "h2": "What to photograph for a site diary",
+        "intro": "Everything someone will ask about later, on the day it happened.",
+        "items": [
+          "The site at the start and end of the day, from the same spots.",
+          "Work completed, one photo per task.",
+          "Deliveries and materials, with the delivery note in shot.",
+          "Anything that changes the plan: an unexpected pipe, rot, a change agreed on site.",
+          "Work about to be covered up: pipes, wiring, insulation, waterproofing.",
+          "Damage or obstructions left by other trades, before you touch them."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Does Provaro replace a formal site diary?",
+          "a": "No. There are no fields for weather, staffing or hours, and no signatures. Where a formal site diary is required, keep it as required; Provaro gives you the dated photos that go with it."
+        },
+        {
+          "q": "Does every photo get a time stamp?",
+          "a": "No. Each report carries its date, and the address and a map if you add them. Keep one report per day or visit and every day has its own date."
+        },
+        {
+          "q": "Does it work on a site with no signal?",
+          "a": "Yes. Everything runs on the phone. Reports are made and saved offline; send them when you have signal again."
+        }
+      ],
+      "related": [
+        "construction-progress-report",
+        "hidden-work-photo-documentation",
+        "change-order-photos"
       ]
     },
     {

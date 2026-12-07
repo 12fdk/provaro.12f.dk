@@ -62,6 +62,7 @@
         "job-completion-report",
         "hidden-work-photo-documentation",
         "construction-progress-report",
+        "construction-site-diary",
         "service-report-app",
         "pest-control-report"
       ]
@@ -957,8 +958,8 @@
       "slug": "construction-progress-report",
       "ct": "u-progress",
       "shot": "report-library",
-      "title": "Baufortschritt dokumentieren – Baudokumentation | Provaro",
-      "description": "Schicken Sie dem Bauherrn am Ende jedes Tages oder jeder Woche einen Fotobericht zum Baufortschritt, mit Ihrem Namen auf jeder Seite. iPhone und iPad, offline.",
+      "title": "Baufortschrittsbericht mit Fotos für Bauherren | Provaro",
+      "description": "Halten Sie Bauherren auf dem Laufenden: am Ende jedes Tages oder jeder Woche ein Fotobericht, was erledigt ist und was kommt – mit Ihrem Namen auf jeder Seite.",
       "card": "Ein Fotobericht pro Tag oder Woche, damit der Bauherr nie anrufen und fragen muss.",
       "eyebrow": "Baufortschritt",
       "h1": [
@@ -1013,9 +1014,75 @@
         }
       ],
       "related": [
+        "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos",
-        "punch-list-app"
+        "change-order-photos"
+      ]
+    },
+    {
+      "slug": "construction-site-diary",
+      "ct": "u-site-diary",
+      "shot": "report-library",
+      "title": "Bautagebuch-App mit Fotos – Baufortschritt dokumentieren | Provaro",
+      "description": "Baufortschritt Tag für Tag in Fotos dokumentieren: ein datierter Bericht pro Tag oder Termin, beschriftet und markiert, unter der Baustellenadresse abgelegt. Offline.",
+      "card": "Ein datiertes Foto-Bautagebuch, Tag für Tag, abgelegt unter der Adresse der Baustelle.",
+      "eyebrow": "Bautagebuch",
+      "h1": [
+        "Die ganze Baustelle, Tag für Tag,",
+        "in datierten Fotos."
+      ],
+      "lede": "Monate später fragt jemand, wann die Bodenplatte betoniert wurde, wie die Wand aussah, bevor der Putzer kam, oder ob die Lieferung wirklich am Dienstag da war. Ein kurzer Fotobericht am Ende jedes Tages oder Termins, abgelegt unter der Adresse der Baustelle, beantwortet das mit einem Bild statt mit einer Erinnerung.",
+      "problem": {
+        "h2": "Das Gedächtnis ist ein schlechtes Bautagebuch",
+        "p": [
+          "Baustellenfotos landen in der Mediathek zwischen Urlaubsbildern und Screenshots – ohne Adresse, ohne Bildunterschrift, ohne Ordnung. Notizen stehen auf der Rückseite eines Lieferscheins. Kommt eine Frage oder ein Streit, kostet die Suche nach dem richtigen Tag einen Abend – wenn das Foto überhaupt da ist.",
+          "Ein datierter Bericht pro Tag, abgelegt unter dem Auftrag, hält alles an einem Ort: was gemacht wurde, was geliefert wurde, was sich geändert hat. Provaro ist die Fotodokumentation. Es ist kein förmliches Bautagebuch und ersetzt keins, wo Vertrag, Bauherr oder Vorschriften eines verlangen – es liefert die Fotos, die dazugehören."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ein Bericht pro Tag oder Termin",
+          "p": "Den letzten Bericht duplizieren – Kunde, Adresse und Layout stehen schon. Dann nur noch die Fotos von heute einfügen."
+        },
+        {
+          "h3": "Fotografieren, was passiert ist",
+          "p": "Erledigte Arbeiten, Lieferungen, Änderungen und was als Nächstes verschlossen wird. Je eine Bildunterschrift, gespeicherte Textbausteine für die Sätze, die Sie täglich schreiben. Das Wichtige einkreisen."
+        },
+        {
+          "h3": "Unter der Baustelle ablegen",
+          "p": "Jeder Bericht liegt im Archiv unter seiner Adresse. Nach Adresse oder Titel suchen, und die ganze Baustelle erscheint Tag für Tag. Jeder Tag lässt sich als PDF senden."
+        }
+      ],
+      "list": {
+        "h2": "Was ins Foto-Bautagebuch gehört",
+        "intro": "Alles, wonach später jemand fragt – an dem Tag, an dem es passiert ist.",
+        "items": [
+          "Die Baustelle zu Beginn und am Ende des Tages, immer vom selben Standpunkt.",
+          "Erledigte Arbeiten, ein Foto pro Arbeitsschritt.",
+          "Lieferungen und Material, mit dem Lieferschein im Bild.",
+          "Alles, was den Plan ändert: ein unerwartetes Rohr, morsches Holz, eine vor Ort vereinbarte Änderung.",
+          "Arbeiten, die bald verschlossen werden: Leitungen, Kabel, Dämmung, Abdichtung.",
+          "Schäden oder Behinderungen durch andere Gewerke – fotografiert, bevor Sie etwas anfassen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ersetzt Provaro ein förmliches Bautagebuch?",
+          "a": "Nein. Es gibt keine Felder für Wetter, Personal oder Arbeitsstunden und keine Unterschriften. Wo ein förmliches Bautagebuch verlangt wird, führen Sie es wie vorgeschrieben; Provaro liefert die datierten Fotos dazu."
+        },
+        {
+          "q": "Bekommt jedes Foto einen Zeitstempel?",
+          "a": "Nein. Jeder Bericht trägt sein Datum, auf Wunsch auch Adresse und Karte. Mit einem Bericht pro Tag oder Termin hat jeder Tag sein eigenes Datum."
+        },
+        {
+          "q": "Funktioniert es auf einer Baustelle ohne Netz?",
+          "a": "Ja. Alles läuft auf dem Telefon. Berichte entstehen und werden offline gespeichert; senden Sie sie, sobald Sie wieder Empfang haben."
+        }
+      ],
+      "related": [
+        "construction-progress-report",
+        "hidden-work-photo-documentation",
+        "change-order-photos"
       ]
     },
     {

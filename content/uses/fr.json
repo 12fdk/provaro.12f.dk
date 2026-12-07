@@ -62,6 +62,7 @@
         "job-completion-report",
         "hidden-work-photo-documentation",
         "construction-progress-report",
+        "construction-site-diary",
         "service-report-app",
         "pest-control-report"
       ]
@@ -957,7 +958,7 @@
       "slug": "construction-progress-report",
       "ct": "u-progress",
       "shot": "report-library",
-      "title": "Compte rendu de chantier en photos, quotidien ou hebdo — Provaro",
+      "title": "Compte rendu d’avancement de chantier en photos pour le client — Provaro",
       "description": "Envoyez au client un compte rendu de chantier en photos chaque jour ou semaine : ce qui est fait, ce qui suit, avec votre nom. iPhone et iPad, hors ligne.",
       "card": "Un point photo quotidien ou hebdomadaire, pour que le client n’ait jamais à appeler.",
       "eyebrow": "Comptes rendus de chantier",
@@ -1013,9 +1014,75 @@
         }
       ],
       "related": [
+        "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos",
-        "punch-list-app"
+        "change-order-photos"
+      ]
+    },
+    {
+      "slug": "construction-site-diary",
+      "ct": "u-site-diary",
+      "shot": "report-library",
+      "title": "Journal de chantier en photos sur iPhone — Provaro",
+      "description": "Tenez un journal de chantier en photos : un rapport daté par jour ou par visite, légendé et annoté, rangé sous l’adresse du chantier. Fonctionne hors ligne.",
+      "card": "Un journal de chantier en photos datées, jour après jour, rangé sous l’adresse.",
+      "eyebrow": "Journal de chantier",
+      "h1": [
+        "Tout le chantier, jour après jour,",
+        "en photos datées."
+      ],
+      "lede": "Des mois plus tard, quelqu’un demandera quand la dalle a été coulée, à quoi ressemblait le mur avant le passage du plâtrier, ou si la livraison est vraiment arrivée mardi. Un court rapport photo à la fin de chaque journée ou visite, rangé sous l’adresse du chantier, répond avec une image plutôt qu’avec un souvenir.",
+      "problem": {
+        "h2": "La mémoire fait un mauvais journal de chantier",
+        "p": [
+          "Les photos de chantier se perdent dans la photothèque, entre les vacances et les captures d’écran : sans adresse, sans légende, sans ordre. Les notes finissent au dos d’un bon de livraison. Quand arrive une question ou un litige, retrouver le bon jour prend une soirée – si la photo existe.",
+          "Un rapport daté par jour, rangé sous le chantier, garde tout au même endroit : ce qui a été fait, livré, modifié. Provaro, c’est le reportage photo. Ce n’est pas un journal de chantier officiel et il n’en remplace pas un quand le marché, le maître d’ouvrage ou la réglementation l’exige – ce sont les photos qui l’accompagnent."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Un rapport par jour ou par visite",
+          "p": "Dupliquez le dernier rapport : client, adresse et mise en page sont déjà là. Il ne reste qu’à ajouter les photos du jour."
+        },
+        {
+          "h3": "Photographiez ce qui s’est passé",
+          "p": "Travaux faits, livraisons, modifications, et ce qui va bientôt être refermé. Une légende par photo, des phrases enregistrées pour ce que vous écrivez tous les jours. Entourez l’essentiel."
+        },
+        {
+          "h3": "Rangez-le sous le chantier",
+          "p": "Chaque rapport se trouve dans la bibliothèque sous son adresse. Cherchez par adresse ou par titre et tout le chantier apparaît, jour après jour. Chaque journée s’envoie en PDF."
+        }
+      ],
+      "list": {
+        "h2": "Que photographier pour un journal de chantier",
+        "intro": "Tout ce qu’on vous demandera plus tard – le jour où c’est arrivé.",
+        "items": [
+          "Le chantier en début et en fin de journée, depuis les mêmes points.",
+          "Les travaux terminés, une photo par tâche.",
+          "Les livraisons et les matériaux, avec le bon de livraison dans le cadre.",
+          "Tout ce qui change le plan : un tuyau imprévu, du bois pourri, une modification décidée sur place.",
+          "Les ouvrages bientôt cachés : réseaux, câbles, isolation, étanchéité.",
+          "Les dégâts ou obstacles laissés par d’autres corps d’état, avant d’y toucher."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Provaro remplace-t-il un journal de chantier officiel ?",
+          "a": "Non. Il n’y a pas de champs pour la météo, les effectifs ou les heures, ni de signatures. Si un journal de chantier formel est exigé, tenez-le comme prévu ; Provaro fournit les photos datées qui l’accompagnent."
+        },
+        {
+          "q": "Chaque photo est-elle horodatée ?",
+          "a": "Non. Chaque rapport porte sa date, et l’adresse et une carte si vous les ajoutez. Avec un rapport par jour ou par visite, chaque journée a sa propre date."
+        },
+        {
+          "q": "Ça marche sur un chantier sans réseau ?",
+          "a": "Oui. Tout se passe sur le téléphone. Les rapports se créent et s’enregistrent hors ligne ; envoyez-les dès que le réseau revient."
+        }
+      ],
+      "related": [
+        "construction-progress-report",
+        "hidden-work-photo-documentation",
+        "change-order-photos"
       ]
     },
     {
