@@ -56,18 +56,6 @@
   },
   "groups": [
     {
-      "name": "By trade",
-      "slugs": [
-        "app-for-electricians",
-        "app-for-plumbers",
-        "app-for-painters",
-        "app-for-roofers",
-        "app-for-builders",
-        "app-for-cleaning-companies",
-        "app-for-property-managers"
-      ]
-    },
-    {
       "name": "Proving the work you did",
       "slugs": [
         "before-and-after-photo-report",
@@ -143,6 +131,26 @@
         "renovation-photo-record",
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
+      ]
+    },
+    {
+      "name": "Alternatives",
+      "slugs": [
+        "planradar-alternative",
+        "companycam-alternative",
+        "craftnote-alternative"
+      ]
+    },
+    {
+      "name": "By trade",
+      "slugs": [
+        "app-for-electricians",
+        "app-for-plumbers",
+        "app-for-painters",
+        "app-for-roofers",
+        "app-for-builders",
+        "app-for-cleaning-companies",
+        "app-for-property-managers"
       ]
     },
     {
@@ -3396,6 +3404,375 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "planradar-alternative",
+      "ct": "vs-planradar",
+      "shot": "document-preview",
+      "title": "PlanRadar alternative for photo reports — Provaro",
+      "description": "PlanRadar and Provaro compared: a subscription per user against one payment, an account against none. What each does better, and who Provaro is not for.",
+      "card": "Photo reports without a subscription per user — and when PlanRadar is the better choice.",
+      "eyebrow": "PlanRadar alternative",
+      "h1": [
+        "A PlanRadar alternative,",
+        "for the photo report only."
+      ],
+      "lede": "If the part you actually use is the photo report, you may not need a construction platform billed per user. Provaro makes the PDF on your iPhone, with your logo on every page, for one payment. If your team needs shared projects and tasks, PlanRadar is the better tool, and this page says so.",
+      "problem": {
+        "h2": "Where PlanRadar is the better choice",
+        "p": [
+          "PlanRadar is built for teams on a project: shared projects, tickets pinned to the plans, roles and permissions, subcontractors who join free of charge, and an open API and connectors on the higher plans. It runs on iPhone, iPad, Android, Windows tablets and in a web browser, so the office and the site see the same data. If you need that, PlanRadar does much more than Provaro, and Provaro is not for you.",
+          "Provaro does one job: a photo report as a PDF, made on an iPhone or iPad in about a minute, with no account and no signal needed. It suits a tradesperson or a small business that sends its own reports to its own customers and does not want to pay per user, every month, for that."
+        ]
+      },
+      "compare": {
+        "h2": "PlanRadar and Provaro, side by side",
+        "intro": "The facts that decide it for most small businesses. PlanRadar figures are from its own pricing and help pages.",
+        "cols": [
+          "Compared",
+          "Provaro",
+          "PlanRadar"
+        ],
+        "rows": [
+          [
+            "What you pay",
+            "Free to make and send reports; Pro is {pro} once",
+            "From €26 per user per month (Basic plan, one user), billed yearly in advance unless agreed otherwise"
+          ],
+          [
+            "Free to use",
+            "Yes, and it does not expire",
+            "30-day free trial; no free plan"
+          ],
+          [
+            "Account",
+            "None",
+            "Required"
+          ],
+          [
+            "Devices",
+            "iPhone and iPad",
+            "iPhone, iPad, Android, Windows tablets and web browser"
+          ],
+          [
+            "With no signal",
+            "Every step works",
+            "Works offline in the mobile app"
+          ],
+          [
+            "Teams and shared projects",
+            "No — one person, their own devices through iCloud",
+            "Yes, with roles, permissions and subcontractors"
+          ],
+          [
+            "Tasks",
+            "No",
+            "Yes, as tickets pinned to plans"
+          ],
+          [
+            "Reports",
+            "PDF with your logo, company name, registration and contact details (Pro)",
+            "PDF and Excel reports; custom templates on the Pro plan"
+          ],
+          [
+            "Integrations",
+            "None; the PDF goes out through the iPhone share sheet",
+            "Open API and connectors on the Pro and Enterprise plans"
+          ]
+        ],
+        "note": "As of December 2026, from planradar.com (German pricing page, prices in euros). Prices and plans vary by region and may change; check PlanRadar’s own site. PlanRadar is a trademark of its owner. Provaro is not affiliated with or endorsed by PlanRadar."
+      },
+      "steps": [
+        {
+          "h3": "Shoot the job",
+          "p": "Stay in the camera and work through the job, or pull photos in from the camera roll. They land in the report, grouped into sections, each with a caption."
+        },
+        {
+          "h3": "Mark up what matters",
+          "p": "Arrows, circles, dots, freehand and text on any photo. The original photo stays as the camera saved it."
+        },
+        {
+          "h3": "Send the PDF",
+          "p": "Pick a layout, check the finished PDF, and send it by email, WhatsApp, iMessage or AirDrop before you leave the site."
+        }
+      ],
+      "list": {
+        "h2": "Provaro may suit you if…",
+        "intro": "If you need something that is not on this list, PlanRadar is probably the better fit.",
+        "items": [
+          "You make and send the reports yourself, not as a team in shared projects.",
+          "You would rather pay once than pay per user, every month.",
+          "You do not want an account, a login or a trial that runs out.",
+          "You often work where there is no signal.",
+          "You want your logo and company details on every page of the PDF.",
+          "You and your customers are fine with a PDF; you do not need a web dashboard."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is Provaro a full replacement for PlanRadar?",
+          "a": "No. Provaro has no shared projects, no tickets or tasks, no plans or drawings, no roles and no web dashboard. It makes photo reports as PDFs. If your team coordinates its work in PlanRadar, keep PlanRadar."
+        },
+        {
+          "q": "Can a team use Provaro?",
+          "a": "Each person can use Provaro on their own iPhone or iPad and send their own reports. There are no shared projects: with Pro, iCloud sync only keeps one person’s own devices in step."
+        },
+        {
+          "q": "How much does Provaro cost?",
+          "a": "Making, marking up and sending reports is free, and it does not expire. Pro is a single {pro} payment that puts your logo, company name, registration and contact details on every page and turns on iCloud sync. No subscription, nothing to cancel."
+        }
+      ],
+      "related": [
+        "companycam-alternative",
+        "craftnote-alternative",
+        "construction-progress-report"
+      ]
+    },
+    {
+      "slug": "companycam-alternative",
+      "ct": "vs-companycam",
+      "shot": "markup",
+      "title": "CompanyCam alternative with no subscription — Provaro",
+      "description": "CompanyCam and Provaro compared: a monthly plan with users included against one payment and no account. What each does better, and who Provaro is not for.",
+      "card": "Job photos to a branded PDF without a monthly plan — and when CompanyCam is the better choice.",
+      "eyebrow": "CompanyCam alternative",
+      "h1": [
+        "A CompanyCam alternative,",
+        "paid for once."
+      ],
+      "lede": "CompanyCam is a photo platform for crews, sold as a monthly plan. If what you need is a marked-up photo report with your name on it, Provaro makes it on your iPhone for one payment, with no account. If your crews share projects, checklists and tasks, CompanyCam is the better tool, and this page says so.",
+      "problem": {
+        "h2": "Where CompanyCam is the better choice",
+        "p": [
+          "CompanyCam is built for crews: every photo goes to a shared project in the cloud, the office sees it at once, and the higher plans add checklists, task assignment and client access. It has user roles, runs on iPhone, iPad, Android and the web, and connects to tools such as Jobber, QuickBooks Online, ServiceTitan and Zapier. If several people need to see the same job, CompanyCam does much more than Provaro, and Provaro is not for you.",
+          "Provaro does one job: a photo report as a PDF, made on an iPhone or iPad in about a minute, with no account and no signal needed. It suits a tradesperson or a small business that sends its own reports to its own customers and does not want a monthly plan for that."
+        ]
+      },
+      "compare": {
+        "h2": "CompanyCam and Provaro, side by side",
+        "intro": "The facts that decide it for most small businesses. CompanyCam figures are from its own pricing and help pages.",
+        "cols": [
+          "Compared",
+          "Provaro",
+          "CompanyCam"
+        ],
+        "rows": [
+          [
+            "What you pay",
+            "Free to make and send reports; Pro is {pro} once",
+            "Core plan from US$63 per month, billed yearly, with one user included (two at most); more users and bigger plans cost more"
+          ],
+          [
+            "Free to use",
+            "Yes, and it does not expire",
+            "14-day free trial; no free plan"
+          ],
+          [
+            "Account",
+            "None",
+            "Each user has their own login"
+          ],
+          [
+            "Devices",
+            "iPhone and iPad",
+            "iPhone, iPad, Android and web"
+          ],
+          [
+            "With no signal",
+            "Every step works",
+            "Photos are taken offline in the mobile app and upload when the connection is back"
+          ],
+          [
+            "Teams and shared projects",
+            "No — one person, their own devices through iCloud",
+            "Yes, with user roles and client access"
+          ],
+          [
+            "Tasks and checklists",
+            "No",
+            "Yes, on the Crew plan and above"
+          ],
+          [
+            "Reports",
+            "PDF with your logo, company name, registration and contact details (Pro)",
+            "Photo reports from job photos; company logo on photos and project documents"
+          ],
+          [
+            "Integrations",
+            "None; the PDF goes out through the iPhone share sheet",
+            "Many, for example Jobber, QuickBooks Online, ServiceTitan and Zapier"
+          ]
+        ],
+        "note": "As of December 2026, from companycam.com (prices in US dollars). Prices and plans may change; check CompanyCam’s own site. CompanyCam is a trademark of its owner. Provaro is not affiliated with or endorsed by CompanyCam."
+      },
+      "steps": [
+        {
+          "h3": "Shoot the job",
+          "p": "Stay in the camera and work through the job, or pull photos in from the camera roll. They land in the report, grouped into sections, each with a caption."
+        },
+        {
+          "h3": "Mark up what matters",
+          "p": "Arrows, circles, dots, freehand and text on any photo. The original photo stays as the camera saved it."
+        },
+        {
+          "h3": "Send the PDF",
+          "p": "Pick a layout, check the finished PDF, and send it by email, WhatsApp, iMessage or AirDrop before you leave the site."
+        }
+      ],
+      "list": {
+        "h2": "Provaro may suit you if…",
+        "intro": "If you need something that is not on this list, CompanyCam is probably the better fit.",
+        "items": [
+          "You work alone or in a small firm, and each person sends their own reports.",
+          "You would rather pay once than pay every month.",
+          "You do not want an account, a login or a trial that runs out.",
+          "You want your photos on your own device, not in a vendor’s cloud.",
+          "You want your logo and company details on every page of the PDF.",
+          "You do not need integrations with job-management or accounting software."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is Provaro a full replacement for CompanyCam?",
+          "a": "No. Provaro has no shared projects, no checklists or tasks, no web dashboard and no integrations. It makes photo reports as PDFs. If your crews share their photos in CompanyCam, keep CompanyCam."
+        },
+        {
+          "q": "Where do the photos go in Provaro?",
+          "a": "Onto your iPhone or iPad, and nowhere else unless you send the report yourself. With Pro they also sync through your own iCloud account, not a server of ours."
+        },
+        {
+          "q": "How much does Provaro cost?",
+          "a": "Making, marking up and sending reports is free, and it does not expire. Pro is a single {pro} payment that puts your logo, company name, registration and contact details on every page and turns on iCloud sync. No subscription, nothing to cancel."
+        }
+      ],
+      "related": [
+        "planradar-alternative",
+        "craftnote-alternative",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "craftnote-alternative",
+      "ct": "vs-craftnote",
+      "shot": "report-editor",
+      "title": "Craftnote alternative for photo reports — Provaro",
+      "description": "Craftnote and Provaro compared: yearly licences per user against one payment and no account. What each does better, and who Provaro is not for.",
+      "card": "Photo reports without yearly licences per user — and when Craftnote is the better choice.",
+      "eyebrow": "Craftnote alternative",
+      "h1": [
+        "A Craftnote alternative,",
+        "for the photo report only."
+      ],
+      "lede": "Craftnote organises a trade business: projects, chat, tasks and time tracking, licensed per user and billed yearly. If what you need is the photo report, Provaro makes it on your iPhone, with your logo on every page, for one payment. If your team plans and talks in shared projects, Craftnote is the better tool, and this page says so.",
+      "problem": {
+        "h2": "Where Craftnote is the better choice",
+        "p": [
+          "Craftnote is built for a trade business with a team: shared projects, project chat, tasks, time tracking per project and per employee, roles and permissions, and on the biggest licence quotes, invoices and accounting exports. It runs on iPhone, iPad, Android and in a web browser, so the office and the site work in the same project. If you need that, Craftnote does much more than Provaro, and Provaro is not for you.",
+          "Provaro does one job: a photo report as a PDF, made on an iPhone or iPad in about a minute, with no account and no signal needed. It suits a tradesperson or a small business that sends its own reports to its own customers and does not want yearly licences per user for that."
+        ]
+      },
+      "compare": {
+        "h2": "Craftnote and Provaro, side by side",
+        "intro": "The facts that decide it for most small businesses. Craftnote figures are from its own pricing and feature pages.",
+        "cols": [
+          "Compared",
+          "Provaro",
+          "Craftnote"
+        ],
+        "rows": [
+          [
+            "What you pay",
+            "Free to make and send reports; Pro is {pro} once",
+            "Per user per month, billed yearly: at least one office licence at €29.90, site users from €14.90 (excl. VAT); one-year term"
+          ],
+          [
+            "Free to use",
+            "Yes, and it does not expire",
+            "30-day free trial; no free plan"
+          ],
+          [
+            "Account",
+            "None",
+            "Register with your email and set up your company"
+          ],
+          [
+            "Devices",
+            "iPhone and iPad",
+            "iPhone, iPad, Android and web browser"
+          ],
+          [
+            "With no signal",
+            "Every step works",
+            "Projects can be made available offline"
+          ],
+          [
+            "Teams and shared projects",
+            "No — one person, their own devices through iCloud",
+            "Yes, with project chat, roles and permissions"
+          ],
+          [
+            "Tasks and time tracking",
+            "No",
+            "Yes"
+          ],
+          [
+            "Reports",
+            "PDF with your logo, company name, registration and contact details (Pro)",
+            "Project report as PDF with photos, documents and chat; custom PDF forms made by a partner for a fee"
+          ],
+          [
+            "Integrations",
+            "None; the PDF goes out through the iPhone share sheet",
+            "Webhooks, Make, DATEV export and more, depending on the licence"
+          ]
+        ],
+        "note": "As of December 2026, from craftnote.de (prices in euros, excluding VAT). Prices and plans may change; check Craftnote’s own site. Craftnote is a trademark of its owner. Provaro is not affiliated with or endorsed by Craftnote."
+      },
+      "steps": [
+        {
+          "h3": "Shoot the job",
+          "p": "Stay in the camera and work through the job, or pull photos in from the camera roll. They land in the report, grouped into sections, each with a caption."
+        },
+        {
+          "h3": "Mark up what matters",
+          "p": "Arrows, circles, dots, freehand and text on any photo. The original photo stays as the camera saved it."
+        },
+        {
+          "h3": "Send the PDF",
+          "p": "Pick a layout, check the finished PDF, and send it by email, WhatsApp, iMessage or AirDrop before you leave the site."
+        }
+      ],
+      "list": {
+        "h2": "Provaro may suit you if…",
+        "intro": "If you need something that is not on this list, Craftnote is probably the better fit.",
+        "items": [
+          "You make and send the reports yourself, not as a team in shared projects.",
+          "You would rather pay once than sign a yearly contract per user.",
+          "You do not want an account, a login or a trial that runs out.",
+          "You often work where there is no signal.",
+          "You want your logo and company details on every page of the PDF, with no custom form to order.",
+          "You already plan, chat and track time with other tools, or do not need to."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is Provaro a full replacement for Craftnote?",
+          "a": "No. Provaro has no shared projects, no chat, no tasks, no time tracking, no quotes or invoices and no web app. It makes photo reports as PDFs. If your team runs its projects in Craftnote, keep Craftnote."
+        },
+        {
+          "q": "Can a team use Provaro?",
+          "a": "Each person can use Provaro on their own iPhone or iPad and send their own reports. There are no shared projects: with Pro, iCloud sync only keeps one person’s own devices in step."
+        },
+        {
+          "q": "How much does Provaro cost?",
+          "a": "Making, marking up and sending reports is free, and it does not expire. Pro is a single {pro} payment that puts your logo, company name, registration and contact details on every page and turns on iCloud sync. No subscription, nothing to cancel."
+        }
+      ],
+      "related": [
+        "planradar-alternative",
+        "companycam-alternative",
+        "construction-site-diary"
       ]
     },
     {

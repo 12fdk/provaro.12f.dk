@@ -56,18 +56,6 @@
   },
   "groups": [
     {
-      "name": "Per vakgebied",
-      "slugs": [
-        "app-for-electricians",
-        "app-for-plumbers",
-        "app-for-painters",
-        "app-for-roofers",
-        "app-for-builders",
-        "app-for-cleaning-companies",
-        "app-for-property-managers"
-      ]
-    },
-    {
       "name": "Laten zien wat je gedaan hebt",
       "slugs": [
         "before-and-after-photo-report",
@@ -143,6 +131,26 @@
         "renovation-photo-record",
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
+      ]
+    },
+    {
+      "name": "Alternatieven",
+      "slugs": [
+        "planradar-alternative",
+        "companycam-alternative",
+        "craftnote-alternative"
+      ]
+    },
+    {
+      "name": "Per vakgebied",
+      "slugs": [
+        "app-for-electricians",
+        "app-for-plumbers",
+        "app-for-painters",
+        "app-for-roofers",
+        "app-for-builders",
+        "app-for-cleaning-companies",
+        "app-for-property-managers"
       ]
     },
     {
@@ -3396,6 +3404,375 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "planradar-alternative",
+      "ct": "vs-planradar",
+      "shot": "document-preview",
+      "title": "Alternatief voor PlanRadar voor fotorapporten — Provaro",
+      "description": "PlanRadar en Provaro vergeleken: een abonnement per gebruiker tegenover één betaling, een account tegenover geen account. Wat elk beter doet, en voor wie Provaro niet is.",
+      "card": "Fotorapporten zonder abonnement per gebruiker — en wanneer PlanRadar de betere keus is.",
+      "eyebrow": "PlanRadar alternatief",
+      "h1": [
+        "Een alternatief voor PlanRadar,",
+        "alleen voor het fotorapport."
+      ],
+      "lede": "Gebruik je eigenlijk alleen het fotorapport? Dan heb je misschien geen bouwplatform nodig dat per gebruiker wordt afgerekend. Provaro maakt de pdf op je iPhone, met je logo op elke pagina, voor één betaling. Heeft je team gedeelde projecten en taken nodig, dan is PlanRadar het betere gereedschap. Dat zeggen we hier ook gewoon.",
+      "problem": {
+        "h2": "Waar PlanRadar de betere keus is",
+        "p": [
+          "PlanRadar is gemaakt voor teams op een project: gedeelde projecten, tickets die je op de tekening prikt, rollen en rechten, onderaannemers die je gratis toevoegt, en een open API en koppelingen op de grotere abonnementen. Het draait op iPhone, iPad, Android, Windows-tablets en in de webbrowser, zodat kantoor en bouwplaats dezelfde gegevens zien. Heb je dat nodig, dan kan PlanRadar veel meer dan Provaro, en is Provaro niets voor jou.",
+          "Provaro doet één ding: een fotorapport als pdf, in ongeveer een minuut gemaakt op een iPhone of iPad, zonder account en zonder bereik. Het past bij een vakman of een klein bedrijf dat zijn eigen rapporten naar zijn eigen klanten stuurt en daar niet elke maand per gebruiker voor wil betalen."
+        ]
+      },
+      "compare": {
+        "h2": "PlanRadar en Provaro naast elkaar",
+        "intro": "De feiten die voor de meeste kleine bedrijven de doorslag geven. De gegevens over PlanRadar komen van PlanRadars eigen prijs- en helppagina’s.",
+        "cols": [
+          "Vergeleken",
+          "Provaro",
+          "PlanRadar"
+        ],
+        "rows": [
+          [
+            "Wat je betaalt",
+            "Rapporten maken en versturen is gratis; Pro kost {pro}, één keer",
+            "Vanaf € 26 per gebruiker per maand (Basic-abonnement, één gebruiker), jaarlijks vooruit gefactureerd tenzij anders afgesproken"
+          ],
+          [
+            "Gratis te gebruiken",
+            "Ja, en het verloopt niet",
+            "Gratis proefperiode van 30 dagen; geen gratis abonnement"
+          ],
+          [
+            "Account",
+            "Geen",
+            "Verplicht"
+          ],
+          [
+            "Apparaten",
+            "iPhone en iPad",
+            "iPhone, iPad, Android, Windows-tablets en webbrowser"
+          ],
+          [
+            "Zonder bereik",
+            "Elke stap werkt",
+            "Werkt offline in de mobiele app"
+          ],
+          [
+            "Teams en gedeelde projecten",
+            "Nee — één persoon, de eigen apparaten via iCloud",
+            "Ja, met rollen, rechten en onderaannemers"
+          ],
+          [
+            "Taken",
+            "Nee",
+            "Ja, als tickets op de tekening"
+          ],
+          [
+            "Rapporten",
+            "Pdf met je logo, bedrijfsnaam, KvK- of ondernemingsnummer en contactgegevens (Pro)",
+            "Pdf- en Excel-rapporten; eigen sjablonen op het Pro-abonnement"
+          ],
+          [
+            "Koppelingen",
+            "Geen; de pdf gaat via het deelmenu van de iPhone",
+            "Open API en koppelingen op de Pro- en Enterprise-abonnementen"
+          ]
+        ],
+        "note": "Stand december 2026, volgens planradar.com (Duitse prijspagina, prijzen in euro). Prijzen en abonnementen verschillen per regio en kunnen veranderen; kijk op de site van PlanRadar zelf. PlanRadar is een handelsmerk van de eigenaar. Provaro is niet verbonden aan of goedgekeurd door PlanRadar."
+      },
+      "steps": [
+        {
+          "h3": "Fotografeer de klus",
+          "p": "Blijf in de camera en loop de klus door, of haal foto’s uit je filmrol. Ze komen in het rapport terecht, ingedeeld in secties, elk met een bijschrift."
+        },
+        {
+          "h3": "Markeer wat telt",
+          "p": "Pijlen, cirkels, stippen, vrije lijnen en tekst op elke foto. De originele foto blijft zoals de camera hem bewaarde."
+        },
+        {
+          "h3": "Verstuur de pdf",
+          "p": "Kies een opmaak, controleer de pdf en stuur hem per e-mail, WhatsApp, iMessage of AirDrop voordat je van de bouwplaats vertrekt."
+        }
+      ],
+      "list": {
+        "h2": "Provaro past bij je als…",
+        "intro": "Heb je iets nodig dat niet in dit lijstje staat, dan past PlanRadar waarschijnlijk beter.",
+        "items": [
+          "Je de rapporten zelf maakt en verstuurt, niet als team in gedeelde projecten.",
+          "Je liever één keer betaalt dan elke maand per gebruiker.",
+          "Je geen account, geen login en geen aflopende proefperiode wilt.",
+          "Je vaak werkt waar geen bereik is.",
+          "Je je logo en bedrijfsgegevens op elke pagina van de pdf wilt.",
+          "Jij en je klanten genoeg hebben aan een pdf; een webdashboard heb je niet nodig."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Vervangt Provaro PlanRadar helemaal?",
+          "a": "Nee. Provaro heeft geen gedeelde projecten, geen tickets of taken, geen tekeningen, geen rollen en geen webdashboard. Het maakt fotorapporten als pdf. Stemt je team het werk af in PlanRadar, houd PlanRadar dan."
+        },
+        {
+          "q": "Kan een team Provaro gebruiken?",
+          "a": "Iedereen kan Provaro op zijn eigen iPhone of iPad gebruiken en zijn eigen rapporten versturen. Er zijn geen gedeelde projecten: met Pro houdt iCloud-synchronisatie alleen de eigen apparaten van één persoon gelijk."
+        },
+        {
+          "q": "Wat kost Provaro?",
+          "a": "Rapporten maken, markeren en versturen is gratis, en dat verloopt niet. Pro is één betaling van {pro} die je logo, bedrijfsnaam, KvK- of ondernemingsnummer en contactgegevens op elke pagina zet en iCloud-synchronisatie aanzet. Geen abonnement, niets op te zeggen."
+        }
+      ],
+      "related": [
+        "companycam-alternative",
+        "craftnote-alternative",
+        "construction-progress-report"
+      ]
+    },
+    {
+      "slug": "companycam-alternative",
+      "ct": "vs-companycam",
+      "shot": "markup",
+      "title": "Alternatief voor CompanyCam zonder abonnement — Provaro",
+      "description": "CompanyCam en Provaro vergeleken: een maandabonnement met inbegrepen gebruikers tegenover één betaling en geen account. Wat elk beter doet, en voor wie Provaro niet is.",
+      "card": "Van werkfoto’s naar een pdf met je logo, zonder maandabonnement — en wanneer CompanyCam de betere keus is.",
+      "eyebrow": "CompanyCam alternatief",
+      "h1": [
+        "Een alternatief voor CompanyCam,",
+        "één keer betaald."
+      ],
+      "lede": "CompanyCam is een fotoplatform voor ploegen, verkocht als maandabonnement. Wil je vooral een fotorapport met markeringen en je naam erop, dan maakt Provaro dat op je iPhone voor één betaling, zonder account. Delen je ploegen projecten, checklists en taken, dan is CompanyCam het betere gereedschap. Dat zeggen we hier ook gewoon.",
+      "problem": {
+        "h2": "Waar CompanyCam de betere keus is",
+        "p": [
+          "CompanyCam is gemaakt voor ploegen: elke foto gaat naar een gedeeld project in de cloud, kantoor ziet hem meteen, en de grotere abonnementen voegen checklists, taken toewijzen en toegang voor klanten toe. Er zijn gebruikersrollen, het draait op iPhone, iPad, Android en het web, en het koppelt met tools als Jobber, QuickBooks Online, ServiceTitan en Zapier. Moeten meerdere mensen dezelfde klus zien, dan kan CompanyCam veel meer dan Provaro, en is Provaro niets voor jou.",
+          "Provaro doet één ding: een fotorapport als pdf, in ongeveer een minuut gemaakt op een iPhone of iPad, zonder account en zonder bereik. Het past bij een vakman of een klein bedrijf dat zijn eigen rapporten naar zijn eigen klanten stuurt en daar geen maandabonnement voor wil."
+        ]
+      },
+      "compare": {
+        "h2": "CompanyCam en Provaro naast elkaar",
+        "intro": "De feiten die voor de meeste kleine bedrijven de doorslag geven. De gegevens over CompanyCam komen van CompanyCams eigen prijs- en helppagina’s.",
+        "cols": [
+          "Vergeleken",
+          "Provaro",
+          "CompanyCam"
+        ],
+        "rows": [
+          [
+            "Wat je betaalt",
+            "Rapporten maken en versturen is gratis; Pro kost {pro}, één keer",
+            "Core-abonnement vanaf US$63 per maand, jaarlijks gefactureerd, met één gebruiker inbegrepen (maximaal twee); meer gebruikers en grotere abonnementen kosten meer"
+          ],
+          [
+            "Gratis te gebruiken",
+            "Ja, en het verloopt niet",
+            "Gratis proefperiode van 14 dagen; geen gratis abonnement"
+          ],
+          [
+            "Account",
+            "Geen",
+            "Elke gebruiker heeft een eigen login"
+          ],
+          [
+            "Apparaten",
+            "iPhone en iPad",
+            "iPhone, iPad, Android en web"
+          ],
+          [
+            "Zonder bereik",
+            "Elke stap werkt",
+            "Foto’s worden offline gemaakt in de mobiele app en geüpload zodra er weer verbinding is"
+          ],
+          [
+            "Teams en gedeelde projecten",
+            "Nee — één persoon, de eigen apparaten via iCloud",
+            "Ja, met gebruikersrollen en toegang voor klanten"
+          ],
+          [
+            "Taken en checklists",
+            "Nee",
+            "Ja, vanaf het Crew-abonnement"
+          ],
+          [
+            "Rapporten",
+            "Pdf met je logo, bedrijfsnaam, KvK- of ondernemingsnummer en contactgegevens (Pro)",
+            "Fotorapporten van werkfoto’s; bedrijfslogo op foto’s en projectdocumenten"
+          ],
+          [
+            "Koppelingen",
+            "Geen; de pdf gaat via het deelmenu van de iPhone",
+            "Veel, bijvoorbeeld Jobber, QuickBooks Online, ServiceTitan en Zapier"
+          ]
+        ],
+        "note": "Stand december 2026, volgens companycam.com (prijzen in Amerikaanse dollars). Prijzen en abonnementen kunnen veranderen; kijk op de site van CompanyCam zelf. CompanyCam is een handelsmerk van de eigenaar. Provaro is niet verbonden aan of goedgekeurd door CompanyCam."
+      },
+      "steps": [
+        {
+          "h3": "Fotografeer de klus",
+          "p": "Blijf in de camera en loop de klus door, of haal foto’s uit je filmrol. Ze komen in het rapport terecht, ingedeeld in secties, elk met een bijschrift."
+        },
+        {
+          "h3": "Markeer wat telt",
+          "p": "Pijlen, cirkels, stippen, vrije lijnen en tekst op elke foto. De originele foto blijft zoals de camera hem bewaarde."
+        },
+        {
+          "h3": "Verstuur de pdf",
+          "p": "Kies een opmaak, controleer de pdf en stuur hem per e-mail, WhatsApp, iMessage of AirDrop voordat je van de bouwplaats vertrekt."
+        }
+      ],
+      "list": {
+        "h2": "Provaro past bij je als…",
+        "intro": "Heb je iets nodig dat niet in dit lijstje staat, dan past CompanyCam waarschijnlijk beter.",
+        "items": [
+          "Je alleen werkt of in een klein bedrijf, en iedereen zijn eigen rapporten verstuurt.",
+          "Je liever één keer betaalt dan elke maand.",
+          "Je geen account, geen login en geen aflopende proefperiode wilt.",
+          "Je je foto’s op je eigen apparaat wilt, niet in de cloud van een leverancier.",
+          "Je je logo en bedrijfsgegevens op elke pagina van de pdf wilt.",
+          "Je geen koppelingen met planning- of boekhoudsoftware nodig hebt."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Vervangt Provaro CompanyCam helemaal?",
+          "a": "Nee. Provaro heeft geen gedeelde projecten, geen checklists of taken, geen webdashboard en geen koppelingen. Het maakt fotorapporten als pdf. Delen je ploegen hun foto’s in CompanyCam, houd CompanyCam dan."
+        },
+        {
+          "q": "Waar blijven de foto’s in Provaro?",
+          "a": "Op je iPhone of iPad, en nergens anders, tenzij je het rapport zelf verstuurt. Met Pro synchroniseren ze ook via je eigen iCloud-account, niet via een server van ons."
+        },
+        {
+          "q": "Wat kost Provaro?",
+          "a": "Rapporten maken, markeren en versturen is gratis, en dat verloopt niet. Pro is één betaling van {pro} die je logo, bedrijfsnaam, KvK- of ondernemingsnummer en contactgegevens op elke pagina zet en iCloud-synchronisatie aanzet. Geen abonnement, niets op te zeggen."
+        }
+      ],
+      "related": [
+        "planradar-alternative",
+        "craftnote-alternative",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "craftnote-alternative",
+      "ct": "vs-craftnote",
+      "shot": "report-editor",
+      "title": "Alternatief voor Craftnote voor fotorapporten — Provaro",
+      "description": "Craftnote en Provaro vergeleken: jaarlicenties per gebruiker tegenover één betaling en geen account. Wat elk beter doet, en voor wie Provaro niet is.",
+      "card": "Fotorapporten zonder jaarlicenties per gebruiker — en wanneer Craftnote de betere keus is.",
+      "eyebrow": "Craftnote alternatief",
+      "h1": [
+        "Een alternatief voor Craftnote,",
+        "alleen voor het fotorapport."
+      ],
+      "lede": "Craftnote organiseert een vakbedrijf: projecten, chat, taken en urenregistratie, met een licentie per gebruiker en jaarlijkse facturering. Heb je vooral het fotorapport nodig, dan maakt Provaro dat op je iPhone, met je logo op elke pagina, voor één betaling. Plant en overlegt je team in gedeelde projecten, dan is Craftnote het betere gereedschap. Dat zeggen we hier ook gewoon.",
+      "problem": {
+        "h2": "Waar Craftnote de betere keus is",
+        "p": [
+          "Craftnote is gemaakt voor een vakbedrijf met een team: gedeelde projecten, projectchat, taken, urenregistratie per project en per medewerker, rollen en rechten, en op de grootste licentie offertes, facturen en exports voor de boekhouding. Het draait op iPhone, iPad, Android en in de webbrowser, zodat kantoor en bouwplaats in hetzelfde project werken. Heb je dat nodig, dan kan Craftnote veel meer dan Provaro, en is Provaro niets voor jou.",
+          "Provaro doet één ding: een fotorapport als pdf, in ongeveer een minuut gemaakt op een iPhone of iPad, zonder account en zonder bereik. Het past bij een vakman of een klein bedrijf dat zijn eigen rapporten naar zijn eigen klanten stuurt en daar geen jaarlicenties per gebruiker voor wil."
+        ]
+      },
+      "compare": {
+        "h2": "Craftnote en Provaro naast elkaar",
+        "intro": "De feiten die voor de meeste kleine bedrijven de doorslag geven. De gegevens over Craftnote komen van Craftnotes eigen prijs- en functiepagina’s.",
+        "cols": [
+          "Vergeleken",
+          "Provaro",
+          "Craftnote"
+        ],
+        "rows": [
+          [
+            "Wat je betaalt",
+            "Rapporten maken en versturen is gratis; Pro kost {pro}, één keer",
+            "Per gebruiker per maand, jaarlijks gefactureerd: minstens één kantoorlicentie (‘Büro’) à € 29,90, gebruikers op de bouwplaats (‘Baustelle’) vanaf € 14,90 (excl. btw); looptijd van een jaar"
+          ],
+          [
+            "Gratis te gebruiken",
+            "Ja, en het verloopt niet",
+            "Gratis proefperiode van 30 dagen; geen gratis abonnement"
+          ],
+          [
+            "Account",
+            "Geen",
+            "Registreren met je e-mailadres en je bedrijf instellen"
+          ],
+          [
+            "Apparaten",
+            "iPhone en iPad",
+            "iPhone, iPad, Android en webbrowser"
+          ],
+          [
+            "Zonder bereik",
+            "Elke stap werkt",
+            "Projecten kun je offline beschikbaar maken"
+          ],
+          [
+            "Teams en gedeelde projecten",
+            "Nee — één persoon, de eigen apparaten via iCloud",
+            "Ja, met projectchat, rollen en rechten"
+          ],
+          [
+            "Taken en urenregistratie",
+            "Nee",
+            "Ja"
+          ],
+          [
+            "Rapporten",
+            "Pdf met je logo, bedrijfsnaam, KvK- of ondernemingsnummer en contactgegevens (Pro)",
+            "Projectrapport als pdf met foto’s, documenten en chat; eigen pdf-formulieren door een partner gemaakt, tegen betaling"
+          ],
+          [
+            "Koppelingen",
+            "Geen; de pdf gaat via het deelmenu van de iPhone",
+            "Webhooks, Make, DATEV-export en meer, afhankelijk van de licentie"
+          ]
+        ],
+        "note": "Stand december 2026, volgens craftnote.de (prijzen in euro, excl. btw). Prijzen en abonnementen kunnen veranderen; kijk op de site van Craftnote zelf. Craftnote is een handelsmerk van de eigenaar. Provaro is niet verbonden aan of goedgekeurd door Craftnote."
+      },
+      "steps": [
+        {
+          "h3": "Fotografeer de klus",
+          "p": "Blijf in de camera en loop de klus door, of haal foto’s uit je filmrol. Ze komen in het rapport terecht, ingedeeld in secties, elk met een bijschrift."
+        },
+        {
+          "h3": "Markeer wat telt",
+          "p": "Pijlen, cirkels, stippen, vrije lijnen en tekst op elke foto. De originele foto blijft zoals de camera hem bewaarde."
+        },
+        {
+          "h3": "Verstuur de pdf",
+          "p": "Kies een opmaak, controleer de pdf en stuur hem per e-mail, WhatsApp, iMessage of AirDrop voordat je van de bouwplaats vertrekt."
+        }
+      ],
+      "list": {
+        "h2": "Provaro past bij je als…",
+        "intro": "Heb je iets nodig dat niet in dit lijstje staat, dan past Craftnote waarschijnlijk beter.",
+        "items": [
+          "Je de rapporten zelf maakt en verstuurt, niet als team in gedeelde projecten.",
+          "Je liever één keer betaalt dan een jaarcontract per gebruiker tekent.",
+          "Je geen account, geen login en geen aflopende proefperiode wilt.",
+          "Je vaak werkt waar geen bereik is.",
+          "Je je logo en bedrijfsgegevens op elke pagina van de pdf wilt, zonder een formulier op maat te bestellen.",
+          "Je plannen, chatten en uren schrijven al met andere tools doet, of het niet nodig hebt."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Vervangt Provaro Craftnote helemaal?",
+          "a": "Nee. Provaro heeft geen gedeelde projecten, geen chat, geen taken, geen urenregistratie, geen offertes of facturen en geen webapp. Het maakt fotorapporten als pdf. Regelt je team zijn projecten in Craftnote, houd Craftnote dan."
+        },
+        {
+          "q": "Kan een team Provaro gebruiken?",
+          "a": "Iedereen kan Provaro op zijn eigen iPhone of iPad gebruiken en zijn eigen rapporten versturen. Er zijn geen gedeelde projecten: met Pro houdt iCloud-synchronisatie alleen de eigen apparaten van één persoon gelijk."
+        },
+        {
+          "q": "Wat kost Provaro?",
+          "a": "Rapporten maken, markeren en versturen is gratis, en dat verloopt niet. Pro is één betaling van {pro} die je logo, bedrijfsnaam, KvK- of ondernemingsnummer en contactgegevens op elke pagina zet en iCloud-synchronisatie aanzet. Geen abonnement, niets op te zeggen."
+        }
+      ],
+      "related": [
+        "planradar-alternative",
+        "companycam-alternative",
+        "construction-site-diary"
       ]
     },
     {

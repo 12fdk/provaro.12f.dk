@@ -56,18 +56,6 @@
   },
   "groups": [
     {
-      "name": "Efter fag",
-      "slugs": [
-        "app-for-electricians",
-        "app-for-plumbers",
-        "app-for-painters",
-        "app-for-roofers",
-        "app-for-builders",
-        "app-for-cleaning-companies",
-        "app-for-property-managers"
-      ]
-    },
-    {
       "name": "Dokumentér det arbejde, du har lavet",
       "slugs": [
         "before-and-after-photo-report",
@@ -143,6 +131,26 @@
         "renovation-photo-record",
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
+      ]
+    },
+    {
+      "name": "Alternativer",
+      "slugs": [
+        "planradar-alternative",
+        "companycam-alternative",
+        "craftnote-alternative"
+      ]
+    },
+    {
+      "name": "Efter fag",
+      "slugs": [
+        "app-for-electricians",
+        "app-for-plumbers",
+        "app-for-painters",
+        "app-for-roofers",
+        "app-for-builders",
+        "app-for-cleaning-companies",
+        "app-for-property-managers"
       ]
     },
     {
@@ -3396,6 +3404,375 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "planradar-alternative",
+      "ct": "vs-planradar",
+      "shot": "document-preview",
+      "title": "PlanRadar alternativ til fotorapporter | Provaro",
+      "description": "PlanRadar og Provaro sammenlignet: abonnement pr. bruger mod én betaling, konto mod ingen konto. Hvad hver især gør bedst, og hvem Provaro ikke er til.",
+      "card": "Fotorapporter uden abonnement pr. bruger — og hvornår PlanRadar er det bedre valg.",
+      "eyebrow": "Alternativ til PlanRadar",
+      "h1": [
+        "Et alternativ til PlanRadar,",
+        "kun til fotorapporten."
+      ],
+      "lede": "Hvis det, du reelt bruger, er fotorapporten, har du måske ikke brug for en byggeplatform, der koster pr. bruger. Provaro laver PDF’en på din iPhone, med dit logo på hver side, for én betaling. Har jeres team brug for fælles projekter og opgaver, er PlanRadar det bedre værktøj – og det siger vi ligeud her.",
+      "problem": {
+        "h2": "Hvor PlanRadar er det bedre valg",
+        "p": [
+          "PlanRadar er bygget til teams på et projekt: fælles projekter, sager placeret direkte på tegningerne, roller og rettigheder, underentreprenører, der kan tilføjes gratis, og et åbent API og integrationer på de større planer. Det kører på iPhone, iPad, Android, Windows-tablets og i en webbrowser, så kontoret og byggepladsen ser de samme data. Har du brug for det, kan PlanRadar meget mere end Provaro, og så er Provaro ikke noget for dig.",
+          "Provaro gør én ting: en fotorapport som PDF, lavet på en iPhone eller iPad på omkring et minut, uden konto og uden dækning. Den passer til en håndværker eller en mindre virksomhed, der selv sender sine rapporter til sine egne kunder og ikke vil betale pr. bruger hver måned for det."
+        ]
+      },
+      "compare": {
+        "h2": "PlanRadar og Provaro side om side",
+        "intro": "De fakta, der afgør det for de fleste mindre virksomheder. Tallene for PlanRadar er fra PlanRadars egne pris- og hjælpesider.",
+        "cols": [
+          "Sammenlignet",
+          "Provaro",
+          "PlanRadar"
+        ],
+        "rows": [
+          [
+            "Hvad du betaler",
+            "Gratis at lave og sende rapporter; Pro koster {pro} én gang",
+            "Fra 26 € pr. bruger pr. måned (Basic-planen, én bruger), faktureret årligt forud, medmindre andet er aftalt"
+          ],
+          [
+            "Gratis at bruge",
+            "Ja, og det udløber ikke",
+            "30 dages gratis prøveperiode; ingen gratis plan"
+          ],
+          [
+            "Konto",
+            "Ingen",
+            "Påkrævet"
+          ],
+          [
+            "Enheder",
+            "iPhone og iPad",
+            "iPhone, iPad, Android, Windows-tablets og webbrowser"
+          ],
+          [
+            "Uden dækning",
+            "Alle trin virker",
+            "Virker offline i mobilappen"
+          ],
+          [
+            "Teams og fælles projekter",
+            "Nej — én person, egne enheder via iCloud",
+            "Ja, med roller, rettigheder og underentreprenører"
+          ],
+          [
+            "Opgaver",
+            "Nej",
+            "Ja, som sager placeret på tegningerne"
+          ],
+          [
+            "Rapporter",
+            "PDF med dit logo, firmanavn, CVR-nummer og kontaktoplysninger (Pro)",
+            "PDF- og Excel-rapporter; egne skabeloner på Pro-planen"
+          ],
+          [
+            "Integrationer",
+            "Ingen; PDF’en sendes via iPhonens delingsmenu",
+            "Åbent API og integrationer på Pro- og Enterprise-planerne"
+          ]
+        ],
+        "note": "Pr. december 2026, fra planradar.com (tysk prisside, priser i euro). Priser og planer varierer efter region og kan ændre sig; tjek PlanRadars egen side. PlanRadar er et varemærke tilhørende sin ejer. Provaro har ingen tilknytning til og er ikke godkendt af PlanRadar."
+      },
+      "steps": [
+        {
+          "h3": "Fotografér opgaven",
+          "p": "Bliv i kameraet og gå opgaven igennem, eller hent billeder fra kamerarullen. De lander i rapporten, delt op i afsnit, hver med en billedtekst."
+        },
+        {
+          "h3": "Markér det vigtige",
+          "p": "Pile, ringe, prikker, frihånd og tekst på ethvert billede. Det originale billede forbliver, som kameraet gemte det."
+        },
+        {
+          "h3": "Send PDF’en",
+          "p": "Vælg et layout, tjek den færdige PDF, og send den på mail, WhatsApp, iMessage eller AirDrop, før du forlader pladsen."
+        }
+      ],
+      "list": {
+        "h2": "Provaro kan passe til dig, hvis …",
+        "intro": "Har du brug for noget, der ikke står på listen, er PlanRadar nok det bedre valg.",
+        "items": [
+          "Du laver og sender rapporterne selv, ikke som et team i fælles projekter.",
+          "Du vil hellere betale én gang end betale pr. bruger hver måned.",
+          "Du vil ikke have en konto, et login eller en prøveperiode, der løber ud.",
+          "Du arbejder tit steder uden dækning.",
+          "Du vil have dit logo og dine firmaoplysninger på hver side af PDF’en.",
+          "Du og dine kunder klarer jer fint med en PDF; du har ikke brug for et webdashboard."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan Provaro erstatte PlanRadar helt?",
+          "a": "Nej. Provaro har ingen fælles projekter, ingen sager eller opgaver, ingen tegninger, ingen roller og intet webdashboard. Den laver fotorapporter som PDF. Hvis jeres team koordinerer arbejdet i PlanRadar, så behold PlanRadar."
+        },
+        {
+          "q": "Kan et team bruge Provaro?",
+          "a": "Hver person kan bruge Provaro på sin egen iPhone eller iPad og sende sine egne rapporter. Der er ingen fælles projekter: med Pro holder iCloud-synkronisering kun én persons egne enheder ajour."
+        },
+        {
+          "q": "Hvad koster Provaro?",
+          "a": "Det er gratis at lave, markere og sende rapporter, og det udløber ikke. Pro er én betaling på {pro}, der sætter dit logo, firmanavn, CVR-nummer og kontaktoplysninger på hver side og slår iCloud-synkronisering til. Intet abonnement, intet at opsige."
+        }
+      ],
+      "related": [
+        "companycam-alternative",
+        "craftnote-alternative",
+        "construction-progress-report"
+      ]
+    },
+    {
+      "slug": "companycam-alternative",
+      "ct": "vs-companycam",
+      "shot": "markup",
+      "title": "CompanyCam alternativ uden abonnement | Provaro",
+      "description": "CompanyCam og Provaro sammenlignet: en månedlig plan med brugere inkluderet mod én betaling og ingen konto. Hvad hver især gør bedst, og hvem Provaro ikke er til.",
+      "card": "Fra jobbilleder til PDF med dit logo uden månedlig plan — og hvornår CompanyCam er det bedre valg.",
+      "eyebrow": "Alternativ til CompanyCam",
+      "h1": [
+        "Et alternativ til CompanyCam,",
+        "betalt én gang."
+      ],
+      "lede": "CompanyCam er en fotoplatform til sjak og teams, solgt som en månedlig plan. Har du brug for en fotorapport med markeringer og dit navn på, laver Provaro den på din iPhone for én betaling og uden konto. Deler jeres folk projekter, tjeklister og opgaver, er CompanyCam det bedre værktøj – og det siger vi ligeud her.",
+      "problem": {
+        "h2": "Hvor CompanyCam er det bedre valg",
+        "p": [
+          "CompanyCam er bygget til hold: hvert billede havner i et fælles projekt i skyen, kontoret ser det med det samme, og de større planer tilføjer tjeklister, uddeling af opgaver og adgang for kunder. Der er brugerroller, det kører på iPhone, iPad, Android og web, og det forbinder til værktøjer som Jobber, QuickBooks Online, ServiceTitan og Zapier. Skal flere personer se den samme opgave, kan CompanyCam meget mere end Provaro, og så er Provaro ikke noget for dig.",
+          "Provaro gør én ting: en fotorapport som PDF, lavet på en iPhone eller iPad på omkring et minut, uden konto og uden dækning. Den passer til en håndværker eller en mindre virksomhed, der selv sender sine rapporter til sine egne kunder og ikke vil have en månedlig plan for det."
+        ]
+      },
+      "compare": {
+        "h2": "CompanyCam og Provaro side om side",
+        "intro": "De fakta, der afgør det for de fleste mindre virksomheder. Tallene for CompanyCam er fra CompanyCams egne pris- og hjælpesider.",
+        "cols": [
+          "Sammenlignet",
+          "Provaro",
+          "CompanyCam"
+        ],
+        "rows": [
+          [
+            "Hvad du betaler",
+            "Gratis at lave og sende rapporter; Pro koster {pro} én gang",
+            "Core-planen fra US$63 pr. måned, faktureret årligt, med én bruger inkluderet (højst to); flere brugere og større planer koster mere"
+          ],
+          [
+            "Gratis at bruge",
+            "Ja, og det udløber ikke",
+            "14 dages gratis prøveperiode; ingen gratis plan"
+          ],
+          [
+            "Konto",
+            "Ingen",
+            "Hver bruger har sit eget login"
+          ],
+          [
+            "Enheder",
+            "iPhone og iPad",
+            "iPhone, iPad, Android og web"
+          ],
+          [
+            "Uden dækning",
+            "Alle trin virker",
+            "Billeder tages offline i mobilappen og uploades, når forbindelsen er tilbage"
+          ],
+          [
+            "Teams og fælles projekter",
+            "Nej — én person, egne enheder via iCloud",
+            "Ja, med brugerroller og adgang for kunder"
+          ],
+          [
+            "Opgaver og tjeklister",
+            "Nej",
+            "Ja, fra Crew-planen og op"
+          ],
+          [
+            "Rapporter",
+            "PDF med dit logo, firmanavn, CVR-nummer og kontaktoplysninger (Pro)",
+            "Fotorapporter fra jobbilleder; firmalogo på billeder og projektdokumenter"
+          ],
+          [
+            "Integrationer",
+            "Ingen; PDF’en sendes via iPhonens delingsmenu",
+            "Mange, for eksempel Jobber, QuickBooks Online, ServiceTitan og Zapier"
+          ]
+        ],
+        "note": "Pr. december 2026, fra companycam.com (priser i amerikanske dollar). Priser og planer kan ændre sig; tjek CompanyCams egen side. CompanyCam er et varemærke tilhørende sin ejer. Provaro har ingen tilknytning til og er ikke godkendt af CompanyCam."
+      },
+      "steps": [
+        {
+          "h3": "Fotografér opgaven",
+          "p": "Bliv i kameraet og gå opgaven igennem, eller hent billeder fra kamerarullen. De lander i rapporten, delt op i afsnit, hver med en billedtekst."
+        },
+        {
+          "h3": "Markér det vigtige",
+          "p": "Pile, ringe, prikker, frihånd og tekst på ethvert billede. Det originale billede forbliver, som kameraet gemte det."
+        },
+        {
+          "h3": "Send PDF’en",
+          "p": "Vælg et layout, tjek den færdige PDF, og send den på mail, WhatsApp, iMessage eller AirDrop, før du forlader pladsen."
+        }
+      ],
+      "list": {
+        "h2": "Provaro kan passe til dig, hvis …",
+        "intro": "Har du brug for noget, der ikke står på listen, er CompanyCam nok det bedre valg.",
+        "items": [
+          "Du arbejder alene eller i et lille firma, og hver person sender sine egne rapporter.",
+          "Du vil hellere betale én gang end betale hver måned.",
+          "Du vil ikke have en konto, et login eller en prøveperiode, der løber ud.",
+          "Du vil have dine billeder på din egen enhed, ikke i en leverandørs sky.",
+          "Du vil have dit logo og dine firmaoplysninger på hver side af PDF’en.",
+          "Du har ikke brug for integration med sags- eller regnskabsprogrammer."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan Provaro erstatte CompanyCam helt?",
+          "a": "Nej. Provaro har ingen fælles projekter, ingen tjeklister eller opgaver, intet webdashboard og ingen integrationer. Den laver fotorapporter som PDF. Hvis jeres folk deler deres billeder i CompanyCam, så behold CompanyCam."
+        },
+        {
+          "q": "Hvor havner billederne i Provaro?",
+          "a": "På din iPhone eller iPad og ingen andre steder, medmindre du selv sender rapporten. Med Pro synkroniseres de også via din egen iCloud-konto, ikke via en server hos os."
+        },
+        {
+          "q": "Hvad koster Provaro?",
+          "a": "Det er gratis at lave, markere og sende rapporter, og det udløber ikke. Pro er én betaling på {pro}, der sætter dit logo, firmanavn, CVR-nummer og kontaktoplysninger på hver side og slår iCloud-synkronisering til. Intet abonnement, intet at opsige."
+        }
+      ],
+      "related": [
+        "planradar-alternative",
+        "craftnote-alternative",
+        "before-and-after-photo-report"
+      ]
+    },
+    {
+      "slug": "craftnote-alternative",
+      "ct": "vs-craftnote",
+      "shot": "report-editor",
+      "title": "Craftnote alternativ til fotorapporter | Provaro",
+      "description": "Craftnote og Provaro sammenlignet: årlige licenser pr. bruger mod én betaling og ingen konto. Hvad hver især gør bedst, og hvem Provaro ikke er til.",
+      "card": "Fotorapporter uden årlige licenser pr. bruger — og hvornår Craftnote er det bedre valg.",
+      "eyebrow": "Alternativ til Craftnote",
+      "h1": [
+        "Et alternativ til Craftnote,",
+        "kun til fotorapporten."
+      ],
+      "lede": "Craftnote organiserer en håndværksvirksomhed: projekter, chat, opgaver og tidsregistrering, licenseret pr. bruger og faktureret årligt. Har du brug for fotorapporten, laver Provaro den på din iPhone, med dit logo på hver side, for én betaling. Planlægger og kommunikerer jeres team i fælles projekter, er Craftnote det bedre værktøj – og det siger vi ligeud her.",
+      "problem": {
+        "h2": "Hvor Craftnote er det bedre valg",
+        "p": [
+          "Craftnote er bygget til en håndværksvirksomhed med et team: fælles projekter, projektchat, opgaver, tidsregistrering pr. projekt og pr. medarbejder, roller og rettigheder og på den største licens tilbud, fakturaer og eksport til bogføring. Det kører på iPhone, iPad, Android og i en webbrowser, så kontoret og byggepladsen arbejder i det samme projekt. Har du brug for det, kan Craftnote meget mere end Provaro, og så er Provaro ikke noget for dig.",
+          "Provaro gør én ting: en fotorapport som PDF, lavet på en iPhone eller iPad på omkring et minut, uden konto og uden dækning. Den passer til en håndværker eller en mindre virksomhed, der selv sender sine rapporter til sine egne kunder og ikke vil have årlige licenser pr. bruger for det."
+        ]
+      },
+      "compare": {
+        "h2": "Craftnote og Provaro side om side",
+        "intro": "De fakta, der afgør det for de fleste mindre virksomheder. Tallene for Craftnote er fra Craftnotes egne pris- og funktionssider.",
+        "cols": [
+          "Sammenlignet",
+          "Provaro",
+          "Craftnote"
+        ],
+        "rows": [
+          [
+            "Hvad du betaler",
+            "Gratis at lave og sende rapporter; Pro koster {pro} én gang",
+            "Pr. bruger pr. måned, faktureret årligt: mindst én kontorlicens („Büro“) til 29,90 €, brugere på pladsen („Baustelle“) fra 14,90 € (ekskl. moms); bindingsperiode på et år"
+          ],
+          [
+            "Gratis at bruge",
+            "Ja, og det udløber ikke",
+            "30 dages gratis prøveperiode; ingen gratis plan"
+          ],
+          [
+            "Konto",
+            "Ingen",
+            "Registrering med din e-mail og oprettelse af din virksomhed"
+          ],
+          [
+            "Enheder",
+            "iPhone og iPad",
+            "iPhone, iPad, Android og webbrowser"
+          ],
+          [
+            "Uden dækning",
+            "Alle trin virker",
+            "Projekter kan gøres tilgængelige offline"
+          ],
+          [
+            "Teams og fælles projekter",
+            "Nej — én person, egne enheder via iCloud",
+            "Ja, med projektchat, roller og rettigheder"
+          ],
+          [
+            "Opgaver og tidsregistrering",
+            "Nej",
+            "Ja"
+          ],
+          [
+            "Rapporter",
+            "PDF med dit logo, firmanavn, CVR-nummer og kontaktoplysninger (Pro)",
+            "Projektrapport som PDF med billeder, dokumenter og chat; egne PDF-formularer laves af en partner mod betaling"
+          ],
+          [
+            "Integrationer",
+            "Ingen; PDF’en sendes via iPhonens delingsmenu",
+            "Webhooks, Make, DATEV-eksport og mere, afhængigt af licensen"
+          ]
+        ],
+        "note": "Pr. december 2026, fra craftnote.de (priser i euro, ekskl. moms). Priser og planer kan ændre sig; tjek Craftnotes egen side. Craftnote er et varemærke tilhørende sin ejer. Provaro har ingen tilknytning til og er ikke godkendt af Craftnote."
+      },
+      "steps": [
+        {
+          "h3": "Fotografér opgaven",
+          "p": "Bliv i kameraet og gå opgaven igennem, eller hent billeder fra kamerarullen. De lander i rapporten, delt op i afsnit, hver med en billedtekst."
+        },
+        {
+          "h3": "Markér det vigtige",
+          "p": "Pile, ringe, prikker, frihånd og tekst på ethvert billede. Det originale billede forbliver, som kameraet gemte det."
+        },
+        {
+          "h3": "Send PDF’en",
+          "p": "Vælg et layout, tjek den færdige PDF, og send den på mail, WhatsApp, iMessage eller AirDrop, før du forlader pladsen."
+        }
+      ],
+      "list": {
+        "h2": "Provaro kan passe til dig, hvis …",
+        "intro": "Har du brug for noget, der ikke står på listen, er Craftnote nok det bedre valg.",
+        "items": [
+          "Du laver og sender rapporterne selv, ikke som et team i fælles projekter.",
+          "Du vil hellere betale én gang end skrive under på en årlig aftale pr. bruger.",
+          "Du vil ikke have en konto, et login eller en prøveperiode, der løber ud.",
+          "Du arbejder tit steder uden dækning.",
+          "Du vil have dit logo og dine firmaoplysninger på hver side af PDF’en uden at skulle bestille en særlig formular.",
+          "Du planlægger, chatter og registrerer tid i andre værktøjer allerede, eller har ikke brug for det."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan Provaro erstatte Craftnote helt?",
+          "a": "Nej. Provaro har ingen fælles projekter, ingen chat, ingen opgaver, ingen tidsregistrering, ingen tilbud eller fakturaer og ingen webapp. Den laver fotorapporter som PDF. Hvis jeres team styrer sine projekter i Craftnote, så behold Craftnote."
+        },
+        {
+          "q": "Kan et team bruge Provaro?",
+          "a": "Hver person kan bruge Provaro på sin egen iPhone eller iPad og sende sine egne rapporter. Der er ingen fælles projekter: med Pro holder iCloud-synkronisering kun én persons egne enheder ajour."
+        },
+        {
+          "q": "Hvad koster Provaro?",
+          "a": "Det er gratis at lave, markere og sende rapporter, og det udløber ikke. Pro er én betaling på {pro}, der sætter dit logo, firmanavn, CVR-nummer og kontaktoplysninger på hver side og slår iCloud-synkronisering til. Intet abonnement, intet at opsige."
+        }
+      ],
+      "related": [
+        "planradar-alternative",
+        "companycam-alternative",
+        "construction-site-diary"
       ]
     },
     {

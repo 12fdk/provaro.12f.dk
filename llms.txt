@@ -11,16 +11,6 @@
 
 ## Use cases
 
-### By trade
-
-- [Electricians](https://provaro.12f.dk/app-for-electricians/): Photo documentation app for electricians: installs, hidden cable runs and service visits in a PDF with your logo. One payment, works offline.
-- [Plumbers and heating engineers](https://provaro.12f.dk/app-for-plumbers/): Photo documentation for plumbing and heating: pipework before it is boxed in, heat pumps, bathrooms and service visits, in a PDF with your logo.
-- [Painters and decorators](https://provaro.12f.dk/app-for-painters/): Before-and-after photo reports for painters and decorators: the prep, the coats and the result in a PDF with your logo. One payment, no subscription.
-- [Roofers](https://provaro.12f.dk/app-for-roofers/): Roofing photo reports in a PDF with your logo: the damage you found, the work you did and the finished roof, made on the roof with no signal.
-- [Builders and carpenters](https://provaro.12f.dk/app-for-builders/): Photo documentation for builders and carpenters: site diary, progress reports, changes and snagging, in PDFs with your logo. Works offline.
-- [Cleaning companies](https://provaro.12f.dk/app-for-cleaning-companies/): Cleaning reports with photos for cleaning companies: before and after, room by room, visit by visit, in a PDF with your logo. One payment.
-- [Property managers and caretakers](https://provaro.12f.dk/app-for-property-managers/): Photo reports for property managers and caretakers: inspections, move-in and move-out, repairs and rounds, in a dated PDF with your logo.
-
 ### Proving the work you did
 
 - [Before and after photos](https://provaro.12f.dk/before-and-after-photo-report/): Before and after photos side by side in a branded PDF, made on site in under a minute. For painters, cleaners, landscapers and every trade.
@@ -84,6 +74,22 @@
 - [Homeowners renovating](https://provaro.12f.dk/renovation-photo-record/): Photograph what is behind your walls and under your floors while the builders are in. A dated record of your renovation for repairs, insurance and sale.
 - [Tenants](https://provaro.12f.dk/tenant-repair-request-photos/): Leaks, broken heating, mould or pests: send your landlord a dated photo report in writing. Free on iPhone, no account, made in a few minutes.
 - [Before work next door](https://provaro.12f.dk/party-wall-condition-photos/): Photograph cracks, ceilings and walls next door before an extension, basement or demolition starts. A dated record that is fair to both sides.
+
+### Alternatives
+
+- [PlanRadar alternative](https://provaro.12f.dk/planradar-alternative/): PlanRadar and Provaro compared: a subscription per user against one payment, an account against none. What each does better, and who Provaro is not for.
+- [CompanyCam alternative](https://provaro.12f.dk/companycam-alternative/): CompanyCam and Provaro compared: a monthly plan with users included against one payment and no account. What each does better, and who Provaro is not for.
+- [Craftnote alternative](https://provaro.12f.dk/craftnote-alternative/): Craftnote and Provaro compared: yearly licences per user against one payment and no account. What each does better, and who Provaro is not for.
+
+### By trade
+
+- [Electricians](https://provaro.12f.dk/app-for-electricians/): Photo documentation app for electricians: installs, hidden cable runs and service visits in a PDF with your logo. One payment, works offline.
+- [Plumbers and heating engineers](https://provaro.12f.dk/app-for-plumbers/): Photo documentation for plumbing and heating: pipework before it is boxed in, heat pumps, bathrooms and service visits, in a PDF with your logo.
+- [Painters and decorators](https://provaro.12f.dk/app-for-painters/): Before-and-after photo reports for painters and decorators: the prep, the coats and the result in a PDF with your logo. One payment, no subscription.
+- [Roofers](https://provaro.12f.dk/app-for-roofers/): Roofing photo reports in a PDF with your logo: the damage you found, the work you did and the finished roof, made on the roof with no signal.
+- [Builders and carpenters](https://provaro.12f.dk/app-for-builders/): Photo documentation for builders and carpenters: site diary, progress reports, changes and snagging, in PDFs with your logo. Works offline.
+- [Cleaning companies](https://provaro.12f.dk/app-for-cleaning-companies/): Cleaning reports with photos for cleaning companies: before and after, room by room, visit by visit, in a PDF with your logo. One payment.
+- [Property managers and caretakers](https://provaro.12f.dk/app-for-property-managers/): Photo reports for property managers and caretakers: inspections, move-in and move-out, repairs and rounds, in a dated PDF with your logo.
 
 ### For the business
 
