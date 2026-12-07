@@ -62,6 +62,7 @@
         "job-completion-report",
         "hidden-work-photo-documentation",
         "construction-progress-report",
+        "construction-site-diary",
         "service-report-app",
         "pest-control-report"
       ]
@@ -957,7 +958,7 @@
       "slug": "construction-progress-report",
       "ct": "u-progress",
       "shot": "report-library",
-      "title": "Raport postępu prac ze zdjęciami — dokumentacja budowy — Provaro",
+      "title": "Raport postępu prac ze zdjęciami dla inwestora — Provaro",
       "description": "Wysyłaj klientowi raport zdjęciowy z postępu prac na koniec dnia lub tygodnia: co zrobione, co dalej, z twoim nazwiskiem na każdej stronie. Działa offline.",
       "card": "Codzienna albo cotygodniowa aktualizacja ze zdjęciami, żeby klient nie musiał dzwonić i pytać.",
       "eyebrow": "Raporty postępu",
@@ -1013,9 +1014,75 @@
         }
       ],
       "related": [
+        "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos",
-        "punch-list-app"
+        "change-order-photos"
+      ]
+    },
+    {
+      "slug": "construction-site-diary",
+      "ct": "u-site-diary",
+      "shot": "report-library",
+      "title": "Dziennik budowy ze zdjęciami — fotorelacja dzień po dniu — Provaro",
+      "description": "Prowadź fotograficzny dziennik budowy: jeden datowany raport na dzień lub wizytę, z podpisami i oznaczeniami, zapisany pod adresem budowy. Działa offline.",
+      "card": "Datowana dokumentacja zdjęciowa budowy, dzień po dniu, pod adresem inwestycji.",
+      "eyebrow": "Dziennik budowy",
+      "h1": [
+        "Cała budowa, dzień po dniu,",
+        "na datowanych zdjęciach."
+      ],
+      "lede": "Po kilku miesiącach ktoś zapyta, kiedy wylano strop, jak wyglądała ściana przed tynkarzem albo czy dostawa naprawdę przyszła we wtorek. Krótki raport zdjęciowy na koniec każdego dnia lub wizyty, zapisany pod adresem budowy, odpowiada zdjęciem zamiast wspomnieniem.",
+      "problem": {
+        "h2": "Pamięć to kiepski dziennik budowy",
+        "p": [
+          "Zdjęcia z budowy giną w bibliotece zdjęć między wakacjami a zrzutami ekranu: bez adresu, bez podpisu, bez porządku. Notatki lądują na odwrocie WZ-ki. Gdy pojawia się pytanie albo spór, znalezienie właściwego dnia zajmuje cały wieczór – o ile zdjęcie w ogóle jest.",
+          "Jeden datowany raport dziennie, zapisany pod budową, trzyma wszystko w jednym miejscu: co zrobiono, co dowieziono, co się zmieniło. Provaro to dokumentacja zdjęciowa. Nie jest urzędowym dziennikiem budowy (papierowym ani elektronicznym EDB) i go nie zastępuje – to zdjęcia, które mu towarzyszą."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Jeden raport na dzień lub wizytę",
+          "p": "Zduplikuj ostatni raport, a klient, adres i układ są już na miejscu. Dodajesz tylko dzisiejsze zdjęcia."
+        },
+        {
+          "h3": "Sfotografuj, co się wydarzyło",
+          "p": "Wykonane prace, dostawy, zmiany i to, co wkrótce zostanie zakryte. Podpis pod każdym zdjęciem, zapisane frazy na to, co piszesz codziennie. Zaznacz kółkiem to, co ważne."
+        },
+        {
+          "h3": "Zapisz pod adresem budowy",
+          "p": "Każdy raport leży w bibliotece pod swoim adresem. Wyszukaj po adresie lub tytule, a pojawi się cała budowa, dzień po dniu. Każdy dzień wyślesz jako PDF."
+        }
+      ],
+      "list": {
+        "h2": "Co fotografować do dziennika budowy",
+        "intro": "Wszystko, o co ktoś później zapyta – z dnia, w którym to się stało.",
+        "items": [
+          "Plac budowy na początku i na końcu dnia, z tych samych miejsc.",
+          "Wykonane prace, jedno zdjęcie na zadanie.",
+          "Dostawy i materiały, z dokumentem WZ w kadrze.",
+          "Wszystko, co zmienia plan: nieoczekiwana rura, zbutwiałe drewno, zmiana ustalona na miejscu.",
+          "Prace zanikowe przed zakryciem: instalacje, przewody, izolacja, hydroizolacja.",
+          "Szkody lub przeszkody zostawione przez inne ekipy, zanim ich dotkniesz."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Czy Provaro zastępuje dziennik budowy?",
+          "a": "Nie. Nie ma pól na pogodę, obsadę ani godziny i nie ma podpisów. Urzędowy dziennik budowy prowadzi się tak, jak wymaga prawo budowlane; Provaro daje datowane zdjęcia, które mu towarzyszą."
+        },
+        {
+          "q": "Czy każde zdjęcie ma znacznik czasu?",
+          "a": "Nie. Każdy raport ma swoją datę oraz, jeśli je dodasz, adres i mapę. Przy jednym raporcie na dzień lub wizytę każdy dzień ma własną datę."
+        },
+        {
+          "q": "Czy działa na budowie bez zasięgu?",
+          "a": "Tak. Wszystko działa na telefonie. Raporty tworzysz i zapisujesz offline; wyślij je, gdy wróci zasięg."
+        }
+      ],
+      "related": [
+        "construction-progress-report",
+        "hidden-work-photo-documentation",
+        "change-order-photos"
       ]
     },
     {

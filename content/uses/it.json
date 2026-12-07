@@ -62,6 +62,7 @@
         "job-completion-report",
         "hidden-work-photo-documentation",
         "construction-progress-report",
+        "construction-site-diary",
         "service-report-app",
         "pest-control-report"
       ]
@@ -957,7 +958,7 @@
       "slug": "construction-progress-report",
       "ct": "u-progress",
       "shot": "report-library",
-      "title": "Report fotografico cantiere e avanzamento lavori — Provaro",
+      "title": "Report fotografico avanzamento lavori per il cliente — Provaro",
       "description": "Manda al cliente un report fotografico dell’avanzamento lavori ogni giorno o settimana: cosa è fatto, cosa viene dopo, col tuo nome. iPhone e iPad, offline.",
       "card": "Un aggiornamento fotografico giornaliero o settimanale, così il cliente non deve chiamarti per chiedere.",
       "eyebrow": "Avanzamento lavori",
@@ -1013,9 +1014,75 @@
         }
       ],
       "related": [
+        "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos",
-        "punch-list-app"
+        "change-order-photos"
+      ]
+    },
+    {
+      "slug": "construction-site-diary",
+      "ct": "u-site-diary",
+      "shot": "report-library",
+      "title": "Giornale dei lavori con foto — diario di cantiere su iPhone — Provaro",
+      "description": "Tieni un giornale dei lavori fotografico: un report datato per ogni giorno o sopralluogo, con didascalie e segni, archiviato sotto l’indirizzo del cantiere. Offline.",
+      "card": "Un diario di cantiere in foto datate, giorno per giorno, archiviato per indirizzo.",
+      "eyebrow": "Giornale dei lavori",
+      "h1": [
+        "Tutto il cantiere, giorno per giorno,",
+        "in foto datate."
+      ],
+      "lede": "Mesi dopo qualcuno chiederà quando è stato gettato il solaio, com’era il muro prima dell’intonaco o se la consegna è arrivata davvero martedì. Un breve report fotografico alla fine di ogni giornata o sopralluogo, archiviato sotto l’indirizzo del cantiere, risponde con un’immagine invece che con un ricordo.",
+      "problem": {
+        "h2": "La memoria è un pessimo giornale dei lavori",
+        "p": [
+          "Le foto di cantiere si perdono nella libreria foto tra le vacanze e gli screenshot: senza indirizzo, senza didascalia, senza ordine. Gli appunti finiscono sul retro di un DDT. Quando arriva una domanda o una contestazione, ritrovare il giorno giusto richiede una serata, sempre che la foto ci sia.",
+          "Un report datato al giorno, archiviato sotto il cantiere, tiene tutto in un posto: cosa è stato fatto, cosa è arrivato, cosa è cambiato. Provaro è la documentazione fotografica. Non è il giornale dei lavori ufficiale tenuto dal direttore dei lavori e non lo sostituisce dove contratto, committente o norme lo richiedono: sono le foto che lo accompagnano."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Un report per giorno o sopralluogo",
+          "p": "Duplica l’ultimo report: cliente, indirizzo e impaginazione sono già pronti. Aggiungi solo le foto di oggi."
+        },
+        {
+          "h3": "Fotografa quello che è successo",
+          "p": "Lavori fatti, consegne, modifiche e ciò che sta per essere chiuso. Una didascalia per foto, frasi salvate per quello che scrivi ogni giorno. Cerchia ciò che conta."
+        },
+        {
+          "h3": "Archivialo sotto il cantiere",
+          "p": "Ogni report sta nell’archivio sotto il suo indirizzo. Cerca per indirizzo o titolo e compare tutto il cantiere, giorno per giorno. Ogni giornata si invia in PDF."
+        }
+      ],
+      "list": {
+        "h2": "Cosa fotografare per il giornale di cantiere",
+        "intro": "Tutto ciò che qualcuno chiederà più avanti, il giorno in cui è successo.",
+        "items": [
+          "Il cantiere a inizio e fine giornata, dagli stessi punti.",
+          "I lavori finiti, una foto per lavorazione.",
+          "Consegne e materiali, con il DDT nell’inquadratura.",
+          "Tutto ciò che cambia il programma: un tubo imprevisto, legno marcio, una modifica decisa in cantiere.",
+          "Le opere che stanno per essere coperte: impianti, cavi, isolamento, impermeabilizzazione.",
+          "Danni o intralci lasciati da altre imprese, prima di toccarli."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Provaro sostituisce il giornale dei lavori ufficiale?",
+          "a": "No. Non ha campi per meteo, personale o ore, né firme. Dove è richiesto un giornale dei lavori formale, tienilo come previsto; Provaro fornisce le foto datate che lo accompagnano."
+        },
+        {
+          "q": "Ogni foto ha data e ora?",
+          "a": "No. Ogni report porta la sua data e, se li aggiungi, l’indirizzo e una mappa. Con un report per giorno o sopralluogo, ogni giornata ha la sua data."
+        },
+        {
+          "q": "Funziona in un cantiere senza campo?",
+          "a": "Sì. Tutto gira sul telefono. I report si creano e si salvano offline; inviali quando torna il campo."
+        }
+      ],
+      "related": [
+        "construction-progress-report",
+        "hidden-work-photo-documentation",
+        "change-order-photos"
       ]
     },
     {

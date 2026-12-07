@@ -62,6 +62,7 @@
         "job-completion-report",
         "hidden-work-photo-documentation",
         "construction-progress-report",
+        "construction-site-diary",
         "service-report-app",
         "pest-control-report"
       ]
@@ -1013,9 +1014,75 @@
         }
       ],
       "related": [
+        "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos",
-        "punch-list-app"
+        "change-order-photos"
+      ]
+    },
+    {
+      "slug": "construction-site-diary",
+      "ct": "u-site-diary",
+      "shot": "report-library",
+      "title": "Bouwdagboek-app met foto’s — dag na dag vastleggen — Provaro",
+      "description": "Houd een bouwdagboek met foto’s bij: één gedateerd rapport per dag of bezoek, met bijschriften en markeringen, bewaard onder het adres van de bouw. Offline.",
+      "card": "Een gedateerd fotodagboek van de bouw, dag na dag, onder het adres van het project.",
+      "eyebrow": "Bouwdagboek",
+      "h1": [
+        "De hele bouw, dag na dag,",
+        "in gedateerde foto’s."
+      ],
+      "lede": "Maanden later vraagt iemand wanneer de vloer is gestort, hoe de muur eruitzag voordat de stukadoor kwam, of de levering echt dinsdag binnen was. Een kort fotorapport aan het eind van elke dag of elk bezoek, bewaard onder het adres van het project, geeft antwoord met een foto in plaats van een herinnering.",
+      "problem": {
+        "h2": "Je geheugen is een slecht bouwdagboek",
+        "p": [
+          "Bouwfoto’s raken zoek in je fotobibliotheek tussen vakantiefoto’s en screenshots: geen adres, geen bijschrift, geen volgorde. Aantekeningen staan op de achterkant van een pakbon. Komt er een vraag of een discussie, dan kost het een avond om de juiste dag te vinden – als de foto er al is.",
+          "Eén gedateerd rapport per dag, bewaard onder het project, houdt alles bij elkaar: wat er gedaan is, wat er geleverd is, wat er veranderd is. Provaro is het fotoverslag. Het is geen formeel bouwdagboek en vervangt dat niet waar het contract, de opdrachtgever of de regels erom vragen – het zijn de foto’s die erbij horen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Eén rapport per dag of bezoek",
+          "p": "Dupliceer het laatste rapport en klant, adres en opmaak staan er al. Voeg alleen de foto’s van vandaag toe."
+        },
+        {
+          "h3": "Fotografeer wat er gebeurd is",
+          "p": "Afgerond werk, leveringen, wijzigingen en wat binnenkort wordt dichtgemaakt. Een bijschrift bij elke foto, opgeslagen zinnen voor wat je elke dag schrijft. Omcirkel wat telt."
+        },
+        {
+          "h3": "Bewaar het onder het project",
+          "p": "Elk rapport staat in het overzicht onder zijn adres. Zoek op adres of titel en de hele bouw verschijnt, dag na dag. Elke dag kun je als pdf versturen."
+        }
+      ],
+      "list": {
+        "h2": "Wat je fotografeert voor een bouwdagboek",
+        "intro": "Alles waar later iemand naar vraagt – op de dag dat het gebeurde.",
+        "items": [
+          "De bouwplaats aan het begin en eind van de dag, vanaf dezelfde plekken.",
+          "Afgerond werk, één foto per taak.",
+          "Leveringen en materiaal, met de pakbon in beeld.",
+          "Alles wat het plan verandert: een onverwachte leiding, houtrot, een wijziging die ter plekke is afgesproken.",
+          "Werk dat binnenkort wordt dichtgemaakt: leidingen, bekabeling, isolatie, waterdichting.",
+          "Schade of obstakels van andere partijen op de bouw, voordat je iets aanraakt."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Vervangt Provaro een formeel bouwdagboek?",
+          "a": "Nee. Er zijn geen velden voor weer, bezetting of uren en geen handtekeningen. Waar een formeel bouwdagboek verplicht is, houd je dat bij zoals vereist; Provaro levert de gedateerde foto’s erbij."
+        },
+        {
+          "q": "Krijgt elke foto een tijdstempel?",
+          "a": "Nee. Elk rapport draagt zijn datum, en het adres en een kaart als je die toevoegt. Met één rapport per dag of bezoek heeft elke dag zijn eigen datum."
+        },
+        {
+          "q": "Werkt het op een bouwplaats zonder bereik?",
+          "a": "Ja. Alles draait op de telefoon. Je maakt en bewaart rapporten offline en verstuurt ze zodra je weer bereik hebt."
+        }
+      ],
+      "related": [
+        "construction-progress-report",
+        "hidden-work-photo-documentation",
+        "change-order-photos"
       ]
     },
     {

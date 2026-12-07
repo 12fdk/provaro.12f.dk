@@ -62,6 +62,7 @@
         "job-completion-report",
         "hidden-work-photo-documentation",
         "construction-progress-report",
+        "construction-site-diary",
         "service-report-app",
         "pest-control-report"
       ]
@@ -957,7 +958,7 @@
       "slug": "construction-progress-report",
       "ct": "u-progress",
       "shot": "report-library",
-      "title": "Relatório fotográfico de obra diário e semanal (RDO) — Provaro",
+      "title": "Relatório de andamento da obra com fotos para o cliente — Provaro",
       "description": "Envie ao cliente um registro fotográfico da obra no fim do dia ou da semana: o que foi feito e o que vem depois, com o seu nome em cada página. Sem internet.",
       "card": "Uma atualização com fotos, diária ou semanal, para o cliente nunca precisar ligar perguntando.",
       "eyebrow": "Relatório de obra",
@@ -1013,9 +1014,75 @@
         }
       ],
       "related": [
+        "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos",
-        "punch-list-app"
+        "change-order-photos"
+      ]
+    },
+    {
+      "slug": "construction-site-diary",
+      "ct": "u-site-diary",
+      "shot": "report-library",
+      "title": "Diário de obra com fotos (RDO) no iPhone — Provaro",
+      "description": "Faça o diário de obra com fotos: um relatório datado por dia ou visita, com legendas e marcações, guardado pelo endereço da obra. Funciona sem internet.",
+      "card": "Um diário de obra com fotos datadas, dia a dia, guardado pelo endereço da obra.",
+      "eyebrow": "Diário de obra",
+      "h1": [
+        "A obra inteira, dia a dia,",
+        "em fotos datadas."
+      ],
+      "lede": "Meses depois alguém vai perguntar quando a laje foi concretada, como estava a parede antes do reboco ou se o material chegou mesmo na terça. Um relatório fotográfico curto no fim de cada dia ou visita, guardado pelo endereço da obra, responde com uma foto em vez de uma lembrança.",
+      "problem": {
+        "h2": "A memória é um péssimo diário de obra",
+        "p": [
+          "As fotos da obra se perdem na fototeca entre as das férias e os prints: sem endereço, sem legenda, sem ordem. As anotações vão parar no verso de um romaneio. Quando aparece uma dúvida ou uma discussão, achar o dia certo leva uma noite inteira – se a foto existir.",
+          "Um relatório datado por dia, guardado pela obra, reúne tudo num lugar só: o que foi feito, o que chegou, o que mudou. O Provaro é o registro fotográfico. Ele não é um diário de obra oficial nem o Livro de Ordem e não substitui nenhum dos dois quando o contrato, o cliente ou o conselho profissional exigir – são as fotos que o acompanham."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Um relatório por dia ou visita",
+          "p": "Duplique o último relatório e o cliente, o endereço e o layout já estão prontos. É só adicionar as fotos de hoje."
+        },
+        {
+          "h3": "Fotografe o que aconteceu",
+          "p": "Serviços feitos, entregas de material, mudanças e o que vai ser fechado em breve. Uma legenda em cada foto, frases salvas para o que você escreve todo dia. Circule o que importa."
+        },
+        {
+          "h3": "Guarde pelo endereço da obra",
+          "p": "Cada relatório fica na biblioteca pelo seu endereço. Busque por endereço ou título e a obra inteira aparece, dia a dia. Qualquer dia pode ser enviado em PDF."
+        }
+      ],
+      "list": {
+        "h2": "O que fotografar para o diário de obra",
+        "intro": "Tudo o que alguém vai perguntar depois, no dia em que aconteceu.",
+        "items": [
+          "A obra no começo e no fim do dia, dos mesmos pontos.",
+          "Serviços concluídos, uma foto por tarefa.",
+          "Entregas e materiais, com a nota fiscal ou o romaneio na foto.",
+          "Tudo o que muda o plano: um cano inesperado, madeira podre, uma mudança decidida na obra.",
+          "O que vai ser coberto em breve: tubulação, fiação, isolamento, impermeabilização.",
+          "Danos ou obstáculos deixados por outras equipes, antes de mexer neles."
+        ]
+      },
+      "faq": [
+        {
+          "q": "O Provaro substitui o diário de obra oficial?",
+          "a": "Não. Ele não tem campos para clima, efetivo ou horas, nem assinaturas. Onde um diário de obra formal for exigido, mantenha-o como pedido; o Provaro fornece as fotos datadas que o acompanham."
+        },
+        {
+          "q": "Cada foto tem data e hora?",
+          "a": "Não. Cada relatório leva a sua data e, se você adicionar, o endereço e um mapa. Com um relatório por dia ou visita, cada dia tem a sua própria data."
+        },
+        {
+          "q": "Funciona numa obra sem sinal?",
+          "a": "Sim. Tudo roda no celular. Os relatórios são feitos e salvos sem internet; envie quando o sinal voltar."
+        }
+      ],
+      "related": [
+        "construction-progress-report",
+        "hidden-work-photo-documentation",
+        "change-order-photos"
       ]
     },
     {
