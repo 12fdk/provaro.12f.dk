@@ -132,6 +132,13 @@
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
       ]
+    },
+    {
+      "name": "Para tu empresa",
+      "slugs": [
+        "photo-report-app-without-subscription",
+        "photo-report-with-company-logo"
+      ]
     }
   ],
   "pages": [
@@ -1147,7 +1154,7 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "photo-report-app-without-subscription"
       ]
     },
     {
@@ -1739,7 +1746,7 @@
       "related": [
         "service-report-app",
         "before-and-after-photo-report",
-        "hidden-work-photo-documentation"
+        "photo-report-with-company-logo"
       ]
     },
     {
@@ -3360,6 +3367,137 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "photo-report-app-without-subscription",
+      "ct": "u-no-subscription",
+      "shot": "report-editor",
+      "title": "App de informes fotográficos sin suscripción, pago único — Provaro",
+      "description": "Una app de informes con fotos que compras una vez, en lugar de alquilarla por usuario y mes. Hacer y enviar informes es gratis; un pago pone tu empresa en cada página.",
+      "card": "Se compra una vez, como una herramienta. No se alquila por usuario y mes.",
+      "eyebrow": "Sin suscripción",
+      "h1": [
+        "Págala una vez.",
+        "Y luego, úsala."
+      ],
+      "lede": "La mayoría de las apps de partes de trabajo y fotos de obra se alquilan: una cuota por usuario, cada mes, mientras exista la empresa. Provaro se compra. Hacer, marcar y enviar informes es gratis; un solo pago pone tu empresa en cada página, y nada se renueva nunca.",
+      "problem": {
+        "h2": "Por persona y por mes, la cuenta sube sin hacer ruido",
+        "p": [
+          "El software de partes de trabajo y fotos de obra se cobra casi siempre por usuario y por mes. Contratas a un aprendiz y la factura sube; dejas de pagar y pierdes el acceso. Para una empresa que sobre todo necesita un informe con fotos limpio al final de cada trabajo, es mucho alquiler para un solo documento.",
+          "Provaro hace ese documento, y lo compras como una herramienta. Para que quede claro: no hay proyectos compartidos en equipo, ni tareas para repartir, ni panel para la oficina. Los informes se sincronizan solo entre tu propio iPhone y tu iPad, a través de tu propio iCloud. Para un autónomo o una pequeña empresa donde cada uno envía sus propios informes, normalmente no hace falta más."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Empieza gratis, sin cuenta",
+          "p": "Haz un informe de verdad en el próximo trabajo. Fotos, marcas, el PDF y el envío son gratis y no caducan. No hay periodo de prueba que se acabe."
+        },
+        {
+          "h3": "Paga una vez cuando quieras tu nombre",
+          "p": "Pro es un único pago dentro de la app. Pone tu logo y los datos de tu empresa en cada página y activa la sincronización con iCloud entre tus propios dispositivos."
+        },
+        {
+          "h3": "Nada que renovar, nada que cancelar",
+          "p": "Sin fecha de renovación y sin cuenta que cerrar. Déjala un año sin usar y no cambia nada; tus informes siguen en el teléfono."
+        }
+      ],
+      "list": {
+        "h2": "Lo que cubre el pago único",
+        "intro": "Todo esto está hoy en la app. La versión gratuita cubre todo el trabajo; Pro añade tu nombre y la sincronización.",
+        "items": [
+          "Todos los informes que necesites: fotografiar, marcar, exportar y enviar, gratis y sin caducidad.",
+          "Flechas, círculos, puntos, trazo libre y textos en seis colores.",
+          "Frases guardadas, la dirección con un mapa y diseños de una foto por página, dos lado a lado o en cuadrícula.",
+          "Con Pro: tu logo y el nombre de tu empresa en la cabecera de cada página.",
+          "Con Pro: CIF, dirección, teléfono, correo y enlace a tus reseñas al pie.",
+          "Con Pro: sincronización con iCloud entre tu propio iPhone y tu iPad, por tu iCloud, no por un servidor nuestro."
+        ]
+      },
+      "faq": [
+        {
+          "q": "¿De verdad no hay suscripción?",
+          "a": "No hay suscripción. Hacer y enviar informes es gratis. Pro cuesta {pro} en un pago único: sin cuota mensual, sin renovación y nada que cancelar."
+        },
+        {
+          "q": "¿Puede usarla todo mi equipo?",
+          "a": "Cada persona puede hacer informes gratis en su propio iPhone y enviarte el PDF a ti o al cliente. No hay proyectos compartidos; Pro sincroniza los informes de una persona entre su propio iPhone y su iPad."
+        },
+        {
+          "q": "¿Qué pasa con mis informes si dejo de usarla?",
+          "a": "Nada. Siguen en tu dispositivo y, con Pro, en tu propio iCloud. No hay cuenta que cerrar ni acceso que perder."
+        }
+      ],
+      "related": [
+        "photo-report-with-company-logo",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "photo-report-with-company-logo",
+      "ct": "u-company-logo",
+      "shot": "document-preview",
+      "title": "Informe fotográfico con el logo de tu empresa — Provaro",
+      "description": "Tu logo y el nombre de tu empresa en la cabecera de cada página del informe con fotos, con CIF, datos de contacto y enlace a tus reseñas al pie. iPhone y iPad.",
+      "card": "Tu logo arriba y los datos de tu empresa al pie de cada página.",
+      "eyebrow": "Informes con tu logo",
+      "h1": [
+        "Cada informe con fotos",
+        "en tu propio membrete."
+      ],
+      "lede": "Un informe suele ser lo último que el cliente recibe de ti, y lo que reenvía a su pareja, al casero o a la aseguradora. Con Pro, cada página de un PDF de Provaro lleva tu logo y el nombre de tu empresa arriba y tus datos al pie, así el informe dice quién hizo el trabajo mucho después de que te hayas ido.",
+      "problem": {
+        "h2": "Un montón de fotos no dice quién eres",
+        "p": [
+          "Fotos enviadas una a una por WhatsApp, o un enlace a una galería, no llevan el nombre de nadie. Tras dos reenvíos, nadie sabe qué empresa hizo el trabajo ni cómo volver a llamarla. Una página que montas tú en Word queda bien, pero te cuesta una tarde que no tienes.",
+          "Introduce los datos de tu empresa una vez en Provaro y cada informe los lleva: la misma cabecera y el mismo pie en cada página, sin plantilla que mantener. Es el mismo informe que puedes hacer gratis; Pro, un pago único, le pone tu nombre."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Introduce tus datos una vez",
+          "p": "Logo, nombre de la empresa, CIF, dirección, teléfono, correo y enlace a tus reseñas. Pro es un pago único, comprado dentro de la app."
+        },
+        {
+          "h3": "Haz el informe como siempre",
+          "p": "Fotografía el trabajo, marca lo importante, añade los pies de foto y la dirección. Una foto por página, dos lado a lado o una cuadrícula, con o sin portada."
+        },
+        {
+          "h3": "Envía un PDF con tu nombre en cada página",
+          "p": "Revisa el PDF y su tamaño, y envíalo por WhatsApp, iMessage, correo o AirDrop, o imprímelo."
+        }
+      ],
+      "list": {
+        "h2": "Lo que va en cada página",
+        "intro": "Exactamente lo que añade Pro, y dónde va.",
+        "items": [
+          "Arriba: tu logo y el nombre de tu empresa.",
+          "Al pie: tu CIF y tu dirección.",
+          "Al pie: teléfono y correo, para que el cliente vuelva a encontrarte.",
+          "Al pie: el enlace a tus reseñas, para que un cliente contento esté a un toque de dejarte una.",
+          "En medio: tus fotos, flechas y pies de foto, con la dirección, un mapa y la fecha del informe."
+        ]
+      },
+      "faq": [
+        {
+          "q": "¿Qué pone Pro exactamente en el informe?",
+          "a": "{pro} en un pago único: tu logo y el nombre de tu empresa arriba en cada página, y tu CIF, dirección, teléfono, correo y enlace a reseñas al pie. Pro también activa la sincronización con iCloud entre tus propios dispositivos."
+        },
+        {
+          "q": "¿Puedo hacer informes sin Pro?",
+          "a": "Sí. Fotografiar, marcar y enviar el PDF es gratis y no caduca. Pro añade tu marca al mismo informe."
+        },
+        {
+          "q": "¿Sirve para una empresa pequeña?",
+          "a": "Sí, para un autónomo o una pequeña empresa donde cada uno envía sus propios informes. No hay proyectos compartidos; Pro sincroniza los informes de una persona entre su propio iPhone y su iPad."
+        }
+      ],
+      "related": [
+        "photo-report-app-without-subscription",
+        "job-completion-report",
+        "snagging-list-app"
       ]
     }
   ]

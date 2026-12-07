@@ -132,6 +132,13 @@
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
       ]
+    },
+    {
+      "name": "Voor je bedrijf",
+      "slugs": [
+        "photo-report-app-without-subscription",
+        "photo-report-with-company-logo"
+      ]
     }
   ],
   "pages": [
@@ -1147,7 +1154,7 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "photo-report-app-without-subscription"
       ]
     },
     {
@@ -1739,7 +1746,7 @@
       "related": [
         "service-report-app",
         "before-and-after-photo-report",
-        "hidden-work-photo-documentation"
+        "photo-report-with-company-logo"
       ]
     },
     {
@@ -3360,6 +3367,137 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "photo-report-app-without-subscription",
+      "ct": "u-no-subscription",
+      "shot": "report-editor",
+      "title": "Fotorapport-app zonder abonnement: één keer betalen — Provaro",
+      "description": "Een app voor fotorapporten die je één keer koopt, in plaats van per gebruiker per maand te huren. Rapporten maken en versturen is gratis; één betaling zet je bedrijf op elke pagina.",
+      "card": "Eén keer gekocht, zoals gereedschap. Niet gehuurd per gebruiker, per maand.",
+      "eyebrow": "Zonder abonnement",
+      "h1": [
+        "Eén keer betalen.",
+        "Daarna gewoon gebruiken."
+      ],
+      "lede": "De meeste apps voor werkbonnen en klusfoto’s huur je: een bedrag per gebruiker, elke maand, zolang je bedrijf bestaat. Provaro koop je. Rapporten maken, markeren en versturen is gratis; één betaling zet je bedrijf op elke pagina, en er verlengt nooit iets.",
+      "problem": {
+        "h2": "Per persoon, per maand loopt ongemerkt op",
+        "p": [
+          "Software voor servicewerk en bouwfoto’s kost meestal per gebruiker, per maand. Neem je een leerling aan, dan stijgt de rekening; stop je met betalen, dan ben je de toegang kwijt. Voor een bedrijf dat vooral na elke klus een net fotorapport nodig heeft, is dat veel huur voor één document.",
+          "Provaro maakt dat ene document, en je koopt het als gereedschap. Voor de duidelijkheid: er zijn geen gedeelde teamprojecten, geen takenlijsten voor je mensen en geen dashboard voor kantoor. Rapporten synchroniseren alleen tussen je eigen iPhone en iPad, via je eigen iCloud. Voor een zzp’er of een klein bedrijf waar ieder zijn eigen rapporten verstuurt, is dat meestal alles wat nodig is."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Gratis beginnen, zonder account",
+          "p": "Maak bij de volgende klus een echt rapport. Foto’s, markeringen, de pdf en versturen zijn gratis en verlopen niet. Er loopt geen proefperiode af."
+        },
+        {
+          "h3": "Eén keer betalen als je naam erop moet",
+          "p": "Pro is één betaling in de app. Daarmee staan je logo en bedrijfsgegevens op elke pagina en gaat iCloud-sync tussen je eigen apparaten aan."
+        },
+        {
+          "h3": "Niets te verlengen, niets op te zeggen",
+          "p": "Geen verlengdatum en geen account om op te heffen. Gebruik hem een jaar niet en er verandert niets; je rapporten staan nog op je telefoon."
+        }
+      ],
+      "list": {
+        "h2": "Wat die ene betaling dekt",
+        "intro": "Dit zit allemaal vandaag in de app. Gratis dekt de hele klus; Pro voegt je naam en sync toe.",
+        "items": [
+          "Zoveel rapporten als je nodig hebt: fotograferen, markeren, exporteren en versturen, gratis en zonder einddatum.",
+          "Pijlen, cirkels, stippen, uit de vrije hand en tekstballonnen in zes kleuren.",
+          "Opgeslagen zinnen, het adres met een kaart en lay-outs met één foto per pagina, twee naast elkaar of een raster.",
+          "Met Pro: je logo en bedrijfsnaam bovenaan elke pagina.",
+          "Met Pro: KvK- of ondernemingsnummer, adres, telefoon, e-mail en reviewlink onderaan.",
+          "Met Pro: iCloud-sync tussen je eigen iPhone en iPad, via jouw iCloud, niet via een server van ons."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is er echt geen abonnement?",
+          "a": "Geen abonnement. Rapporten maken en versturen is gratis. Pro kost {pro}, één keer: geen maandbedrag, geen verlenging en niets op te zeggen."
+        },
+        {
+          "q": "Kunnen al mijn mensen hem gebruiken?",
+          "a": "Iedereen kan gratis rapporten maken op zijn eigen iPhone en de pdf naar jou of de klant sturen. Er zijn geen gedeelde teamprojecten; Pro synchroniseert de rapporten van één persoon tussen diens eigen iPhone en iPad."
+        },
+        {
+          "q": "Wat gebeurt er met mijn rapporten als ik stop?",
+          "a": "Niets. Ze blijven op je apparaat en, met Pro, in je eigen iCloud. Er is geen account om op te heffen en geen toegang om kwijt te raken."
+        }
+      ],
+      "related": [
+        "photo-report-with-company-logo",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "photo-report-with-company-logo",
+      "ct": "u-company-logo",
+      "shot": "document-preview",
+      "title": "Fotorapport met bedrijfslogo, in je eigen huisstijl — Provaro",
+      "description": "Je bedrijfslogo en bedrijfsnaam bovenaan elke pagina van je fotorapport, met KvK- of ondernemingsnummer, contactgegevens en reviewlink onderaan. iPhone en iPad.",
+      "card": "Je logo bovenaan en je bedrijfsgegevens onderaan elke pagina.",
+      "eyebrow": "Rapporten met logo",
+      "h1": [
+        "Elk fotorapport",
+        "op je eigen briefpapier."
+      ],
+      "lede": "Een rapport is vaak het laatste wat een klant van je krijgt, en wat hij doorstuurt naar een partner, een verhuurder of een verzekeraar. Met Pro heeft elke pagina van een Provaro-pdf je logo en bedrijfsnaam bovenaan en je gegevens onderaan, zodat het rapport nog lang na de klus zegt wie het werk deed.",
+      "problem": {
+        "h2": "Een stapel foto’s zegt niet wie je bent",
+        "p": [
+          "Foto’s die je één voor één via WhatsApp stuurt, of een galerijlink, hebben geen naam. Twee keer doorgestuurd weet niemand meer welk bedrijf de klus deed of hoe je het opnieuw boekt. Een pagina die je zelf in Word opmaakt ziet er goed uit, maar kost een avond die je niet hebt.",
+          "Vul je bedrijfsgegevens één keer in Provaro in en elk rapport heeft ze: dezelfde kop en voet op elke pagina, zonder sjabloon om bij te houden. Het is hetzelfde rapport dat je gratis kunt maken; Pro, één betaling, zet je naam erop."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Vul je gegevens één keer in",
+          "p": "Logo, bedrijfsnaam, KvK- of ondernemingsnummer, adres, telefoon, e-mail en reviewlink. Pro is één betaling, gekocht in de app."
+        },
+        {
+          "h3": "Maak het rapport zoals altijd",
+          "p": "Fotografeer de klus, markeer wat telt, voeg bijschriften en het adres toe. Eén foto per pagina, twee naast elkaar of een raster, met of zonder voorblad."
+        },
+        {
+          "h3": "Verstuur een pdf met je naam op elke pagina",
+          "p": "Bekijk de pdf en de bestandsgrootte, en stuur hem via WhatsApp, iMessage, e-mail of AirDrop, of print hem."
+        }
+      ],
+      "list": {
+        "h2": "Wat er op elke pagina staat",
+        "intro": "Precies wat Pro toevoegt, en waar het staat.",
+        "items": [
+          "Bovenaan: je logo en je bedrijfsnaam.",
+          "Onderaan: je KvK- of ondernemingsnummer en je adres.",
+          "Onderaan: telefoon en e-mail, zodat de klant je weer kan bereiken.",
+          "Onderaan: je reviewlink, zodat een tevreden klant één tik van een review af is.",
+          "Daartussen: je foto’s, pijlen en bijschriften, met het adres, een kaart en de datum van het rapport."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Wat zet Pro precies op het rapport?",
+          "a": "{pro}, één keer: je logo en bedrijfsnaam bovenaan elke pagina, en je KvK- of ondernemingsnummer, adres, telefoon, e-mail en reviewlink onderaan. Pro zet ook iCloud-sync tussen je eigen apparaten aan."
+        },
+        {
+          "q": "Kan ik rapporten maken zonder Pro?",
+          "a": "Ja. Fotograferen, markeren en de pdf versturen is gratis en verloopt niet. Pro zet je huisstijl op hetzelfde rapport."
+        },
+        {
+          "q": "Past het bij een klein bedrijf?",
+          "a": "Ja, bij een zzp’er of een klein bedrijf waar ieder zijn eigen rapporten verstuurt. Er zijn geen gedeelde teamprojecten; Pro synchroniseert de rapporten van één persoon tussen diens eigen iPhone en iPad."
+        }
+      ],
+      "related": [
+        "photo-report-app-without-subscription",
+        "job-completion-report",
+        "snagging-list-app"
       ]
     }
   ]

@@ -75,6 +75,11 @@
 - [Tenants](https://provaro.12f.dk/tenant-repair-request-photos/): Leaks, broken heating, mould or pests: send your landlord a dated photo report in writing. Free on iPhone, no account, made in a few minutes.
 - [Before work next door](https://provaro.12f.dk/party-wall-condition-photos/): Photograph cracks, ceilings and walls next door before an extension, basement or demolition starts. A dated record that is fair to both sides.
 
+### For the business
+
+- [No subscription](https://provaro.12f.dk/photo-report-app-without-subscription/): A job photo report app you buy once instead of renting per user, per month. Reports are free to make and send; one payment puts your company on every page.
+- [Branded reports](https://provaro.12f.dk/photo-report-with-company-logo/): Put your logo and company name at the head of every photo report page, with your registration number, contact details and review link at the foot.
+
 ## Languages
 
 Every page above also exists in Dansk (https://provaro.12f.dk/da/), Deutsch (https://provaro.12f.dk/de/), Español (https://provaro.12f.dk/es/), Français (https://provaro.12f.dk/fr/), Italiano (https://provaro.12f.dk/it/), 日本語 (https://provaro.12f.dk/ja/), Nederlands (https://provaro.12f.dk/nl/), Polski (https://provaro.12f.dk/pl/), Português (BR) (https://provaro.12f.dk/pt-br/), under the same path.

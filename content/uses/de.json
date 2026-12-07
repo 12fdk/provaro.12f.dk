@@ -132,6 +132,13 @@
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
       ]
+    },
+    {
+      "name": "Für den Betrieb",
+      "slugs": [
+        "photo-report-app-without-subscription",
+        "photo-report-with-company-logo"
+      ]
     }
   ],
   "pages": [
@@ -1147,7 +1154,7 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "photo-report-app-without-subscription"
       ]
     },
     {
@@ -1739,7 +1746,7 @@
       "related": [
         "service-report-app",
         "before-and-after-photo-report",
-        "hidden-work-photo-documentation"
+        "photo-report-with-company-logo"
       ]
     },
     {
@@ -3360,6 +3367,137 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "photo-report-app-without-subscription",
+      "ct": "u-no-subscription",
+      "shot": "report-editor",
+      "title": "Handwerker-App ohne Abo – Fotodokumentation, einmal zahlen | Provaro",
+      "description": "Fotodokumentation-App ohne Abo: einmal gekauft statt pro Nutzer und Monat gemietet. Berichte erstellen und senden ist kostenlos; eine Zahlung bringt Ihre Firma auf jede Seite.",
+      "card": "Einmal gekauft, wie ein Werkzeug. Nicht pro Nutzer und Monat gemietet.",
+      "eyebrow": "Ohne Abo",
+      "h1": [
+        "Einmal bezahlen.",
+        "Dann einfach nutzen."
+      ],
+      "lede": "Die meisten Handwerker-Apps für Fotodokumentation und Serviceberichte werden gemietet: eine Gebühr pro Nutzer, jeden Monat, solange es den Betrieb gibt. Provaro wird gekauft. Berichte erstellen, markieren und senden ist kostenlos; eine einzige Zahlung bringt Ihre Firma auf jede Seite, und nichts verlängert sich.",
+      "problem": {
+        "h2": "Pro Kopf und Monat summiert sich leise",
+        "p": [
+          "Software für Service und Baustellenfotos kostet meist pro Nutzer und pro Monat. Kommt ein Azubi dazu, steigt die Rechnung; hören Sie auf zu zahlen, endet der Zugang. Für einen Betrieb, der vor allem am Ende jedes Auftrags einen sauberen Fotobericht braucht, ist das viel Miete für ein Dokument.",
+          "Provaro macht dieses eine Dokument, und Sie kaufen es wie ein Werkzeug. Damit es klar ist: Es gibt keine gemeinsamen Teamprojekte, keine Aufgabenverteilung für Mitarbeiter und kein Dashboard fürs Büro. Berichte synchronisieren nur zwischen Ihrem eigenen iPhone und iPad, über Ihre eigene iCloud. Für Selbstständige und kleine Betriebe, in denen jeder seine eigenen Berichte schickt, reicht das meistens."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Kostenlos starten, ohne Konto",
+          "p": "Machen Sie beim nächsten Auftrag einen echten Bericht. Fotos, Markierungen, PDF und Versand sind kostenlos und laufen nicht ab. Keine Testphase, die endet."
+        },
+        {
+          "h3": "Einmal zahlen, wenn Ihr Name draufsoll",
+          "p": "Pro ist eine Zahlung in der App. Sie bringt Ihr Logo und Ihre Firmendaten auf jede Seite und schaltet die iCloud-Synchronisierung zwischen Ihren eigenen Geräten frei."
+        },
+        {
+          "h3": "Nichts verlängern, nichts kündigen",
+          "p": "Kein Verlängerungsdatum und kein Konto zum Schließen. Ein Jahr nicht benutzt, und nichts ändert sich; Ihre Berichte sind weiter auf dem Telefon."
+        }
+      ],
+      "list": {
+        "h2": "Was die eine Zahlung abdeckt",
+        "intro": "Das alles ist heute in der App. Kostenlos deckt den ganzen Auftrag ab; Pro ergänzt Ihren Namen und die Synchronisierung.",
+        "items": [
+          "So viele Berichte, wie Sie brauchen: fotografieren, markieren, exportieren und senden, kostenlos und ohne Ablaufdatum.",
+          "Pfeile, Kreise, Punkte, Freihand und Textfelder in sechs Farben.",
+          "Gespeicherte Textbausteine, die Adresse mit Karte und Layouts mit einem Foto pro Seite, zwei nebeneinander oder als Raster.",
+          "Mit Pro: Ihr Logo und Firmenname oben auf jeder Seite.",
+          "Mit Pro: Handelsregister- oder Steuernummer, Adresse, Telefon, E-Mail und Bewertungslink unten.",
+          "Mit Pro: iCloud-Synchronisierung zwischen Ihrem eigenen iPhone und iPad, über Ihre iCloud, nicht über einen Server von uns."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Gibt es wirklich kein Abo?",
+          "a": "Kein Abo. Berichte erstellen und senden ist kostenlos. Pro kostet einmal {pro}: keine Monatsgebühr, keine Verlängerung, nichts zu kündigen."
+        },
+        {
+          "q": "Können alle Mitarbeiter sie nutzen?",
+          "a": "Jeder kann auf dem eigenen iPhone kostenlos Berichte erstellen und das PDF an Sie oder den Kunden schicken. Gemeinsame Teamprojekte gibt es nicht; Pro synchronisiert die Berichte einer Person zwischen ihrem eigenen iPhone und iPad."
+        },
+        {
+          "q": "Was passiert mit meinen Berichten, wenn ich die App nicht mehr nutze?",
+          "a": "Nichts. Sie bleiben auf Ihrem Gerät und, mit Pro, in Ihrer eigenen iCloud. Es gibt kein Konto zu schließen und keinen Zugang, den Sie verlieren."
+        }
+      ],
+      "related": [
+        "photo-report-with-company-logo",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "photo-report-with-company-logo",
+      "ct": "u-company-logo",
+      "shot": "document-preview",
+      "title": "Fotodokumentation mit Firmenlogo – Fotobericht mit Logo | Provaro",
+      "description": "Ihr Firmenlogo und Firmenname oben auf jeder Seite des Fotoberichts, Handelsregister- oder Steuernummer, Kontaktdaten und Bewertungslink unten. iPhone und iPad.",
+      "card": "Ihr Logo oben und Ihre Firmendaten unten auf jeder Seite.",
+      "eyebrow": "Berichte mit Logo",
+      "h1": [
+        "Jeder Fotobericht",
+        "auf Ihrem eigenen Briefkopf."
+      ],
+      "lede": "Ein Bericht ist oft das Letzte, was ein Kunde von Ihnen bekommt – und das, was er an Partner, Vermieter oder Versicherung weiterleitet. Mit Pro trägt jede Seite eines Provaro-PDFs oben Ihr Logo und Ihren Firmennamen und unten Ihre Daten. So sagt der Bericht noch lange nach dem Auftrag, wer die Arbeit gemacht hat.",
+      "problem": {
+        "h2": "Ein Haufen Fotos sagt nicht, wer Sie sind",
+        "p": [
+          "Fotos, einzeln per WhatsApp geschickt oder als Galerie-Link, tragen keinen Namen. Zweimal weitergeleitet, weiß niemand mehr, welcher Betrieb den Auftrag gemacht hat oder wie man ihn wieder bucht. Eine Seite, die Sie selbst in Word zusammenbauen, sieht ordentlich aus, kostet aber einen Abend, den Sie nicht haben.",
+          "Geben Sie Ihre Firmendaten einmal in Provaro ein, und jeder Bericht trägt sie: derselbe Kopf und Fuß auf jeder Seite, ohne Vorlage, die gepflegt werden muss. Es ist derselbe Bericht, den Sie kostenlos erstellen können; Pro, eine einzige Zahlung, setzt Ihren Namen darauf."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Firmendaten einmal eingeben",
+          "p": "Logo, Firmenname, Handelsregister- oder Steuernummer, Adresse, Telefon, E-Mail und Bewertungslink. Pro ist eine Zahlung, gekauft in der App."
+        },
+        {
+          "h3": "Den Bericht wie gewohnt erstellen",
+          "p": "Den Auftrag fotografieren, das Wichtige markieren, Bildunterschriften und Adresse ergänzen. Ein Foto pro Seite, zwei nebeneinander oder ein Raster, mit oder ohne Deckblatt."
+        },
+        {
+          "h3": "Ein PDF mit Ihrem Namen auf jeder Seite senden",
+          "p": "Fertiges PDF und Dateigröße prüfen, dann per WhatsApp, iMessage, E-Mail oder AirDrop senden – oder ausdrucken."
+        }
+      ],
+      "list": {
+        "h2": "Was auf jeder Seite steht",
+        "intro": "Genau das, was Pro ergänzt, und wo es steht.",
+        "items": [
+          "Oben: Ihr Logo und Ihr Firmenname.",
+          "Unten: Handelsregister- oder Steuernummer und Ihre Adresse.",
+          "Unten: Telefon und E-Mail, damit der Kunde Sie wieder erreicht.",
+          "Unten: Ihr Bewertungslink, damit ein zufriedener Kunde nur einen Tipp von einer Bewertung entfernt ist.",
+          "Dazwischen: Ihre Fotos, Pfeile und Bildunterschriften, mit Adresse, Karte und Berichtsdatum."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Was genau bringt Pro auf den Bericht?",
+          "a": "Einmal {pro}: Logo und Firmenname oben auf jeder Seite, Handelsregister- oder Steuernummer, Adresse, Telefon, E-Mail und Bewertungslink unten. Pro schaltet außerdem die iCloud-Synchronisierung zwischen Ihren eigenen Geräten frei."
+        },
+        {
+          "q": "Kann ich Berichte auch ohne Pro erstellen?",
+          "a": "Ja. Fotografieren, Markieren und das PDF versenden ist kostenlos und läuft nicht ab. Pro setzt Ihr Firmenlogo auf denselben Bericht."
+        },
+        {
+          "q": "Passt das für einen kleinen Betrieb?",
+          "a": "Ja, für Selbstständige und kleine Betriebe, in denen jeder seine eigenen Berichte schickt. Gemeinsame Teamprojekte gibt es nicht; Pro synchronisiert die Berichte einer Person zwischen ihrem eigenen iPhone und iPad."
+        }
+      ],
+      "related": [
+        "photo-report-app-without-subscription",
+        "job-completion-report",
+        "snagging-list-app"
       ]
     }
   ]

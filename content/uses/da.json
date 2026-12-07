@@ -132,6 +132,13 @@
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
       ]
+    },
+    {
+      "name": "Til firmaet",
+      "slugs": [
+        "photo-report-app-without-subscription",
+        "photo-report-with-company-logo"
+      ]
     }
   ],
   "pages": [
@@ -1147,7 +1154,7 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "photo-report-app-without-subscription"
       ]
     },
     {
@@ -1739,7 +1746,7 @@
       "related": [
         "service-report-app",
         "before-and-after-photo-report",
-        "hidden-work-photo-documentation"
+        "photo-report-with-company-logo"
       ]
     },
     {
@@ -3360,6 +3367,137 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "photo-report-app-without-subscription",
+      "ct": "u-no-subscription",
+      "shot": "report-editor",
+      "title": "Håndværker-app uden abonnement – fotorapport, betal én gang | Provaro",
+      "description": "Fotorapport-app uden abonnement: købt én gang, ikke lejet pr. bruger pr. måned. Rapporter er gratis at lave og sende; én betaling sætter dit firma på hver side.",
+      "card": "Købt én gang, som et stykke værktøj. Ikke lejet pr. bruger, pr. måned.",
+      "eyebrow": "Uden abonnement",
+      "h1": [
+        "Betal én gang.",
+        "Brug den bagefter."
+      ],
+      "lede": "De fleste håndværker-apps til fotodokumentation og service bliver lejet: et beløb pr. bruger, hver måned, så længe du driver firma. Provaro bliver købt. Det er gratis at lave, markere og sende rapporter; én betaling sætter dit firma på hver side, og intet fornyes nogensinde.",
+      "problem": {
+        "h2": "Et beløb pr. mand, pr. måned, løber stille op",
+        "p": [
+          "Apps til service og fotodokumentation koster som regel pr. bruger, pr. måned. Tager du en lærling ind, stiger regningen; stopper du med at betale, mister du adgangen. For et firma, der mest af alt skal bruge en pæn fotorapport efter hver opgave, er det meget husleje for ét dokument.",
+          "Provaro laver det ene dokument, og du køber den som et stykke værktøj. Så du ved det: der er ingen fælles projekter for teamet, ingen opgavelister til folkene og intet kontor-dashboard. Rapporter synkroniseres kun mellem din egen iPhone og iPad, via din egen iCloud. For en selvstændig håndværker eller et lille firma, hvor hver mand sender sine egne rapporter, er det som regel alt, der skal til."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Start gratis, uden konto",
+          "p": "Lav en rigtig rapport på næste opgave. Billeder, markeringer, PDF og afsendelse er gratis og udløber ikke. Der er ingen prøveperiode, der løber ud."
+        },
+        {
+          "h3": "Betal én gang, når dit navn skal på",
+          "p": "Pro er én betaling i appen. Den sætter dit logo og dine firmaoplysninger på hver side og slår iCloud-synkronisering til mellem dine egne enheder."
+        },
+        {
+          "h3": "Intet at forny, intet at opsige",
+          "p": "Ingen fornyelsesdato og ingen konto at lukke. Lad den ligge et år, og intet ændrer sig; dine rapporter er stadig på telefonen."
+        }
+      ],
+      "list": {
+        "h2": "Det dækker den ene betaling",
+        "intro": "Alt det her er i appen i dag. Gratis dækker hele opgaven; Pro tilføjer dit navn og synkronisering.",
+        "items": [
+          "Så mange rapporter, du har brug for: fotografér, markér, eksportér og send, gratis og uden udløb.",
+          "Pile, cirkler, prikker, frihånd og tekstbokse i seks farver.",
+          "Gemte tekster, adressen med kort og layout med ét billede pr. side, to ved siden af hinanden eller et gitter.",
+          "Med Pro: dit logo og firmanavn øverst på hver side.",
+          "Med Pro: CVR-nummer, adresse, telefon, mail og link til anmeldelser nederst.",
+          "Med Pro: iCloud-synkronisering mellem din egen iPhone og iPad, via din iCloud, ikke en server hos os."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Er der virkelig intet abonnement?",
+          "a": "Intet abonnement. Det er gratis at lave og sende rapporter. Pro koster {pro} én gang: intet månedligt gebyr, ingen fornyelse og intet at opsige."
+        },
+        {
+          "q": "Kan alle mine folk bruge den?",
+          "a": "Hver mand kan lave rapporter gratis på sin egen iPhone og sende PDF’en til dig eller kunden. Der er ingen fælles projekter; Pro synkroniserer én persons rapporter mellem vedkommendes egen iPhone og iPad."
+        },
+        {
+          "q": "Hvad sker der med mine rapporter, hvis jeg holder op med at bruge den?",
+          "a": "Ingenting. De bliver på din enhed og, med Pro, i din egen iCloud. Der er ingen konto at lukke og ingen adgang at miste."
+        }
+      ],
+      "related": [
+        "photo-report-with-company-logo",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "photo-report-with-company-logo",
+      "ct": "u-company-logo",
+      "shot": "document-preview",
+      "title": "Fotorapport med firmalogo – dit logo på hver side | Provaro",
+      "description": "Sæt dit firmalogo og firmanavn øverst på hver side i fotorapporten, med CVR-nummer, kontaktoplysninger og link til anmeldelser nederst. iPhone og iPad.",
+      "card": "Dit logo øverst og dine firmaoplysninger nederst på hver side.",
+      "eyebrow": "Rapporter med firmalogo",
+      "h1": [
+        "Hver fotorapport",
+        "på dit eget brevpapir."
+      ],
+      "lede": "En rapport er tit det sidste, kunden får fra dig – og det, de sender videre til en partner, en udlejer eller et forsikringsselskab. Med Pro har hver side i en Provaro-PDF dit logo og firmanavn øverst og dine oplysninger nederst, så rapporten siger, hvem der lavede arbejdet, længe efter du er kørt.",
+      "problem": {
+        "h2": "En bunke billeder siger ikke, hvem du er",
+        "p": [
+          "Billeder sendt ét ad gangen på WhatsApp eller som et galleri-link har ingen navn på. Sendt videre to gange ved ingen, hvilket firma der lavede opgaven, eller hvordan man booker det igen. En side, du selv sætter op i Word, ser rigtig ud, men den koster en aften, du ikke har.",
+          "Indtast dine firmaoplysninger én gang i Provaro, så står de på hver rapport: samme top og bund på hver side, uden en skabelon, der skal holdes opdateret. Det er den samme rapport, du kan lave gratis; Pro, én betaling, sætter dit navn på."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Indtast dine oplysninger én gang",
+          "p": "Logo, firmanavn, CVR-nummer, adresse, telefon, mail og link til anmeldelser. Pro er én betaling, købt i appen."
+        },
+        {
+          "h3": "Lav rapporten som altid",
+          "p": "Fotografér opgaven, markér det vigtige, skriv billedtekster og tilføj adressen. Ét billede pr. side, to ved siden af hinanden eller et gitter, med eller uden forside."
+        },
+        {
+          "h3": "Send en PDF med dit navn på hver side",
+          "p": "Tjek den færdige PDF og dens filstørrelse, og send den på WhatsApp, iMessage, mail eller AirDrop – eller print den."
+        }
+      ],
+      "list": {
+        "h2": "Det står på hver side",
+        "intro": "Præcis det, Pro tilføjer, og hvor det står.",
+        "items": [
+          "Øverst: dit logo og dit firmanavn.",
+          "Nederst: dit CVR-nummer og din adresse.",
+          "Nederst: telefon og mail, så kunden kan fange dig igen.",
+          "Nederst: dit link til anmeldelser, så en tilfreds kunde er ét tryk fra en anmeldelse.",
+          "Imellem: dine billeder, pile og billedtekster, med adressen, et kort og rapportens dato."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Hvad sætter Pro helt præcist på rapporten?",
+          "a": "{pro} én gang: dit logo og firmanavn øverst på hver side og dit CVR-nummer, adresse, telefon, mail og link til anmeldelser nederst. Pro slår også iCloud-synkronisering til mellem dine egne enheder."
+        },
+        {
+          "q": "Kan jeg lave rapporter uden Pro?",
+          "a": "Ja. Billeder, markeringer og afsendelse af PDF’en er gratis og udløber ikke. Pro sætter dit firmalogo på den samme rapport."
+        },
+        {
+          "q": "Passer den til et lille firma?",
+          "a": "Ja, til en selvstændig håndværker eller et lille firma, hvor hver mand sender sine egne rapporter. Der er ingen fælles projekter; Pro synkroniserer én persons rapporter mellem vedkommendes egen iPhone og iPad."
+        }
+      ],
+      "related": [
+        "photo-report-app-without-subscription",
+        "job-completion-report",
+        "snagging-list-app"
       ]
     }
   ]
