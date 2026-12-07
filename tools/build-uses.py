@@ -11,6 +11,9 @@ across to its neighbours.
                                  sitemap.xml
     tools/build-uses.py --check  fail if any of those is not what it would write
 
+A page with a `template` block also offers a free printable blank form; its
+PDF is drawn by tools/build-templates.py, which needs a run of its own.
+
 content/uses/en.json is the source; content/uses/<lang>.json is its
 translation, checked for shape by tools/check-uses-catalogue.py. Every
 language listed in tools/build-i18n.py must have one — a page that exists in
@@ -284,6 +287,18 @@ def use_page(pg, p, langs):
             <p>{esc(pg.fill(f['a']))}</p>
           </details>""" for f in p["faq"])
     related = "\n".join(card(pg, r) for r in p["related"])
+    # The PDF itself is drawn by tools/build-templates.py from the same block.
+    t = p.get("template")
+    template = "" if not t else f"""
+    <section class="section uses-template" id="template">
+      <div class="wrap narrow prose-inner">
+        <h2>{esc(t['h2'])}</h2>
+        <p class="lede">{esc(t['intro'])}</p>
+        <p><a class="btn btn-solid" data-umami-event="template-download" data-umami-event-page="{p['slug']}" href="{home}{rel}{t['file']}.pdf" download>{esc(t['link'])}</a></p>
+        <p><small>{esc(t['fine'])}</small></p>
+      </div>
+    </section>
+"""
     body = f"""
     <nav class="wrap uses-crumbs" aria-label="{esc(ui['breadcrumb_aria'])}"><a href="{home}">Provaro</a> <span aria-hidden="true">/</span> <a href="{home}uses/">{esc(ui['nav_uses'])}</a> <span aria-hidden="true">/</span> <span aria-current="page">{esc(p['eyebrow'])}</span></nav>
 
@@ -318,7 +333,7 @@ def use_page(pg, p, langs):
         </ul>
       </div>
     </section>
-
+{template}
     <section class="section uses-faq">
       <div class="wrap">
         <div class="head centered"><span class="eyebrow">{esc(ui['faq_eyebrow'])}</span><h2>{esc(ui['faq_h2'])}</h2></div>

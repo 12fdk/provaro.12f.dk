@@ -310,6 +310,68 @@
           "Buiten: beschadigd metselwerk, verstopte goten, onafgewerkte paden en hekken."
         ]
       },
+      "template": {
+        "file": "opleverpuntenlijst-sjabloon",
+        "h2": "Gratis sjabloon opleverpuntenlijst (PDF)",
+        "intro": "Een lege opleverpuntenlijst voor de opleveringsronde: projectgegevens, genummerde regels voor elk opleverpunt met locatie, een hersteldatum en een vakje om af te vinken als het is opgelost, en beide handtekeningen. Print hem en vul hem met de hand in. Gratis, zonder aanmelden.",
+        "link": "Download het sjabloon opleverpuntenlijst (PDF)",
+        "fine": "Een checklist, geen contract en geen juridisch advies. Wat de oplevering betekent voor betaling en garantie, hangt af van je contract en de regels die gelden.",
+        "form": {
+          "title": "Opleverpuntenlijst",
+          "subtitle": "Opleverpunten gevonden bij de opleveringsronde",
+          "fields": [
+            "Project",
+            "Adres",
+            "Opdrachtgever",
+            "Aannemer",
+            "Datum van de ronde",
+            "Aanwezig"
+          ],
+          "columns": [
+            {
+              "h": "Nr.",
+              "w": 10
+            },
+            {
+              "h": "Ruimte / locatie",
+              "w": 40
+            },
+            {
+              "h": "Opleverpunt",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            },
+            {
+              "h": "Herstellen vóór",
+              "w": 20
+            },
+            {
+              "h": "Hersteld",
+              "w": 13,
+              "box": true
+            }
+          ],
+          "rows": 24,
+          "choices": {
+            "h": "Resultaat",
+            "options": [
+              "Opgeleverd zonder opleverpunten",
+              "Opgeleverd, punten hierboven worden hersteld",
+              "Niet opgeleverd"
+            ]
+          },
+          "notes": "Overige opmerkingen",
+          "signatures": [
+            "Opdrachtgever",
+            "Aannemer"
+          ],
+          "sign": "Datum en handtekening",
+          "footer": "Gratis sjabloon van provaro.12f.dk. Met de app Provaro maak je dezelfde lijst met foto’s als PDF op iPhone en iPad."
+        }
+      },
       "faq": [
         {
           "q": "Kan een koper het gebruiken bij de oplevering van een nieuwbouwwoning?",
@@ -442,6 +504,122 @@
           "Meters en rookmelders: een foto van elke meterstand op de dag van de intrek."
         ]
       },
+      "template": {
+        "file": "opleveringsrapport-intrek-sjabloon",
+        "h2": "Gratis sjabloon opleveringsrapport bij intrek (PDF)",
+        "intro": "Een leeg opleveringsrapport om te printen en met de hand in te vullen bij de inspectie: kamer voor kamer, meterstanden, sleutels en ruimte voor beide handtekeningen. Gratis, zonder aanmelden en zonder e-mail.",
+        "link": "Download het sjabloon opleveringsrapport bij intrek (PDF)",
+        "fine": "Een checklist zodat je niets vergeet, geen juridisch advies. Als je huurcontract of verhuurder een bepaald formulier voorschrijft, gebruik dan dat.",
+        "form": {
+          "title": "Opleveringsrapport bij intrek",
+          "subtitle": "Staat van de woning op de dag dat de huurder intrekt",
+          "fields": [
+            "Adres",
+            "Datum intrek",
+            "Huurder",
+            "Verhuurder",
+            "Aanwezig bij de inspectie",
+            "Ontvangen sleutels (aantal)"
+          ],
+          "columns": [
+            {
+              "h": "Ruimte / onderdeel",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Schade of opmerking",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Hal",
+              "items": [
+                "Voordeur en slot",
+                "Wanden en plafond",
+                "Vloer",
+                "Schakelaars en stopcontacten"
+              ]
+            },
+            {
+              "name": "Woonkamer",
+              "items": [
+                "Wanden en plafond",
+                "Vloer",
+                "Ramen en vensterbanken",
+                "Radiatoren",
+                "Schakelaars en stopcontacten"
+              ]
+            },
+            {
+              "name": "Slaapkamer",
+              "items": [
+                "Wanden en plafond",
+                "Vloer",
+                "Ramen en vensterbanken",
+                "Kasten",
+                "Radiatoren"
+              ]
+            },
+            {
+              "name": "Keuken",
+              "items": [
+                "Aanrechtblad",
+                "Kastjes en lades",
+                "Kookplaat en oven",
+                "Koelkast en vriezer",
+                "Spoelbak en kraan",
+                "Afzuigkap"
+              ]
+            },
+            {
+              "name": "Badkamer",
+              "items": [
+                "Wanden en tegels",
+                "Vloer",
+                "Toilet",
+                "Wastafel en kraan",
+                "Douche of bad",
+                "Kitten en voegen",
+                "Ventilatie"
+              ]
+            },
+            {
+              "name": "Overig",
+              "items": [
+                "Balkon of tuin",
+                "Berging of kelder",
+                "Rookmelders"
+              ]
+            },
+            {
+              "name": "Meterstanden (noteer de stand)",
+              "items": [
+                "Elektriciteit",
+                "Water",
+                "Verwarming",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Overige opmerkingen",
+          "signatures": [
+            "Huurder",
+            "Verhuurder"
+          ],
+          "sign": "Datum en handtekening",
+          "footer": "Gratis sjabloon van provaro.12f.dk. Met de app Provaro maak je hetzelfde rapport met foto’s als PDF op iPhone en iPad."
+        }
+      },
       "faq": [
         {
           "q": "Wie maakt het opleveringsrapport, de huurder of de verhuurder?",
@@ -449,7 +627,7 @@
         },
         {
           "q": "Is er een sjabloon voor het opleveringsrapport?",
-          "a": "Er is geen vast formulier. Maak één keer een onderdeel per kamer, en het rapport wordt je sjabloon: dupliceer het voor de volgende woning of voor de eindinspectie."
+          "a": "Ja: het gratis sjabloon hierboven, een leeg opleveringsrapport om te printen. In de app is er geen vast formulier. Maak één keer een onderdeel per kamer, en het rapport wordt je sjabloon: dupliceer het voor de volgende woning of voor de eindinspectie."
         },
         {
           "q": "Is dit rapport juridisch geldig?",
@@ -507,6 +685,122 @@
           "De meterstanden op de dag van de sleuteloverdracht.",
           "De sleutels zelf, naast elkaar gelegd, voordat je ze inlevert."
         ]
+      },
+      "template": {
+        "file": "eindinspectie-huurwoning-sjabloon",
+        "h2": "Gratis sjabloon eindinspectie huurwoning (PDF)",
+        "intro": "Een leeg eindinspectierapport om te printen en met de hand in te vullen bij de oplevering: kamer voor kamer, meterstanden, ingeleverde sleutels en ruimte voor beide handtekeningen. Gratis, zonder aanmelden en zonder e-mail.",
+        "link": "Download het sjabloon eindinspectie (PDF)",
+        "fine": "Een checklist zodat je niets vergeet, geen juridisch advies. Wat er van de borg wordt ingehouden, hangt af van het huurcontract en de regels die gelden.",
+        "form": {
+          "title": "Eindinspectie huurwoning",
+          "subtitle": "Staat van de woning op de dag dat de huurder vertrekt",
+          "fields": [
+            "Adres",
+            "Datum vertrek",
+            "Huurder",
+            "Verhuurder",
+            "Aanwezig bij de inspectie",
+            "Ingeleverde sleutels (aantal)"
+          ],
+          "columns": [
+            {
+              "h": "Ruimte / onderdeel",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Nieuwe schade of opmerking",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Hal",
+              "items": [
+                "Voordeur en slot",
+                "Wanden en plafond",
+                "Vloer",
+                "Schakelaars en stopcontacten"
+              ]
+            },
+            {
+              "name": "Woonkamer",
+              "items": [
+                "Wanden en plafond",
+                "Vloer",
+                "Ramen en vensterbanken",
+                "Radiatoren",
+                "Schakelaars en stopcontacten"
+              ]
+            },
+            {
+              "name": "Slaapkamer",
+              "items": [
+                "Wanden en plafond",
+                "Vloer",
+                "Ramen en vensterbanken",
+                "Kasten",
+                "Radiatoren"
+              ]
+            },
+            {
+              "name": "Keuken",
+              "items": [
+                "Aanrechtblad",
+                "Kastjes en lades",
+                "Kookplaat en oven, schoongemaakt",
+                "Koelkast en vriezer, schoongemaakt",
+                "Spoelbak en kraan",
+                "Afzuigkap en filter"
+              ]
+            },
+            {
+              "name": "Badkamer",
+              "items": [
+                "Wanden en tegels",
+                "Vloer",
+                "Toilet",
+                "Wastafel en kraan",
+                "Douche of bad",
+                "Kitten en voegen",
+                "Ventilatie"
+              ]
+            },
+            {
+              "name": "Overig",
+              "items": [
+                "Balkon of tuin",
+                "Berging of kelder",
+                "Rookmelders"
+              ]
+            },
+            {
+              "name": "Meterstanden (noteer de stand)",
+              "items": [
+                "Elektriciteit",
+                "Water",
+                "Verwarming",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Overige opmerkingen en nieuw adres van de huurder",
+          "signatures": [
+            "Huurder",
+            "Verhuurder"
+          ],
+          "sign": "Datum en handtekening",
+          "footer": "Gratis sjabloon van provaro.12f.dk. Met de app Provaro maak je hetzelfde rapport met foto’s als PDF op iPhone en iPad."
+        }
       },
       "faq": [
         {
@@ -2020,6 +2314,108 @@
           "Borden, glasopeningen en glaslatten.",
           "Doorvoeren door brandwerende wanden en vloeren, eerst open en dan afgedicht."
         ]
+      },
+      "template": {
+        "file": "inspectie-brandwerende-deur-sjabloon",
+        "h2": "Gratis sjabloon inspectie brandwerende deuren (PDF)",
+        "intro": "Een lege checklist, één blad per deur: deurblad en kozijn, kieren, strips, deurdranger en beslag, beglazing, markering en de wand rond de deur, met vakjes voor in orde en gebrek en ruimte voor metingen. Print één blad per deur. Gratis, zonder aanmelden.",
+        "link": "Download het sjabloon inspectie (PDF)",
+        "fine": "Een checklist om vast te leggen wat je zag, geen inspectienorm en geen certificaat. De criteria en een eventuele goedkeuring liggen bij de deskundige en de regels voor het gebouw.",
+        "form": {
+          "title": "Inspectie brandwerende deur",
+          "subtitle": "Eén blad per deur",
+          "fields": [
+            "Gebouw / locatie",
+            "Deurnummer en plaats",
+            "Brandwerendheid",
+            "Fabrikant / label",
+            "Geïnspecteerd door",
+            "Datum"
+          ],
+          "columns": [
+            {
+              "h": "Controlepunt",
+              "w": 64
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Gebrek",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Opmerking / meting",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Deurblad, kozijn en wand",
+              "items": [
+                "Deurblad onbeschadigd, geen gaten of aanpassingen",
+                "Kozijn vast en onbeschadigd",
+                "Label of plug aanwezig en leesbaar",
+                "Naad tussen kozijn en wand gedicht",
+                "Doorvoeringen bij de deur gedicht"
+              ]
+            },
+            {
+              "name": "Kieren (noteer de maat)",
+              "items": [
+                "Bovenzijde",
+                "Scharnierzijde",
+                "Slotzijde",
+                "Onderzijde"
+              ]
+            },
+            {
+              "name": "Strips",
+              "items": [
+                "Opschuimende strips aanwezig en heel",
+                "Rookwerende strips aanwezig, niet overschilderd"
+              ]
+            },
+            {
+              "name": "Beslag",
+              "items": [
+                "Deurdranger sluit de deur vanuit volledig open",
+                "Deur valt zelf in het slot",
+                "Scharnieren compleet, schroeven vast",
+                "Kleefmagneet laat los (indien aanwezig)",
+                "Panieksluiting werkt (indien aanwezig)"
+              ]
+            },
+            {
+              "name": "Beglazing en markering",
+              "items": [
+                "Glas onbeschadigd",
+                "Glaslatten en afdichting compleet",
+                "Markering brandwerende deur aan beide zijden"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultaat",
+            "options": [
+              "Geen gebreken gevonden",
+              "Gebreken gevonden, herstel nodig"
+            ]
+          },
+          "notes": "Benodigde acties",
+          "signatures": [
+            "Geïnspecteerd door"
+          ],
+          "sign": "Datum en handtekening",
+          "footer": "Gratis sjabloon van provaro.12f.dk. Met de app Provaro maak je de fotovastlegging van elke deur als PDF op iPhone en iPad."
+        }
       },
       "faq": [
         {

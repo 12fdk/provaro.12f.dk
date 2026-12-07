@@ -268,8 +268,8 @@
       "slug": "snagging-list-app",
       "ct": "u-snagging",
       "shot": "markup",
-      "title": "Abnahmeprotokoll mit Fotos – Mängel bei Abnahme als PDF | Provaro",
-      "description": "Jeden Mangel bei der Abnahme fotografieren, einkreisen und ein datiertes PDF übergeben – für Neubau, Sanierung und Übergabe. Offline, ohne Konto, einmal zahlen.",
+      "title": "Abnahmeprotokoll mit Fotos und kostenlose Vorlage als PDF | Provaro",
+      "description": "Kostenlose Vorlage für Abnahmeprotokoll und Mängelliste als PDF – oder jeden Mangel bei der Abnahme fotografieren, einkreisen und ein datiertes PDF übergeben. Offline, ohne Konto.",
       "card": "Ein datiertes Abnahmeprotokoll mit jedem Mangel eingekreist, bereit zur Übergabe.",
       "eyebrow": "Abnahme",
       "h1": [
@@ -309,6 +309,68 @@
           "Haustechnik: lose Steckdosen, fehlende Abdeckungen, Lecks unter Waschbecken, Heizkörper, die kalt bleiben.",
           "Außen: beschädigtes Mauerwerk, verstopfte Dachrinnen, unfertige Wege und Zäune."
         ]
+      },
+      "template": {
+        "file": "abnahmeprotokoll-vorlage",
+        "h2": "Abnahmeprotokoll mit Mängelliste: kostenlose Vorlage (PDF)",
+        "intro": "Ein leeres Abnahmeprotokoll für die Begehung: Angaben zum Bauvorhaben, nummerierte Zeilen für jeden Mangel mit Ort, Frist und einem Kästchen zum Abhaken, wenn er beseitigt ist, und beide Unterschriften. Ausdrucken und von Hand ausfüllen. Kostenlos, ohne Anmeldung.",
+        "link": "Vorlage Abnahmeprotokoll herunterladen (PDF)",
+        "fine": "Eine Checkliste, kein Vertrag und keine Rechtsberatung. Was die Abnahme für Zahlung und Gewährleistung bedeutet, hängt von Ihrem Vertrag und den geltenden Regeln ab.",
+        "form": {
+          "title": "Abnahmeprotokoll und Mängelliste",
+          "subtitle": "Mängel, festgestellt bei der Abnahme",
+          "fields": [
+            "Bauvorhaben",
+            "Anschrift",
+            "Auftraggeber",
+            "Auftragnehmer",
+            "Datum der Begehung",
+            "Anwesend"
+          ],
+          "columns": [
+            {
+              "h": "Nr.",
+              "w": 10
+            },
+            {
+              "h": "Raum / Ort",
+              "w": 40
+            },
+            {
+              "h": "Mangel",
+              "w": 0
+            },
+            {
+              "h": "Foto Nr.",
+              "w": 16
+            },
+            {
+              "h": "Frist",
+              "w": 20
+            },
+            {
+              "h": "Erledigt",
+              "w": 13,
+              "box": true
+            }
+          ],
+          "rows": 24,
+          "choices": {
+            "h": "Ergebnis",
+            "options": [
+              "Abgenommen ohne Mängel",
+              "Abgenommen, Mängel oben werden beseitigt",
+              "Nicht abgenommen"
+            ]
+          },
+          "notes": "Sonstige Bemerkungen und Vorbehalte",
+          "signatures": [
+            "Auftraggeber",
+            "Auftragnehmer"
+          ],
+          "sign": "Datum und Unterschrift",
+          "footer": "Kostenlose Vorlage von provaro.12f.dk. Mit der App Provaro erstellen Sie dieselbe Liste mit Fotos als PDF auf iPhone und iPad."
+        }
       },
       "faq": [
         {
@@ -400,8 +462,8 @@
       "slug": "move-in-report",
       "ct": "u-movein",
       "shot": "markup",
-      "title": "Einzugsprotokoll mit Fotos als PDF erstellen | Provaro",
-      "description": "Einzugsprotokoll auf dem iPhone: jeden Raum am ersten Tag fotografieren, Vorschäden einkreisen und ein datiertes PDF schicken. Für Mieter und Vermieter.",
+      "title": "Einzugsprotokoll: kostenlose Vorlage (PDF) und App mit Fotos | Provaro",
+      "description": "Kostenlose Vorlage für das Einzugsprotokoll als PDF – oder direkt auf dem iPhone: jeden Raum am ersten Tag fotografieren, Vorschäden einkreisen und ein datiertes PDF schicken.",
       "card": "Der Zustand der Wohnung am ersten Tag, jeder Vorschaden eingekreist, in einem datierten PDF.",
       "eyebrow": "Einzugsprotokoll",
       "h1": [
@@ -442,6 +504,122 @@
           "Zähler und Rauchmelder: ein Foto jedes Zählerstands am Einzugstag."
         ]
       },
+      "template": {
+        "file": "einzugsprotokoll-vorlage",
+        "h2": "Kostenlose Vorlage: Einzugsprotokoll (PDF)",
+        "intro": "Ein leeres Einzugsprotokoll zum Ausdrucken und Ausfüllen von Hand bei der Wohnungsübergabe: Raum für Raum, Zählerstände, Schlüssel und Platz für beide Unterschriften. Kostenlos, ohne Anmeldung, ohne E-Mail.",
+        "link": "Vorlage Einzugsprotokoll herunterladen (PDF)",
+        "fine": "Eine Checkliste, damit Sie nichts übersehen – keine Rechtsberatung. Wenn Mietvertrag oder Vermieter ein bestimmtes Formular vorsehen, nutzen Sie dieses.",
+        "form": {
+          "title": "Einzugsprotokoll",
+          "subtitle": "Zustand der Wohnung am Tag des Einzugs",
+          "fields": [
+            "Anschrift",
+            "Einzugsdatum",
+            "Mieter",
+            "Vermieter",
+            "Anwesend bei der Übergabe",
+            "Erhaltene Schlüssel (Anzahl)"
+          ],
+          "columns": [
+            {
+              "h": "Raum / Bauteil",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Schaden oder Bemerkung",
+              "w": 0
+            },
+            {
+              "h": "Foto Nr.",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Flur",
+              "items": [
+                "Wohnungstür und Schloss",
+                "Wände und Decke",
+                "Boden",
+                "Schalter und Steckdosen"
+              ]
+            },
+            {
+              "name": "Wohnzimmer",
+              "items": [
+                "Wände und Decke",
+                "Boden",
+                "Fenster und Fensterbänke",
+                "Heizkörper",
+                "Schalter und Steckdosen"
+              ]
+            },
+            {
+              "name": "Schlafzimmer",
+              "items": [
+                "Wände und Decke",
+                "Boden",
+                "Fenster und Fensterbänke",
+                "Einbauschränke",
+                "Heizkörper"
+              ]
+            },
+            {
+              "name": "Küche",
+              "items": [
+                "Arbeitsplatte",
+                "Schränke und Schubladen",
+                "Kochfeld und Backofen",
+                "Kühl- und Gefrierschrank",
+                "Spüle und Armatur",
+                "Dunstabzugshaube"
+              ]
+            },
+            {
+              "name": "Bad",
+              "items": [
+                "Wände und Fliesen",
+                "Boden",
+                "WC",
+                "Waschbecken und Armatur",
+                "Dusche oder Badewanne",
+                "Silikon- und Fliesenfugen",
+                "Lüfter"
+              ]
+            },
+            {
+              "name": "Sonstiges",
+              "items": [
+                "Balkon oder Garten",
+                "Keller oder Abstellraum",
+                "Rauchmelder"
+              ]
+            },
+            {
+              "name": "Zählerstände (Stand eintragen)",
+              "items": [
+                "Strom",
+                "Wasser",
+                "Heizung",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Sonstige Bemerkungen",
+          "signatures": [
+            "Mieter",
+            "Vermieter"
+          ],
+          "sign": "Datum und Unterschrift",
+          "footer": "Kostenlose Vorlage von provaro.12f.dk. Mit der App Provaro erstellen Sie dasselbe Protokoll mit Fotos als PDF auf iPhone und iPad."
+        }
+      },
       "faq": [
         {
           "q": "Wer sollte das Einzugsprotokoll machen, Mieter oder Vermieter?",
@@ -449,7 +627,7 @@
         },
         {
           "q": "Gibt es eine Vorlage für das Einzugsprotokoll?",
-          "a": "Ein festes Formular gibt es nicht. Legen Sie einmal einen Abschnitt pro Raum an, dann ist der Bericht Ihre Vorlage: duplizieren Sie ihn für die nächste Wohnung oder für den Auszug."
+          "a": "Ja: die kostenlose Vorlage oben, ein leeres Einzugsprotokoll zum Ausdrucken. In der App gibt es kein festes Formular. Legen Sie einmal einen Abschnitt pro Raum an, dann ist der Bericht Ihre Vorlage: duplizieren Sie ihn für die nächste Wohnung oder für den Auszug."
         },
         {
           "q": "Ist das Einzugsprotokoll rechtsgültig?",
@@ -466,8 +644,8 @@
       "slug": "move-out-report",
       "ct": "u-moveout",
       "shot": "report-library",
-      "title": "Auszugsprotokoll mit Fotos als PDF erstellen | Provaro",
-      "description": "Auszugsprotokoll auf dem iPhone: jeden Raum vom selben Standpunkt wie beim Einzug fotografieren, Neues einkreisen und ein datiertes PDF für die Kaution behalten.",
+      "title": "Auszugsprotokoll: kostenlose Vorlage (PDF) und App mit Fotos | Provaro",
+      "description": "Kostenlose Vorlage für das Auszugsprotokoll als PDF – oder auf dem iPhone: jeden Raum vom selben Standpunkt wie beim Einzug fotografieren, Neues einkreisen, datiertes PDF behalten.",
       "card": "Die Wohnung bei der Rückgabe, Raum für Raum, neben den Fotos vom Einzug.",
       "eyebrow": "Auszugsprotokoll",
       "h1": [
@@ -507,6 +685,122 @@
           "Die Zählerstände am Tag der Schlüsselübergabe.",
           "Die Schlüssel selbst, nebeneinander gelegt, bevor Sie sie abgeben."
         ]
+      },
+      "template": {
+        "file": "auszugsprotokoll-vorlage",
+        "h2": "Kostenlose Vorlage: Auszugsprotokoll (PDF)",
+        "intro": "Ein leeres Auszugsprotokoll zum Ausdrucken und Ausfüllen von Hand bei der Wohnungsabnahme: Raum für Raum, Zählerstände, zurückgegebene Schlüssel und Platz für beide Unterschriften. Kostenlos, ohne Anmeldung, ohne E-Mail.",
+        "link": "Vorlage Auszugsprotokoll herunterladen (PDF)",
+        "fine": "Eine Checkliste, damit Sie nichts übersehen – keine Rechtsberatung. Was von der Kaution abgezogen wird, hängt vom Mietvertrag und den geltenden Regeln ab.",
+        "form": {
+          "title": "Auszugsprotokoll",
+          "subtitle": "Zustand der Wohnung am Tag des Auszugs",
+          "fields": [
+            "Anschrift",
+            "Auszugsdatum",
+            "Mieter",
+            "Vermieter",
+            "Anwesend bei der Abnahme",
+            "Zurückgegebene Schlüssel (Anzahl)"
+          ],
+          "columns": [
+            {
+              "h": "Raum / Bauteil",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Neuer Schaden oder Bemerkung",
+              "w": 0
+            },
+            {
+              "h": "Foto Nr.",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Flur",
+              "items": [
+                "Wohnungstür und Schloss",
+                "Wände und Decke",
+                "Boden",
+                "Schalter und Steckdosen"
+              ]
+            },
+            {
+              "name": "Wohnzimmer",
+              "items": [
+                "Wände und Decke",
+                "Boden",
+                "Fenster und Fensterbänke",
+                "Heizkörper",
+                "Schalter und Steckdosen"
+              ]
+            },
+            {
+              "name": "Schlafzimmer",
+              "items": [
+                "Wände und Decke",
+                "Boden",
+                "Fenster und Fensterbänke",
+                "Einbauschränke",
+                "Heizkörper"
+              ]
+            },
+            {
+              "name": "Küche",
+              "items": [
+                "Arbeitsplatte",
+                "Schränke und Schubladen",
+                "Kochfeld und Backofen, gereinigt",
+                "Kühl- und Gefrierschrank, gereinigt",
+                "Spüle und Armatur",
+                "Dunstabzugshaube und Filter"
+              ]
+            },
+            {
+              "name": "Bad",
+              "items": [
+                "Wände und Fliesen",
+                "Boden",
+                "WC",
+                "Waschbecken und Armatur",
+                "Dusche oder Badewanne",
+                "Silikon- und Fliesenfugen",
+                "Lüfter"
+              ]
+            },
+            {
+              "name": "Sonstiges",
+              "items": [
+                "Balkon oder Garten",
+                "Keller oder Abstellraum",
+                "Rauchmelder"
+              ]
+            },
+            {
+              "name": "Zählerstände (Stand eintragen)",
+              "items": [
+                "Strom",
+                "Wasser",
+                "Heizung",
+                "Gas"
+              ]
+            }
+          ],
+          "notes": "Sonstige Bemerkungen und neue Anschrift des Mieters",
+          "signatures": [
+            "Mieter",
+            "Vermieter"
+          ],
+          "sign": "Datum und Unterschrift",
+          "footer": "Kostenlose Vorlage von provaro.12f.dk. Mit der App Provaro erstellen Sie dasselbe Protokoll mit Fotos als PDF auf iPhone und iPad."
+        }
       },
       "faq": [
         {
@@ -1979,8 +2273,8 @@
       "slug": "fire-door-inspection-photos",
       "ct": "u-fire-door",
       "shot": "markup",
-      "title": "Brandschutztür Prüfung Fotos – Bericht als PDF | Provaro",
-      "description": "Fotodokumentation für die Prüfung von Brandschutztüren und Abschottungen: Spaltmaße, Dichtungen, Türschließer, Kennzeichnung, Durchführungen.",
+      "title": "Prüfprotokoll Brandschutztüren: Vorlage (PDF) und Fotobericht | Provaro",
+      "description": "Kostenlose Vorlage Prüfprotokoll Brandschutztür als PDF – und die Fotodokumentation für Spaltmaße, Dichtungen, Türschließer, Kennzeichnung und Abschottungen, markiert und beschriftet.",
       "card": "Die Fotodokumentation zu Ihren Befunden an Brandschutztüren und Abschottungen.",
       "eyebrow": "Brandschutztüren und Abschottungen",
       "h1": [
@@ -2020,6 +2314,108 @@
           "Kennzeichnung, Sichtfenster und Glashalteleisten.",
           "Leitungsdurchführungen durch Brandwände und -decken, offen und dann abgeschottet."
         ]
+      },
+      "template": {
+        "file": "pruefprotokoll-brandschutztuer-vorlage",
+        "h2": "Vorlage Prüfprotokoll Brandschutztüren (PDF, kostenlos)",
+        "intro": "Eine leere Checkliste, ein Blatt pro Tür: Türblatt und Zarge, Spaltmaße, Dichtungen, Türschließer und Beschläge, Verglasung, Kennzeichnung und die Wand um die Tür, mit Kästchen für in Ordnung und Mangel und Platz für Messwerte. Kostenlos, ohne Anmeldung.",
+        "link": "Vorlage Prüfprotokoll herunterladen (PDF)",
+        "fine": "Eine Checkliste, um festzuhalten, was Sie gesehen haben – keine Prüfnorm und kein Zertifikat. Prüfkriterien und Freigabe bleiben beim Sachkundigen und den Regeln, die für das Gebäude gelten.",
+        "form": {
+          "title": "Prüfprotokoll Brandschutztür",
+          "subtitle": "Ein Blatt pro Tür",
+          "fields": [
+            "Gebäude / Standort",
+            "Tür-Nr. und Lage",
+            "Feuerwiderstandsklasse",
+            "Hersteller / Kennzeichnung",
+            "Geprüft von",
+            "Datum"
+          ],
+          "columns": [
+            {
+              "h": "Prüfpunkt",
+              "w": 64
+            },
+            {
+              "h": "i. O.",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Mangel",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Bemerkung / Messwert",
+              "w": 0
+            },
+            {
+              "h": "Foto Nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Türblatt, Zarge und Wand",
+              "items": [
+                "Türblatt unbeschädigt, keine Löcher oder Umbauten",
+                "Zarge fest und unbeschädigt",
+                "Kennzeichnungsschild vorhanden und lesbar",
+                "Fuge zwischen Zarge und Wand verschlossen",
+                "Durchführungen an der Tür verschlossen"
+              ]
+            },
+            {
+              "name": "Spaltmaße (Messwert eintragen)",
+              "items": [
+                "Oben",
+                "Bandseite",
+                "Schlossseite",
+                "Boden"
+              ]
+            },
+            {
+              "name": "Dichtungen",
+              "items": [
+                "Brandschutzdichtungen vorhanden und unbeschädigt",
+                "Rauchschutzdichtungen vorhanden, nicht überstrichen"
+              ]
+            },
+            {
+              "name": "Beschläge",
+              "items": [
+                "Türschließer schließt aus voller Öffnung",
+                "Tür fällt selbst ins Schloss",
+                "Bänder vollständig, Schrauben fest",
+                "Feststellanlage löst aus (falls vorhanden)",
+                "Panikbeschlag funktioniert (falls vorhanden)"
+              ]
+            },
+            {
+              "name": "Verglasung und Kennzeichnung",
+              "items": [
+                "Glas unbeschädigt",
+                "Glasleisten und Dichtungen vollständig",
+                "Kennzeichnung auf beiden Seiten"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Ergebnis",
+            "options": [
+              "Keine Mängel festgestellt",
+              "Mängel festgestellt, Instandsetzung nötig"
+            ]
+          },
+          "notes": "Erforderliche Maßnahmen",
+          "signatures": [
+            "Geprüft von"
+          ],
+          "sign": "Datum und Unterschrift",
+          "footer": "Kostenlose Vorlage von provaro.12f.dk. Mit der App Provaro erstellen Sie die Fotodokumentation jeder Tür als PDF auf iPhone und iPad."
+        }
       },
       "faq": [
         {

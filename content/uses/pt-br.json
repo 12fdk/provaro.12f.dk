@@ -310,6 +310,68 @@
           "Área externa: alvenaria danificada, calhas entupidas, calçadas e cercas inacabadas."
         ]
       },
+      "template": {
+        "file": "modelo-lista-defeitos-vistoria-entrega",
+        "h2": "Modelo grátis de lista de defeitos para a vistoria de entrega (PDF)",
+        "intro": "Uma lista de defeitos em branco para a vistoria de entrega: dados da obra, linhas numeradas para cada defeito com local, prazo e uma caixa para marcar quando for corrigido, e as duas assinaturas. Imprima e preencha à mão. Grátis, sem cadastro.",
+        "link": "Baixar o modelo de lista de defeitos (PDF)",
+        "fine": "Uma lista de verificação, não um contrato nem orientação jurídica. O que a entrega significa para pagamento e garantia depende do seu contrato e das regras aplicáveis.",
+        "form": {
+          "title": "Lista de defeitos – vistoria de entrega",
+          "subtitle": "Defeitos encontrados na vistoria de entrega",
+          "fields": [
+            "Obra",
+            "Endereço",
+            "Cliente",
+            "Construtora / empreiteiro",
+            "Data da vistoria",
+            "Presentes"
+          ],
+          "columns": [
+            {
+              "h": "Nº",
+              "w": 10
+            },
+            {
+              "h": "Cômodo / local",
+              "w": 40
+            },
+            {
+              "h": "Defeito",
+              "w": 0
+            },
+            {
+              "h": "Nº da foto",
+              "w": 16
+            },
+            {
+              "h": "Prazo",
+              "w": 20
+            },
+            {
+              "h": "Corrigido",
+              "w": 13,
+              "box": true
+            }
+          ],
+          "rows": 24,
+          "choices": {
+            "h": "Resultado",
+            "options": [
+              "Entregue sem defeitos",
+              "Entregue, defeitos acima a corrigir",
+              "Não entregue"
+            ]
+          },
+          "notes": "Outras observações",
+          "signatures": [
+            "Cliente",
+            "Construtora"
+          ],
+          "sign": "Data e assinatura",
+          "footer": "Modelo grátis de provaro.12f.dk. Com o app Provaro você faz a mesma lista com fotos, em PDF, no iPhone e no iPad."
+        }
+      },
       "faq": [
         {
           "q": "O proprietário pode usar na vistoria de um imóvel novo?",
@@ -442,6 +504,122 @@
           "Medidores e interfone: uma foto de cada leitura no dia da entrada."
         ]
       },
+      "template": {
+        "file": "modelo-laudo-vistoria-entrada",
+        "h2": "Modelo grátis de laudo de vistoria de entrada (PDF)",
+        "intro": "Um laudo de vistoria de entrada em branco para imprimir e preencher à mão na vistoria: cômodo por cômodo, leituras dos medidores, chaves e espaço para as duas assinaturas. Grátis, sem cadastro e sem e-mail.",
+        "link": "Baixar o modelo de vistoria de entrada (PDF)",
+        "fine": "Uma lista de verificação para não esquecer nada, não uma orientação jurídica. Se o contrato ou a imobiliária usa um formulário próprio, use esse.",
+        "form": {
+          "title": "Laudo de vistoria de entrada",
+          "subtitle": "Estado do imóvel no dia em que o inquilino entra",
+          "fields": [
+            "Endereço",
+            "Data de entrada",
+            "Inquilino",
+            "Locador / imobiliária",
+            "Presentes na vistoria",
+            "Chaves recebidas (quantidade)"
+          ],
+          "columns": [
+            {
+              "h": "Cômodo / item",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Dano ou observação",
+              "w": 0
+            },
+            {
+              "h": "Nº da foto",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Entrada",
+              "items": [
+                "Porta de entrada e fechadura",
+                "Paredes e teto",
+                "Piso",
+                "Interruptores e tomadas"
+              ]
+            },
+            {
+              "name": "Sala",
+              "items": [
+                "Paredes e teto",
+                "Piso",
+                "Janelas e peitoris",
+                "Aquecedores ou ar-condicionado",
+                "Interruptores e tomadas"
+              ]
+            },
+            {
+              "name": "Quarto",
+              "items": [
+                "Paredes e teto",
+                "Piso",
+                "Janelas e peitoris",
+                "Armários",
+                "Aquecedores ou ar-condicionado"
+              ]
+            },
+            {
+              "name": "Cozinha",
+              "items": [
+                "Bancada",
+                "Armários e gavetas",
+                "Fogão e forno",
+                "Geladeira e freezer",
+                "Pia e torneira",
+                "Coifa ou depurador"
+              ]
+            },
+            {
+              "name": "Banheiro",
+              "items": [
+                "Paredes e azulejos",
+                "Piso",
+                "Vaso sanitário",
+                "Pia e torneira",
+                "Box ou banheira",
+                "Silicone e rejunte",
+                "Exaustor"
+              ]
+            },
+            {
+              "name": "Outros",
+              "items": [
+                "Varanda ou quintal",
+                "Depósito",
+                "Detectores de fumaça"
+              ]
+            },
+            {
+              "name": "Leituras dos medidores (anote a leitura)",
+              "items": [
+                "Luz",
+                "Água",
+                "Aquecimento",
+                "Gás"
+              ]
+            }
+          ],
+          "notes": "Outras observações",
+          "signatures": [
+            "Inquilino",
+            "Locador"
+          ],
+          "sign": "Data e assinatura",
+          "footer": "Modelo grátis de provaro.12f.dk. Com o app Provaro você faz o mesmo laudo com fotos, em PDF, no iPhone e no iPad."
+        }
+      },
       "faq": [
         {
           "q": "Quem faz a vistoria de entrada, o inquilino ou o proprietário?",
@@ -449,7 +627,7 @@
         },
         {
           "q": "Existe um modelo de laudo de vistoria de entrada?",
-          "a": "Não há um formulário fixo. Crie uma vez uma seção por cômodo e o relatório vira o seu modelo: duplique para o próximo imóvel ou para a saída."
+          "a": "Sim: o modelo grátis acima, um laudo em branco para imprimir. No app não há um formulário fixo. Crie uma vez uma seção por cômodo e o relatório vira o seu modelo: duplique para o próximo imóvel ou para a saída."
         },
         {
           "q": "Substitui o laudo oficial da imobiliária?",
@@ -507,6 +685,122 @@
           "A leitura dos medidores no dia da entrega das chaves.",
           "As próprias chaves, bem à vista, antes de entregá-las."
         ]
+      },
+      "template": {
+        "file": "modelo-laudo-vistoria-saida",
+        "h2": "Modelo grátis de laudo de vistoria de saída (PDF)",
+        "intro": "Um laudo de vistoria de saída em branco para imprimir e preencher à mão na vistoria final: cômodo por cômodo, leituras dos medidores, chaves devolvidas e espaço para as duas assinaturas. Grátis, sem cadastro e sem e-mail.",
+        "link": "Baixar o modelo de vistoria de saída (PDF)",
+        "fine": "Uma lista de verificação para não esquecer nada, não uma orientação jurídica. O que é descontado da caução depende do contrato e das regras aplicáveis.",
+        "form": {
+          "title": "Laudo de vistoria de saída",
+          "subtitle": "Estado do imóvel no dia em que o inquilino sai",
+          "fields": [
+            "Endereço",
+            "Data de saída",
+            "Inquilino",
+            "Locador / imobiliária",
+            "Presentes na vistoria",
+            "Chaves devolvidas (quantidade)"
+          ],
+          "columns": [
+            {
+              "h": "Cômodo / item",
+              "w": 62
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Dano novo ou observação",
+              "w": 0
+            },
+            {
+              "h": "Nº da foto",
+              "w": 17
+            }
+          ],
+          "sections": [
+            {
+              "name": "Entrada",
+              "items": [
+                "Porta de entrada e fechadura",
+                "Paredes e teto",
+                "Piso",
+                "Interruptores e tomadas"
+              ]
+            },
+            {
+              "name": "Sala",
+              "items": [
+                "Paredes e teto",
+                "Piso",
+                "Janelas e peitoris",
+                "Aquecedores ou ar-condicionado",
+                "Interruptores e tomadas"
+              ]
+            },
+            {
+              "name": "Quarto",
+              "items": [
+                "Paredes e teto",
+                "Piso",
+                "Janelas e peitoris",
+                "Armários",
+                "Aquecedores ou ar-condicionado"
+              ]
+            },
+            {
+              "name": "Cozinha",
+              "items": [
+                "Bancada",
+                "Armários e gavetas",
+                "Fogão e forno, limpos",
+                "Geladeira e freezer, limpos",
+                "Pia e torneira",
+                "Coifa e filtro"
+              ]
+            },
+            {
+              "name": "Banheiro",
+              "items": [
+                "Paredes e azulejos",
+                "Piso",
+                "Vaso sanitário",
+                "Pia e torneira",
+                "Box ou banheira",
+                "Silicone e rejunte",
+                "Exaustor"
+              ]
+            },
+            {
+              "name": "Outros",
+              "items": [
+                "Varanda ou quintal",
+                "Depósito",
+                "Detectores de fumaça"
+              ]
+            },
+            {
+              "name": "Leituras dos medidores (anote a leitura)",
+              "items": [
+                "Luz",
+                "Água",
+                "Aquecimento",
+                "Gás"
+              ]
+            }
+          ],
+          "notes": "Outras observações e novo endereço do inquilino",
+          "signatures": [
+            "Inquilino",
+            "Locador"
+          ],
+          "sign": "Data e assinatura",
+          "footer": "Modelo grátis de provaro.12f.dk. Com o app Provaro você faz o mesmo laudo com fotos, em PDF, no iPhone e no iPad."
+        }
       },
       "faq": [
         {
@@ -2020,6 +2314,108 @@
           "Sinalização, visores e baguetes dos vidros.",
           "Passagens de instalações por paredes e lajes corta-fogo, abertas e depois seladas."
         ]
+      },
+      "template": {
+        "file": "modelo-inspecao-porta-corta-fogo",
+        "h2": "Modelo grátis de inspeção de porta corta-fogo (PDF)",
+        "intro": "Uma lista de verificação em branco, uma folha por porta: folha e batente, folgas, vedações, mola aérea e ferragens, vidro, sinalização e a parede ao redor da porta, com caixas de OK e defeito e espaço para medidas. Grátis, sem cadastro.",
+        "link": "Baixar o modelo de inspeção (PDF)",
+        "fine": "Uma lista para registrar o que você viu, não uma norma de inspeção nem um certificado. Os critérios e qualquer aprovação ficam com o profissional habilitado e as regras que valem para o edifício.",
+        "form": {
+          "title": "Inspeção de porta corta-fogo",
+          "subtitle": "Uma folha por porta",
+          "fields": [
+            "Edifício / local",
+            "Nº e localização da porta",
+            "Resistência ao fogo",
+            "Fabricante / etiqueta",
+            "Inspecionado por",
+            "Data"
+          ],
+          "columns": [
+            {
+              "h": "Item verificado",
+              "w": 64
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Defeito",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Observação / medida",
+              "w": 0
+            },
+            {
+              "h": "Nº da foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Folha, batente e parede",
+              "items": [
+                "Folha sem danos, furos ou alterações",
+                "Batente fixo e sem danos",
+                "Etiqueta ou placa presente e legível",
+                "Junta entre batente e parede vedada",
+                "Passagens de instalações junto à porta vedadas"
+              ]
+            },
+            {
+              "name": "Folgas (anote a medida)",
+              "items": [
+                "Superior",
+                "Lado das dobradiças",
+                "Lado da fechadura",
+                "Inferior"
+              ]
+            },
+            {
+              "name": "Vedações",
+              "items": [
+                "Fitas intumescentes presentes e sem danos",
+                "Vedações de fumaça presentes, sem pintura"
+              ]
+            },
+            {
+              "name": "Ferragens",
+              "items": [
+                "A mola aérea fecha a porta toda aberta",
+                "A porta trava sozinha",
+                "Dobradiças completas, parafusos firmes",
+                "O retentor eletromagnético libera (se houver)",
+                "A barra antipânico funciona (se houver)"
+              ]
+            },
+            {
+              "name": "Vidro e sinalização",
+              "items": [
+                "Vidro sem danos",
+                "Baguetes e vedações completos",
+                "Sinalização de porta corta-fogo nos dois lados"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultado",
+            "options": [
+              "Nenhum defeito encontrado",
+              "Defeitos encontrados, reparo necessário"
+            ]
+          },
+          "notes": "Ações necessárias",
+          "signatures": [
+            "Inspecionado por"
+          ],
+          "sign": "Data e assinatura",
+          "footer": "Modelo grátis de provaro.12f.dk. Com o app Provaro você faz o registro fotográfico de cada porta, em PDF, no iPhone e no iPad."
+        }
       },
       "faq": [
         {
