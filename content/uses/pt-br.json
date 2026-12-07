@@ -103,6 +103,8 @@
       "slugs": [
         "insurance-damage-report",
         "rental-inspection-report",
+        "move-in-report",
+        "move-out-report",
         "airbnb-damage-claim-photos",
         "moving-inventory-photos",
         "equipment-hire-condition-report",
@@ -332,8 +334,8 @@
       "slug": "rental-inspection-report",
       "ct": "u-rental",
       "shot": "report-editor",
-      "title": "Vistoria de imóvel de entrada e saída com fotos — Provaro",
-      "description": "Fotografe o imóvel na entrada e na saída, marque os danos que já existem e guarde um PDF datado para a caução. Para proprietários, imobiliárias e inquilinos.",
+      "title": "Vistoria de imóvel alugado com fotos, para a caução — Provaro",
+      "description": "Fotografe o imóvel na entrada e de novo na saída, circule os danos e guarde dois PDFs datados para a caução. Para proprietários, imobiliárias e inquilinos.",
       "card": "Fotos da vistoria de entrada e saída num PDF datado, para quando a caução for discutida.",
       "eyebrow": "Vistoria de imóvel alugado",
       "h1": [
@@ -389,9 +391,141 @@
         }
       ],
       "related": [
-        "airbnb-damage-claim-photos",
-        "damp-and-mould-report",
-        "snagging-list-app"
+        "move-in-report",
+        "move-out-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "move-in-report",
+      "ct": "u-movein",
+      "shot": "markup",
+      "title": "Laudo de vistoria de entrada com fotos, em PDF — Provaro",
+      "description": "Faça o laudo de vistoria de entrada no iPhone: fotografe cada cômodo no dia da mudança, circule as marcas que já existem e envie um PDF datado.",
+      "card": "O imóvel no dia da entrada, cada marca que já existia circulada, num PDF datado.",
+      "eyebrow": "Vistoria de entrada",
+      "h1": [
+        "O primeiro dia, registrado.",
+        "Cada marca que já estava lá."
+      ],
+      "lede": "A vistoria de entrada é a que protege a caução. Fotografe cada cômodo antes de as caixas chegarem, circule os arranhões, manchas e lascas que já existem e envie o PDF datado à outra parte no mesmo dia.",
+      "problem": {
+        "h2": "O que não fica registrado na entrada vira dano seu na saída",
+        "p": [
+          "No dia da mudança ninguém olha a bancada. Um ano depois, a queimadura nela é a primeira coisa que o proprietário aponta, e a única pergunta é se ela já estava lá antes de você.",
+          "Um laudo de vistoria de entrada com fotos responde antes que alguém pergunte. Cada cômodo fotografado, as marcas existentes circuladas e com legenda, e a data no relatório: feito com o imóvel vazio, enviado antes da primeira noite."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Antes de os móveis entrarem",
+          "p": "Abra um relatório com o endereço e crie uma seção por cômodo. Um cômodo vazio mostra todas as paredes e todo o piso."
+        },
+        {
+          "h3": "Circule o que já existe",
+          "p": "Uma visão geral de cada cômodo, depois um close de cada marca, mancha e lasca. Circule e escreva uma legenda: “Queimadura na bancada, à esquerda do cooktop.”"
+        },
+        {
+          "h3": "Envie no mesmo dia",
+          "p": "Mande o PDF ao proprietário, à imobiliária ou ao inquilino antes da primeira noite. Guarde sua cópia: na saída, é com ele que se compara."
+        }
+      ],
+      "list": {
+        "h2": "Checklist da vistoria de entrada: o que fotografar",
+        "intro": "Cômodo por cômodo. É o que se olha primeiro na vistoria de saída.",
+        "items": [
+          "Paredes e tetos: furos, arranhões, rachaduras, manchas e qualquer sinal de umidade ou mofo.",
+          "Pisos: riscos no piso, manchas, lascas no porcelanato, desgaste nas passagens de porta.",
+          "Cozinha: bancada, cooktop, interior do forno e da geladeira, portas e dobradiças dos armários.",
+          "Banheiro: silicone, rejunte, box, o assento do vaso, trincas na pia.",
+          "Janelas, portas e fechaduras: vidros trincados, maçanetas emperradas, quantas chaves você recebeu.",
+          "Medidores e interfone: uma foto de cada leitura no dia da entrada."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Quem faz a vistoria de entrada, o inquilino ou o proprietário?",
+          "a": "Qualquer um dos dois. Muitas imobiliárias fazem a delas; um inquilino que faz também a própria e envia no mesmo dia tem um registro que não depende de mais ninguém."
+        },
+        {
+          "q": "Existe um modelo de laudo de vistoria de entrada?",
+          "a": "Não há um formulário fixo. Crie uma vez uma seção por cômodo e o relatório vira o seu modelo: duplique para o próximo imóvel ou para a saída."
+        },
+        {
+          "q": "Substitui o laudo oficial da imobiliária?",
+          "a": "Não. O Provaro faz o registro fotográfico, não o documento oficial. Se o contrato ou a imobiliária pedem um laudo assinado, use-o e anexe o PDF datado com as fotos como prova."
+        }
+      ],
+      "related": [
+        "move-out-report",
+        "rental-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "move-out-report",
+      "ct": "u-moveout",
+      "shot": "report-library",
+      "title": "Laudo de vistoria de saída com fotos, para a caução — Provaro",
+      "description": "Faça o laudo de vistoria de saída no iPhone: fotografe cada cômodo dos mesmos pontos da entrada, circule o que mudou e guarde um PDF datado para a caução.",
+      "card": "O imóvel como você o devolve, cômodo por cômodo, ao lado das fotos da entrada.",
+      "eyebrow": "Vistoria de saída",
+      "h1": [
+        "Entregue as chaves",
+        "com a prova no bolso."
+      ],
+      "lede": "Na saída se decide a devolução da caução, e a discussão é sobre o que mudou. Duplique o relatório de entrada, fotografe cada cômodo de novo do mesmo ponto e guarde um PDF datado do imóvel como você o deixou.",
+      "problem": {
+        "h2": "A caução se decide na vistoria de saída",
+        "p": [
+          "O proprietário ou a imobiliária percorre o imóvel com uma lista do que cobrar: um arranhão aqui, uma mancha ali, a pintura, a limpeza. Um inquilino sem fotos só pode dizer que já estava assim. Um proprietário sem fotos não consegue mostrar que não estava.",
+          "Um laudo de vistoria de saída com fotos, feito pouco antes da entrega das chaves, transforma isso numa comparação. Os mesmos cômodos, dos mesmos pontos do primeiro dia, cada um com sua data. Desgaste natural e dano novo ficam fáceis de separar com as duas fotos lado a lado."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Abra o relatório de entrada",
+          "p": "Encontre-o na biblioteca pelo endereço e duplique. Os cômodos, as seções e as legendas já estão lá."
+        },
+        {
+          "h3": "Mesmo ponto, foto nova",
+          "p": "Fotografe cada cômodo de onde a foto de entrada foi tirada. Circule o que for novo e escreva o que foi consertado ou limpo."
+        },
+        {
+          "h3": "Guarde os dois PDFs juntos",
+          "p": "Envie o relatório de saída no dia da entrega das chaves. Se a caução for questionada, os dois relatórios datados dizem o que mudou."
+        }
+      ],
+      "list": {
+        "h2": "Checklist da vistoria de saída: o que fotografar",
+        "intro": "Fotografe o imóvel limpo e vazio, na mesma ordem da entrada.",
+        "items": [
+          "Cada cômodo do mesmo canto da foto de entrada.",
+          "Cada marca do relatório de entrada, para mostrar que não mudou.",
+          "O que você consertou, tapou ou pintou, de perto, com legenda.",
+          "Forno, geladeira, banheiro e janelas depois da limpeza final.",
+          "A leitura dos medidores no dia da entrega das chaves.",
+          "As próprias chaves, bem à vista, antes de entregá-las."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso fazer a vistoria de saída sem ter feito a de entrada?",
+          "a": "Sim. Ela ainda mostra, num relatório datado, como você deixou o imóvel. Fica mais forte ao lado de uma vistoria de entrada, então comece uma na próxima mudança."
+        },
+        {
+          "q": "Dá para fazer durante a vistoria com a imobiliária?",
+          "a": "Sim. Funciona offline, mesmo num imóvel vazio sem sinal, e o PDF fica pronto para enviar antes de você sair do prédio."
+        },
+        {
+          "q": "O Provaro decide quem paga pelos danos?",
+          "a": "Não. Ele faz o registro fotográfico datado que as duas partes podem ver. O que é desgaste natural e o que é descontado da caução depende do contrato e da lei."
+        }
+      ],
+      "related": [
+        "move-in-report",
+        "rental-inspection-report",
+        "cleaning-report"
       ]
     },
     {

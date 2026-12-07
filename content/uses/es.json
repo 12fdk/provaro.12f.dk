@@ -103,6 +103,8 @@
       "slugs": [
         "insurance-damage-report",
         "rental-inspection-report",
+        "move-in-report",
+        "move-out-report",
         "airbnb-damage-claim-photos",
         "moving-inventory-photos",
         "equipment-hire-condition-report",
@@ -333,7 +335,7 @@
       "ct": "u-rental",
       "shot": "report-editor",
       "title": "Inventario de piso de alquiler con fotos para la fianza — Provaro",
-      "description": "Fotografía el piso a la entrada y a la salida, marca los daños que ya había y guarda un PDF fechado para la fianza. Para caseros, inmobiliarias e inquilinos.",
+      "description": "Fotografía el piso al entrar y otra vez al salir, rodea los daños y guarda dos PDF fechados para la fianza. Para caseros, inmobiliarias e inquilinos.",
       "card": "Fotos de entrada y salida en un PDF fechado, para cuando se hable de la fianza.",
       "eyebrow": "Inventario de alquiler",
       "h1": [
@@ -389,9 +391,141 @@
         }
       ],
       "related": [
-        "airbnb-damage-claim-photos",
-        "damp-and-mould-report",
-        "snagging-list-app"
+        "move-in-report",
+        "move-out-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "move-in-report",
+      "ct": "u-movein",
+      "shot": "markup",
+      "title": "Acta de entrega de llaves con fotos: inventario de entrada en PDF — Provaro",
+      "description": "Haz el inventario de entrada del piso con el iPhone: fotografía cada estancia el día de la entrega de llaves, rodea lo que ya estaba y envía un PDF fechado.",
+      "card": "El piso el día de la entrega de llaves, con cada marca que ya había rodeada, en un PDF fechado.",
+      "eyebrow": "Acta de entrega de llaves",
+      "h1": [
+        "El primer día, por escrito.",
+        "Y cada marca que ya estaba."
+      ],
+      "lede": "El inventario de entrada es el que protege la fianza. Fotografía cada estancia antes de meter las cajas, rodea los arañazos, manchas y desconchones que ya están y envía el PDF fechado a la otra parte ese mismo día.",
+      "problem": {
+        "h2": "Lo que no consta el día de la entrega de llaves acaba siendo tuyo a la salida",
+        "p": [
+          "El día de la mudanza nadie mira la encimera. Un año después, la quemadura que tiene es lo primero que señala el casero, y la única pregunta es si ya estaba antes de que entraras.",
+          "Un inventario de entrada responde a esa pregunta antes de que nadie la haga. Fotos de cada estancia, las marcas que ya había rodeadas y con un pie de foto, y la fecha en el informe: hecho con el piso vacío y enviado antes de la primera noche."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Antes de que entren los muebles",
+          "p": "Empieza un informe con la dirección y crea una sección por estancia. Con la habitación vacía se ven todas las paredes y todo el suelo."
+        },
+        {
+          "h3": "Rodea lo que ya estaba",
+          "p": "Una foto general de cada estancia y después un primer plano de cada marca, mancha o desconchón. Rodéalo y descríbelo: «Quemadura en la encimera, a la izquierda de la placa»."
+        },
+        {
+          "h3": "Envíalo el mismo día",
+          "p": "Manda el PDF al casero o al inquilino antes de la primera noche. Guarda tu copia: a la salida es el informe con el que se compara."
+        }
+      ],
+      "list": {
+        "h2": "Lista de comprobación de entrada: qué fotografiar",
+        "intro": "Ve estancia por estancia. Es lo primero que se revisa cuando dejas el piso.",
+        "items": [
+          "Paredes y techos: agujeros, roces, grietas, manchas y cualquier señal de humedad.",
+          "Suelos: arañazos en la tarima, manchas y quemaduras, desgaste en las puertas.",
+          "Cocina: encimera, placa, interior del horno y del frigorífico, puertas y bisagras de los armarios.",
+          "Baño: silicona, juntas, cal, la tapa del inodoro, grietas en el lavabo o la bañera.",
+          "Ventanas, puertas y cerraduras: cristales rajados, manillas que no van, cuántas llaves te dan.",
+          "Contadores y detectores de humo: una foto de cada lectura el día que entras."
+        ]
+      },
+      "faq": [
+        {
+          "q": "¿Quién hace el inventario de entrada, el inquilino o el casero?",
+          "a": "Cualquiera de los dos. Muchos caseros e inmobiliarias hacen el suyo; un inquilino que hace también el propio y lo envía ese mismo día tiene un registro que no depende de nadie más."
+        },
+        {
+          "q": "¿Hay una plantilla de inventario de entrada?",
+          "a": "No hay un formulario fijo. Crea una vez una sección por estancia y el informe pasa a ser tu plantilla: duplícalo para el siguiente piso o para la salida."
+        },
+        {
+          "q": "¿Sustituye al acta de entrega de llaves o al contrato?",
+          "a": "No. Provaro hace el registro fotográfico, no el documento legal. Si el contrato o la inmobiliaria piden un acta firmada, úsala y adjunta el PDF fechado con las fotos como prueba."
+        }
+      ],
+      "related": [
+        "move-out-report",
+        "rental-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "move-out-report",
+      "ct": "u-moveout",
+      "shot": "report-library",
+      "title": "Inventario de salida del piso con fotos, para la fianza — Provaro",
+      "description": "Haz el inventario de salida con el iPhone: vuelve a fotografiar cada estancia desde el mismo sitio que a la entrada, rodea lo que ha cambiado y guarda un PDF fechado.",
+      "card": "El piso tal como lo devuelves, estancia por estancia, junto a las fotos de la entrada.",
+      "eyebrow": "Inventario de salida",
+      "h1": [
+        "Devuelve las llaves",
+        "con la prueba en el bolsillo."
+      ],
+      "lede": "A la salida se decide la devolución de la fianza, y la discusión es sobre qué ha cambiado. Duplica el inventario de entrada, fotografía cada estancia otra vez desde el mismo sitio y guarda un PDF fechado del piso tal como lo dejas.",
+      "problem": {
+        "h2": "La fianza se decide el día que devuelves las llaves",
+        "p": [
+          "El casero recorre el piso con una lista de lo que quiere descontar: un roce aquí, una mancha allá, la factura de la limpieza. Un inquilino sin fotos solo puede decir que ya estaba así. Un casero sin fotos no puede demostrar que no.",
+          "Un inventario de salida hecho justo antes de la devolución de llaves lo convierte en una comparación. Las mismas estancias, desde los mismos sitios que el primer día, cada una con su fecha. El desgaste normal y un daño nuevo se distinguen fácil cuando las dos fotos están una junto a otra."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Abre el inventario de entrada",
+          "p": "Búscalo en la biblioteca por dirección y duplícalo. Las estancias, las secciones y los pies de foto ya están."
+        },
+        {
+          "h3": "Mismo sitio, foto nueva",
+          "p": "Vuelve a fotografiar cada estancia desde donde se hizo la foto de entrada. Rodea lo nuevo y describe lo que has reparado o limpiado."
+        },
+        {
+          "h3": "Guarda los dos PDF juntos",
+          "p": "Envía el inventario de salida el día de la devolución de llaves. Si se discute la fianza, los dos informes fechados dicen qué ha cambiado."
+        }
+      ],
+      "list": {
+        "h2": "Lista de comprobación de salida: qué fotografiar",
+        "intro": "Fotografía el piso limpio y vacío, en el mismo orden que a la entrada.",
+        "items": [
+          "Cada estancia desde la misma esquina que la foto de entrada.",
+          "Cada marca del inventario de entrada, para mostrar que no ha cambiado.",
+          "Lo que hayas reparado o tapado, de cerca y con un pie de foto.",
+          "Horno, frigorífico, baño y ventanas después de la limpieza final.",
+          "Las lecturas de los contadores el día que devuelves las llaves.",
+          "Las propias llaves, a la vista, antes de entregarlas."
+        ]
+      },
+      "faq": [
+        {
+          "q": "¿Puedo hacer el inventario de salida sin uno de entrada?",
+          "a": "Sí. Sigue mostrando, en un informe fechado, cómo dejaste el piso. Tiene más fuerza al lado de un inventario de entrada, así que empieza uno en tu próxima entrada."
+        },
+        {
+          "q": "¿Lo puedo hacer durante la revisión con el casero?",
+          "a": "Sí. Funciona sin conexión, también en un piso vacío sin cobertura, y el PDF está listo para enviar antes de salir del edificio."
+        },
+        {
+          "q": "¿Decide Provaro quién paga los daños?",
+          "a": "No. Hace el registro fotográfico fechado que las dos partes pueden mirar. Qué es desgaste normal y qué se descuenta de la fianza depende del contrato y de la normativa."
+        }
+      ],
+      "related": [
+        "move-in-report",
+        "rental-inspection-report",
+        "cleaning-report"
       ]
     },
     {

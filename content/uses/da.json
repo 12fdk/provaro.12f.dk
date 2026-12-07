@@ -103,6 +103,8 @@
       "slugs": [
         "insurance-damage-report",
         "rental-inspection-report",
+        "move-in-report",
+        "move-out-report",
         "airbnb-damage-claim-photos",
         "moving-inventory-photos",
         "equipment-hire-condition-report",
@@ -332,8 +334,8 @@
       "slug": "rental-inspection-report",
       "ct": "u-rental",
       "shot": "report-editor",
-      "title": "Indflytningsrapport og fraflytningsrapport med billeder | Provaro",
-      "description": "Fotografér lejemålet ved ind- og fraflytning, markér eksisterende skader og gem en dateret PDF til depositummet. Til udlejere, administratorer og lejere.",
+      "title": "Flytterapport med billeder til flyttesyn og depositum | Provaro",
+      "description": "Flytterapport med billeder: fotografér lejemålet ved indflytning og ved fraflytning, markér skaderne og gem to daterede PDF’er til depositummet. Til udlejere og lejere.",
       "card": "Billeder fra ind- og fraflytning i en dateret PDF, til når depositummet skal gøres op.",
       "eyebrow": "Ind- og fraflytning",
       "h1": [
@@ -389,9 +391,141 @@
         }
       ],
       "related": [
-        "airbnb-damage-claim-photos",
-        "damp-and-mould-report",
-        "snagging-list-app"
+        "move-in-report",
+        "move-out-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "move-in-report",
+      "ct": "u-movein",
+      "shot": "markup",
+      "title": "Indflytningsrapport med billeder som PDF | Provaro",
+      "description": "Lav din indflytningsrapport på iPhone: fotografér hvert rum ved indflytningssynet, sæt cirkel om de skader, der allerede er der, og send en dateret PDF samme dag.",
+      "card": "Lejemålet på dag ét, med hver eksisterende skade markeret, i en dateret PDF.",
+      "eyebrow": "Indflytningsrapport",
+      "h1": [
+        "Indflytningsrapporten,",
+        "med billeder af hver skade."
+      ],
+      "lede": "Det er indflytningsrapporten, der passer på depositummet. Fotografér hvert rum, før flyttekasserne kommer ind, sæt cirkel om de ridser, pletter og skår, der allerede er der, og send den daterede PDF til den anden part samme dag.",
+      "problem": {
+        "h2": "Det, der ikke står i indflytningsrapporten, bliver din skade ved fraflytning",
+        "p": [
+          "På flyttedagen kigger ingen på bordpladen. Ved fraflytningssynet er brændemærket det første, udlejeren peger på, og spørgsmålet er kun, om det var der, før du flyttede ind.",
+          "En indflytningsrapport med billeder svarer på det, før nogen spørger. Har udlejeren lavet en indflytningsrapport ved indflytningssynet, så tag dine egne billeder ved siden af. Mangler, der ikke står i rapporten, sender mange lejere som en mangelliste inden for de første 14 dage – med billederne som dokumentation."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Før møblerne kommer ind",
+          "p": "Opret en rapport med adressen og et afsnit pr. rum. Et tomt rum viser hver væg og hvert gulv."
+        },
+        {
+          "h3": "Sæt cirkel om det, der allerede er der",
+          "p": "Et oversigtsbillede af hvert rum, derefter et nærbillede af hver ridse, plet og skår. Sæt cirkel om og skriv en tekst: “Brændemærke, bordplade til venstre for kogepladen.”"
+        },
+        {
+          "h3": "Send den samme dag",
+          "p": "Mail PDF’en til udlejeren eller lejeren inden første nat. Gem din egen kopi: ved fraflytning er det den, du sammenligner med."
+        }
+      ],
+      "list": {
+        "h2": "Tjekliste til indflytningssyn: det skal du fotografere",
+        "intro": "Gå rum for rum. Det er de ting, et fraflytningssyn kigger på først.",
+        "items": [
+          "Vægge og lofter: huller, skrammer, revner, misfarvning og tegn på fugt.",
+          "Gulve: ridser i trægulve, pletter og brændemærker i tæpper, slid ved døre.",
+          "Køkken: bordplader, kogeplader, ovnen og køleskabet indvendig, skabslåger og hængsler.",
+          "Badeværelse: silikone, fuger, kalk, toiletsædet, revner i håndvask eller badekar.",
+          "Vinduer, døre og låse: revnede ruder, håndtag der sidder fast, og hvor mange nøgler du fik.",
+          "Målere og røgalarmer: et billede af hver måleraflæsning på indflytningsdagen."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Hvem laver indflytningsrapporten, lejer eller udlejer?",
+          "a": "Ofte laver udlejeren den ved indflytningssynet. En lejer, der også laver sin egen med billeder og sender den samme dag, har dokumentation, der ikke afhænger af andres."
+        },
+        {
+          "q": "Findes der en gratis skabelon til indflytningsrapporten?",
+          "a": "Der er ingen fast blanket. Lav et afsnit pr. rum én gang, så er rapporten din skabelon: duplikér den til næste lejemål eller til fraflytningen. Det er gratis at lave og sende rapporter."
+        },
+        {
+          "q": "Er rapporten juridisk gyldig?",
+          "a": "Provaro laver fotodokumentationen, ikke den juridiske rapport. Kræver lejekontrakten eller reglerne en underskrevet indflytningsrapport, så brug den, og vedhæft den daterede PDF med billeder som dokumentation."
+        }
+      ],
+      "related": [
+        "move-out-report",
+        "rental-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "move-out-report",
+      "ct": "u-moveout",
+      "shot": "report-library",
+      "title": "Fraflytningsrapport med billeder som PDF | Provaro",
+      "description": "Lav din fraflytningsrapport på iPhone: fotografér hvert rum samme sted fra som ved indflytning, markér hvad der er ændret, og gem en dateret PDF til fraflytningssynet.",
+      "card": "Lejemålet, som du afleverer det, rum for rum, ved siden af billederne fra indflytningen.",
+      "eyebrow": "Fraflytningsrapport",
+      "h1": [
+        "Aflevér nøglerne",
+        "med billederne i lommen."
+      ],
+      "lede": "Ved fraflytningssynet bliver depositummet gjort op, og uenigheden handler om, hvad der er ændret. Duplikér indflytningsrapporten, fotografér hvert rum igen samme sted fra, og gem en dateret PDF af lejemålet, som du forlod det.",
+      "problem": {
+        "h2": "Depositummet afgøres ved fraflytningssynet",
+        "p": [
+          "Udlejeren går boligen igennem med en liste over ting, der skal trækkes fra: en skramme her, en plet der, en regning for istandsættelse. En lejer uden billeder kan kun sige, at det var sådan i forvejen. En udlejer uden billeder kan ikke vise, at det ikke var.",
+          "En fraflytningsrapport – eller udflytningsrapport – med billeder, taget lige før nøglerne skifter hænder, gør det til en sammenligning. De samme rum, fra de samme steder som på dag ét, hver med en dato. Almindeligt slid og nye skader er lette at skelne, når de to billeder står ved siden af hinanden."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Åbn indflytningsrapporten",
+          "p": "Find den i biblioteket på adressen, og duplikér den. Rum, afsnit og tekster er der allerede."
+        },
+        {
+          "h3": "Samme sted, nyt billede",
+          "p": "Fotografér hvert rum igen fra det sted, indflytningsbilledet blev taget. Sæt cirkel om alt nyt, og skriv, hvad der er repareret eller gjort rent."
+        },
+        {
+          "h3": "Gem de to PDF’er sammen",
+          "p": "Send fraflytningsrapporten den dag, nøglerne afleveres. Bliver depositummet anfægtet, viser de to daterede rapporter, hvad der er ændret."
+        }
+      ],
+      "list": {
+        "h2": "Tjekliste til fraflytningssyn: det skal du fotografere",
+        "intro": "Fotografér boligen ren og tom, i samme rækkefølge som ved indflytning.",
+        "items": [
+          "Hvert rum fra samme hjørne som indflytningsbilledet.",
+          "Hver skade fra indflytningsrapporten, så det ses, at den er uændret.",
+          "Alt, du har repareret eller spartlet, tæt på og med en tekst.",
+          "Ovn, køleskab, badeværelse og vinduer efter flytterengøringen.",
+          "Måleraflæsninger den dag, du afleverer nøglerne.",
+          "Selve nøglerne, lagt frem, før du afleverer dem."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan jeg lave en fraflytningsrapport uden en indflytningsrapport?",
+          "a": "Ja. Den viser stadig, hvordan du forlod boligen, i en dateret rapport. Den står stærkest ved siden af en indflytningsrapport, så start en ved næste indflytning."
+        },
+        {
+          "q": "Kan jeg lave den under fraflytningssynet med udlejeren?",
+          "a": "Ja. Den virker offline i en tom lejlighed uden signal, og PDF’en er klar til at sende, før du forlader opgangen."
+        },
+        {
+          "q": "Afgør Provaro, hvem der skal betale for skaderne?",
+          "a": "Nej. Den laver den daterede fotodokumentation, som begge parter kan se. Hvad der er almindeligt slid, og hvad der trækkes fra depositummet, afhænger af lejekontrakten og reglerne."
+        }
+      ],
+      "related": [
+        "move-in-report",
+        "rental-inspection-report",
+        "cleaning-report"
       ]
     },
     {

@@ -49,7 +49,9 @@
 ### Damage, deposits and claims
 
 - [Damage reports](https://provaro.12f.dk/insurance-damage-report/): Document water, storm, fire or impact damage with marked-up photos in a dated PDF the insurer can read. Made on site, offline, in minutes.
-- [Rental inspections](https://provaro.12f.dk/rental-inspection-report/): Photograph a rental at check-in and check-out, circle existing damage and keep a dated PDF for the deposit. For landlords, agents and tenants.
+- [Rental inspections](https://provaro.12f.dk/rental-inspection-report/): Photograph a rental at move-in and again at move-out, circle the damage and keep two dated PDFs for the deposit. For landlords, agents and tenants.
+- [Move-in report](https://provaro.12f.dk/move-in-report/): Make a move-in report on your iPhone: photograph every room on the first day, circle the marks already there and send a dated PDF. For tenants and landlords.
+- [Move-out report](https://provaro.12f.dk/move-out-report/): Make a move-out report on your iPhone: rephotograph each room from the move-in spots, circle what changed and keep a dated PDF for the deposit settlement.
 - [Holiday lets and short-term rentals](https://provaro.12f.dk/airbnb-damage-claim-photos/): Photograph your short-term rental before and after each guest, circle any damage and keep a dated PDF to back up a damage claim.
 - [Removals and moving](https://provaro.12f.dk/moving-inventory-photos/): Photograph furniture, walls, floors and door frames before and after a move. A dated PDF that settles damage claims for removal firms and movers.
 - [Plant, tool and event hire](https://provaro.12f.dk/equipment-hire-condition-report/): Photograph hire equipment at hand-out and return, circle damage and note missing parts. A dated PDF for plant, tool, event and venue hire deposits.
