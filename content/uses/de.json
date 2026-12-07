@@ -1502,7 +1502,7 @@
         },
         {
           "q": "Kann ein Team die Berichte teilen?",
-          "a": "Berichte synchronisieren sich über die iCloud einer Person zwischen deren eigenen Geräten. Ein Teamkonto gibt es nicht."
+          "a": "Berichte synchronisieren sich über die iCloud einer Person zwischen deren eigenen Geräten. Ein Teamkonto gibt es nicht. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         }
       ],
       "related": [
@@ -1968,7 +1968,7 @@
         },
         {
           "q": "Können meine Mitarbeiter Berichte auf ihren Handys erstellen?",
-          "a": "Jeder kann auf seinem eigenen iPhone kostenlos Berichte erstellen und Ihnen das PDF schicken. Ein Teamkonto gibt es nicht; Pro synchronisiert Berichte zwischen Ihrem eigenen iPhone und iPad."
+          "a": "Jeder kann auf seinem eigenen iPhone kostenlos Berichte erstellen und Ihnen das PDF schicken. Ein Teamkonto gibt es nicht; Pro synchronisiert Berichte zwischen Ihrem eigenen iPhone und iPad. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         }
       ],
       "related": [
@@ -2365,7 +2365,7 @@
         },
         {
           "q": "Kann das ganze Hausmeisterteam es nutzen?",
-          "a": "Jeder kann es kostenlos auf seinem eigenen iPhone nutzen und Berichte an alle senden, die sie brauchen. Pro synchronisiert die Berichte einer Person zwischen deren eigenem iPhone und iPad; ein Teamkonto gibt es nicht."
+          "a": "Jeder kann es kostenlos auf seinem eigenen iPhone nutzen und Berichte an alle senden, die sie brauchen. Pro synchronisiert die Berichte einer Person zwischen deren eigenem iPhone und iPad; ein Teamkonto gibt es nicht. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         }
       ],
       "related": [
@@ -2732,7 +2732,7 @@
         },
         {
           "q": "Kann mein Team Berichte auf eigenen Handys erstellen?",
-          "a": "Ja. Berichte erstellen und senden ist auf jedem iPhone kostenlos. Mit Pro, einmal {pro}, stehen Ihr Firmenname und Ihr Logo auf jeder Seite."
+          "a": "Ja. Berichte erstellen und senden ist auf jedem iPhone kostenlos. Mit Pro, einmal {pro}, stehen Ihr Firmenname und Ihr Logo auf jeder Seite. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         }
       ],
       "related": [
@@ -3516,7 +3516,7 @@
         },
         {
           "q": "Kann ein Team Provaro nutzen?",
-          "a": "Jede Person kann Provaro auf ihrem eigenen iPhone oder iPad nutzen und ihre eigenen Berichte versenden. Gemeinsame Projekte gibt es nicht: Mit Pro hält die iCloud-Synchronisierung nur die eigenen Geräte einer Person auf demselben Stand."
+          "a": "Jede Person kann Provaro auf ihrem eigenen iPhone oder iPad nutzen und ihre eigenen Berichte versenden. Gemeinsame Projekte gibt es nicht: Mit Pro hält die iCloud-Synchronisierung nur die eigenen Geräte einer Person auf demselben Stand. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         },
         {
           "q": "Was kostet Provaro?",
@@ -3762,7 +3762,7 @@
         },
         {
           "q": "Kann ein Team Provaro nutzen?",
-          "a": "Jede Person kann Provaro auf ihrem eigenen iPhone oder iPad nutzen und ihre eigenen Berichte versenden. Gemeinsame Projekte gibt es nicht: Mit Pro hält die iCloud-Synchronisierung nur die eigenen Geräte einer Person auf demselben Stand."
+          "a": "Jede Person kann Provaro auf ihrem eigenen iPhone oder iPad nutzen und ihre eigenen Berichte versenden. Gemeinsame Projekte gibt es nicht: Mit Pro hält die iCloud-Synchronisierung nur die eigenen Geräte einer Person auf demselben Stand. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         },
         {
           "q": "Was kostet Provaro?",
@@ -3828,7 +3828,7 @@
         },
         {
           "q": "Kann jeder in meinem Betrieb die App nutzen?",
-          "a": "Jeder Elektriker installiert Provaro auf seinem eigenen iPhone und erstellt dort Berichte; die kostenlose Version läuft nicht ab. Gemeinsame Teamprojekte gibt es nicht: Mit Pro synchronisieren sich Berichte nur zwischen Ihren eigenen Geräten über Ihre iCloud."
+          "a": "Jeder Elektriker installiert Provaro auf seinem eigenen iPhone und erstellt dort Berichte; die kostenlose Version läuft nicht ab. Gemeinsame Teamprojekte gibt es nicht: Mit Pro synchronisieren sich Berichte nur zwischen Ihren eigenen Geräten über Ihre iCloud. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         },
         {
           "q": "Was kostet Pro, und was bringt es?",
@@ -4120,7 +4120,7 @@
         },
         {
           "q": "Kann mein ganzes Team die App nutzen?",
-          "a": "Jeder installiert Provaro auf seinem eigenen iPhone; Berichte erstellen und senden ist kostenlos. Gemeinsame Teamprojekte oder Konten gibt es nicht: Mit Pro synchronisieren sich Berichte nur zwischen Ihren eigenen Geräten über Ihre iCloud."
+          "a": "Jeder installiert Provaro auf seinem eigenen iPhone; Berichte erstellen und senden ist kostenlos. Gemeinsame Teamprojekte oder Konten gibt es nicht: Mit Pro synchronisieren sich Berichte nur zwischen Ihren eigenen Geräten über Ihre iCloud. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         },
         {
           "q": "Funktioniert es auf der Baustelle ohne Netz?",
@@ -4189,7 +4189,7 @@
       "faq": [
         {
           "q": "Kann jede Reinigungskraft in meinem Team die App nutzen?",
-          "a": "Ja, jede auf ihrem eigenen iPhone; Berichte erstellen und senden ist kostenlos und läuft nicht ab. Gemeinsame Teamprojekte oder zentrale Konten gibt es nicht: Jede Person sendet die Berichte, die sie selbst erstellt."
+          "a": "Ja, jede auf ihrem eigenen iPhone; Berichte erstellen und senden ist kostenlos und läuft nicht ab. Gemeinsame Teamprojekte oder zentrale Konten gibt es nicht: Jede Person sendet die Berichte, die sie selbst erstellt. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         },
         {
           "q": "Gibt es eine monatliche Gebühr oder Kosten pro Bericht?",
@@ -4339,7 +4339,7 @@
         },
         {
           "q": "Können alle Mitarbeiter sie nutzen?",
-          "a": "Jeder kann auf dem eigenen iPhone kostenlos Berichte erstellen und das PDF an Sie oder den Kunden schicken. Gemeinsame Teamprojekte gibt es nicht; Pro synchronisiert die Berichte einer Person zwischen ihrem eigenen iPhone und iPad."
+          "a": "Jeder kann auf dem eigenen iPhone kostenlos Berichte erstellen und das PDF an Sie oder den Kunden schicken. Gemeinsame Teamprojekte gibt es nicht; Pro synchronisiert die Berichte einer Person zwischen ihrem eigenen iPhone und iPad. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         },
         {
           "q": "Was passiert mit meinen Berichten, wenn ich die App nicht mehr nutze?",
@@ -4408,7 +4408,7 @@
         },
         {
           "q": "Passt das für einen kleinen Betrieb?",
-          "a": "Ja, für Selbstständige und kleine Betriebe, in denen jeder seine eigenen Berichte schickt. Gemeinsame Teamprojekte gibt es nicht; Pro synchronisiert die Berichte einer Person zwischen ihrem eigenen iPhone und iPad."
+          "a": "Ja, für Selbstständige und kleine Betriebe, in denen jeder seine eigenen Berichte schickt. Gemeinsame Teamprojekte gibt es nicht; Pro synchronisiert die Berichte einer Person zwischen ihrem eigenen iPhone und iPad. Pro wird einmal pro Apple Account gekauft und nicht über die Familienfreigabe geteilt: Wer das Firmenlogo auf seinen Berichten haben soll, kauft Pro mit seinem eigenen Apple Account."
         }
       ],
       "related": [
