@@ -56,6 +56,18 @@
   },
   "groups": [
     {
+      "name": "Per vakgebied",
+      "slugs": [
+        "app-for-electricians",
+        "app-for-plumbers",
+        "app-for-painters",
+        "app-for-roofers",
+        "app-for-builders",
+        "app-for-cleaning-companies",
+        "app-for-property-managers"
+      ]
+    },
+    {
       "name": "Laten zien wat je gedaan hebt",
       "slugs": [
         "before-and-after-photo-report",
@@ -204,7 +216,8 @@
       "related": [
         "cleaning-report",
         "construction-progress-report",
-        "service-report-app"
+        "service-report-app",
+        "app-for-painters"
       ]
     },
     {
@@ -397,7 +410,8 @@
       "related": [
         "punch-list-app",
         "rental-inspection-report",
-        "construction-progress-report"
+        "construction-progress-report",
+        "app-for-builders"
       ]
     },
     {
@@ -1023,7 +1037,8 @@
       "related": [
         "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos"
+        "change-order-photos",
+        "app-for-builders"
       ]
     },
     {
@@ -1089,7 +1104,8 @@
       "related": [
         "construction-progress-report",
         "hidden-work-photo-documentation",
-        "change-order-photos"
+        "change-order-photos",
+        "app-for-builders"
       ]
     },
     {
@@ -1219,7 +1235,8 @@
       "related": [
         "site-survey-report",
         "construction-progress-report",
-        "hidden-work-photo-documentation"
+        "hidden-work-photo-documentation",
+        "app-for-builders"
       ]
     },
     {
@@ -1350,7 +1367,8 @@
       "related": [
         "insurance-damage-report",
         "site-survey-report",
-        "before-and-after-photo-report"
+        "before-and-after-photo-report",
+        "app-for-roofers"
       ]
     },
     {
@@ -1482,7 +1500,8 @@
       "related": [
         "before-and-after-photo-report",
         "airbnb-damage-claim-photos",
-        "rental-inspection-report"
+        "rental-inspection-report",
+        "app-for-cleaning-companies"
       ]
     },
     {
@@ -1614,7 +1633,8 @@
       "related": [
         "ev-charger-installation-photos",
         "hidden-work-photo-documentation",
-        "roof-inspection-report"
+        "roof-inspection-report",
+        "app-for-electricians"
       ]
     },
     {
@@ -1680,7 +1700,8 @@
       "related": [
         "solar-installation-photo-report",
         "hidden-work-photo-documentation",
-        "service-report-app"
+        "service-report-app",
+        "app-for-electricians"
       ]
     },
     {
@@ -1878,7 +1899,8 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "roof-inspection-report",
+        "app-for-cleaning-companies"
       ]
     },
     {
@@ -2274,7 +2296,8 @@
       "related": [
         "rental-inspection-report",
         "damp-and-mould-report",
-        "tenant-repair-request-photos"
+        "tenant-repair-request-photos",
+        "app-for-property-managers"
       ]
     },
     {
@@ -2340,7 +2363,8 @@
       "related": [
         "service-report-app",
         "property-inspection-report",
-        "graffiti-removal-report"
+        "graffiti-removal-report",
+        "app-for-property-managers"
       ]
     },
     {
@@ -2904,7 +2928,8 @@
       "related": [
         "solar-installation-photo-report",
         "hidden-work-photo-documentation",
-        "ev-charger-installation-photos"
+        "ev-charger-installation-photos",
+        "app-for-plumbers"
       ]
     },
     {
@@ -2970,7 +2995,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "warranty-callback-photos",
-        "site-survey-report"
+        "site-survey-report",
+        "app-for-builders"
       ]
     },
     {
@@ -3102,7 +3128,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "change-order-photos",
-        "flooring-tiling-photo-report"
+        "flooring-tiling-photo-report",
+        "app-for-plumbers"
       ]
     },
     {
@@ -3168,7 +3195,8 @@
       "related": [
         "ev-charger-installation-photos",
         "hidden-work-photo-documentation",
-        "service-report-app"
+        "service-report-app",
+        "app-for-electricians"
       ]
     },
     {
@@ -3300,7 +3328,8 @@
       "related": [
         "damp-and-mould-report",
         "rental-inspection-report",
-        "insurance-damage-report"
+        "insurance-damage-report",
+        "app-for-property-managers"
       ]
     },
     {
@@ -3367,6 +3396,517 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "app-for-electricians",
+      "ct": "u-electricians",
+      "shot": "markup",
+      "title": "App voor elektriciens: fotorapporten met je logo — Provaro",
+      "description": "Elektricien app voor fotodocumentatie: installaties, weggewerkte bekabeling en servicebezoeken in een PDF met je logo. Eén keer betalen, werkt offline.",
+      "card": "Installaties, kabelroutes en servicebezoeken, vastgelegd in een PDF met je logo.",
+      "eyebrow": "Elektriciens",
+      "h1": [
+        "De kabel zit achter de muur.",
+        "De foto zit in het rapport."
+      ],
+      "lede": "Het meeste werk van een elektricien verdwijnt zodra de afdekplaat erop zit. Provaro maakt van de foto’s die je toch al neemt een PDF met je logo en bedrijfsgegevens, verstuurd naar de klant voordat je weggaat.",
+      "problem": {
+        "h2": "Niemand ziet het werk dat het meest telt",
+        "p": [
+          "Aarding, beveiliging, kabelroutes, lasdozen: zitten het stucwerk en de afdekplaten er weer op, dan ziet de klant een stopcontact en een factuur. Springt er een half jaar later een groep uit, dan is de eerste vraag wat jij gedaan hebt, en jouw geheugen tegen dat van de klant is een zwakke positie.",
+          "Een gedateerd rapport met foto’s van de open muur en de meterkast maakt daar een eind aan. Het laat een klein bedrijf ook overkomen als een serieus bedrijf: de klant krijgt een document met je logo, KvK-nummer en telefoonnummer op elke pagina."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografeer het voordat het dicht gaat",
+          "p": "De meterkast, kabelroutes en lasdozen zolang ze nog open zijn. Elke foto komt direct in de klus, klaar voor een bijschrift."
+        },
+        {
+          "h3": "Markeer wat ertoe doet",
+          "p": "Een cirkel om de nieuwe beveiliging, een pijl langs de kabelroute. Opgeslagen zinnen vullen de bijschriften die je elke dag schrijft."
+        },
+        {
+          "h3": "Verstuur de PDF vanuit de bus",
+          "p": "Je logo bovenaan, je gegevens onderaan. Via WhatsApp, iMessage of e-mail, voordat je naar de volgende klus rijdt."
+        }
+      ],
+      "list": {
+        "h2": "Wat elektriciens vastleggen met Provaro",
+        "intro": "De klussen waarbij het bewijs verdwenen is zodra je klaar bent.",
+        "items": [
+          "Laadpalen: aansluiting, kabelroute, beveiliging en de afgeronde laadpaal.",
+          "Zonnepanelen en thuisbatterijen, op het dak en bij de omvormer.",
+          "Alarm, camerabeveiliging en toegangscontrole, met elk apparaat en elke kabeldoorvoer.",
+          "Kabelroutes en inbouwdozen voordat de muur dicht gaat.",
+          "Service- en storingsbezoeken: wat je aantrof en wat je verving.",
+          "Een opleverrapport dat de klant bij de papieren van het huis bewaart."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Vervangt het mijn certificaat of meetresultaten?",
+          "a": "Nee. Provaro is je fotovastlegging. Blijf de certificaten en meetresultaten afgeven die je werk vereist; het fotorapport hoort erbij."
+        },
+        {
+          "q": "Kan iedereen in mijn bedrijf het gebruiken?",
+          "a": "Elke elektricien installeert Provaro op zijn eigen iPhone en maakt daar rapporten; gratis verloopt niet. Er zijn geen gedeelde teamprojecten: met Pro synchroniseren rapporten alleen tussen je eigen apparaten via jouw iCloud."
+        },
+        {
+          "q": "Wat kost Pro, en wat krijg je erbij?",
+          "a": "{pro}, één keer, geen abonnement. Je logo, bedrijfsnaam, KvK-nummer en contactgegevens staan op elke pagina, en iCloud-sync gaat aan."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Klussen voor elektriciens",
+        "h2": "De rapporten die elektriciens het vaakst maken"
+      },
+      "related": [
+        "ev-charger-installation-photos",
+        "solar-installation-photo-report",
+        "alarm-cctv-installation-report",
+        "hidden-work-photo-documentation",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "app-for-plumbers",
+      "ct": "u-plumbers",
+      "shot": "report-editor",
+      "title": "App voor installateurs en loodgieters: fotorapporten — Provaro",
+      "description": "Loodgieter app voor installatiebedrijven: leidingwerk voordat het dicht gaat, warmtepompen, badkamers en servicebezoeken, in een PDF met je logo.",
+      "card": "Leidingwerk voordat het dicht gaat, warmtepompen en servicebezoeken, in een PDF met je logo.",
+      "eyebrow": "Loodgieters en installateurs",
+      "h1": [
+        "De leidingen verdwijnen onder de tegels.",
+        "Je bewijs niet."
+      ],
+      "lede": "Loodgieters- en verwarmingswerk verdwijnt in vloeren, muren en de cv-kast. Fotografeer het voordat het weg is, markeer wat ertoe doet en stuur de klant een PDF met je logo voordat je inpakt.",
+      "problem": {
+        "h2": "Een lekkage twee jaar later begint met “wat heb je gedaan?”",
+        "p": [
+          "Verschijnt er een vochtplek onder een nieuwe badkamer, dan kijken de klant, de tegelzetter en de verzekeraar eerst naar de installateur. Zonder foto’s van het leidingwerk, de koppelingen en de druktest heb je alleen je woord.",
+          "Een gedateerd rapport met die foto’s beantwoordt de vraag in een minuut. Op een gewone dag doet het iets anders: het laat de klant zien waar hij voor betaald heeft, met je bedrijfsnaam op elke pagina, en het wordt doorgestuurd naar de buren."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografeer het ruwe werk",
+          "p": "Leidingroutes, koppelingen, de druktest en de vloer voordat de dekvloer of de tegels erop gaan. Elke foto komt direct in de klus."
+        },
+        {
+          "h3": "Omcirkel de details",
+          "p": "Pijlen naar de afsluiters, cirkels om de koppelingen. Elk een bijschrift, met opgeslagen zinnen voor wat je steeds herhaalt."
+        },
+        {
+          "h3": "Verstuur het voordat de bus vertrekt",
+          "p": "De PDF heeft je logo en gegevens. Stuur hem via WhatsApp, iMessage of e-mail, en vind hem later terug in de bibliotheek op adres."
+        }
+      ],
+      "list": {
+        "h2": "Wat loodgieters en installatiebedrijven vastleggen",
+        "intro": "Alles wat uit het zicht verdwijnt.",
+        "items": [
+          "Leidingwerk en koppelingen in muren en vloeren, voordat ze dicht gaan.",
+          "Druktests, met de manometer in beeld.",
+          "Warmtepompen en cv-ketels: de unit, de aansluitingen en de instellingen bij oplevering.",
+          "Badkamer- en keukenmontage, van slopen tot afgewerkt.",
+          "Servicebezoeken: de installatie zoals aangetroffen en de vervangen onderdelen.",
+          "Lekkages en waterschade, voor de klant en de verzekeraar."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Vervangt een fotorapport het papierwerk bij inbedrijfstelling?",
+          "a": "Nee. Vul gewoon in wat de fabrikant en de regels vragen. Provaro geeft je de gedateerde foto’s die het onderbouwen, en een PDF met je huisstijl voor de klant."
+        },
+        {
+          "q": "Kan ik een klus terugvinden als de klant terugbelt?",
+          "a": "Ja. Elk rapport staat in de bibliotheek. Zoek op adres of titel en de foto’s van die klus komen tevoorschijn."
+        },
+        {
+          "q": "Betaal ik per maand?",
+          "a": "Nee. Rapporten maken en versturen is gratis. Voor {pro}, één keer, staan je logo en bedrijfsgegevens op elke pagina en gaat iCloud-sync aan."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Klussen voor loodgieters en installateurs",
+        "h2": "De rapporten die loodgieters en installateurs het vaakst maken"
+      },
+      "related": [
+        "heat-pump-installation-photos",
+        "kitchen-bathroom-fitting-report",
+        "hidden-work-photo-documentation",
+        "service-report-app",
+        "warranty-callback-photos",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "app-for-painters",
+      "ct": "u-painters",
+      "shot": "document-preview",
+      "title": "Schilder app: voor en na fotorapporten met je logo — Provaro",
+      "description": "App voor schildersbedrijven: het voorwerk, de lagen en het resultaat in een voor en na fotorapport met je logo. Eén keer betalen, geen abonnement.",
+      "card": "Voorwerk, lagen en de afgewerkte kamer, voor en na, in een PDF met je logo.",
+      "eyebrow": "Schilders",
+      "h1": [
+        "Een verse muur ziet eruit als niets.",
+        "Tot ze de voor-foto zien."
+      ],
+      "lede": "Goed schilderwerk is onzichtbaar: gevulde scheuren, geschuurde naden en twee egale lagen zien eruit als een gewone kamer. Een voor-en-narapport laat de klant het werk zien, met je logo op elke pagina.",
+      "problem": {
+        "h2": "Het voorwerk is de klus, en niemand ziet het",
+        "p": [
+          "De meeste uren gaan zitten in werk dat verdwijnt: afbijten, plamuren, schuren, gronden. Als de factuur komt, ziet de klant een kamer die eruitziet zoals een kamer hoort, en vraagt zich af waar drie dagen gebleven zijn.",
+          "Foto’s van de muren voordat je begon, het voorwerk halverwege en de afgewerkte lagen beantwoorden die vraag. Ze beslechten ook de discussies over scheuren die terugkomen, vlekken die doorslaan en meerwerk dat op de klus is afgesproken."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografeer de kamer zoals je hem aantreft",
+          "p": "Scheuren, vlekken, oude verf en de dingen die je verplaatste. Omcirkel de schade die er al was voordat je kwam."
+        },
+        {
+          "h3": "Leg het voorwerk en het meerwerk vast",
+          "p": "Plamuren, schuren en gronden, en elk meerwerk dat op de klus is afgesproken, elk met een bijschrift."
+        },
+        {
+          "h3": "Verstuur voor en na naast elkaar",
+          "p": "Twee per pagina zet elke voor-foto naast de na-foto. Je logo bovenaan, je gegevens onderaan."
+        }
+      ],
+      "list": {
+        "h2": "Wat schilders vastleggen",
+        "intro": "De foto’s die laten zien dat de prijs eerlijk is.",
+        "items": [
+          "Muren, plafonds en houtwerk voordat je begint, overzicht en close-up.",
+          "Bestaande schade: scheuren, vochtvlekken, bladderende verf.",
+          "Voorwerk: plamuren, schuren, afplakken en gronden.",
+          "Meerwerk dat op de klus is afgesproken, voordat je het doet.",
+          "De afgewerkte kamer, vanaf dezelfde plekken als de voor-foto’s.",
+          "Opleverpunten die bij de oplevering zijn verholpen, zodat de lijst zwart op wit is afgesloten."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan ik voor en na op dezelfde pagina zetten?",
+          "a": "Ja. Met de indeling twee per pagina staan twee foto’s naast elkaar op elke pagina. Er is ook één foto per pagina en een raster."
+        },
+        {
+          "q": "Kan ik een rapport aan nieuwe klanten laten zien?",
+          "a": "Ja. De PDF is van jou en je stuurt hem naar wie je wilt, dus een goed voor-en-narapport werkt ook als voorbeeld van je werk. Vraag de klant eerst toestemming als hun huis herkenbaar is."
+        },
+        {
+          "q": "Wat krijg je met Pro?",
+          "a": "Je logo, bedrijfsnaam, KvK-nummer en contactgegevens op elke pagina, en iCloud-sync. {pro}, één keer, geen abonnement."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Klussen voor schilders",
+        "h2": "De rapporten die schilders het vaakst maken"
+      },
+      "related": [
+        "before-and-after-photo-report",
+        "change-order-photos",
+        "damp-and-mould-report",
+        "punch-list-app",
+        "job-completion-report",
+        "warranty-callback-photos"
+      ]
+    },
+    {
+      "slug": "app-for-roofers",
+      "ct": "u-roofers",
+      "shot": "markup",
+      "title": "Dakdekker app: dakinspectie en fotorapporten — Provaro",
+      "description": "Fotorapporten voor dakdekkers in een PDF met je logo: de schade die je vond, het werk dat je deed en het afgewerkte dak, gemaakt op het dak zonder bereik.",
+      "card": "Gevonden schade, uitgevoerd werk en het afgewerkte dak, voor een klant die nooit naar boven gaat.",
+      "eyebrow": "Dakdekkers",
+      "h1": [
+        "Je klant komt nooit op het dak.",
+        "Laat zien wat jij zag."
+      ],
+      "lede": "Alles wat een dakdekker doet, gebeurt waar de klant niet kan kijken. Fotografeer het dak, markeer de schade en verstuur een PDF met je logo, zodat de offerte, de factuur en de verzekeringsclaim rusten op wat er echt op het dak te zien was.",
+      "problem": {
+        "h2": "“Was het echt zo erg?”",
+        "p": [
+          "Een klant op de grond moet je op je woord geloven over de gebroken pannen, de rotte panlat of het lekke loodwerk. Een offerte zonder foto’s lijkt een gok, en een hoge factuur lijkt een verhaal.",
+          "Een gemarkeerde foto van elk probleem maakt er een feit van. Hetzelfde rapport bewijst achteraf het werk, onderbouwt de verzekeringsclaim na een storm en geeft antwoord als er twee winters later een lekkage opduikt."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografeer het daarboven",
+          "p": "Elk probleem van dichtbij, met genoeg eromheen om het terug te vinden. Het werkt zonder bereik op het dak."
+        },
+        {
+          "h3": "Omcirkel de schade",
+          "p": "Pijlen en cirkels laten de klant precies zien welke pan, naad of welk stuk loodwerk je bedoelt. Opgeslagen zinnen vullen de bijschriften."
+        },
+        {
+          "h3": "Verstuur de offerte met het bewijs",
+          "p": "De PDF heeft je logo en gegevens. Stuur hem mee met de offerte, of na de klus als vastlegging van wat je deed."
+        }
+      ],
+      "list": {
+        "h2": "Wat dakdekkers vastleggen",
+        "intro": "Wat de klant zelf nooit te zien krijgt.",
+        "items": [
+          "Dakinspecties: pannen, leien, loodwerk, kilgoten, dakgoten en schoorsteen.",
+          "Storm- en lekkageschade, voor de klant en de verzekeraar.",
+          "Werk in uitvoering: folie, panlatten en isolatie voordat ze bedekt worden.",
+          "Het afgewerkte dak, vanaf dezelfde plekken als de inspectie.",
+          "Dakdoorvoeren en bevestigingen voor zonnepanelen.",
+          "Dakgoten schoonmaken en onderhoudsbezoeken."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Werkt het op een dak zonder bereik?",
+          "a": "Ja. Foto’s, markeringen en de PDF worden allemaal op de telefoon gemaakt. Verstuur het rapport als je weer bereik hebt."
+        },
+        {
+          "q": "Kan ik het gebruiken voor een verzekeringsclaim?",
+          "a": "Ja, als fotobewijs. De verzekeraar bepaalt wat hij accepteert; Provaro geeft je een gedateerde PDF met bijschriften en de schade gemarkeerd."
+        },
+        {
+          "q": "Betaal ik per maand?",
+          "a": "Nee. Rapporten maken en versturen is gratis. Voor {pro}, één keer, staan je logo en bedrijfsgegevens op elke pagina en gaat iCloud-sync aan."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Klussen voor dakdekkers",
+        "h2": "De rapporten die dakdekkers het vaakst maken"
+      },
+      "related": [
+        "roof-inspection-report",
+        "insurance-damage-report",
+        "site-survey-report",
+        "construction-progress-report",
+        "solar-installation-photo-report",
+        "warranty-callback-photos"
+      ]
+    },
+    {
+      "slug": "app-for-builders",
+      "ct": "u-builders",
+      "shot": "report-library",
+      "title": "App voor aannemers en timmermannen: fotorapporten — Provaro",
+      "description": "Fotodocumentatie voor aannemers, bouwbedrijven en timmermannen: bouwdagboek, voortgang, meerwerk en opleverpunten in PDF’s met je logo. Werkt offline.",
+      "card": "Bouwdagboek, voortgang, meerwerk en opleverpunten, in PDF’s met je logo.",
+      "eyebrow": "Aannemers en timmermannen",
+      "h1": [
+        "Eén keer bouwen.",
+        "Bewijzen wanneer het gevraagd wordt."
+      ],
+      "lede": "Op een bouwklus komen de vragen later: wanneer is dat gedaan, wie heeft dat meerwerk goedgekeurd, hoe zag het eruit voordat de volgende vakman kwam. Provaro maakt van je bouwfoto’s gedateerde PDF’s met je logo, gemaakt op de telefoon in je zak.",
+      "problem": {
+        "h2": "Wie de foto’s heeft, wint de discussie",
+        "p": [
+          "Meerwerk afgesproken naast de container, een muur die al scheef stond voordat je kwam, een kozijn dat volgens de opdrachtgever verkeerd is geplaatst: elke klus heeft een moment waarop het jouw woord is tegen dat van een ander. Foto’s in je filmrol helpen niet als je ze niet kunt vinden.",
+          "Een gedateerd rapport voor elke dag, elk meerwerk en elke oplevering, opgeslagen onder het adres van de klus, is in seconden terug te vinden. De opdrachtgever krijgt regelmatig bewijs van voortgang met je bedrijfsnaam erop, en dat levert je de volgende klus op."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Eén rapport per dag, meerwerk of oplevering",
+          "p": "Dupliceer het vorige rapport en de klant, het adres en de indeling staan er al in."
+        },
+        {
+          "h3": "Fotografeer waar je later naar gevraagd wordt",
+          "p": "Gedaan werk, werk dat bijna wordt afgedekt, meerwerk dat op de bouw is afgesproken. Omcirkel het detail en voeg een bijschrift toe."
+        },
+        {
+          "h3": "Verstuur het, en bewaar het",
+          "p": "Stuur de PDF naar de opdrachtgever. Komt de vraag, zoek het dan op in de bibliotheek op adres of titel."
+        }
+      ],
+      "list": {
+        "h2": "Wat aannemers en timmermannen vastleggen",
+        "intro": "De vastlegging die de marge op de klus beschermt.",
+        "items": [
+          "Een dagelijks fotodagboek van de bouw.",
+          "Voortgangsrapporten voor de opdrachtgever bij elke fase.",
+          "Meerwerk dat op de bouw is afgesproken, voordat je eraan begint.",
+          "Constructie, isolatie en folies voordat ze worden afgedekt.",
+          "Kozijnen, deuren en vast timmerwerk bij plaatsing.",
+          "Opleverpunten bij de oplevering, totdat elk punt is afgesloten."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Vervangt het een officieel bouwdagboek of de contractstukken?",
+          "a": "Nee. Provaro is de fotovastlegging: gedateerde rapporten met bijschriften en markeringen. Waar het contract of de regels een officieel dagboek of formulieren vereisen, houd je die bij; de fotorapporten horen erbij."
+        },
+        {
+          "q": "Kan mijn hele ploeg het gebruiken?",
+          "a": "Ieder installeert Provaro op zijn eigen iPhone; rapporten maken en versturen is gratis. Er zijn geen gedeelde teamprojecten of accounts: met Pro synchroniseren rapporten alleen tussen je eigen apparaten via jouw iCloud."
+        },
+        {
+          "q": "Werkt het op de bouw zonder bereik?",
+          "a": "Ja. Alles draait op de telefoon. Verstuur de rapporten als je weer bereik hebt."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Klussen voor aannemers",
+        "h2": "De rapporten die aannemers en timmermannen het vaakst maken"
+      },
+      "related": [
+        "construction-site-diary",
+        "construction-progress-report",
+        "change-order-photos",
+        "hidden-work-photo-documentation",
+        "window-door-installation-photos",
+        "snagging-list-app"
+      ]
+    },
+    {
+      "slug": "app-for-cleaning-companies",
+      "ct": "u-cleaning-firms",
+      "shot": "document-preview",
+      "title": "App voor schoonmaakbedrijven: schoonmaakrapport met foto’s — Provaro",
+      "description": "Schoonmaakrapporten met foto’s voor schoonmaakbedrijven: voor en na, ruimte voor ruimte, bezoek na bezoek, in een PDF met je logo. Eén keer betalen.",
+      "card": "Voor en na, ruimte voor ruimte, bezoek na bezoek, in een PDF met je logo.",
+      "eyebrow": "Schoonmaakbedrijven",
+      "h1": [
+        "Schoon is onzichtbaar.",
+        "Een rapport maakt het zichtbaar."
+      ],
+      "lede": "Een schoon kantoor of een huurwoning na de eindschoonmaak ziet eruit alsof er niets gebeurd is. Een fotorapport na elke klus laat de klant zien wat je gedaan hebt, ruimte voor ruimte, met je logo op elke pagina, en geeft je een antwoord als iemand klaagt.",
+      "problem": {
+        "h2": "Klachten komen als de schoonmaker al weg is",
+        "p": [
+          "De klant komt maandag binnen en vindt een vlek op de kookplaat, of de verhuurder houdt de borg in en geeft de schoonmaak de schuld. Zonder foto’s van die dag maak je gratis opnieuw schoon of verlies je de klant.",
+          "Een rapport met de ruimtes zoals je ze achterliet, verstuurd voordat je de deur op slot doet, voorkomt de meeste van die telefoontjes. Voor contractklanten is het ook het bewijs van elk bezoek waarvoor ze betalen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografeer het voor",
+          "p": "De ruimtes en de probleemplekken zoals je ze aantreft: de oven, de kalkaanslag, de vlekken."
+        },
+        {
+          "h3": "Fotografeer het na vanaf dezelfde plek",
+          "p": "Dezelfde hoek, dezelfde uitsnede. Omcirkel wat extra werk nodig had."
+        },
+        {
+          "h3": "Verstuur het voordat je afsluit",
+          "p": "Twee per pagina zet voor en na naast elkaar. Je logo en gegevens staan op elke pagina."
+        }
+      ],
+      "list": {
+        "h2": "Wat schoonmaakbedrijven vastleggen",
+        "intro": "De foto’s die het gesprek over “is het wel schoongemaakt?” beëindigen.",
+        "items": [
+          "Eindschoonmaak van huurwoningen, ruimte voor ruimte, voor de huurder en de verhuurder.",
+          "Vaste kantoor- en contractschoonmaak, als bewijs van elk bezoek.",
+          "Dieptereiniging van ovens, badkamers en keukens, voor en na.",
+          "Glazenwassen, gevelreiniging en hogedrukreiniging.",
+          "Wissels in vakantiewoningen, met eventuele schade die de gast achterliet.",
+          "Schade of problemen die je op locatie aantreft, gemeld aan de klant."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan elke schoonmaker in mijn team het gebruiken?",
+          "a": "Ja, ieder op zijn eigen iPhone; rapporten maken en versturen is gratis en verloopt niet. Er zijn geen gedeelde teamprojecten of centrale accounts: iedereen verstuurt de rapporten die hij zelf maakt."
+        },
+        {
+          "q": "Betaal ik per maand of per rapport?",
+          "a": "Nee. Rapporten zijn gratis. Voor {pro}, één keer, staan je logo en bedrijfsgegevens op elke pagina en gaat iCloud-sync aan."
+        },
+        {
+          "q": "Kan ik voor en na op dezelfde pagina zetten?",
+          "a": "Ja. Met de indeling twee per pagina staan twee foto’s naast elkaar op elke pagina."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Schoonmaakklussen",
+        "h2": "De rapporten die schoonmaakbedrijven het vaakst maken"
+      },
+      "related": [
+        "cleaning-report",
+        "exterior-cleaning-before-and-after",
+        "move-out-report",
+        "airbnb-damage-claim-photos",
+        "quality-control-documentation",
+        "graffiti-removal-report"
+      ]
+    },
+    {
+      "slug": "app-for-property-managers",
+      "ct": "u-property-mgmt",
+      "shot": "report-editor",
+      "title": "App voor vastgoedbeheer, VvE-beheer en huismeesters — Provaro",
+      "description": "Fotorapporten voor vastgoedbeheerders en huismeesters: inspecties, intrek en uittrek, reparaties en rondes, in een gedateerde PDF met je logo.",
+      "card": "Inspecties, intrek en uittrek, reparaties en rondes, in een PDF met je logo.",
+      "eyebrow": "Vastgoedbeheer en huismeesters",
+      "h1": [
+        "Elke woning, elke ronde,",
+        "vastgelegd."
+      ],
+      "lede": "Vastgoedbeheerders en huismeesters staan in voor de staat van gebouwen waar ze zelf niet wonen. Fotografeer de inspectie, de reparatie of de ronde, markeer wat ertoe doet en stuur een gedateerde PDF naar de eigenaar, het VvE-bestuur of de huurder.",
+      "problem": {
+        "h2": "De vraag is altijd “sinds wanneer is dat zo?”",
+        "p": [
+          "Een huurder vertrekt en betwist de schade. Een VvE-bestuur vraagt of de lekkage in het trappenhuis gemeld is. Een eigenaar wil weten wat de aannemer echt gerepareerd heeft. Geheugen en een telefoon vol ongesorteerde foto’s beantwoorden geen van die vragen.",
+          "Eén gedateerd rapport per inspectie, uittrek of reparatie, opgeslagen onder het adres, doet dat wel. Zoek in de bibliotheek en het juiste rapport komt tevoorschijn, met de foto’s en je notities erop."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Eén rapport per bezoek",
+          "p": "Inspectie, ronde, intrek, uittrek of reparatie: dupliceer een eerder rapport en de indeling staat klaar."
+        },
+        {
+          "h3": "Fotografeer en markeer de gebreken",
+          "p": "Vocht, scheuren, kapotte voorzieningen, branddeuren: omcirkel het probleem en voeg een bijschrift toe."
+        },
+        {
+          "h3": "Verstuur het en bewaar het",
+          "p": "Stuur de PDF naar de eigenaar, het bestuur, de huurder of de aannemer. Vind hem later terug op adres."
+        }
+      ],
+      "list": {
+        "h2": "Wat vastgoedbeheerders en huismeesters vastleggen",
+        "intro": "De rapporten die maanden later nog vragen beantwoorden.",
+        "items": [
+          "Inspecties bij intrek en uittrek, ruimte voor ruimte.",
+          "Periodieke gebouwinspecties en rondes van de huismeester.",
+          "Reparatieverzoeken, en de afgeronde reparatie.",
+          "Vocht, schimmel en lekkages, met de plek gemarkeerd.",
+          "Branddeuren, vluchtwegen en algemene ruimtes.",
+          "Werk van aannemers, gecontroleerd voordat het wordt goedgekeurd."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kunnen huurders of het VvE-bestuur inloggen om de rapporten te zien?",
+          "a": "Nee. Er is geen portaal en geen account. Je verstuurt elke PDF zelf, per e-mail of via een app die je al gebruikt, en hij blijft in je bibliotheek."
+        },
+        {
+          "q": "Vervangt het een officiële inspectie of brandveiligheidscontrole?",
+          "a": "Nee. Provaro is de fotovastlegging. Waar de regels een officiële inspectie of een certificaat vereisen, houd je die aan; het fotorapport hoort erbij."
+        },
+        {
+          "q": "Betaal ik per maand?",
+          "a": "Nee. Rapporten maken en versturen is gratis. Voor {pro}, één keer, staan je logo en bedrijfsgegevens op elke pagina en gaat iCloud-sync aan."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Klussen in vastgoedbeheer",
+        "h2": "De rapporten die vastgoedbeheerders en huismeesters het vaakst maken"
+      },
+      "related": [
+        "property-inspection-report",
+        "move-in-report",
+        "move-out-report",
+        "tenant-repair-request-photos",
+        "facility-inspection-report",
+        "fire-door-inspection-photos"
       ]
     },
     {

@@ -56,6 +56,18 @@
   },
   "groups": [
     {
+      "name": "Por profissão",
+      "slugs": [
+        "app-for-electricians",
+        "app-for-plumbers",
+        "app-for-painters",
+        "app-for-roofers",
+        "app-for-builders",
+        "app-for-cleaning-companies",
+        "app-for-property-managers"
+      ]
+    },
+    {
       "name": "Provar o serviço que você fez",
       "slugs": [
         "before-and-after-photo-report",
@@ -204,7 +216,8 @@
       "related": [
         "cleaning-report",
         "construction-progress-report",
-        "service-report-app"
+        "service-report-app",
+        "app-for-painters"
       ]
     },
     {
@@ -397,7 +410,8 @@
       "related": [
         "punch-list-app",
         "rental-inspection-report",
-        "construction-progress-report"
+        "construction-progress-report",
+        "app-for-builders"
       ]
     },
     {
@@ -1023,7 +1037,8 @@
       "related": [
         "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos"
+        "change-order-photos",
+        "app-for-builders"
       ]
     },
     {
@@ -1089,7 +1104,8 @@
       "related": [
         "construction-progress-report",
         "hidden-work-photo-documentation",
-        "change-order-photos"
+        "change-order-photos",
+        "app-for-builders"
       ]
     },
     {
@@ -1219,7 +1235,8 @@
       "related": [
         "site-survey-report",
         "construction-progress-report",
-        "hidden-work-photo-documentation"
+        "hidden-work-photo-documentation",
+        "app-for-builders"
       ]
     },
     {
@@ -1350,7 +1367,8 @@
       "related": [
         "insurance-damage-report",
         "site-survey-report",
-        "before-and-after-photo-report"
+        "before-and-after-photo-report",
+        "app-for-roofers"
       ]
     },
     {
@@ -1482,7 +1500,8 @@
       "related": [
         "before-and-after-photo-report",
         "airbnb-damage-claim-photos",
-        "rental-inspection-report"
+        "rental-inspection-report",
+        "app-for-cleaning-companies"
       ]
     },
     {
@@ -1614,7 +1633,8 @@
       "related": [
         "ev-charger-installation-photos",
         "hidden-work-photo-documentation",
-        "roof-inspection-report"
+        "roof-inspection-report",
+        "app-for-electricians"
       ]
     },
     {
@@ -1680,7 +1700,8 @@
       "related": [
         "solar-installation-photo-report",
         "hidden-work-photo-documentation",
-        "service-report-app"
+        "service-report-app",
+        "app-for-electricians"
       ]
     },
     {
@@ -1878,7 +1899,8 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "roof-inspection-report",
+        "app-for-cleaning-companies"
       ]
     },
     {
@@ -2274,7 +2296,8 @@
       "related": [
         "rental-inspection-report",
         "damp-and-mould-report",
-        "tenant-repair-request-photos"
+        "tenant-repair-request-photos",
+        "app-for-property-managers"
       ]
     },
     {
@@ -2340,7 +2363,8 @@
       "related": [
         "service-report-app",
         "property-inspection-report",
-        "graffiti-removal-report"
+        "graffiti-removal-report",
+        "app-for-property-managers"
       ]
     },
     {
@@ -2904,7 +2928,8 @@
       "related": [
         "solar-installation-photo-report",
         "hidden-work-photo-documentation",
-        "ev-charger-installation-photos"
+        "ev-charger-installation-photos",
+        "app-for-plumbers"
       ]
     },
     {
@@ -2970,7 +2995,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "warranty-callback-photos",
-        "site-survey-report"
+        "site-survey-report",
+        "app-for-builders"
       ]
     },
     {
@@ -3102,7 +3128,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "change-order-photos",
-        "flooring-tiling-photo-report"
+        "flooring-tiling-photo-report",
+        "app-for-plumbers"
       ]
     },
     {
@@ -3168,7 +3195,8 @@
       "related": [
         "ev-charger-installation-photos",
         "hidden-work-photo-documentation",
-        "service-report-app"
+        "service-report-app",
+        "app-for-electricians"
       ]
     },
     {
@@ -3300,7 +3328,8 @@
       "related": [
         "damp-and-mould-report",
         "rental-inspection-report",
-        "insurance-damage-report"
+        "insurance-damage-report",
+        "app-for-property-managers"
       ]
     },
     {
@@ -3367,6 +3396,517 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "app-for-electricians",
+      "ct": "u-electricians",
+      "shot": "markup",
+      "title": "App para eletricista: relatório fotográfico com seu logo — Provaro",
+      "description": "App para eletricista documentar instalações, passagem de cabos e visitas técnicas num relatório fotográfico em PDF com seu logo. Pagamento único, sem internet.",
+      "card": "Instalações, passagem de cabos e visitas técnicas num PDF com o seu logo.",
+      "eyebrow": "App para eletricista",
+      "h1": [
+        "O cabo fica dentro da parede.",
+        "A foto fica no relatório."
+      ],
+      "lede": "Quase todo o trabalho do eletricista some quando o espelho volta para o lugar. O Provaro transforma as fotos que você já tira num PDF com o seu logo e os dados da empresa, enviado ao cliente antes de você sair da obra.",
+      "problem": {
+        "h2": "Ninguém vê o serviço que mais importa",
+        "p": [
+          "Aterramento, DR e disjuntores, passagem de cabos, emendas: depois do reboco e dos espelhos, o cliente vê uma tomada e uma nota. Quando o disjuntor desarma seis meses depois, a primeira pergunta é o que você fez, e a sua memória contra a dele é uma posição fraca.",
+          "Um relatório datado, com fotos da parede aberta e do quadro, resolve a questão. E faz uma empresa pequena parecer uma empresa séria: o cliente recebe um documento com o seu logo, CNPJ e telefone em todas as páginas."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografe antes de fechar",
+          "p": "O quadro, a passagem dos cabos e as emendas enquanto ainda estão abertos. Cada foto vai direto para o serviço, pronta para uma legenda."
+        },
+        {
+          "h3": "Marque o que importa",
+          "p": "Circule o DR novo, trace uma seta ao longo do eletroduto. Frases salvas preenchem as legendas que você escreve todo dia."
+        },
+        {
+          "h3": "Envie o PDF do carro",
+          "p": "Seu logo no topo, seus dados no rodapé. Por WhatsApp, iMessage ou e-mail, antes de seguir para o próximo serviço."
+        }
+      ],
+      "list": {
+        "h2": "O que eletricistas documentam com o Provaro",
+        "intro": "Os serviços em que a prova fica escondida quando você termina.",
+        "items": [
+          "Instalação de carregador de carro elétrico: alimentação, passagem do cabo, proteção e o carregador pronto.",
+          "Instalação de energia solar e baterias, no telhado e no inversor.",
+          "Instalação de alarme, CFTV e controle de acesso, com cada equipamento e entrada de cabo.",
+          "Passagem de cabos e caixinhas antes de fechar a parede.",
+          "Visitas técnicas e busca de defeitos: o que você encontrou e o que trocou.",
+          "Um relatório de conclusão que o cliente guarda com os papéis da casa."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Substitui a ART, o laudo ou os resultados de testes?",
+          "a": "Não. O Provaro é o seu registro fotográfico. Continue emitindo a ART, os laudos e os resultados de testes que o serviço exige; o relatório fotográfico vai junto."
+        },
+        {
+          "q": "Todos na minha empresa podem usar?",
+          "a": "Cada eletricista instala o Provaro no próprio iPhone e faz os relatórios nele; a versão grátis não expira. Não há projetos de equipe compartilhados: com o Pro, os relatórios sincronizam só entre os seus próprios aparelhos, pelo seu iCloud."
+        },
+        {
+          "q": "Quanto custa o Pro e o que ele acrescenta?",
+          "a": "{pro} em pagamento único, sem assinatura. Ele coloca o seu logo, o nome da empresa, o CNPJ e os contatos em todas as páginas, e ativa a sincronização pelo iCloud."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Serviços elétricos",
+        "h2": "Os relatórios que eletricistas mais fazem"
+      },
+      "related": [
+        "ev-charger-installation-photos",
+        "solar-installation-photo-report",
+        "alarm-cctv-installation-report",
+        "hidden-work-photo-documentation",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "app-for-plumbers",
+      "ct": "u-plumbers",
+      "shot": "report-editor",
+      "title": "App para encanador, hidráulica e aquecimento: relatório com fotos — Provaro",
+      "description": "App para encanador e instalador de hidráulica e aquecimento: tubulação antes de fechar, aquecedores, banheiros e visitas técnicas num PDF com o seu logo.",
+      "card": "Tubulação antes de fechar, aquecedores e visitas técnicas num PDF com o seu logo.",
+      "eyebrow": "Encanadores, hidráulica e aquecimento",
+      "h1": [
+        "Os canos somem embaixo do piso.",
+        "A sua prova não."
+      ],
+      "lede": "O serviço de hidráulica e aquecimento acaba dentro de pisos, paredes e shafts. Fotografe antes que desapareça, marque o que importa e envie ao cliente um PDF com o seu logo antes de guardar as ferramentas.",
+      "problem": {
+        "h2": "Um vazamento dois anos depois começa com “o que você fez?”",
+        "p": [
+          "Quando aparece uma mancha de umidade embaixo de um banheiro novo, o cliente, o azulejista e a seguradora olham primeiro para o encanador. Sem fotos da tubulação, das conexões e do teste de pressão, você só tem a sua palavra.",
+          "Um relatório datado com essas fotos responde em um minuto. Num dia normal, ele faz outra coisa: mostra ao cliente o que ele pagou, com o nome da sua empresa em todas as páginas, e é repassado para o vizinho."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografe a tubulação aberta",
+          "p": "Passagem dos canos, conexões, o teste de pressão e o piso antes do contrapiso ou do revestimento. Cada foto vai direto para o serviço."
+        },
+        {
+          "h3": "Circule os detalhes",
+          "p": "Setas nos registros, círculos nas conexões. Uma legenda em cada foto, com frases salvas para o que você repete."
+        },
+        {
+          "h3": "Envie antes de ir embora",
+          "p": "O PDF leva o seu logo e os seus dados. Envie por WhatsApp, iMessage ou e-mail, e ache depois na biblioteca pelo endereço."
+        }
+      ],
+      "list": {
+        "h2": "O que empresas de hidráulica e aquecimento documentam",
+        "intro": "Tudo o que vai ficar fora de vista.",
+        "items": [
+          "Tubulação e conexões em paredes e pisos, antes de fechar.",
+          "Testes de pressão, com o manômetro na foto.",
+          "Instalação de bomba de calor e aquecedor: o equipamento, as ligações e a configuração na entrega.",
+          "Instalações de banheiro e cozinha, da demolição ao acabamento.",
+          "Visitas técnicas: o equipamento como foi encontrado e as peças trocadas.",
+          "Vazamentos e danos por água, para o cliente e a seguradora."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Um relatório fotográfico substitui a documentação de comissionamento?",
+          "a": "Não. Continue preenchendo o que o fabricante e as normas pedem. O Provaro dá as fotos datadas que comprovam esse trabalho, e um PDF com a sua marca para o cliente."
+        },
+        {
+          "q": "Consigo achar um serviço quando o cliente liga de novo?",
+          "a": "Sim. Todo relatório fica na biblioteca. Busque por endereço ou título e as fotos daquele serviço aparecem."
+        },
+        {
+          "q": "Tem mensalidade?",
+          "a": "Não. Criar e enviar relatórios é grátis. Com {pro} em pagamento único, você coloca seu logo e os dados da empresa em todas as páginas e ativa a sincronização pelo iCloud."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Serviços de hidráulica e aquecimento",
+        "h2": "Os relatórios que encanadores e instaladores mais fazem"
+      },
+      "related": [
+        "heat-pump-installation-photos",
+        "kitchen-bathroom-fitting-report",
+        "hidden-work-photo-documentation",
+        "service-report-app",
+        "warranty-callback-photos",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "app-for-painters",
+      "ct": "u-painters",
+      "shot": "document-preview",
+      "title": "App para pintor: relatório de pintura antes e depois — Provaro",
+      "description": "App para pintor: relatório fotográfico antes e depois com a preparação, as demãos e o resultado num PDF com o seu logo. Pagamento único, sem assinatura.",
+      "card": "Preparação, demãos e o cômodo pronto, antes e depois, num PDF com o seu logo.",
+      "eyebrow": "App para pintor",
+      "h1": [
+        "Parede pintada parece normal.",
+        "Até verem o antes."
+      ],
+      "lede": "Uma boa pintura não aparece: trincas tratadas, massa lixada e duas demãos iguais parecem um cômodo comum. Um relatório antes e depois mostra o trabalho ao cliente, com o seu logo em todas as páginas.",
+      "problem": {
+        "h2": "A preparação é o serviço, e ninguém vê",
+        "p": [
+          "A maior parte das horas vai para um trabalho que desaparece: raspar, emassar, lixar, aplicar fundo. Quando chega a cobrança, o cliente vê um cômodo do jeito que um cômodo deve ser e pergunta para onde foram três dias.",
+          "Fotos das paredes antes de começar, da preparação no meio e das demãos finais respondem a essa pergunta. Também encerram as discussões sobre trincas que voltam, manchas que aparecem e serviços extras combinados no dia."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografe o cômodo como encontrou",
+          "p": "Trincas, manchas, tinta velha e o que você tirou do lugar. Circule os danos que já estavam lá antes de você."
+        },
+        {
+          "h3": "Registre a preparação e os extras",
+          "p": "Massa, lixa e fundo, e qualquer serviço extra combinado na obra, cada um com uma legenda."
+        },
+        {
+          "h3": "Envie antes e depois lado a lado",
+          "p": "O layout de duas fotos coloca cada antes ao lado do seu depois. Seu logo no topo, seus dados no rodapé."
+        }
+      ],
+      "list": {
+        "h2": "O que pintores documentam",
+        "intro": "As fotos que fazem o preço parecer justo.",
+        "items": [
+          "Paredes, tetos, portas e rodapés antes de começar, de longe e de perto.",
+          "Danos que já existiam: trincas, manchas de umidade, tinta descascando.",
+          "Preparação: massa, lixa, proteção com fita e fundo.",
+          "Serviços extras combinados na obra, antes de fazer.",
+          "O cômodo pronto, dos mesmos pontos das fotos do antes.",
+          "Pendências corrigidas na entrega, para a lista fechar por escrito."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso colocar o antes e o depois na mesma página?",
+          "a": "Sim. O layout de duas fotos coloca duas fotos por página, lado a lado. Também há uma foto por página e grade."
+        },
+        {
+          "q": "Posso mostrar um relatório para clientes novos?",
+          "a": "Sim. O PDF é seu e você envia para quem quiser, então um bom relatório antes e depois também serve de portfólio. Peça permissão ao cliente se der para reconhecer a casa dele."
+        },
+        {
+          "q": "O que o Pro acrescenta?",
+          "a": "Seu logo, o nome da empresa, o CNPJ e os contatos em todas as páginas, e a sincronização pelo iCloud. {pro} em pagamento único, sem assinatura."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Serviços de pintura",
+        "h2": "Os relatórios que pintores mais fazem"
+      },
+      "related": [
+        "before-and-after-photo-report",
+        "change-order-photos",
+        "damp-and-mould-report",
+        "punch-list-app",
+        "job-completion-report",
+        "warranty-callback-photos"
+      ]
+    },
+    {
+      "slug": "app-for-roofers",
+      "ct": "u-roofers",
+      "shot": "markup",
+      "title": "App para telhadista e calheiro: relatório de telhados com fotos — Provaro",
+      "description": "App para telhadista e calheiro: o dano encontrado, o serviço feito e o telhado pronto num relatório fotográfico com o seu logo, feito no telhado sem sinal.",
+      "card": "Dano encontrado, serviço feito e o telhado pronto, para um cliente que nunca sobe lá.",
+      "eyebrow": "Telhados e calhas",
+      "h1": [
+        "O seu cliente nunca sobe no telhado.",
+        "Mostre o que você viu."
+      ],
+      "lede": "Tudo o que o telhadista faz acontece onde o cliente não consegue olhar. Fotografe o telhado, marque o dano e envie um PDF com o seu logo, para o orçamento, a cobrança e o sinistro se basearem no que havia de verdade lá em cima.",
+      "problem": {
+        "h2": "“Estava mesmo tão ruim assim?”",
+        "p": [
+          "Um cliente no chão precisa acreditar na sua palavra sobre as telhas quebradas, a ripa podre ou o rufo solto. Um orçamento sem fotos parece um chute, e uma cobrança alta parece uma história.",
+          "Uma foto marcada de cada problema transforma isso num fato. O mesmo relatório comprova o serviço depois, apoia o sinistro com a seguradora após um temporal e responde à ligação quando aparece uma goteira dois invernos depois."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografe lá em cima",
+          "p": "Cada problema de perto, com o entorno suficiente para achar de novo. Funciona sem sinal no telhado."
+        },
+        {
+          "h3": "Circule o dano",
+          "p": "Setas e círculos mostram ao cliente exatamente qual telha, junta ou rufo você quer dizer. Frases salvas preenchem as legendas."
+        },
+        {
+          "h3": "Envie o orçamento com a prova",
+          "p": "O PDF leva o seu logo e os seus dados. Envie junto com o orçamento, ou depois do serviço como o registro do que você fez."
+        }
+      ],
+      "list": {
+        "h2": "O que telhadistas e calheiros documentam",
+        "intro": "As vistas que o cliente nunca vai ver com os próprios olhos.",
+        "items": [
+          "Inspeção de telhado: telhas, rufos, águas-furtadas, calhas e chaminé.",
+          "Danos de temporal e goteiras, para o cliente e a seguradora.",
+          "Serviço em andamento: manta, ripas e isolamento antes de cobrir.",
+          "O telhado pronto, dos mesmos pontos da inspeção.",
+          "Furos e fixações no telhado para placas solares.",
+          "Limpeza de calhas e visitas de manutenção."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Funciona num telhado sem sinal?",
+          "a": "Sim. Fotos, marcações e o PDF são feitos no celular. Envie o relatório quando o sinal voltar."
+        },
+        {
+          "q": "Posso usar num sinistro com a seguradora?",
+          "a": "Sim, como prova fotográfica. A seguradora decide o que aceita; o Provaro dá um PDF datado, com legendas e o dano marcado."
+        },
+        {
+          "q": "Tem mensalidade?",
+          "a": "Não. Criar e enviar relatórios é grátis. Com {pro} em pagamento único, seu logo e os dados da empresa aparecem em todas as páginas e a sincronização pelo iCloud é ativada."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Serviços em telhados",
+        "h2": "Os relatórios que telhadistas mais fazem"
+      },
+      "related": [
+        "roof-inspection-report",
+        "insurance-damage-report",
+        "site-survey-report",
+        "construction-progress-report",
+        "solar-installation-photo-report",
+        "warranty-callback-photos"
+      ]
+    },
+    {
+      "slug": "app-for-builders",
+      "ct": "u-builders",
+      "shot": "report-library",
+      "title": "App para construtora, empreiteiro e marceneiro: fotos da obra — Provaro",
+      "description": "App para construtora, empreiteiro, marceneiro e carpinteiro: diário de obra, andamento, aditivos e pendências em PDFs com o seu logo. Funciona sem internet.",
+      "card": "Diário de obra, andamento, aditivos e pendências em PDFs com o seu logo.",
+      "eyebrow": "Construtoras, empreiteiros e marceneiros",
+      "h1": [
+        "Construa uma vez.",
+        "Comprove sempre que perguntarem."
+      ],
+      "lede": "Numa obra, as perguntas vêm depois: quando isso foi feito, quem aprovou aquela mudança, como estava antes de a próxima equipe entrar. O Provaro transforma as fotos da obra em PDFs datados com o seu logo, feitos no celular que está no seu bolso.",
+      "problem": {
+        "h2": "Quem tem as fotos ganha a discussão",
+        "p": [
+          "Uma mudança combinada ao lado da caçamba, uma parede que já estava torta antes de você chegar, uma janela que o cliente diz que foi mal instalada: toda obra tem um momento em que é a sua palavra contra a de outra pessoa. Fotos perdidas no rolo da câmera não ajudam se você não consegue achá-las.",
+          "Um relatório datado para cada dia, cada mudança e cada entrega, guardado pelo endereço da obra, aparece em segundos. O cliente recebe provas regulares do andamento com o nome da sua empresa, e é isso que traz a próxima obra."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Um relatório por dia, mudança ou entrega",
+          "p": "Duplique o último relatório e o cliente, o endereço e o layout já estão prontos."
+        },
+        {
+          "h3": "Fotografe o que vão perguntar",
+          "p": "Serviço feito, o que vai ser coberto, mudanças combinadas na obra. Circule o detalhe e adicione uma legenda."
+        },
+        {
+          "h3": "Envie e guarde",
+          "p": "Envie o PDF ao cliente. Quando a pergunta vier, ache o relatório na biblioteca por endereço ou título."
+        }
+      ],
+      "list": {
+        "h2": "O que construtoras, empreiteiros e marceneiros documentam",
+        "intro": "O registro que protege a margem da obra.",
+        "items": [
+          "Um diário de obra com fotos, dia a dia.",
+          "Relatórios de andamento para o cliente a cada etapa.",
+          "Mudanças e serviços extras combinados na obra, antes de começar.",
+          "Estrutura, isolamento e mantas antes de serem cobertos.",
+          "Janelas, portas e marcenaria sob medida na instalação.",
+          "Lista de pendências na entrega, até cada item ser fechado."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Substitui o diário de obra oficial ou os documentos do contrato?",
+          "a": "Não. O Provaro é o registro fotográfico: relatórios datados com legendas e marcações. Onde o contrato ou as normas exigirem um diário de obra formal ou formulários, mantenha-os; os relatórios fotográficos vão junto."
+        },
+        {
+          "q": "Toda a minha equipe pode usar?",
+          "a": "Cada pessoa instala o Provaro no próprio iPhone; criar e enviar relatórios é grátis. Não há projetos de equipe compartilhados nem contas: com o Pro, os relatórios sincronizam só entre os seus próprios aparelhos, pelo seu iCloud."
+        },
+        {
+          "q": "Funciona numa obra sem sinal?",
+          "a": "Sim. Tudo roda no celular. Envie os relatórios quando o sinal voltar."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Serviços de obra",
+        "h2": "Os relatórios que construtoras e marceneiros mais fazem"
+      },
+      "related": [
+        "construction-site-diary",
+        "construction-progress-report",
+        "change-order-photos",
+        "hidden-work-photo-documentation",
+        "window-door-installation-photos",
+        "snagging-list-app"
+      ]
+    },
+    {
+      "slug": "app-for-cleaning-companies",
+      "ct": "u-cleaning-firms",
+      "shot": "document-preview",
+      "title": "App para empresa de limpeza: relatório de limpeza com fotos — Provaro",
+      "description": "App para empresa de limpeza: relatório de limpeza com fotos antes e depois, cômodo por cômodo, visita por visita, num PDF com o seu logo. Pagamento único.",
+      "card": "Antes e depois, cômodo por cômodo, visita por visita, num PDF com o seu logo.",
+      "eyebrow": "Empresas de limpeza",
+      "h1": [
+        "Limpeza não aparece.",
+        "Um relatório faz aparecer."
+      ],
+      "lede": "Um escritório limpo ou um apartamento entregue no fim da locação parece que nada aconteceu. Um relatório fotográfico depois de cada serviço mostra ao cliente o que você fez, cômodo por cômodo, com o seu logo em todas as páginas, e dá uma resposta quando alguém reclama.",
+      "problem": {
+        "h2": "As reclamações chegam depois que a equipe foi embora",
+        "p": [
+          "O cliente chega na segunda-feira e acha uma mancha no fogão, ou o proprietário segura a caução e culpa a limpeza. Sem fotos do dia, você limpa de novo de graça ou perde o cliente.",
+          "Um relatório com os cômodos como você os deixou, enviado antes de trancar a porta, resolve a maioria dessas ligações antes que elas comecem. Para clientes com contrato, ele também é a prova de cada visita que eles pagam."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografe o antes",
+          "p": "Os cômodos e os pontos críticos como você os encontrou: o forno, o calcário, as manchas."
+        },
+        {
+          "h3": "Fotografe o depois do mesmo lugar",
+          "p": "Mesmo ângulo, mesmo enquadramento. Circule o que precisou de trabalho extra."
+        },
+        {
+          "h3": "Envie antes de trancar",
+          "p": "O layout de duas fotos coloca o antes ao lado do depois. Seu logo e seus dados estão em todas as páginas."
+        }
+      ],
+      "list": {
+        "h2": "O que empresas de limpeza documentam",
+        "intro": "As fotos que encerram a conversa do “foi limpo mesmo?”.",
+        "items": [
+          "Limpeza de saída, cômodo por cômodo, para o inquilino e o proprietário.",
+          "Limpeza regular de escritórios e por contrato, como prova de cada visita.",
+          "Limpeza pesada de fornos, banheiros e cozinhas, antes e depois.",
+          "Limpeza de vidros, fachadas e lavagem com alta pressão.",
+          "Troca de hóspedes em imóvel de temporada, com os danos que o hóspede deixou.",
+          "Danos ou problemas encontrados no local, informados ao cliente."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Todas as pessoas da minha equipe podem usar?",
+          "a": "Sim, cada uma no próprio iPhone; criar e enviar relatórios é grátis e não expira. Não há projetos de equipe compartilhados nem contas centrais: cada pessoa envia os relatórios que faz."
+        },
+        {
+          "q": "Tem mensalidade ou cobrança por relatório?",
+          "a": "Não. Os relatórios são grátis. Com {pro} em pagamento único, você coloca seu logo e os dados da empresa em todas as páginas e ativa a sincronização pelo iCloud."
+        },
+        {
+          "q": "Posso colocar o antes e o depois na mesma página?",
+          "a": "Sim. O layout de duas fotos coloca duas fotos lado a lado em cada página."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Serviços de limpeza",
+        "h2": "Os relatórios que empresas de limpeza mais fazem"
+      },
+      "related": [
+        "cleaning-report",
+        "exterior-cleaning-before-and-after",
+        "move-out-report",
+        "airbnb-damage-claim-photos",
+        "quality-control-documentation",
+        "graffiti-removal-report"
+      ]
+    },
+    {
+      "slug": "app-for-property-managers",
+      "ct": "u-property-mgmt",
+      "shot": "report-editor",
+      "title": "App para síndico, administradora de condomínio e zelador — Provaro",
+      "description": "App para síndico, administradora de condomínio e zelador: vistorias, entrada e saída, consertos e rondas num relatório fotográfico datado com o seu logo.",
+      "card": "Vistorias, entradas, saídas, consertos e rondas num PDF com o seu logo.",
+      "eyebrow": "Síndicos, administradoras e zeladores",
+      "h1": [
+        "Cada apartamento, cada ronda,",
+        "registrado."
+      ],
+      "lede": "Síndicos, administradoras e zeladores respondem pelo estado de prédios onde não moram. Fotografe a vistoria, o conserto ou a ronda, marque o que importa e envie um PDF datado ao proprietário, ao conselho ou ao inquilino.",
+      "problem": {
+        "h2": "A pergunta é sempre “quando isso começou?”",
+        "p": [
+          "Um inquilino sai e contesta os danos. O conselho pergunta se a infiltração na escada foi comunicada. Um proprietário quer saber o que o prestador consertou de verdade. A memória e um celular cheio de fotos soltas não respondem a nenhuma dessas perguntas.",
+          "Um relatório datado por vistoria, saída ou conserto, guardado pelo endereço, responde. Busque na biblioteca e o relatório certo aparece, com as fotos e as suas anotações nelas."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Um relatório por visita",
+          "p": "Vistoria, ronda, entrada, saída ou conserto: duplique um relatório anterior e o layout está pronto."
+        },
+        {
+          "h3": "Fotografe e marque os problemas",
+          "p": "Umidade, trincas, peças quebradas, portas corta-fogo: circule o problema e adicione uma legenda."
+        },
+        {
+          "h3": "Envie e guarde",
+          "p": "Envie o PDF ao proprietário, ao conselho, ao inquilino ou ao prestador. Ache depois pelo endereço."
+        }
+      ],
+      "list": {
+        "h2": "O que síndicos, administradoras e zeladores documentam",
+        "intro": "Os relatórios que respondem perguntas meses depois.",
+        "items": [
+          "Vistorias de entrada e de saída, cômodo por cômodo.",
+          "Vistorias periódicas do prédio e rondas do zelador.",
+          "Pedidos de conserto, e o conserto pronto.",
+          "Umidade, mofo e infiltrações, com o ponto marcado.",
+          "Portas corta-fogo, rotas de fuga e áreas comuns.",
+          "Serviços de prestadores, conferidos antes da aprovação."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Inquilinos ou o conselho podem entrar para ver os relatórios?",
+          "a": "Não. Não há portal nem cadastro. Você mesmo envia cada PDF, por e-mail ou por qualquer app que já usa, e ele fica na sua biblioteca."
+        },
+        {
+          "q": "Substitui uma vistoria formal ou a inspeção de segurança contra incêndio?",
+          "a": "Não. O Provaro é o registro fotográfico. Onde as normas exigirem uma vistoria formal, um laudo ou um certificado, mantenha-o; o relatório fotográfico vai junto."
+        },
+        {
+          "q": "Tem mensalidade?",
+          "a": "Não. Criar e enviar relatórios é grátis. Com {pro} em pagamento único, seu logo e os dados da empresa aparecem em todas as páginas e a sincronização pelo iCloud é ativada."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Serviços em condomínios",
+        "h2": "Os relatórios que síndicos e zeladores mais fazem"
+      },
+      "related": [
+        "property-inspection-report",
+        "move-in-report",
+        "move-out-report",
+        "tenant-repair-request-photos",
+        "facility-inspection-report",
+        "fire-door-inspection-photos"
       ]
     },
     {

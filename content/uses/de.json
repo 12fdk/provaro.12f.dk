@@ -56,6 +56,18 @@
   },
   "groups": [
     {
+      "name": "Nach Gewerk",
+      "slugs": [
+        "app-for-electricians",
+        "app-for-plumbers",
+        "app-for-painters",
+        "app-for-roofers",
+        "app-for-builders",
+        "app-for-cleaning-companies",
+        "app-for-property-managers"
+      ]
+    },
+    {
       "name": "Die eigene Arbeit nachweisen",
       "slugs": [
         "before-and-after-photo-report",
@@ -204,7 +216,8 @@
       "related": [
         "cleaning-report",
         "construction-progress-report",
-        "service-report-app"
+        "service-report-app",
+        "app-for-painters"
       ]
     },
     {
@@ -397,7 +410,8 @@
       "related": [
         "punch-list-app",
         "rental-inspection-report",
-        "construction-progress-report"
+        "construction-progress-report",
+        "app-for-builders"
       ]
     },
     {
@@ -1023,7 +1037,8 @@
       "related": [
         "construction-site-diary",
         "hidden-work-photo-documentation",
-        "change-order-photos"
+        "change-order-photos",
+        "app-for-builders"
       ]
     },
     {
@@ -1089,7 +1104,8 @@
       "related": [
         "construction-progress-report",
         "hidden-work-photo-documentation",
-        "change-order-photos"
+        "change-order-photos",
+        "app-for-builders"
       ]
     },
     {
@@ -1219,7 +1235,8 @@
       "related": [
         "site-survey-report",
         "construction-progress-report",
-        "hidden-work-photo-documentation"
+        "hidden-work-photo-documentation",
+        "app-for-builders"
       ]
     },
     {
@@ -1350,7 +1367,8 @@
       "related": [
         "insurance-damage-report",
         "site-survey-report",
-        "before-and-after-photo-report"
+        "before-and-after-photo-report",
+        "app-for-roofers"
       ]
     },
     {
@@ -1482,7 +1500,8 @@
       "related": [
         "before-and-after-photo-report",
         "airbnb-damage-claim-photos",
-        "rental-inspection-report"
+        "rental-inspection-report",
+        "app-for-cleaning-companies"
       ]
     },
     {
@@ -1614,7 +1633,8 @@
       "related": [
         "ev-charger-installation-photos",
         "hidden-work-photo-documentation",
-        "roof-inspection-report"
+        "roof-inspection-report",
+        "app-for-electricians"
       ]
     },
     {
@@ -1680,7 +1700,8 @@
       "related": [
         "solar-installation-photo-report",
         "hidden-work-photo-documentation",
-        "service-report-app"
+        "service-report-app",
+        "app-for-electricians"
       ]
     },
     {
@@ -1878,7 +1899,8 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "roof-inspection-report",
+        "app-for-cleaning-companies"
       ]
     },
     {
@@ -2274,7 +2296,8 @@
       "related": [
         "rental-inspection-report",
         "damp-and-mould-report",
-        "tenant-repair-request-photos"
+        "tenant-repair-request-photos",
+        "app-for-property-managers"
       ]
     },
     {
@@ -2340,7 +2363,8 @@
       "related": [
         "service-report-app",
         "property-inspection-report",
-        "graffiti-removal-report"
+        "graffiti-removal-report",
+        "app-for-property-managers"
       ]
     },
     {
@@ -2904,7 +2928,8 @@
       "related": [
         "solar-installation-photo-report",
         "hidden-work-photo-documentation",
-        "ev-charger-installation-photos"
+        "ev-charger-installation-photos",
+        "app-for-plumbers"
       ]
     },
     {
@@ -2970,7 +2995,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "warranty-callback-photos",
-        "site-survey-report"
+        "site-survey-report",
+        "app-for-builders"
       ]
     },
     {
@@ -3102,7 +3128,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "change-order-photos",
-        "flooring-tiling-photo-report"
+        "flooring-tiling-photo-report",
+        "app-for-plumbers"
       ]
     },
     {
@@ -3168,7 +3195,8 @@
       "related": [
         "ev-charger-installation-photos",
         "hidden-work-photo-documentation",
-        "service-report-app"
+        "service-report-app",
+        "app-for-electricians"
       ]
     },
     {
@@ -3300,7 +3328,8 @@
       "related": [
         "damp-and-mould-report",
         "rental-inspection-report",
-        "insurance-damage-report"
+        "insurance-damage-report",
+        "app-for-property-managers"
       ]
     },
     {
@@ -3367,6 +3396,517 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "app-for-electricians",
+      "ct": "u-electricians",
+      "shot": "markup",
+      "title": "Elektriker App: Fotodokumentation mit Ihrem Logo als PDF | Provaro",
+      "description": "Elektriker App für die Fotodokumentation im Handwerk: Installationen, Leitungen unter Putz und Serviceeinsätze im PDF mit Ihrem Logo. Offline, einmal bezahlen.",
+      "card": "Installationen, Leitungswege und Serviceeinsätze, dokumentiert im PDF mit Ihrem Logo.",
+      "eyebrow": "Elektriker",
+      "h1": [
+        "Die Leitung liegt unter Putz.",
+        "Das Foto liegt im Bericht."
+      ],
+      "lede": "Das meiste, was ein Elektriker macht, verschwindet, sobald die Abdeckung wieder drauf ist. Provaro macht aus den Fotos, die Sie ohnehin aufnehmen, ein PDF mit Ihrem Logo und Ihren Firmendaten – beim Kunden, bevor Sie die Baustelle verlassen.",
+      "problem": {
+        "h2": "Die wichtigste Arbeit sieht niemand",
+        "p": [
+          "Erdung, Absicherung, Leitungswege, Abzweigdosen: Sind Putz und Abdeckungen wieder dran, sieht der Kunde eine Steckdose und eine Rechnung. Löst ein halbes Jahr später eine Sicherung aus, lautet die erste Frage, was Sie gemacht haben – und Ihre Erinnerung gegen seine ist eine schwache Position.",
+          "Ein datierter Bericht mit Fotos der offenen Wand und des Verteilers klärt das. Und er lässt einen kleinen Betrieb professionell wirken: Der Kunde bekommt ein Dokument mit Ihrem Logo, Ihrer USt-IdNr. und Ihrer Telefonnummer auf jeder Seite."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Fotografieren, bevor es verschlossen wird",
+          "p": "Verteiler, Leitungswege und Abzweigdosen, solange alles offen ist. Jedes Foto landet direkt im Auftrag, bereit für eine Bildunterschrift."
+        },
+        {
+          "h3": "Markieren, worauf es ankommt",
+          "p": "Die neue Absicherung einkreisen, einen Pfeil entlang des Leitungswegs ziehen. Gespeicherte Textbausteine füllen die Bildunterschriften, die Sie täglich schreiben."
+        },
+        {
+          "h3": "Das PDF aus dem Transporter senden",
+          "p": "Ihr Logo oben, Ihre Daten unten. Per WhatsApp, iMessage oder E-Mail, bevor Sie zum nächsten Auftrag fahren."
+        }
+      ],
+      "list": {
+        "h2": "Was Elektriker mit Provaro dokumentieren",
+        "intro": "Die Aufträge, bei denen der Nachweis verschwunden ist, sobald Sie fertig sind.",
+        "items": [
+          "Wallbox-Installationen: Zuleitung, Leitungsweg, Absicherung und das fertige Gerät.",
+          "PV-Anlagen und Batteriespeicher, auf dem Dach und am Wechselrichter.",
+          "Alarmanlagen, Videoüberwachung und Zutrittskontrolle, mit jedem Gerät und jeder Kabeleinführung.",
+          "Leitungen und Dosen, bevor die Wand geschlossen wird.",
+          "Service- und Störungseinsätze: was Sie vorgefunden und was Sie getauscht haben.",
+          "Ein Abschlussbericht, den der Kunde zu den Hausunterlagen legt."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ersetzt das mein Prüfprotokoll oder meine Messergebnisse?",
+          "a": "Nein. Provaro ist Ihre Fotodokumentation. Stellen Sie weiter die Prüfprotokolle und Nachweise aus, die Ihre Arbeit verlangt; der Fotobericht kommt dazu."
+        },
+        {
+          "q": "Kann jeder in meinem Betrieb die App nutzen?",
+          "a": "Jeder Elektriker installiert Provaro auf seinem eigenen iPhone und erstellt dort Berichte; die kostenlose Version läuft nicht ab. Gemeinsame Teamprojekte gibt es nicht: Mit Pro synchronisieren sich Berichte nur zwischen Ihren eigenen Geräten über Ihre iCloud."
+        },
+        {
+          "q": "Was kostet Pro, und was bringt es?",
+          "a": "Einmal {pro}, kein Abo. Ihr Logo, Ihr Firmenname, Ihre USt-IdNr. und Ihre Kontaktdaten stehen auf jeder Seite, und die iCloud-Synchronisierung wird eingeschaltet."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Elektroarbeiten",
+        "h2": "Die Berichte, die Elektriker am häufigsten erstellen"
+      },
+      "related": [
+        "ev-charger-installation-photos",
+        "solar-installation-photo-report",
+        "alarm-cctv-installation-report",
+        "hidden-work-photo-documentation",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "app-for-plumbers",
+      "ct": "u-plumbers",
+      "shot": "report-editor",
+      "title": "SHK App für Installateure: Fotodokumentation als PDF | Provaro",
+      "description": "Fotodokumentation für Sanitär und Heizung: Rohre vor dem Verkleiden, Wärmepumpen, Bäder und Wartungen im PDF mit Ihrem Logo. Einmal bezahlen, kein Abo.",
+      "card": "Rohre vor dem Verkleiden, Wärmepumpen und Wartungen, im PDF mit Ihrem Logo.",
+      "eyebrow": "Sanitär und Heizung",
+      "h1": [
+        "Die Rohre verschwinden unter den Fliesen.",
+        "Ihr Nachweis nicht."
+      ],
+      "lede": "Sanitär- und Heizungsarbeiten enden in Böden, Wänden und Heizungsräumen. Fotografieren Sie alles, bevor es verschwindet, markieren Sie das Wichtige und senden Sie dem Kunden ein PDF mit Ihrem Logo, bevor Sie zusammenpacken.",
+      "problem": {
+        "h2": "Ein Wasserschaden zwei Jahre später beginnt mit „Was haben Sie da gemacht?“",
+        "p": [
+          "Zeigt sich unter dem neuen Bad ein feuchter Fleck, schauen Kunde, Fliesenleger und Versicherung zuerst auf den Installateur. Ohne Fotos von Leitungen, Verbindungen und Druckprobe steht nur Ihr Wort.",
+          "Ein datierter Bericht mit diesen Fotos beantwortet die Frage in einer Minute. An einem normalen Tag leistet er noch mehr: Er zeigt dem Kunden, wofür er bezahlt hat, mit Ihrem Firmennamen auf jeder Seite – und er wird an den Nachbarn weitergegeben."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Die Rohinstallation fotografieren",
+          "p": "Leitungswege, Verbindungen, die Druckprobe und den Boden, bevor Estrich oder Fliesen draufkommen. Jedes Foto landet direkt im Auftrag."
+        },
+        {
+          "h3": "Die Details einkreisen",
+          "p": "Pfeile auf die Absperrventile, Kreise um die Verbindungen. Je eine Bildunterschrift, gespeicherte Textbausteine für die Sätze, die sich wiederholen."
+        },
+        {
+          "h3": "Senden, bevor der Transporter losfährt",
+          "p": "Das PDF trägt Ihr Logo und Ihre Daten. Per WhatsApp, iMessage oder E-Mail senden und später im Archiv nach Adresse wiederfinden."
+        }
+      ],
+      "list": {
+        "h2": "Was SHK-Betriebe dokumentieren",
+        "intro": "Alles, was später nicht mehr zu sehen ist.",
+        "items": [
+          "Leitungen und Verbindungen in Wänden und Böden, bevor sie geschlossen werden.",
+          "Druckproben, mit dem Manometer im Bild.",
+          "Wärmepumpen und Heizkessel: das Gerät, die Anschlüsse und die Einstellungen bei der Übergabe.",
+          "Bad- und Küchenmontagen, vom Rückbau bis zum fertigen Raum.",
+          "Wartungen: die Anlage im vorgefundenen Zustand und die getauschten Teile.",
+          "Leckagen und Wasserschäden, für den Kunden und die Versicherung."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ersetzt ein Fotobericht mein Inbetriebnahmeprotokoll?",
+          "a": "Nein. Füllen Sie weiter aus, was Hersteller und Vorschriften verlangen. Provaro liefert die datierten Fotos dazu und ein PDF mit Ihrem Logo für den Kunden."
+        },
+        {
+          "q": "Finde ich einen Auftrag wieder, wenn der Kunde anruft?",
+          "a": "Ja. Jeder Bericht liegt im Archiv. Suchen Sie nach Adresse oder Titel, und die Fotos von diesem Auftrag erscheinen."
+        },
+        {
+          "q": "Gibt es eine monatliche Gebühr?",
+          "a": "Nein. Berichte erstellen und senden ist kostenlos. Einmal {pro}, und Ihr Logo und Ihre Firmendaten stehen auf jeder Seite, dazu kommt die iCloud-Synchronisierung."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Sanitär und Heizung",
+        "h2": "Die Berichte, die SHK-Betriebe am häufigsten erstellen"
+      },
+      "related": [
+        "heat-pump-installation-photos",
+        "kitchen-bathroom-fitting-report",
+        "hidden-work-photo-documentation",
+        "service-report-app",
+        "warranty-callback-photos",
+        "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "app-for-painters",
+      "ct": "u-painters",
+      "shot": "document-preview",
+      "title": "Maler App: Vorher-Nachher-Fotos als PDF-Bericht | Provaro",
+      "description": "Vorher-Nachher-Berichte für Maler und Lackierer: Untergrund, Vorarbeiten, Anstriche und Ergebnis im PDF mit Ihrem Logo. Einmal bezahlen, kein Abo.",
+      "card": "Vorarbeiten, Anstriche und der fertige Raum, vorher und nachher, im PDF mit Ihrem Logo.",
+      "eyebrow": "Maler und Lackierer",
+      "h1": [
+        "Eine frische Wand sieht nach nichts aus.",
+        "Bis man das Vorher sieht."
+      ],
+      "lede": "Gute Malerarbeit fällt nicht auf: verspachtelte Risse, geschliffene Fugen und zwei gleichmäßige Anstriche sehen aus wie ein ganz normaler Raum. Ein Vorher-Nachher-Bericht zeigt dem Kunden die Arbeit, mit Ihrem Logo auf jeder Seite.",
+      "problem": {
+        "h2": "Die Vorarbeit ist der Auftrag, und niemand sieht sie",
+        "p": [
+          "Die meisten Stunden stecken in Arbeit, die verschwindet: Altes entfernen, spachteln, schleifen, grundieren. Kommt die Rechnung, sieht der Kunde einen Raum, der aussieht, wie ein Raum aussehen soll, und fragt sich, wo drei Tage geblieben sind.",
+          "Fotos der Wände vor Beginn, der Vorarbeit mittendrin und der fertigen Anstriche beantworten diese Frage. Sie klären auch den Streit über wiederkehrende Risse, durchschlagende Flecken und Zusatzarbeiten, die vor Ort vereinbart wurden."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Den Raum fotografieren, wie Sie ihn vorfinden",
+          "p": "Risse, Flecken, alte Farbe und alles, was Sie umgestellt haben. Schäden einkreisen, die schon vor Ihnen da waren."
+        },
+        {
+          "h3": "Vorarbeit und Zusatzarbeiten festhalten",
+          "p": "Spachteln, Schleifen und Grundierung, dazu jede vor Ort vereinbarte Zusatzarbeit, jeweils mit Bildunterschrift."
+        },
+        {
+          "h3": "Vorher und Nachher nebeneinander senden",
+          "p": "Mit zwei Fotos pro Seite steht jedes Vorher neben seinem Nachher. Ihr Logo oben, Ihre Daten unten."
+        }
+      ],
+      "list": {
+        "h2": "Was Maler und Lackierer dokumentieren",
+        "intro": "Die Fotos, mit denen der Preis fair aussieht.",
+        "items": [
+          "Wände, Decken und Holzflächen vor Beginn, als Übersicht und aus der Nähe.",
+          "Vorhandene Schäden: Risse, Feuchtigkeitsflecken, abblätternde Farbe.",
+          "Vorarbeiten: Spachteln, Schleifen, Abkleben und Grundieren.",
+          "Vor Ort vereinbarte Zusatzarbeiten, bevor Sie sie ausführen.",
+          "Der fertige Raum, vom selben Standpunkt wie das Vorher.",
+          "Bei der Abnahme behobene Mängel, damit die Liste schriftlich abgeschlossen ist."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann ich Vorher und Nachher auf dieselbe Seite setzen?",
+          "a": "Ja. Das Layout mit zwei Fotos pro Seite stellt zwei Fotos nebeneinander. Außerdem gibt es ein Foto pro Seite und ein Raster."
+        },
+        {
+          "q": "Kann ich einen Bericht neuen Kunden zeigen?",
+          "a": "Ja. Das PDF gehört Ihnen, Sie können es an jeden senden – ein guter Vorher-Nachher-Bericht ist also auch eine Arbeitsprobe. Fragen Sie den Kunden vorher, wenn seine Wohnung erkennbar ist."
+        },
+        {
+          "q": "Was bringt Pro?",
+          "a": "Ihr Logo, Ihr Firmenname, Ihre USt-IdNr. und Ihre Kontaktdaten auf jeder Seite, dazu die iCloud-Synchronisierung. Einmal {pro}, kein Abo."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Malerarbeiten",
+        "h2": "Die Berichte, die Maler und Lackierer am häufigsten erstellen"
+      },
+      "related": [
+        "before-and-after-photo-report",
+        "change-order-photos",
+        "damp-and-mould-report",
+        "punch-list-app",
+        "job-completion-report",
+        "warranty-callback-photos"
+      ]
+    },
+    {
+      "slug": "app-for-roofers",
+      "ct": "u-roofers",
+      "shot": "markup",
+      "title": "Dachdecker App: Dachinspektion und Fotobericht als PDF | Provaro",
+      "description": "Fotoberichte für Dachdecker im PDF mit Ihrem Logo: vorgefundene Schäden, ausgeführte Arbeiten und das fertige Dach, erstellt auf dem Dach ohne Netz.",
+      "card": "Gefundene Schäden, ausgeführte Arbeiten und das fertige Dach, für Kunden, die nie hinaufsteigen.",
+      "eyebrow": "Dachdecker",
+      "h1": [
+        "Ihr Kunde steigt nie aufs Dach.",
+        "Zeigen Sie ihm, was Sie gesehen haben."
+      ],
+      "lede": "Alles, was ein Dachdecker macht, passiert dort, wo der Kunde nicht hinsieht. Fotografieren Sie das Dach, markieren Sie die Schäden und senden Sie ein PDF mit Ihrem Logo – damit Angebot, Rechnung und Versicherungsfall auf dem beruhen, was wirklich oben war.",
+      "problem": {
+        "h2": "„War das wirklich so schlimm?“",
+        "p": [
+          "Ein Kunde unten am Boden muss Ihnen die gesprungenen Ziegel, die morsche Lattung oder das undichte Anschlussblech glauben. Ein Angebot ohne Bilder wirkt geschätzt, und eine hohe Rechnung wirkt wie eine Geschichte.",
+          "Ein markiertes Foto von jedem Problem macht daraus eine Tatsache. Derselbe Bericht belegt danach die Arbeit, stützt nach einem Sturm den Versicherungsfall und beantwortet den Anruf, wenn zwei Winter später ein Leck auftaucht."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Oben fotografieren",
+          "p": "Jedes Problem aus der Nähe, mit genug Umgebung, um es wiederzufinden. Funktioniert auch ohne Netz auf dem Dach."
+        },
+        {
+          "h3": "Den Schaden einkreisen",
+          "p": "Pfeile und Kreise zeigen dem Kunden genau, welchen Ziegel, welche Fuge oder welches Blech Sie meinen. Gespeicherte Textbausteine füllen die Bildunterschriften."
+        },
+        {
+          "h3": "Das Angebot mit dem Nachweis senden",
+          "p": "Das PDF trägt Ihr Logo und Ihre Daten. Senden Sie es mit dem Angebot oder nach dem Auftrag als Nachweis Ihrer Arbeit."
+        }
+      ],
+      "list": {
+        "h2": "Was Dachdecker dokumentieren",
+        "intro": "Die Ansichten, die der Kunde nie selbst zu sehen bekommt.",
+        "items": [
+          "Dachinspektionen: Ziegel, Schiefer, Anschlüsse, Kehlen, Dachrinnen und Schornstein.",
+          "Sturm- und Leckageschäden, für den Kunden und die Versicherung.",
+          "Laufende Arbeiten: Unterspannbahn, Lattung und Dämmung, bevor sie verdeckt werden.",
+          "Das fertige Dach, vom selben Standpunkt wie bei der Inspektion.",
+          "Dachdurchführungen und Befestigungen für PV-Module.",
+          "Dachrinnenreinigung und Wartungseinsätze."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Funktioniert es auf dem Dach ohne Netz?",
+          "a": "Ja. Fotos, Markierungen und das PDF entstehen auf dem Telefon. Senden Sie den Bericht, sobald Sie wieder Empfang haben."
+        },
+        {
+          "q": "Kann ich es für einen Versicherungsfall nutzen?",
+          "a": "Ja, als Fotonachweis. Was die Versicherung anerkennt, entscheidet sie; Provaro liefert Ihnen ein datiertes, beschriftetes PDF mit markierten Schäden."
+        },
+        {
+          "q": "Gibt es eine monatliche Gebühr?",
+          "a": "Nein. Berichte erstellen und senden ist kostenlos. Einmal {pro}, und Ihr Logo und Ihre Firmendaten stehen auf jeder Seite, dazu kommt die iCloud-Synchronisierung."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Dacharbeiten",
+        "h2": "Die Berichte, die Dachdecker am häufigsten erstellen"
+      },
+      "related": [
+        "roof-inspection-report",
+        "insurance-damage-report",
+        "site-survey-report",
+        "construction-progress-report",
+        "solar-installation-photo-report",
+        "warranty-callback-photos"
+      ]
+    },
+    {
+      "slug": "app-for-builders",
+      "ct": "u-builders",
+      "shot": "report-library",
+      "title": "App für Zimmerer und Bauunternehmen: Fotodokumentation | Provaro",
+      "description": "Handwerker App für Zimmerer und Bauunternehmen: Bautagebuch, Baufortschritt, Nachträge und Abnahme als Fotodokumentation im PDF mit Ihrem Logo. Offline.",
+      "card": "Bautagebuch, Baufortschritt, Nachträge und Abnahme, in PDFs mit Ihrem Logo.",
+      "eyebrow": "Zimmerer und Bauunternehmen",
+      "h1": [
+        "Einmal bauen.",
+        "Jederzeit nachweisen, wenn jemand fragt."
+      ],
+      "lede": "Auf dem Bau kommen die Fragen später: Wann war das fertig, wer hat die Änderung abgesprochen, wie sah es aus, bevor das nächste Gewerk kam? Provaro macht aus Ihren Baustellenfotos datierte PDFs mit Ihrem Logo, erstellt auf dem Handy in Ihrer Tasche.",
+      "problem": {
+        "h2": "Streit gewinnt, wer die Fotos hat",
+        "p": [
+          "Eine Änderung, abgesprochen neben dem Container, eine Wand, die schon schief war, bevor Sie kamen, ein Fenster, das angeblich falsch eingebaut ist: Jeder Auftrag hat einen Moment, in dem Ihr Wort gegen das eines anderen steht. Fotos in der Mediathek helfen nicht, wenn Sie sie nicht finden.",
+          "Ein datierter Bericht für jeden Tag, jede Änderung und jede Übergabe, abgelegt unter der Adresse der Baustelle, ist in Sekunden da. Der Bauherr bekommt regelmäßig einen Nachweis des Fortschritts mit Ihrem Firmennamen darauf – und genau das bringt Ihnen den nächsten Auftrag."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ein Bericht pro Tag, Änderung oder Übergabe",
+          "p": "Den letzten Bericht duplizieren – Kunde, Adresse und Layout stehen schon."
+        },
+        {
+          "h3": "Fotografieren, wonach später gefragt wird",
+          "p": "Erledigte Arbeiten, Arbeiten kurz vor dem Verschließen, vor Ort vereinbarte Änderungen. Das Detail einkreisen und eine Bildunterschrift dazuschreiben."
+        },
+        {
+          "h3": "Senden und aufbewahren",
+          "p": "Das PDF an den Bauherrn senden. Kommt die Frage, finden Sie es im Archiv nach Adresse oder Titel."
+        }
+      ],
+      "list": {
+        "h2": "Was Zimmerer und Bauunternehmen dokumentieren",
+        "intro": "Die Dokumentation, die die Marge des Auftrags schützt.",
+        "items": [
+          "Ein tägliches Foto-Bautagebuch der Baustelle.",
+          "Baufortschrittsberichte für den Bauherrn in jeder Bauphase.",
+          "Vor Ort vereinbarte Änderungen und Mehrarbeit, bevor Sie damit beginnen.",
+          "Tragwerk, Dämmung und Folien, bevor sie verdeckt werden.",
+          "Fenster, Türen und Einbauten bei der Montage.",
+          "Mängel und Restarbeiten bei der Abnahme, bis jeder Punkt erledigt ist."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Ersetzt das ein förmliches Bautagebuch oder die Vertragsunterlagen?",
+          "a": "Nein. Provaro ist die Fotodokumentation: datierte Berichte mit Bildunterschriften und Markierungen. Wo Vertrag oder Vorschriften ein förmliches Bautagebuch oder Formulare verlangen, führen Sie diese weiter; die Fotoberichte kommen dazu."
+        },
+        {
+          "q": "Kann mein ganzes Team die App nutzen?",
+          "a": "Jeder installiert Provaro auf seinem eigenen iPhone; Berichte erstellen und senden ist kostenlos. Gemeinsame Teamprojekte oder Konten gibt es nicht: Mit Pro synchronisieren sich Berichte nur zwischen Ihren eigenen Geräten über Ihre iCloud."
+        },
+        {
+          "q": "Funktioniert es auf der Baustelle ohne Netz?",
+          "a": "Ja. Alles läuft auf dem Telefon. Senden Sie die Berichte, sobald Sie wieder Empfang haben."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Bauhandwerk",
+        "h2": "Die Berichte, die Zimmerer und Bauunternehmen am häufigsten erstellen"
+      },
+      "related": [
+        "construction-site-diary",
+        "construction-progress-report",
+        "change-order-photos",
+        "hidden-work-photo-documentation",
+        "window-door-installation-photos",
+        "snagging-list-app"
+      ]
+    },
+    {
+      "slug": "app-for-cleaning-companies",
+      "ct": "u-cleaning-firms",
+      "shot": "document-preview",
+      "title": "Gebäudereinigung App: Reinigungsprotokoll mit Fotos | Provaro",
+      "description": "Reinigungsprotokoll mit Fotos für Ihre Reinigungsfirma: vorher und nachher, Raum für Raum, Einsatz für Einsatz, im PDF mit Ihrem Logo. Einmal bezahlen.",
+      "card": "Vorher und nachher, Raum für Raum, Einsatz für Einsatz, im PDF mit Ihrem Logo.",
+      "eyebrow": "Gebäudereinigung",
+      "h1": [
+        "Sauber sieht man nicht.",
+        "Ein Bericht macht es sichtbar."
+      ],
+      "lede": "Ein sauberes Büro oder eine Wohnung nach der Endreinigung sieht aus, als wäre nichts passiert. Ein Fotobericht nach jedem Einsatz zeigt dem Kunden, was Sie gemacht haben, Raum für Raum, mit Ihrem Logo auf jeder Seite – und gibt Ihnen eine Antwort, wenn sich jemand beschwert.",
+      "problem": {
+        "h2": "Beschwerden kommen, wenn die Reinigungskraft weg ist",
+        "p": [
+          "Der Kunde kommt am Montag und findet einen Fleck auf dem Herd, oder der Vermieter behält die Kaution ein und schiebt es auf die Reinigung. Ohne Fotos vom Tag reinigen Sie umsonst nach oder verlieren den Kunden.",
+          "Ein Bericht mit den Räumen so, wie Sie sie verlassen haben, gesendet, bevor Sie abschließen, klärt die meisten dieser Anrufe, bevor sie beginnen. Für Vertragskunden ist er außerdem der Nachweis für jeden Einsatz, den sie bezahlen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Das Vorher fotografieren",
+          "p": "Die Räume und Problemstellen so, wie Sie sie vorfinden: den Backofen, den Kalk, die Flecken."
+        },
+        {
+          "h3": "Das Nachher vom selben Standpunkt",
+          "p": "Gleicher Winkel, gleicher Bildausschnitt. Einkreisen, was besonders viel Arbeit war."
+        },
+        {
+          "h3": "Senden, bevor Sie abschließen",
+          "p": "Mit zwei Fotos pro Seite stehen Vorher und Nachher nebeneinander. Ihr Logo und Ihre Daten stehen auf jeder Seite."
+        }
+      ],
+      "list": {
+        "h2": "Was Reinigungsfirmen dokumentieren",
+        "intro": "Die Fotos, die die Diskussion „Wurde da überhaupt geputzt?“ beenden.",
+        "items": [
+          "Endreinigungen beim Auszug, Raum für Raum, für Mieter und Vermieter.",
+          "Regelmäßige Büro- und Unterhaltsreinigung, als Nachweis für jeden Einsatz.",
+          "Grundreinigung von Backöfen, Bädern und Küchen, vorher und nachher.",
+          "Glas-, Fassaden- und Hochdruckreinigung.",
+          "Wechsel in Ferienwohnungen, mit allen Schäden, die der Gast hinterlassen hat.",
+          "Vor Ort entdeckte Schäden oder Probleme, gemeldet an den Kunden."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kann jede Reinigungskraft in meinem Team die App nutzen?",
+          "a": "Ja, jede auf ihrem eigenen iPhone; Berichte erstellen und senden ist kostenlos und läuft nicht ab. Gemeinsame Teamprojekte oder zentrale Konten gibt es nicht: Jede Person sendet die Berichte, die sie selbst erstellt."
+        },
+        {
+          "q": "Gibt es eine monatliche Gebühr oder Kosten pro Bericht?",
+          "a": "Nein. Berichte sind kostenlos. Einmal {pro}, und Ihr Logo und Ihre Firmendaten stehen auf jeder Seite, dazu kommt die iCloud-Synchronisierung."
+        },
+        {
+          "q": "Kann ich Vorher und Nachher auf dieselbe Seite setzen?",
+          "a": "Ja. Das Layout mit zwei Fotos pro Seite stellt zwei Fotos nebeneinander."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Reinigungsaufträge",
+        "h2": "Die Berichte, die Reinigungsfirmen am häufigsten erstellen"
+      },
+      "related": [
+        "cleaning-report",
+        "exterior-cleaning-before-and-after",
+        "move-out-report",
+        "airbnb-damage-claim-photos",
+        "quality-control-documentation",
+        "graffiti-removal-report"
+      ]
+    },
+    {
+      "slug": "app-for-property-managers",
+      "ct": "u-property-mgmt",
+      "shot": "report-editor",
+      "title": "Hausmeister App für die Hausverwaltung: Fotobericht als PDF | Provaro",
+      "description": "Fotoberichte für Hausverwaltung und Hausmeisterservice: Begehungen, Ein- und Auszüge, Reparaturen und Rundgänge im datierten PDF mit Ihrem Logo.",
+      "card": "Begehungen, Ein- und Auszüge, Reparaturen und Rundgänge, im PDF mit Ihrem Logo.",
+      "eyebrow": "Hausverwaltung und Hausmeisterservice",
+      "h1": [
+        "Jede Wohnung, jeder Rundgang,",
+        "dokumentiert."
+      ],
+      "lede": "Hausverwaltungen und Hausmeister stehen für den Zustand von Gebäuden ein, in denen sie nicht wohnen. Fotografieren Sie die Begehung, die Reparatur oder den Rundgang, markieren Sie das Wichtige und senden Sie ein datiertes PDF an Eigentümer, Beirat oder Mieter.",
+      "problem": {
+        "h2": "Die Frage ist immer: „Seit wann ist das so?“",
+        "p": [
+          "Ein Mieter zieht aus und bestreitet den Schaden. Der Beirat fragt, ob die undichte Stelle im Treppenhaus gemeldet wurde. Ein Eigentümer will wissen, was die Handwerksfirma tatsächlich repariert hat. Gedächtnis und ein Handy voller unsortierter Fotos beantworten keine dieser Fragen.",
+          "Ein datierter Bericht pro Begehung, Auszug oder Reparatur, abgelegt unter der Adresse, beantwortet sie. Im Archiv suchen, und der richtige Bericht erscheint, mit den Fotos und Ihren Notizen darauf."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ein Bericht pro Termin",
+          "p": "Begehung, Rundgang, Einzug, Auszug oder Reparatur: einen früheren Bericht duplizieren, und das Layout steht."
+        },
+        {
+          "h3": "Mängel fotografieren und markieren",
+          "p": "Feuchtigkeit, Risse, defekte Ausstattung, Brandschutztüren: das Problem einkreisen und eine Bildunterschrift dazuschreiben."
+        },
+        {
+          "h3": "Senden und ablegen",
+          "p": "Das PDF an Eigentümer, Beirat, Mieter oder Handwerker senden. Später nach Adresse wiederfinden."
+        }
+      ],
+      "list": {
+        "h2": "Was Hausverwaltungen und Hausmeister dokumentieren",
+        "intro": "Die Berichte, die noch Monate später Fragen beantworten.",
+        "items": [
+          "Einzugs- und Auszugsprotokolle, Raum für Raum.",
+          "Regelmäßige Objektbegehungen und Hausmeisterrundgänge.",
+          "Reparaturmeldungen und die erledigte Reparatur.",
+          "Feuchtigkeit, Schimmel und Leckagen, mit markierter Stelle.",
+          "Brandschutztüren, Fluchtwege und Gemeinschaftsflächen.",
+          "Arbeiten von Handwerkern, geprüft vor der Abnahme."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Können Mieter oder der Beirat sich anmelden und die Berichte sehen?",
+          "a": "Nein. Es gibt kein Portal und kein Konto. Sie senden jedes PDF selbst, per E-Mail oder mit jeder App, die Sie schon nutzen, und es bleibt in Ihrem Archiv."
+        },
+        {
+          "q": "Ersetzt es eine förmliche Begehung oder Brandschutzprüfung?",
+          "a": "Nein. Provaro ist die Fotodokumentation. Wo Vorschriften eine förmliche Prüfung oder einen Nachweis verlangen, bleibt es dabei; der Fotobericht kommt dazu."
+        },
+        {
+          "q": "Gibt es eine monatliche Gebühr?",
+          "a": "Nein. Berichte erstellen und senden ist kostenlos. Einmal {pro}, und Ihr Logo und Ihre Firmendaten stehen auf jeder Seite, dazu kommt die iCloud-Synchronisierung."
+        }
+      ],
+      "related_head": {
+        "eyebrow": "Hausverwaltung",
+        "h2": "Die Berichte, die Hausverwaltungen und Hausmeister am häufigsten erstellen"
+      },
+      "related": [
+        "property-inspection-report",
+        "move-in-report",
+        "move-out-report",
+        "tenant-repair-request-photos",
+        "facility-inspection-report",
+        "fire-door-inspection-photos"
       ]
     },
     {
