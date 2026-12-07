@@ -1502,7 +1502,7 @@
         },
         {
           "q": "Kan et team dele den?",
-          "a": "Rapporter synkroniseres via én persons iCloud på vedkommendes egne enheder. Der er ingen teamkonto."
+          "a": "Rapporter synkroniseres via én persons iCloud på vedkommendes egne enheder. Der er ingen teamkonto. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         }
       ],
       "related": [
@@ -1968,7 +1968,7 @@
         },
         {
           "q": "Kan mine folk lave rapporter på deres telefoner?",
-          "a": "Hver person kan lave rapporter gratis på sin egen iPhone og sende PDF’en til dig. Der er ingen teamkonto; Pro synkroniserer rapporter mellem din egen iPhone og iPad."
+          "a": "Hver person kan lave rapporter gratis på sin egen iPhone og sende PDF’en til dig. Der er ingen teamkonto; Pro synkroniserer rapporter mellem din egen iPhone og iPad. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         }
       ],
       "related": [
@@ -2365,7 +2365,7 @@
         },
         {
           "q": "Kan hele driftsteamet bruge den?",
-          "a": "Hver person kan bruge den gratis på sin egen iPhone og sende rapporter til dem, der skal have dem. Pro synkroniserer én persons rapporter mellem vedkommendes egen iPhone og iPad; der er ingen teamkonto."
+          "a": "Hver person kan bruge den gratis på sin egen iPhone og sende rapporter til dem, der skal have dem. Pro synkroniserer én persons rapporter mellem vedkommendes egen iPhone og iPad; der er ingen teamkonto. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         }
       ],
       "related": [
@@ -2732,7 +2732,7 @@
         },
         {
           "q": "Kan mine folk lave rapporter på deres egne telefoner?",
-          "a": "Ja. Det er gratis at lave og sende rapporter på enhver iPhone. Med Pro, {pro} én gang, kommer dit firmanavn og logo på hver side."
+          "a": "Ja. Det er gratis at lave og sende rapporter på enhver iPhone. Med Pro, {pro} én gang, kommer dit firmanavn og logo på hver side. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         }
       ],
       "related": [
@@ -3516,7 +3516,7 @@
         },
         {
           "q": "Kan et team bruge Provaro?",
-          "a": "Hver person kan bruge Provaro på sin egen iPhone eller iPad og sende sine egne rapporter. Der er ingen fælles projekter: med Pro holder iCloud-synkronisering kun én persons egne enheder ajour."
+          "a": "Hver person kan bruge Provaro på sin egen iPhone eller iPad og sende sine egne rapporter. Der er ingen fælles projekter: med Pro holder iCloud-synkronisering kun én persons egne enheder ajour. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         },
         {
           "q": "Hvad koster Provaro?",
@@ -3762,7 +3762,7 @@
         },
         {
           "q": "Kan et team bruge Provaro?",
-          "a": "Hver person kan bruge Provaro på sin egen iPhone eller iPad og sende sine egne rapporter. Der er ingen fælles projekter: med Pro holder iCloud-synkronisering kun én persons egne enheder ajour."
+          "a": "Hver person kan bruge Provaro på sin egen iPhone eller iPad og sende sine egne rapporter. Der er ingen fælles projekter: med Pro holder iCloud-synkronisering kun én persons egne enheder ajour. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         },
         {
           "q": "Hvad koster Provaro?",
@@ -3828,7 +3828,7 @@
         },
         {
           "q": "Kan alle i firmaet bruge det?",
-          "a": "Hver elektriker installerer Provaro på sin egen iPhone og laver rapporterne der; gratis udløber ikke. Der er ingen fælles teamprojekter: med Pro synkroniseres rapporterne kun mellem dine egne enheder via din iCloud."
+          "a": "Hver elektriker installerer Provaro på sin egen iPhone og laver rapporterne der; gratis udløber ikke. Der er ingen fælles teamprojekter: med Pro synkroniseres rapporterne kun mellem dine egne enheder via din iCloud. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         },
         {
           "q": "Hvad koster Pro, og hvad får jeg?",
@@ -4120,7 +4120,7 @@
         },
         {
           "q": "Kan hele sjakket bruge det?",
-          "a": "Hver person installerer Provaro på sin egen iPhone; det er gratis at lave og sende rapporter. Der er ingen fælles teamprojekter eller konti: med Pro synkroniseres rapporterne kun mellem dine egne enheder via din iCloud."
+          "a": "Hver person installerer Provaro på sin egen iPhone; det er gratis at lave og sende rapporter. Der er ingen fælles teamprojekter eller konti: med Pro synkroniseres rapporterne kun mellem dine egne enheder via din iCloud. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         },
         {
           "q": "Virker det på byggepladsen uden dækning?",
@@ -4189,7 +4189,7 @@
       "faq": [
         {
           "q": "Kan alle rengøringsassistenter i firmaet bruge det?",
-          "a": "Ja, hver på sin egen iPhone; det er gratis at lave og sende rapporter, og det udløber ikke. Der er ingen fælles teamprojekter eller centrale konti: hver person sender de rapporter, de selv laver."
+          "a": "Ja, hver på sin egen iPhone; det er gratis at lave og sende rapporter, og det udløber ikke. Der er ingen fælles teamprojekter eller centrale konti: hver person sender de rapporter, de selv laver. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         },
         {
           "q": "Er der et månedligt gebyr eller en pris pr. rapport?",
@@ -4339,7 +4339,7 @@
         },
         {
           "q": "Kan alle mine folk bruge den?",
-          "a": "Hver mand kan lave rapporter gratis på sin egen iPhone og sende PDF’en til dig eller kunden. Der er ingen fælles projekter; Pro synkroniserer én persons rapporter mellem vedkommendes egen iPhone og iPad."
+          "a": "Hver mand kan lave rapporter gratis på sin egen iPhone og sende PDF’en til dig eller kunden. Der er ingen fælles projekter; Pro synkroniserer én persons rapporter mellem vedkommendes egen iPhone og iPad. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         },
         {
           "q": "Hvad sker der med mine rapporter, hvis jeg holder op med at bruge den?",
@@ -4408,7 +4408,7 @@
         },
         {
           "q": "Passer den til et lille firma?",
-          "a": "Ja, til en selvstændig håndværker eller et lille firma, hvor hver mand sender sine egne rapporter. Der er ingen fælles projekter; Pro synkroniserer én persons rapporter mellem vedkommendes egen iPhone og iPad."
+          "a": "Ja, til en selvstændig håndværker eller et lille firma, hvor hver mand sender sine egne rapporter. Der er ingen fælles projekter; Pro synkroniserer én persons rapporter mellem vedkommendes egen iPhone og iPad. Pro købes én gang pr. Apple-konto og deles ikke via Familiedeling, så hver person, der skal have firmaets logo på sine rapporter, køber Pro på sin egen Apple-konto."
         }
       ],
       "related": [
