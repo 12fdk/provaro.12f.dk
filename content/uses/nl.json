@@ -1095,6 +1095,95 @@
           "Schade of obstakels van andere partijen op de bouw, voordat je iets aanraakt."
         ]
       },
+      "template": {
+        "file": "bouwdagboek-sjabloon",
+        "h2": "Gratis sjabloon bouwdagboek (PDF)",
+        "intro": "Een leeg dagblad voor het bouwdagboek: datum, weer en werktijden, wie er op de bouw was, uitgevoerd werk, leveringen en materieel, vertragingen en voorvallen, de planning voor morgen en handtekeningen. Print er één per dag en vul het met de hand in. Gratis, zonder aanmelden.",
+        "link": "Download het sjabloon bouwdagboek (PDF)",
+        "fine": "Een checklist, geen verplicht formulier en geen juridisch advies. Wat een bouwdagboek moet bevatten, hangt af van je contract en de regels die voor de bouw gelden.",
+        "form": {
+          "title": "Bouwdagboek",
+          "subtitle": "Dagrapport, één blad per dag",
+          "fields": [
+            "Project",
+            "Adres",
+            "Datum",
+            "Rapport nr.",
+            "Weer",
+            "Temperatuur (min. / max.)",
+            "Werktijden",
+            "Opdrachtgever",
+            "Ingevuld door"
+          ],
+          "columns": [
+            {
+              "h": "Onderwerp",
+              "w": 52
+            },
+            {
+              "h": "Details",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Personeel op de bouw",
+              "items": [
+                "Uitvoerder / voorman",
+                "Eigen mensen (aantal)",
+                "Onderaannemers (bedrijf, aantal)",
+                "Bezoek en inspecties"
+              ]
+            },
+            {
+              "name": "Uitgevoerd werk vandaag",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "Leveringen en materieel",
+              "items": [
+                "Geleverde materialen (leverancier, pakbon)",
+                "Materieel en machines op de bouw",
+                "Materiaal retour of afgevoerd"
+              ]
+            },
+            {
+              "name": "Vertragingen en voorvallen",
+              "items": [
+                "Wachten op andere partijen of tekeningen",
+                "Onwerkbaar weer (uren)",
+                "Ongevallen en bijna-ongevallen",
+                "Wijzigingen en opdrachten van de klant",
+                "Gevonden gebreken"
+              ]
+            },
+            {
+              "name": "Planning voor morgen",
+              "items": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "notes": "Overige opmerkingen",
+          "signatures": [
+            "Uitvoerder",
+            "Opdrachtgever / toezicht"
+          ],
+          "sign": "Datum en handtekening",
+          "footer": "Gratis sjabloon van provaro.12f.dk. Met de app Provaro maak je de dagelijkse fotovastlegging als PDF op iPhone en iPad."
+        }
+      },
       "faq": [
         {
           "q": "Vervangt Provaro een formeel bouwdagboek?",
@@ -1316,8 +1405,8 @@
       "slug": "roof-inspection-report",
       "ct": "u-roof",
       "shot": "markup",
-      "title": "Dakinspectie rapport met gemarkeerde foto’s — Provaro",
-      "description": "Laat zien wat je op het dak zag: verschoven pannen, slechte loodslabben, verstopte goten, omcirkeld in een PDF met je logo. Gemaakt op de ladder.",
+      "title": "Dakinspectie rapport: gratis sjabloon (PDF) en app met foto’s — Provaro",
+      "description": "Gratis sjabloon voor het dakinspectie rapport om te printen – of laat zien wat je op het dak zag: verschoven pannen, loodslabben, goten, omcirkeld in een PDF met je logo.",
       "card": "Laat de huiseigenaar zien wat er op het dak zit waar hij niet op kan.",
       "eyebrow": "Dakinspecties",
       "h1": [
@@ -1357,6 +1446,112 @@
           "Tekenen van binnendringend water, vanaf de zolder als je erbij kunt.",
           "Na het herstel: dezelfde plekken, in orde gemaakt."
         ]
+      },
+      "template": {
+        "file": "dakinspectie-rapport-sjabloon",
+        "h2": "Gratis sjabloon dakinspectie rapport (PDF)",
+        "intro": "Een leeg dakinspectie rapport: dakbedekking, nok en gevelranden, loodslabben en dakramen, goten, een plat dak als dat er is, en de zolder van binnen, elk met vakjes voor goed, herstellen en dringend en een fotonummer. Print het en neem het mee de ladder op. Gratis, zonder aanmelden.",
+        "link": "Download het sjabloon dakinspectie rapport (PDF)",
+        "fine": "Een checklist om vast te leggen wat je zag, geen bouwkundige keuring volgens een norm en geen garantie. Werken op hoogte heeft eigen veiligheidsregels.",
+        "form": {
+          "title": "Dakinspectie rapport",
+          "subtitle": "Staat van het dak, met fotonummers",
+          "fields": [
+            "Adres object",
+            "Klant",
+            "Daktype / dakbedekking",
+            "Leeftijd dak (ca.)",
+            "Geïnspecteerd door",
+            "Datum en weer"
+          ],
+          "columns": [
+            {
+              "h": "Onderdeel",
+              "w": 60
+            },
+            {
+              "h": "Goed",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Herst.",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Dringend",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Opmerking",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Dakbedekking",
+              "items": [
+                "Pannen / leien: gebarsten, verschoven, ontbrekend",
+                "Nok en hoekkepers",
+                "Gevelranden",
+                "Mos en vuil"
+              ]
+            },
+            {
+              "name": "Aansluitingen en doorvoeren",
+              "items": [
+                "Schoorsteen en loodslabben",
+                "Muuraansluitingen en kilgoten",
+                "Dakramen en lichtkoepels",
+                "Ontluchtingen en doorvoeren"
+              ]
+            },
+            {
+              "name": "Afwatering",
+              "items": [
+                "Goten: schoon, afschot, naden",
+                "Hemelwaterafvoeren en uitlopen",
+                "Boeidelen en overstek"
+              ]
+            },
+            {
+              "name": "Plat dak (indien aanwezig)",
+              "items": [
+                "Dakbedekking: blazen, scheuren, plassen",
+                "Opstanden en daktrimmen"
+              ]
+            },
+            {
+              "name": "Zolder (van binnen)",
+              "items": [
+                "Sporen van lekkage, vocht of vlekken",
+                "Onderdakfolie",
+                "Ventilatie en isolatie",
+                "Hout: rot, doorbuiging"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Staat",
+            "options": [
+              "Goed",
+              "Herstel nodig",
+              "Dringend herstel nodig"
+            ]
+          },
+          "notes": "Aanbevolen werk",
+          "signatures": [
+            "Geïnspecteerd door"
+          ],
+          "sign": "Datum en handtekening",
+          "footer": "Gratis sjabloon van provaro.12f.dk. Met de app Provaro maak je de fotovastlegging van het dak als PDF op iPhone en iPad."
+        }
       },
       "faq": [
         {
@@ -1491,6 +1686,103 @@
           "Bij een eindschoonmaak: elke kamer zoals je hem achterlaat, voor de makelaar."
         ]
       },
+      "template": {
+        "file": "schoonmaakchecklist-sjabloon",
+        "h2": "Gratis sjabloon schoonmaakchecklist (PDF)",
+        "intro": "Een lege schoonmaakchecklist: keuken, badkamer en alle ruimtes, met een vakje voor gedaan en een voor gecontroleerd, ruimte voor opmerkingen en fotonummers, het resultaat en beide handtekeningen. Print hem en vink af terwijl je werkt. Gratis, zonder aanmelden.",
+        "link": "Download de schoonmaakchecklist (PDF)",
+        "fine": "Een checklist, geen contract. Wat de schoonmaak omvat, is wat je met de klant hebt afgesproken.",
+        "form": {
+          "title": "Schoonmaakchecklist",
+          "subtitle": "Vink elke taak af als die gedaan en gecontroleerd is",
+          "fields": [
+            "Klant / locatie",
+            "Adres",
+            "Datum",
+            "Schoonmaker(s)",
+            "Tijd van / tot",
+            "Soort schoonmaak"
+          ],
+          "columns": [
+            {
+              "h": "Taak",
+              "w": 0
+            },
+            {
+              "h": "Gedaan",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Gecontr.",
+              "w": 17,
+              "box": true
+            },
+            {
+              "h": "Opmerking",
+              "w": 50
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Keuken",
+              "items": [
+                "Aanrecht en achterwand",
+                "Kookplaat, oven en afzuigkap",
+                "Koelkast en vriezer, binnenkant",
+                "Kastjes, binnen en buiten",
+                "Spoelbak en kraan"
+              ]
+            },
+            {
+              "name": "Badkamer en toilet",
+              "items": [
+                "Toilet, binnen en buiten",
+                "Douche, bad en tegels ontkalkt",
+                "Wastafel, kraan en spiegel",
+                "Ventilator en afvoer"
+              ]
+            },
+            {
+              "name": "Alle ruimtes",
+              "items": [
+                "Afgestoft: oppervlakken, plinten, kozijnen",
+                "Ramen, vensterbanken en kozijnen",
+                "Schakelaars, stopcontacten en deurklinken",
+                "Radiatoren",
+                "Vloeren gezogen en gedweild"
+              ]
+            },
+            {
+              "name": "Afronding",
+              "items": [
+                "Prullenbakken geleegd",
+                "Afval afgevoerd",
+                "Sleutels teruggegeven"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultaat",
+            "options": [
+              "Goedgekeurd",
+              "Goedgekeurd met opmerkingen",
+              "Opnieuw schoonmaken"
+            ]
+          },
+          "notes": "Opmerkingen en wat opnieuw moet",
+          "signatures": [
+            "Schoonmaker",
+            "Klant"
+          ],
+          "sign": "Datum en handtekening",
+          "footer": "Gratis sjabloon van provaro.12f.dk. Met de app Provaro maak je het voor en na fotorapport als PDF op iPhone en iPad."
+        }
+      },
       "faq": [
         {
           "q": "Voor welke schoonmaakklussen is dit?",
@@ -1623,6 +1915,107 @@
           "Labels en de plek van de afschakelpunten.",
           "De stand van de opbrengstmeter op de dag van ingebruikname."
         ]
+      },
+      "template": {
+        "file": "opleverrapport-zonnepanelen-sjabloon",
+        "h2": "Gratis sjabloon opleverrapport zonnepanelen (PDF)",
+        "intro": "Een leeg opleverrapport voor een installatie met zonnepanelen: gegevens van panelen, omvormer en batterij, de meetwaarden per string, de controle van de installatie, de overgedragen documenten en beide handtekeningen. Print het en vul het in bij de ingebruikname. Gratis, zonder aanmelden.",
+        "link": "Download het opleverrapport zonnepanelen (PDF)",
+        "fine": "Een checklist, geen certificaat en geen keuringsrapport volgens een norm. Welke metingen nodig zijn en wie mag tekenen, hangt af van de regels waar de installatie staat.",
+        "form": {
+          "title": "Opleverrapport zonnepanelen",
+          "subtitle": "Installatiegegevens, metingen en overgedragen documenten",
+          "fields": [
+            "Klant",
+            "Adres installatie",
+            "Installateur / bedrijf",
+            "Vermogen (Wp)",
+            "Datum ingebruikname",
+            "Meternr. / netbeheerder"
+          ],
+          "columns": [
+            {
+              "h": "Controle",
+              "w": 70
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "N.v.t.",
+              "w": 14,
+              "box": true
+            },
+            {
+              "h": "Waarde / opmerking",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Installatiegegevens",
+              "items": [
+                "Panelen: merk, type, aantal",
+                "Omvormer: merk, type, serienr.",
+                "Batterij: merk, capaciteit, serienr.",
+                "Strings: aantal, panelen per string",
+                "Montagesysteem en dakhaken"
+              ]
+            },
+            {
+              "name": "Metingen en tests",
+              "items": [
+                "Openklemspanning per string (V)",
+                "Kortsluitstroom per string (A)",
+                "Isolatieweerstand (MΩ)",
+                "Polariteit gecontroleerd",
+                "Aarding en potentiaalvereffening",
+                "Overspanningsbeveiliging geplaatst",
+                "Omvormer start en levert terug"
+              ]
+            },
+            {
+              "name": "Installatie",
+              "items": [
+                "Dakbedekking intact rond de dakhaken",
+                "Kabels bevestigd, beschermd tegen uv en scherpe randen",
+                "DC-schakelaar en afschakeling bereikbaar",
+                "Labels op groepenkast, schakelaar en meter"
+              ]
+            },
+            {
+              "name": "Overgedragen aan de klant",
+              "items": [
+                "Datasheets en certificaten",
+                "Meetrapport / opleverdocument",
+                "Stringplan en schema",
+                "Monitoring-app ingesteld",
+                "Klant uitgelegd hoe uit te schakelen"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultaat",
+            "options": [
+              "Opgeleverd zonder gebreken",
+              "Opgeleverd, open punten hieronder",
+              "Niet opgeleverd"
+            ]
+          },
+          "notes": "Open punten",
+          "signatures": [
+            "Klant",
+            "Installateur"
+          ],
+          "sign": "Datum en handtekening",
+          "footer": "Gratis sjabloon van provaro.12f.dk. Met de app Provaro maak je de fotovastlegging van de installatie als PDF op iPhone en iPad."
+        }
       },
       "faq": [
         {
@@ -2588,6 +2981,62 @@
           "De weggefreesde stobbe en het gedichte gat.",
           "De plek aan het eind: gazon, oprit en borders vrij van snippers en takken."
         ]
+      },
+      "template": {
+        "file": "boominventarisatie-sjabloon",
+        "h2": "Gratis sjabloon boominventarisatie (PDF)",
+        "intro": "Een leeg formulier voor de boominventarisatie, één regel per boom: soort, hoogte, stamdiameter, conditie en gebreken, de aanbevolen maatregel met prioriteit en een fotonummer. Print het en vul het in terwijl je het terrein afloopt. Gratis, zonder aanmelden.",
+        "link": "Download het sjabloon boominventarisatie (PDF)",
+        "fine": "Een checklist om vast te leggen wat je zag, geen boomveiligheidscontrole volgens een norm. Controleer kapvergunning en beschermde status voor elk werk.",
+        "form": {
+          "title": "Boominventarisatie",
+          "subtitle": "Eén regel per boom. Prioriteit: 1 = nu, 2 = binnen 6 maanden, 3 = bij de volgende controle",
+          "fields": [
+            "Locatie / adres",
+            "Opdrachtgever",
+            "Geïnventariseerd door",
+            "Datum",
+            "Reden van de inventarisatie",
+            "Beschermd / kapvergunning"
+          ],
+          "columns": [
+            {
+              "h": "Nr.",
+              "w": 11
+            },
+            {
+              "h": "Soort",
+              "w": 30
+            },
+            {
+              "h": "Hoogte (m)",
+              "w": 18
+            },
+            {
+              "h": "Diameter (cm)",
+              "w": 22
+            },
+            {
+              "h": "Conditie en gebreken",
+              "w": 0
+            },
+            {
+              "h": "Maatregel / prioriteit",
+              "w": 34
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "rows": 22,
+          "notes": "Notities over de locatie (toegang, gevaren, dieren)",
+          "signatures": [
+            "Geïnventariseerd door"
+          ],
+          "sign": "Datum en handtekening",
+          "footer": "Gratis sjabloon van provaro.12f.dk. Met de app Provaro maak je de fotovastlegging van elke boom als PDF op iPhone en iPad."
+        }
       },
       "faq": [
         {

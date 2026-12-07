@@ -1095,6 +1095,95 @@
           "Szkody lub przeszkody zostawione przez inne ekipy, zanim ich dotkniesz."
         ]
       },
+      "template": {
+        "file": "wzor-dziennika-budowy",
+        "h2": "Dziennik budowy: darmowy wzór raportu dziennego (PDF)",
+        "intro": "Pusty arkusz dzienny do prowadzenia zapisów z budowy: data, pogoda i godziny pracy, kto był na budowie, wykonane prace, dostawy i sprzęt, przestoje i zdarzenia, plan na jutro oraz podpisy. Wydrukuj jeden na każdy dzień i wypełnij ręcznie. Za darmo, bez rejestracji.",
+        "link": "Pobierz wzór raportu dziennego (PDF)",
+        "fine": "Lista kontrolna, a nie urzędowy dziennik budowy ani porada prawna. Nie zastępuje dziennika budowy tam, gdzie przepisy go wymagają.",
+        "form": {
+          "title": "Raport dzienny z budowy",
+          "subtitle": "Zapis dzienny, jeden arkusz na dzień",
+          "fields": [
+            "Budowa",
+            "Adres",
+            "Data",
+            "Raport nr",
+            "Pogoda",
+            "Temperatura (min. / maks.)",
+            "Godziny pracy",
+            "Inwestor",
+            "Wypełnił(a)"
+          ],
+          "columns": [
+            {
+              "h": "Temat",
+              "w": 52
+            },
+            {
+              "h": "Szczegóły",
+              "w": 0
+            },
+            {
+              "h": "Nr zdjęcia",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Pracownicy na budowie",
+              "items": [
+                "Kierownik budowy / brygadzista",
+                "Własni pracownicy (liczba)",
+                "Podwykonawcy (firma, liczba)",
+                "Wizyty i kontrole"
+              ]
+            },
+            {
+              "name": "Prace wykonane dziś",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "Dostawy i sprzęt",
+              "items": [
+                "Dostarczone materiały (dostawca, WZ)",
+                "Sprzęt i maszyny na budowie",
+                "Materiały zwrócone lub wywiezione"
+              ]
+            },
+            {
+              "name": "Przestoje i zdarzenia",
+              "items": [
+                "Czekanie na inne branże lub informacje",
+                "Przestój z powodu pogody (godziny)",
+                "Wypadki i zdarzenia potencjalnie wypadkowe",
+                "Polecenia i zmiany od inwestora",
+                "Stwierdzone usterki"
+              ]
+            },
+            {
+              "name": "Plan na jutro",
+              "items": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "notes": "Inne uwagi",
+          "signatures": [
+            "Kierownik budowy",
+            "Inwestor / inspektor nadzoru"
+          ],
+          "sign": "Data i podpis",
+          "footer": "Darmowy wzór z provaro.12f.dk. W aplikacji Provaro zrobisz codzienną dokumentację zdjęciową jako PDF na iPhonie i iPadzie."
+        }
+      },
       "faq": [
         {
           "q": "Czy Provaro zastępuje dziennik budowy?",
@@ -1316,8 +1405,8 @@
       "slug": "roof-inspection-report",
       "ct": "u-roof",
       "shot": "markup",
-      "title": "Przegląd dachu — raport ze zdjęciami w PDF — Provaro",
-      "description": "Pokaż właścicielowi, co widziałeś na dachu: zsunięte dachówki, nieszczelne obróbki, zapchane rynny — zakreślone na zdjęciach w PDF z twoim logo.",
+      "title": "Protokół z przeglądu dachu: darmowy wzór (PDF) i raport ze zdjęciami — Provaro",
+      "description": "Darmowy wzór protokołu z przeglądu dachu do druku – albo pokaż, co widziałeś na dachu: dachówki, obróbki, rynny, zakreślone na zdjęciach w PDF z twoim logo.",
       "card": "Pokaż właścicielowi, co jest na dachu, na który sam nie wejdzie.",
       "eyebrow": "Przeglądy dachów",
       "h1": [
@@ -1357,6 +1446,112 @@
           "Ślady przecieków, od strony strychu, jeśli da się tam dostać.",
           "Po naprawie: te same miejsca, już naprawione."
         ]
+      },
+      "template": {
+        "file": "wzor-protokolu-przegladu-dachu",
+        "h2": "Darmowy wzór protokołu z przeglądu dachu (PDF)",
+        "intro": "Pusty protokół z przeglądu dachu: pokrycie, kalenica i krawędzie, obróbki i okna dachowe, rynny, dach płaski, jeśli jest, oraz poddasze od środka, każdy punkt z polami dobry, do naprawy i pilne oraz numerem zdjęcia. Wydrukuj go i zabierz na drabinę. Za darmo, bez rejestracji.",
+        "link": "Pobierz wzór protokołu z przeglądu dachu (PDF)",
+        "fine": "Lista do zapisania tego, co widzisz, a nie urzędowy protokół kontroli okresowej ani gwarancja. Praca na wysokości ma własne przepisy BHP.",
+        "form": {
+          "title": "Protokół z przeglądu dachu",
+          "subtitle": "Stan dachu, z numerami zdjęć",
+          "fields": [
+            "Adres obiektu",
+            "Klient",
+            "Rodzaj dachu / pokrycia",
+            "Wiek dachu (ok.)",
+            "Przegląd wykonał(a)",
+            "Data i pogoda"
+          ],
+          "columns": [
+            {
+              "h": "Element",
+              "w": 60
+            },
+            {
+              "h": "Dobry",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Naprawa",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Pilne",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Uwagi",
+              "w": 0
+            },
+            {
+              "h": "Nr zdjęcia",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Pokrycie dachu",
+              "items": [
+                "Dachówki / blacha: pęknięte, przesunięte, brakujące",
+                "Kalenica i narożia",
+                "Krawędzie szczytowe",
+                "Mech i zanieczyszczenia"
+              ]
+            },
+            {
+              "name": "Obróbki i przejścia",
+              "items": [
+                "Komin i obróbka komina",
+                "Obróbki przy ścianach i kosze",
+                "Okna dachowe i świetliki",
+                "Wywiewki i rury przechodzące przez dach"
+              ]
+            },
+            {
+              "name": "Odwodnienie",
+              "items": [
+                "Rynny: czyste, spadek, połączenia",
+                "Rury spustowe i wpusty",
+                "Deski czołowe i podbitka"
+              ]
+            },
+            {
+              "name": "Dach płaski (jeśli jest)",
+              "items": [
+                "Pokrycie: pęcherze, pęknięcia, zastoiny wody",
+                "Attyki i obróbki krawędzi"
+              ]
+            },
+            {
+              "name": "Poddasze (od środka)",
+              "items": [
+                "Ślady przecieków, wilgoci lub zacieków",
+                "Membrana dachowa",
+                "Wentylacja i izolacja",
+                "Drewno: zgnilizna, ugięcia"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Stan",
+            "options": [
+              "Dobry",
+              "Wymaga naprawy",
+              "Wymaga pilnej naprawy"
+            ]
+          },
+          "notes": "Zalecane prace",
+          "signatures": [
+            "Przegląd wykonał(a)"
+          ],
+          "sign": "Data i podpis",
+          "footer": "Darmowy wzór z provaro.12f.dk. W aplikacji Provaro zrobisz dokumentację zdjęciową dachu jako PDF na iPhonie i iPadzie."
+        }
       },
       "faq": [
         {
@@ -1491,6 +1686,103 @@
           "Po najmie: każdy pokój w stanie, w jakim go zostawiasz, dla agencji."
         ]
       },
+      "template": {
+        "file": "wzor-checklisty-sprzatania",
+        "h2": "Darmowy wzór checklisty sprzątania (PDF)",
+        "intro": "Pusta checklista sprzątania: kuchnia, łazienka i wszystkie pomieszczenia, z polem zrobione i polem sprawdzone, miejscem na uwagi i numery zdjęć, wynikiem i oboma podpisami. Wydrukuj ją i odhaczaj w trakcie pracy. Za darmo, bez rejestracji.",
+        "link": "Pobierz checklistę sprzątania (PDF)",
+        "fine": "Lista kontrolna, a nie umowa. Zakres sprzątania to to, co ustaliłeś z klientem.",
+        "form": {
+          "title": "Checklista sprzątania",
+          "subtitle": "Odhacz każde zadanie, gdy jest zrobione i sprawdzone",
+          "fields": [
+            "Klient / obiekt",
+            "Adres",
+            "Data",
+            "Sprzątał(a)",
+            "Godzina od / do",
+            "Rodzaj sprzątania"
+          ],
+          "columns": [
+            {
+              "h": "Zadanie",
+              "w": 0
+            },
+            {
+              "h": "Zrobione",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Sprawdz.",
+              "w": 17,
+              "box": true
+            },
+            {
+              "h": "Uwagi",
+              "w": 50
+            },
+            {
+              "h": "Nr zdjęcia",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Kuchnia",
+              "items": [
+                "Blaty i ściana nad blatem",
+                "Płyta, piekarnik i okap",
+                "Lodówka i zamrażarka w środku",
+                "Szafki w środku i na zewnątrz",
+                "Zlew i bateria"
+              ]
+            },
+            {
+              "name": "Łazienka i WC",
+              "items": [
+                "Toaleta w środku i na zewnątrz",
+                "Prysznic, wanna i płytki odkamienione",
+                "Umywalka, bateria i lustro",
+                "Wentylator i odpływ"
+              ]
+            },
+            {
+              "name": "Wszystkie pomieszczenia",
+              "items": [
+                "Kurze: powierzchnie, listwy, framugi",
+                "Okna, parapety i ramy",
+                "Włączniki, gniazdka i klamki",
+                "Grzejniki",
+                "Podłogi odkurzone i umyte"
+              ]
+            },
+            {
+              "name": "Zakończenie",
+              "items": [
+                "Kosze opróżnione",
+                "Śmieci wyniesione",
+                "Klucze oddane"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Wynik",
+            "options": [
+              "Odebrane",
+              "Odebrane z uwagami",
+              "Do poprawy"
+            ]
+          },
+          "notes": "Uwagi i miejsca do poprawy",
+          "signatures": [
+            "Sprzątał(a)",
+            "Klient"
+          ],
+          "sign": "Data i podpis",
+          "footer": "Darmowy wzór z provaro.12f.dk. W aplikacji Provaro zrobisz raport ze zdjęciami przed i po jako PDF na iPhonie i iPadzie."
+        }
+      },
       "faq": [
         {
           "q": "Do jakich zleceń sprzątania to się nadaje?",
@@ -1623,6 +1915,107 @@
           "Oznaczenia i lokalizacja punktów odłączenia.",
           "Stan licznika produkcji w dniu uruchomienia."
         ]
+      },
+      "template": {
+        "file": "wzor-protokolu-odbioru-fotowoltaiki",
+        "h2": "Darmowy wzór protokołu odbioru instalacji fotowoltaicznej (PDF)",
+        "intro": "Pusty protokół odbioru instalacji fotowoltaicznej: dane modułów, falownika i magazynu energii, pomiary dla każdego stringu, sprawdzenie montażu, przekazane dokumenty i oba podpisy. Wydrukuj go i wypełnij przy uruchomieniu. Za darmo, bez rejestracji.",
+        "link": "Pobierz wzór protokołu odbioru fotowoltaiki (PDF)",
+        "fine": "Lista kontrolna, a nie certyfikat ani protokół pomiarów według normy. Wymagane pomiary i to, kto może je podpisać, zależą od przepisów w miejscu instalacji.",
+        "form": {
+          "title": "Protokół odbioru instalacji fotowoltaicznej",
+          "subtitle": "Dane instalacji, pomiary i przekazane dokumenty",
+          "fields": [
+            "Klient",
+            "Adres instalacji",
+            "Instalator / firma",
+            "Moc instalacji (kWp)",
+            "Data uruchomienia",
+            "Nr licznika / operator sieci"
+          ],
+          "columns": [
+            {
+              "h": "Punkt kontroli",
+              "w": 70
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Nd.",
+              "w": 14,
+              "box": true
+            },
+            {
+              "h": "Wartość / uwagi",
+              "w": 0
+            },
+            {
+              "h": "Nr zdjęcia",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Dane instalacji",
+              "items": [
+                "Moduły: producent, typ, liczba",
+                "Falownik: producent, typ, nr seryjny",
+                "Magazyn energii: producent, pojemność, nr seryjny",
+                "Stringi: liczba, moduły w stringu",
+                "Konstrukcja i mocowania dachowe"
+              ]
+            },
+            {
+              "name": "Pomiary i próby",
+              "items": [
+                "Napięcie obwodu otwartego dla stringu (V)",
+                "Prąd zwarcia dla stringu (A)",
+                "Rezystancja izolacji (MΩ)",
+                "Biegunowość sprawdzona",
+                "Uziemienie i połączenia wyrównawcze",
+                "Ochrona przeciwprzepięciowa zamontowana",
+                "Falownik startuje i oddaje energię do sieci"
+              ]
+            },
+            {
+              "name": "Montaż",
+              "items": [
+                "Pokrycie dachu nienaruszone przy mocowaniach",
+                "Kable zamocowane, chronione przed UV i krawędziami",
+                "Rozłącznik DC i wyłączenie dostępne",
+                "Oznaczenia na rozdzielnicy, rozłączniku i liczniku"
+              ]
+            },
+            {
+              "name": "Przekazane klientowi",
+              "items": [
+                "Karty katalogowe i certyfikaty",
+                "Protokół pomiarów / uruchomienia",
+                "Plan stringów i schemat",
+                "Aplikacja do monitoringu skonfigurowana",
+                "Pokazano klientowi, jak wyłączyć instalację"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Wynik",
+            "options": [
+              "Odebrano bez usterek",
+              "Odebrano, otwarte punkty poniżej",
+              "Nie odebrano"
+            ]
+          },
+          "notes": "Otwarte punkty",
+          "signatures": [
+            "Klient",
+            "Instalator"
+          ],
+          "sign": "Data i podpis",
+          "footer": "Darmowy wzór z provaro.12f.dk. W aplikacji Provaro zrobisz dokumentację zdjęciową instalacji jako PDF na iPhonie i iPadzie."
+        }
       },
       "faq": [
         {
@@ -2588,6 +2981,62 @@
           "Wyfrezowany pień i zasypany dół.",
           "Teren na koniec: trawnik, podjazd i rabaty oczyszczone ze zrębków i gałęzi."
         ]
+      },
+      "template": {
+        "file": "wzor-inwentaryzacji-drzew",
+        "h2": "Darmowy wzór inwentaryzacji drzew (PDF)",
+        "intro": "Pusty arkusz inwentaryzacji drzew, jeden wiersz na drzewo: gatunek, wysokość, obwód lub średnica pnia, stan i wady, zalecany zabieg z priorytetem i numer zdjęcia. Wydrukuj go i wypełniaj, obchodząc teren. Za darmo, bez rejestracji.",
+        "link": "Pobierz wzór inwentaryzacji drzew (PDF)",
+        "fine": "Lista do zapisania tego, co widzisz, a nie ekspertyza dendrologiczna według normy. Przed każdym zabiegiem sprawdź ochronę drzew i wymagane zezwolenia.",
+        "form": {
+          "title": "Inwentaryzacja drzew",
+          "subtitle": "Jeden wiersz na drzewo. Priorytet: 1 = teraz, 2 = w ciągu 6 miesięcy, 3 = przy następnym przeglądzie",
+          "fields": [
+            "Teren / adres",
+            "Zleceniodawca",
+            "Inwentaryzację wykonał(a)",
+            "Data",
+            "Cel inwentaryzacji",
+            "Ochrona / zezwolenia"
+          ],
+          "columns": [
+            {
+              "h": "Nr",
+              "w": 11
+            },
+            {
+              "h": "Gatunek",
+              "w": 30
+            },
+            {
+              "h": "Wys. (m)",
+              "w": 18
+            },
+            {
+              "h": "Średnica (cm)",
+              "w": 22
+            },
+            {
+              "h": "Stan i wady",
+              "w": 0
+            },
+            {
+              "h": "Zabieg / priorytet",
+              "w": 34
+            },
+            {
+              "h": "Nr zdjęcia",
+              "w": 16
+            }
+          ],
+          "rows": 22,
+          "notes": "Uwagi o terenie (dojazd, zagrożenia, zwierzęta)",
+          "signatures": [
+            "Inwentaryzację wykonał(a)"
+          ],
+          "sign": "Data i podpis",
+          "footer": "Darmowy wzór z provaro.12f.dk. W aplikacji Provaro zrobisz dokumentację zdjęciową każdego drzewa jako PDF na iPhonie i iPadzie."
+        }
       },
       "faq": [
         {

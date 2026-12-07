@@ -1095,6 +1095,95 @@
           "Daños u obstáculos que dejaron otros gremios, antes de tocarlos."
         ]
       },
+      "template": {
+        "file": "plantilla-diario-de-obra",
+        "h2": "Plantilla gratis de diario de obra (PDF)",
+        "intro": "Una hoja diaria en blanco para el diario de obra: fecha, tiempo y horario, quién estuvo en la obra, los trabajos hechos, entregas y maquinaria, retrasos e incidencias, lo previsto para mañana y las firmas. Imprime una por día y rellénala a mano. Gratis, sin registro.",
+        "link": "Descargar la plantilla de diario de obra (PDF)",
+        "fine": "Una lista de comprobación, no un libro de órdenes oficial ni asesoramiento legal. Lo que debe recoger el diario de obra depende de tu contrato y de las normas del lugar.",
+        "form": {
+          "title": "Diario de obra",
+          "subtitle": "Parte diario, una hoja por día",
+          "fields": [
+            "Obra",
+            "Dirección",
+            "Fecha",
+            "Parte n.º",
+            "Tiempo",
+            "Temperatura (mín. / máx.)",
+            "Horario de trabajo",
+            "Promotor / cliente",
+            "Rellenado por"
+          ],
+          "columns": [
+            {
+              "h": "Asunto",
+              "w": 52
+            },
+            {
+              "h": "Detalle",
+              "w": 0
+            },
+            {
+              "h": "N.º de foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Personal en obra",
+              "items": [
+                "Jefe de obra / encargado",
+                "Personal propio (número)",
+                "Subcontratas (empresa, número)",
+                "Visitas e inspecciones"
+              ]
+            },
+            {
+              "name": "Trabajos realizados hoy",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "Entregas y maquinaria",
+              "items": [
+                "Materiales recibidos (proveedor, albarán)",
+                "Maquinaria y equipos en obra",
+                "Material devuelto o retirado"
+              ]
+            },
+            {
+              "name": "Retrasos e incidencias",
+              "items": [
+                "Esperando a otros gremios o información",
+                "Parada por mal tiempo (horas)",
+                "Accidentes y casi accidentes",
+                "Instrucciones y cambios del cliente",
+                "Defectos encontrados"
+              ]
+            },
+            {
+              "name": "Previsto para mañana",
+              "items": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "notes": "Otras observaciones",
+          "signatures": [
+            "Jefe de obra",
+            "Cliente / dirección facultativa"
+          ],
+          "sign": "Fecha y firma",
+          "footer": "Plantilla gratuita de provaro.12f.dk. Con la app Provaro haces el registro fotográfico diario, en PDF, en iPhone y iPad."
+        }
+      },
       "faq": [
         {
           "q": "¿Provaro sustituye al libro de órdenes o a un diario de obra oficial?",
@@ -1358,6 +1447,112 @@
           "Después de la reparación: los mismos puntos, ya arreglados."
         ]
       },
+      "template": {
+        "file": "plantilla-revision-de-tejado",
+        "h2": "Plantilla gratis de informe de revisión de tejado (PDF)",
+        "intro": "Un informe de revisión de tejado en blanco: cubierta, cumbrera y aleros, remates y ventanas de tejado, canalones, la cubierta plana si la hay y el bajo cubierta desde dentro, cada uno con casillas de bien, reparar y urgente y un número de foto. Imprímelo y súbelo por la escalera. Gratis, sin registro.",
+        "link": "Descargar la plantilla de revisión de tejado (PDF)",
+        "fine": "Una lista para anotar lo que viste, no una inspección técnica según norma ni una garantía. El trabajo en altura tiene sus propias normas de seguridad.",
+        "form": {
+          "title": "Informe de revisión de tejado",
+          "subtitle": "Estado del tejado, con números de foto",
+          "fields": [
+            "Dirección del inmueble",
+            "Cliente",
+            "Tipo de cubierta",
+            "Antigüedad aprox. del tejado",
+            "Revisado por",
+            "Fecha y tiempo"
+          ],
+          "columns": [
+            {
+              "h": "Elemento",
+              "w": 60
+            },
+            {
+              "h": "Bien",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Reparar",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Urgente",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Observación",
+              "w": 0
+            },
+            {
+              "h": "N.º de foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Cubierta",
+              "items": [
+                "Tejas / pizarra: rotas, movidas, faltan",
+                "Cumbrera y limatesas",
+                "Aleros y bordes laterales",
+                "Musgo y suciedad"
+              ]
+            },
+            {
+              "name": "Remates y pasos",
+              "items": [
+                "Chimenea y su remate",
+                "Encuentros con muros y limahoyas",
+                "Ventanas de tejado y claraboyas",
+                "Ventilaciones y tubos que atraviesan"
+              ]
+            },
+            {
+              "name": "Evacuación de agua",
+              "items": [
+                "Canalones: limpios, pendiente, juntas",
+                "Bajantes y desagües",
+                "Aleros y tablas de alero"
+              ]
+            },
+            {
+              "name": "Cubierta plana (si la hay)",
+              "items": [
+                "Impermeabilización: ampollas, grietas, charcos",
+                "Petos y remates perimetrales"
+              ]
+            },
+            {
+              "name": "Bajo cubierta (desde dentro)",
+              "items": [
+                "Señales de goteras, humedad o manchas",
+                "Lámina bajo teja",
+                "Ventilación y aislamiento",
+                "Madera: pudrición, flechas"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Estado",
+            "options": [
+              "Bien",
+              "Necesita reparación",
+              "Reparación urgente"
+            ]
+          },
+          "notes": "Trabajos recomendados",
+          "signatures": [
+            "Revisado por"
+          ],
+          "sign": "Fecha y firma",
+          "footer": "Plantilla gratuita de provaro.12f.dk. Con la app Provaro haces el registro fotográfico del tejado, en PDF, en iPhone y iPad."
+        }
+      },
       "faq": [
         {
           "q": "¿Puedo usar fotos de dron?",
@@ -1491,6 +1686,103 @@
           "En fin de alquiler: cada estancia tal como la dejas, para la inmobiliaria."
         ]
       },
+      "template": {
+        "file": "plantilla-hoja-control-limpieza",
+        "h2": "Plantilla gratis de hoja de control de limpieza (PDF)",
+        "intro": "Una hoja de control de limpieza en blanco: cocina, baño y todas las estancias, con una casilla de hecho y otra de revisado, espacio para observaciones y números de foto, el resultado y las dos firmas. Imprímela y márcala sobre la marcha. Gratis, sin registro.",
+        "link": "Descargar la hoja de control de limpieza (PDF)",
+        "fine": "Una lista de comprobación, no un contrato. Lo que incluye la limpieza es lo que acordaste con el cliente.",
+        "form": {
+          "title": "Hoja de control de limpieza",
+          "subtitle": "Marca cada tarea cuando esté hecha y revisada",
+          "fields": [
+            "Cliente / lugar",
+            "Dirección",
+            "Fecha",
+            "Limpiado por",
+            "Hora de / a",
+            "Tipo de limpieza"
+          ],
+          "columns": [
+            {
+              "h": "Tarea",
+              "w": 0
+            },
+            {
+              "h": "Hecho",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Revisado",
+              "w": 17,
+              "box": true
+            },
+            {
+              "h": "Observación",
+              "w": 50
+            },
+            {
+              "h": "N.º de foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Cocina",
+              "items": [
+                "Encimeras y frontal",
+                "Placa, horno y campana",
+                "Nevera y congelador por dentro",
+                "Armarios por dentro y por fuera",
+                "Fregadero y grifo"
+              ]
+            },
+            {
+              "name": "Baño y aseo",
+              "items": [
+                "Inodoro por dentro y por fuera",
+                "Ducha, bañera y azulejos sin cal",
+                "Lavabo, grifo y espejo",
+                "Extractor y desagüe"
+              ]
+            },
+            {
+              "name": "Todas las estancias",
+              "items": [
+                "Polvo: superficies, rodapiés, marcos",
+                "Ventanas, alféizares y marcos",
+                "Interruptores, enchufes y manillas",
+                "Radiadores",
+                "Suelos aspirados y fregados"
+              ]
+            },
+            {
+              "name": "Final",
+              "items": [
+                "Papeleras vaciadas",
+                "Basura retirada",
+                "Llaves devueltas"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultado",
+            "options": [
+              "Aprobado",
+              "Aprobado con observaciones",
+              "Repetir limpieza"
+            ]
+          },
+          "notes": "Observaciones y lo que hay que repetir",
+          "signatures": [
+            "Limpieza",
+            "Cliente"
+          ],
+          "sign": "Fecha y firma",
+          "footer": "Plantilla gratuita de provaro.12f.dk. Con la app Provaro haces el informe de antes y después con fotos, en PDF, en iPhone y iPad."
+        }
+      },
       "faq": [
         {
           "q": "¿Para qué trabajos de limpieza sirve?",
@@ -1623,6 +1915,107 @@
           "Etiquetas y la ubicación de los puntos de corte.",
           "La lectura del contador de producción el día de la puesta en marcha."
         ]
+      },
+      "template": {
+        "file": "plantilla-acta-entrega-instalacion-fotovoltaica",
+        "h2": "Plantilla gratis de acta de entrega de instalación fotovoltaica (PDF)",
+        "intro": "Un acta de entrega en blanco para una instalación fotovoltaica: datos de módulos, inversor y batería, las medidas por string, la revisión de la instalación, la documentación entregada y las dos firmas. Imprímela y rellénala en la puesta en marcha. Gratis, sin registro.",
+        "link": "Descargar el acta de entrega fotovoltaica (PDF)",
+        "fine": "Una lista de comprobación, no un certificado ni un informe de pruebas según norma. Las pruebas exigidas, y quién puede firmarlas, dependen de las normas del lugar de la instalación.",
+        "form": {
+          "title": "Acta de entrega – instalación fotovoltaica",
+          "subtitle": "Datos del sistema, pruebas y documentación entregada",
+          "fields": [
+            "Cliente",
+            "Dirección de la instalación",
+            "Instalador / empresa",
+            "Potencia (kWp)",
+            "Fecha de puesta en marcha",
+            "N.º de contador / distribuidora"
+          ],
+          "columns": [
+            {
+              "h": "Comprobación",
+              "w": 70
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "N/A",
+              "w": 14,
+              "box": true
+            },
+            {
+              "h": "Valor / observación",
+              "w": 0
+            },
+            {
+              "h": "N.º de foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Datos del sistema",
+              "items": [
+                "Módulos: marca, modelo, cantidad",
+                "Inversor: marca, modelo, n.º de serie",
+                "Batería: marca, capacidad, n.º de serie",
+                "Strings: cantidad, módulos por string",
+                "Estructura y anclajes al tejado"
+              ]
+            },
+            {
+              "name": "Pruebas y medidas",
+              "items": [
+                "Tensión en circuito abierto por string (V)",
+                "Corriente de cortocircuito por string (A)",
+                "Resistencia de aislamiento (MΩ)",
+                "Polaridad comprobada",
+                "Puesta a tierra y equipotencialidad",
+                "Protección contra sobretensiones instalada",
+                "El inversor arranca e inyecta"
+              ]
+            },
+            {
+              "name": "Instalación",
+              "items": [
+                "Cubierta intacta alrededor de los anclajes",
+                "Cables fijados y protegidos de UV y aristas",
+                "Seccionador de CC y corte accesibles",
+                "Etiquetas en cuadro, seccionador y contador"
+              ]
+            },
+            {
+              "name": "Entregado al cliente",
+              "items": [
+                "Fichas técnicas y certificados",
+                "Informe de pruebas / puesta en marcha",
+                "Plano de strings y esquema unifilar",
+                "App de monitorización configurada",
+                "Explicado al cliente cómo desconectar"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultado",
+            "options": [
+              "Entregada, sin defectos",
+              "Entregada, con puntos pendientes",
+              "No entregada"
+            ]
+          },
+          "notes": "Puntos pendientes",
+          "signatures": [
+            "Cliente",
+            "Instalador"
+          ],
+          "sign": "Fecha y firma",
+          "footer": "Plantilla gratuita de provaro.12f.dk. Con la app Provaro haces el registro fotográfico de la instalación, en PDF, en iPhone y iPad."
+        }
       },
       "faq": [
         {
@@ -2547,8 +2940,8 @@
       "slug": "tree-survey-photos",
       "ct": "u-tree",
       "shot": "document-preview",
-      "title": "Informe de arbolado y poda con fotos — Provaro",
-      "description": "Para arboristas y podadores: fotos del estado del árbol para el presupuesto, luego la poda, la tala o el destoconado hechos y el sitio limpio.",
+      "title": "Informe de arbolado: plantilla gratis (PDF) y fotos de poda — Provaro",
+      "description": "Plantilla gratis de informe de arbolado para imprimir, una fila por árbol. Y para arboristas: fotos del estado del árbol, de la poda o la tala y del sitio limpio, en PDF.",
       "card": "El árbol antes, el trabajo hecho y el sitio limpio, en un solo informe para el cliente.",
       "eyebrow": "Arboristas y podadores",
       "h1": [
@@ -2588,6 +2981,62 @@
           "El tocón triturado y el hoyo rellenado.",
           "El sitio al final: césped, entrada y arriates sin astillas ni ramaje."
         ]
+      },
+      "template": {
+        "file": "plantilla-informe-arbolado",
+        "h2": "Plantilla gratis de informe de arbolado (PDF)",
+        "intro": "Una ficha de inventario de arbolado en blanco, una fila por árbol: especie, altura, diámetro del tronco, estado y defectos, la actuación recomendada con su prioridad y un número de foto. Imprímela y rellénala mientras recorres la parcela. Gratis, sin registro.",
+        "link": "Descargar la plantilla de informe de arbolado (PDF)",
+        "fine": "Una lista para anotar lo que viste, no una evaluación de riesgo de arbolado según norma. Comprueba la protección del arbolado y los permisos antes de cualquier trabajo.",
+        "form": {
+          "title": "Informe de arbolado",
+          "subtitle": "Una fila por árbol. Prioridad: 1 = ya, 2 = en 6 meses, 3 = en la próxima revisión",
+          "fields": [
+            "Parcela / dirección",
+            "Cliente",
+            "Revisado por",
+            "Fecha",
+            "Motivo de la revisión",
+            "Protección / permisos"
+          ],
+          "columns": [
+            {
+              "h": "N.º",
+              "w": 11
+            },
+            {
+              "h": "Especie",
+              "w": 30
+            },
+            {
+              "h": "Altura (m)",
+              "w": 18
+            },
+            {
+              "h": "Diámetro (cm)",
+              "w": 22
+            },
+            {
+              "h": "Estado y defectos",
+              "w": 0
+            },
+            {
+              "h": "Actuación / prioridad",
+              "w": 34
+            },
+            {
+              "h": "N.º de foto",
+              "w": 16
+            }
+          ],
+          "rows": 22,
+          "notes": "Notas del lugar (acceso, riesgos, fauna)",
+          "signatures": [
+            "Revisado por"
+          ],
+          "sign": "Fecha y firma",
+          "footer": "Plantilla gratuita de provaro.12f.dk. Con la app Provaro haces el registro fotográfico de cada árbol, en PDF, en iPhone y iPad."
+        }
       },
       "faq": [
         {

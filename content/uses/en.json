@@ -1095,6 +1095,95 @@
           "Damage or obstructions left by other trades, before you touch them."
         ]
       },
+      "template": {
+        "file": "construction-site-diary-template",
+        "h2": "Free construction site diary template (PDF)",
+        "intro": "A blank daily sheet for the site diary: date, weather and working hours, who was on site, the work done, deliveries and equipment, delays and incidents, the plan for tomorrow, and signatures. Print one per day and fill it in by hand. Free, no sign-up.",
+        "link": "Download the site diary template (PDF)",
+        "fine": "A checklist, not a statutory site diary or legal advice. What a site diary must record depends on your contract and the rules where you build.",
+        "form": {
+          "title": "Construction site diary",
+          "subtitle": "Daily record, one sheet per day",
+          "fields": [
+            "Project",
+            "Address",
+            "Date",
+            "Report no.",
+            "Weather",
+            "Temperature (min / max)",
+            "Working hours",
+            "Client",
+            "Filled in by"
+          ],
+          "columns": [
+            {
+              "h": "Subject",
+              "w": 52
+            },
+            {
+              "h": "Details",
+              "w": 0
+            },
+            {
+              "h": "Photo no.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Staff on site",
+              "items": [
+                "Site manager / foreman",
+                "Own workers (number)",
+                "Subcontractors (company, number)",
+                "Visitors and inspections"
+              ]
+            },
+            {
+              "name": "Work done today",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "Deliveries and equipment",
+              "items": [
+                "Materials delivered (supplier, delivery note)",
+                "Equipment and machines on site",
+                "Materials returned or removed"
+              ]
+            },
+            {
+              "name": "Delays and incidents",
+              "items": [
+                "Waiting for other trades or information",
+                "Weather stoppage (hours)",
+                "Accidents and near misses",
+                "Instructions and changes from the client",
+                "Defects found"
+              ]
+            },
+            {
+              "name": "Planned for tomorrow",
+              "items": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "notes": "Other remarks",
+          "signatures": [
+            "Site manager",
+            "Client / supervisor"
+          ],
+          "sign": "Date and signature",
+          "footer": "Free template from provaro.12f.dk. The Provaro app makes the daily photo record, as a PDF, on iPhone and iPad."
+        }
+      },
       "faq": [
         {
           "q": "Does Provaro replace a formal site diary?",
@@ -1358,6 +1447,112 @@
           "After the repair: the same spots, put right."
         ]
       },
+      "template": {
+        "file": "roof-inspection-checklist",
+        "h2": "Free roof inspection checklist (PDF)",
+        "intro": "A blank roof inspection report: covering, ridge and verges, flashings and roof windows, gutters, a flat roof if there is one, and the roof space from inside, each with good, repair and urgent boxes and a photo number. Print it and take it up the ladder. Free, no sign-up.",
+        "link": "Download the roof inspection checklist (PDF)",
+        "fine": "A checklist to record what you saw, not a survey to a standard or a warranty. Work at height has its own safety rules.",
+        "form": {
+          "title": "Roof inspection report",
+          "subtitle": "Condition of the roof, with photo numbers",
+          "fields": [
+            "Property address",
+            "Client",
+            "Roof type / covering",
+            "Approx. age of roof",
+            "Inspected by",
+            "Date and weather"
+          ],
+          "columns": [
+            {
+              "h": "Element",
+              "w": 60
+            },
+            {
+              "h": "Good",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Repair",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Urgent",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Remark",
+              "w": 0
+            },
+            {
+              "h": "Photo no.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Roof covering",
+              "items": [
+                "Tiles / slates: cracked, slipped, missing",
+                "Ridge and hips",
+                "Verges",
+                "Moss and debris"
+              ]
+            },
+            {
+              "name": "Flashings and penetrations",
+              "items": [
+                "Chimney and chimney flashing",
+                "Abutments and valleys",
+                "Roof windows and skylights",
+                "Vents and pipes through the roof"
+              ]
+            },
+            {
+              "name": "Drainage",
+              "items": [
+                "Gutters: clean, falls, joints",
+                "Downpipes and outlets",
+                "Fascias and soffits"
+              ]
+            },
+            {
+              "name": "Flat roof (if any)",
+              "items": [
+                "Membrane: blisters, splits, ponding",
+                "Upstands and edge trims"
+              ]
+            },
+            {
+              "name": "Roof space (from inside)",
+              "items": [
+                "Signs of leaks, damp or stains",
+                "Underlay",
+                "Ventilation and insulation",
+                "Timbers: rot, sagging"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Condition",
+            "options": [
+              "Good",
+              "Repairs needed",
+              "Urgent repair needed"
+            ]
+          },
+          "notes": "Recommended work",
+          "signatures": [
+            "Inspected by"
+          ],
+          "sign": "Date and signature",
+          "footer": "Free template from provaro.12f.dk. The Provaro app makes the photo record of the roof, as a PDF, on iPhone and iPad."
+        }
+      },
       "faq": [
         {
           "q": "Can I use drone photos?",
@@ -1491,6 +1686,103 @@
           "For end-of-tenancy: every room as you leave it, for the agent."
         ]
       },
+      "template": {
+        "file": "cleaning-checklist-template",
+        "h2": "Free cleaning checklist template (PDF)",
+        "intro": "A blank cleaning checklist: kitchen, bathroom and every room, with a box for done and a box for checked, room for remarks and photo numbers, the result and both signatures. Print it and tick it off as you go. Free, no sign-up.",
+        "link": "Download the cleaning checklist (PDF)",
+        "fine": "A checklist, not a contract. What the clean includes is what you agreed with the client.",
+        "form": {
+          "title": "Cleaning checklist",
+          "subtitle": "Tick each task when it is done and checked",
+          "fields": [
+            "Client / site",
+            "Address",
+            "Date",
+            "Cleaner(s)",
+            "Time from / to",
+            "Type of clean"
+          ],
+          "columns": [
+            {
+              "h": "Task",
+              "w": 0
+            },
+            {
+              "h": "Done",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Checked",
+              "w": 17,
+              "box": true
+            },
+            {
+              "h": "Remark",
+              "w": 50
+            },
+            {
+              "h": "Photo no.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Kitchen",
+              "items": [
+                "Worktops and splashback",
+                "Hob, oven and extractor hood",
+                "Fridge and freezer, inside",
+                "Cupboards, inside and out",
+                "Sink and taps"
+              ]
+            },
+            {
+              "name": "Bathroom and toilet",
+              "items": [
+                "Toilet, inside and out",
+                "Shower, bath and tiles, limescale removed",
+                "Washbasin, taps and mirror",
+                "Extractor fan and drain"
+              ]
+            },
+            {
+              "name": "All rooms",
+              "items": [
+                "Dusting: surfaces, skirting boards, door frames",
+                "Windows, sills and frames",
+                "Switches, sockets and door handles",
+                "Radiators",
+                "Floors vacuumed and mopped"
+              ]
+            },
+            {
+              "name": "Finish",
+              "items": [
+                "Bins emptied",
+                "Rubbish taken away",
+                "Keys returned"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Result",
+            "options": [
+              "Approved",
+              "Approved with remarks",
+              "To be cleaned again"
+            ]
+          },
+          "notes": "Remarks and items to clean again",
+          "signatures": [
+            "Cleaner",
+            "Client"
+          ],
+          "sign": "Date and signature",
+          "footer": "Free template from provaro.12f.dk. The Provaro app makes the before and after photo report, as a PDF, on iPhone and iPad."
+        }
+      },
       "faq": [
         {
           "q": "Which cleaning jobs is this for?",
@@ -1623,6 +1915,107 @@
           "Labels and the location of the isolation points.",
           "The generation meter reading on the day of commissioning."
         ]
+      },
+      "template": {
+        "file": "solar-pv-handover-checklist",
+        "h2": "Free solar PV handover checklist (PDF)",
+        "intro": "A blank handover record for a PV install: system data for modules, inverter and battery, the test values per string, the installation checks, the documents handed over, and both signatures. Print it and fill it in at commissioning. Free, no sign-up.",
+        "link": "Download the solar PV handover checklist (PDF)",
+        "fine": "A checklist, not a certificate or a commissioning test report to a standard. The tests required, and who may sign them, depend on the rules where the system is installed.",
+        "form": {
+          "title": "Solar PV handover checklist",
+          "subtitle": "System data, tests and documents handed over",
+          "fields": [
+            "Customer",
+            "Installation address",
+            "Installer / company",
+            "System size (kWp)",
+            "Commissioning date",
+            "Meter no. / grid operator"
+          ],
+          "columns": [
+            {
+              "h": "Check",
+              "w": 70
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "N/A",
+              "w": 14,
+              "box": true
+            },
+            {
+              "h": "Value / remark",
+              "w": 0
+            },
+            {
+              "h": "Photo no.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "System data",
+              "items": [
+                "Modules: make, type, number",
+                "Inverter: make, type, serial no.",
+                "Battery: make, capacity, serial no.",
+                "Strings: number, modules per string",
+                "Mounting system and roof fixings"
+              ]
+            },
+            {
+              "name": "Tests and measurements",
+              "items": [
+                "Open-circuit voltage per string (V)",
+                "Short-circuit current per string (A)",
+                "Insulation resistance (MΩ)",
+                "Polarity checked",
+                "Earthing and equipotential bonding",
+                "Surge protection fitted",
+                "Inverter starts and feeds in"
+              ]
+            },
+            {
+              "name": "Installation",
+              "items": [
+                "Roof covering intact around fixings",
+                "Cables fixed, protected from UV and sharp edges",
+                "DC isolator and shutdown accessible",
+                "Labels on board, isolator and meter"
+              ]
+            },
+            {
+              "name": "Handed over to the customer",
+              "items": [
+                "Data sheets and certificates",
+                "Test report / commissioning record",
+                "String plan and wiring diagram",
+                "Monitoring app set up",
+                "Customer shown how to switch off"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Result",
+            "options": [
+              "Handed over, no defects",
+              "Handed over, open points below",
+              "Not handed over"
+            ]
+          },
+          "notes": "Open points",
+          "signatures": [
+            "Customer",
+            "Installer"
+          ],
+          "sign": "Date and signature",
+          "footer": "Free template from provaro.12f.dk. The Provaro app makes the photo record of the install, as a PDF, on iPhone and iPad."
+        }
       },
       "faq": [
         {
@@ -2588,6 +2981,62 @@
           "The stump ground out and the hole filled.",
           "The site at the end: lawn, drive and borders cleared of chippings and brash."
         ]
+      },
+      "template": {
+        "file": "tree-survey-template",
+        "h2": "Free tree survey template (PDF)",
+        "intro": "A blank tree survey sheet, one row per tree: species, height, trunk diameter, condition and defects, the work recommended with its priority, and a photo number. Print it and fill it in as you walk the site. Free, no sign-up.",
+        "link": "Download the tree survey template (PDF)",
+        "fine": "A checklist to record what you saw, not a tree risk assessment to a standard. Check tree protection orders and permits before any work.",
+        "form": {
+          "title": "Tree survey",
+          "subtitle": "One row per tree. Priority: 1 = now, 2 = within 6 months, 3 = at the next survey",
+          "fields": [
+            "Site / address",
+            "Client",
+            "Surveyed by",
+            "Date",
+            "Reason for survey",
+            "Protection orders / permits"
+          ],
+          "columns": [
+            {
+              "h": "No.",
+              "w": 11
+            },
+            {
+              "h": "Species",
+              "w": 30
+            },
+            {
+              "h": "Height (m)",
+              "w": 18
+            },
+            {
+              "h": "Diameter (cm)",
+              "w": 22
+            },
+            {
+              "h": "Condition and defects",
+              "w": 0
+            },
+            {
+              "h": "Work / priority",
+              "w": 34
+            },
+            {
+              "h": "Photo no.",
+              "w": 16
+            }
+          ],
+          "rows": 22,
+          "notes": "Site notes (access, hazards, wildlife)",
+          "signatures": [
+            "Surveyed by"
+          ],
+          "sign": "Date and signature",
+          "footer": "Free template from provaro.12f.dk. The Provaro app makes the photo record of each tree, as a PDF, on iPhone and iPad."
+        }
       },
       "faq": [
         {
