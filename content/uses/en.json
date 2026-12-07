@@ -132,6 +132,13 @@
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
       ]
+    },
+    {
+      "name": "For the business",
+      "slugs": [
+        "photo-report-app-without-subscription",
+        "photo-report-with-company-logo"
+      ]
     }
   ],
   "pages": [
@@ -1147,7 +1154,7 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "photo-report-app-without-subscription"
       ]
     },
     {
@@ -1739,7 +1746,7 @@
       "related": [
         "service-report-app",
         "before-and-after-photo-report",
-        "hidden-work-photo-documentation"
+        "photo-report-with-company-logo"
       ]
     },
     {
@@ -3360,6 +3367,137 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "photo-report-app-without-subscription",
+      "ct": "u-no-subscription",
+      "shot": "report-editor",
+      "title": "Photo report app with no subscription: pay once — Provaro",
+      "description": "A job photo report app you buy once instead of renting per user, per month. Reports are free to make and send; one payment puts your company on every page.",
+      "card": "Bought once, like a tool. Not rented per user, per month.",
+      "eyebrow": "No subscription",
+      "h1": [
+        "Pay for it once.",
+        "Then just use it."
+      ],
+      "lede": "Most job-photo and field-service apps are rented: a fee per user, every month, for as long as you run the business. Provaro is bought. Making, marking up and sending reports is free; one payment puts your company on every page, and nothing ever renews.",
+      "problem": {
+        "h2": "A fee per head, per month, adds up quietly",
+        "p": [
+          "Field-service and site-photo tools are usually priced per user, per month. Take on an apprentice and the bill grows; stop paying and the access ends. For a firm that mostly needs a clean photo report at the end of each job, that is a lot of rent for one document.",
+          "Provaro makes that one document, and you buy it like a tool. Be clear about what it is not: there are no shared team projects, no task lists for a crew and no office dashboard. Reports sync only between your own iPhone and iPad, through your own iCloud. For a sole trader or a small firm where each person sends their own reports, that is usually all it has to do."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Start free, with no account",
+          "p": "Make a real report on the next job. Photos, mark-up, the PDF and sending it are free and do not expire. There is no trial clock."
+        },
+        {
+          "h3": "Pay once when you want your name on it",
+          "p": "Pro is one payment inside the app. It puts your logo and company details on every page and turns on iCloud sync between your own devices."
+        },
+        {
+          "h3": "Nothing to renew, nothing to cancel",
+          "p": "No renewal date and no account to close. Leave it alone for a year and nothing changes; your reports are still on your phone."
+        }
+      ],
+      "list": {
+        "h2": "What the one payment covers",
+        "intro": "All of this is in the app today. Free covers the whole job; Pro adds your name and sync.",
+        "items": [
+          "As many reports as you need: photograph, mark up, export and send, free and with no expiry.",
+          "Arrows, circles, dots, freehand and text callouts in six colours.",
+          "Saved phrases, the job address with a map, and layouts with one photo per page, two-up or a grid.",
+          "With Pro: your logo and company name at the head of every page.",
+          "With Pro: registration number, address, phone, email and review link along the foot.",
+          "With Pro: iCloud sync between your own iPhone and iPad, through your iCloud, not a server of ours."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is there really no subscription?",
+          "a": "No subscription. Making and sending reports is free. Pro is {pro} once: no monthly fee, no renewal and nothing to cancel."
+        },
+        {
+          "q": "Can my whole crew use it?",
+          "a": "Each person can make reports free on their own iPhone and send the PDF to you or the customer. There are no shared team projects; Pro syncs one person’s reports between their own iPhone and iPad."
+        },
+        {
+          "q": "What happens to my reports if I stop using it?",
+          "a": "Nothing. They stay on your device, and with Pro in your own iCloud. There is no account to close and no access to lose."
+        }
+      ],
+      "related": [
+        "photo-report-with-company-logo",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "photo-report-with-company-logo",
+      "ct": "u-company-logo",
+      "shot": "document-preview",
+      "title": "Photo report with your company logo: branded PDF app — Provaro",
+      "description": "Put your logo and company name at the head of every photo report page, with your registration number, contact details and review link at the foot.",
+      "card": "Your logo at the head and your company details at the foot of every page.",
+      "eyebrow": "Branded reports",
+      "h1": [
+        "Every photo report",
+        "on your own letterhead."
+      ],
+      "lede": "A report is often the last thing a customer gets from you, and the thing they forward to a partner, a landlord or an insurer. With Pro, every page of a Provaro PDF carries your logo and company name at the head and your details at the foot, so the report says who did the work long after you have left.",
+      "problem": {
+        "h2": "A pile of photos does not say who you are",
+        "p": [
+          "Photos sent one by one over WhatsApp, or a gallery link, carry nobody’s name. Forwarded twice, nobody knows which firm did the job or how to book it again. A page you lay out yourself in a word processor looks right, but it takes an evening you do not have.",
+          "Enter your company details once in Provaro and every report carries them: the same head and foot on every page, with no template to keep up to date. It is the same report you can make for free; Pro, one payment, adds your name to it."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Enter your details once",
+          "p": "Logo, company name, registration number, address, phone, email and review link. Pro is one payment, bought inside the app."
+        },
+        {
+          "h3": "Make the report as usual",
+          "p": "Photograph the job, mark up what matters, add captions and the address. One photo per page, two-up or a grid, with or without a cover page."
+        },
+        {
+          "h3": "Send a PDF with your name on every page",
+          "p": "Check the finished PDF and its file size, then send it by WhatsApp, iMessage, email or AirDrop, or print it."
+        }
+      ],
+      "list": {
+        "h2": "What sits on every page",
+        "intro": "Exactly what Pro adds, and where it goes.",
+        "items": [
+          "At the head: your logo and your company name.",
+          "Along the foot: your registration number and address.",
+          "Along the foot: phone and email, so the customer can reach you again.",
+          "Along the foot: your review link, so a happy customer is one tap from a review.",
+          "In between: your photos, arrows and captions, with the job address, a map and the report date."
+        ]
+      },
+      "faq": [
+        {
+          "q": "What exactly does Pro put on the report?",
+          "a": "{pro} once: your logo and company name at the top of every page, and your registration number, address, phone, email and review link at the foot. It also turns on iCloud sync between your own devices."
+        },
+        {
+          "q": "Can I make reports without Pro?",
+          "a": "Yes. Photographing, mark-up and sending the PDF are free and do not expire. Pro adds your branding to the same report."
+        },
+        {
+          "q": "Does it suit a small firm?",
+          "a": "Yes, for a sole trader or a small firm where each person sends their own reports. There are no shared team projects; Pro syncs one person’s reports between their own iPhone and iPad."
+        }
+      ],
+      "related": [
+        "photo-report-app-without-subscription",
+        "job-completion-report",
+        "snagging-list-app"
       ]
     }
   ]

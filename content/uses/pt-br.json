@@ -132,6 +132,13 @@
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
       ]
+    },
+    {
+      "name": "Para a sua empresa",
+      "slugs": [
+        "photo-report-app-without-subscription",
+        "photo-report-with-company-logo"
+      ]
     }
   ],
   "pages": [
@@ -1147,7 +1154,7 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "photo-report-app-without-subscription"
       ]
     },
     {
@@ -1739,7 +1746,7 @@
       "related": [
         "service-report-app",
         "before-and-after-photo-report",
-        "hidden-work-photo-documentation"
+        "photo-report-with-company-logo"
       ]
     },
     {
@@ -3360,6 +3367,137 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "photo-report-app-without-subscription",
+      "ct": "u-no-subscription",
+      "shot": "report-editor",
+      "title": "App de relatório fotográfico sem assinatura: pagamento único — Provaro",
+      "description": "Um app de relatório com fotos que você compra uma vez, em vez de alugar por usuário, por mês. Criar e enviar relatórios é grátis; um pagamento coloca a sua empresa em cada página.",
+      "card": "Comprado uma vez, como uma ferramenta. Não alugado por usuário, por mês.",
+      "eyebrow": "Sem assinatura",
+      "h1": [
+        "Pague uma vez.",
+        "Depois é só usar."
+      ],
+      "lede": "A maioria dos apps de relatório de serviço e foto de obra é alugada: uma mensalidade por usuário, todo mês, enquanto a empresa existir. O Provaro é comprado. Criar, marcar e enviar relatórios é grátis; um único pagamento coloca a sua empresa em cada página, e nada se renova.",
+      "problem": {
+        "h2": "Por pessoa, por mês, a conta cresce em silêncio",
+        "p": [
+          "Software de serviço de campo e foto de obra costuma ser cobrado por usuário, por mês. Contratou um ajudante, a conta sobe; parou de pagar, o acesso acaba. Para uma empresa que precisa sobretudo de um relatório com fotos bem feito no fim de cada serviço, é muito aluguel por um único documento.",
+          "O Provaro faz esse documento, e você o compra como uma ferramenta. Para ficar claro: não há projetos compartilhados em equipe, nem tarefas para distribuir, nem painel para o escritório. Os relatórios sincronizam só entre o seu próprio iPhone e iPad, pelo seu próprio iCloud. Para um autônomo ou uma pequena empresa em que cada um envia os próprios relatórios, normalmente isso basta."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Comece grátis, sem conta",
+          "p": "Faça um relatório de verdade no próximo serviço. Fotos, marcações, o PDF e o envio são grátis e não expiram. Não há período de teste acabando."
+        },
+        {
+          "h3": "Pague uma vez quando quiser o seu nome nele",
+          "p": "O Pro é um pagamento único dentro do app. Ele coloca o seu logo e os dados da empresa em cada página e ativa a sincronização pelo iCloud entre os seus próprios aparelhos."
+        },
+        {
+          "h3": "Nada para renovar, nada para cancelar",
+          "p": "Sem data de renovação e sem conta para encerrar. Fique um ano sem usar e nada muda; os seus relatórios continuam no celular."
+        }
+      ],
+      "list": {
+        "h2": "O que o pagamento único cobre",
+        "intro": "Tudo isso já está no app hoje. O grátis cobre o serviço inteiro; o Pro adiciona o seu nome e a sincronização.",
+        "items": [
+          "Quantos relatórios você precisar: fotografar, marcar, exportar e enviar, grátis e sem prazo.",
+          "Setas, círculos, pontos, traço livre e textos em seis cores.",
+          "Frases salvas, o endereço com mapa e layouts com uma foto por página, duas lado a lado ou em grade.",
+          "Com o Pro: o seu logo e o nome da empresa no topo de cada página.",
+          "Com o Pro: CNPJ, endereço, telefone, e-mail e link de avaliações no rodapé.",
+          "Com o Pro: sincronização pelo iCloud entre o seu iPhone e o seu iPad, pelo seu iCloud, não por um servidor nosso."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Não tem assinatura mesmo?",
+          "a": "Não tem assinatura. Criar e enviar relatórios é grátis. O Pro custa {pro} em pagamento único: sem mensalidade, sem renovação e nada para cancelar."
+        },
+        {
+          "q": "Toda a minha equipe pode usar?",
+          "a": "Cada pessoa pode criar relatórios de graça no próprio iPhone e enviar o PDF para você ou para o cliente. Não há projetos compartilhados; o Pro sincroniza os relatórios de uma pessoa entre o próprio iPhone e iPad dela."
+        },
+        {
+          "q": "O que acontece com os meus relatórios se eu parar de usar?",
+          "a": "Nada. Eles ficam no seu aparelho e, com o Pro, no seu próprio iCloud. Não há conta para encerrar nem acesso para perder."
+        }
+      ],
+      "related": [
+        "photo-report-with-company-logo",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "photo-report-with-company-logo",
+      "ct": "u-company-logo",
+      "shot": "document-preview",
+      "title": "Relatório fotográfico com a logo da sua empresa — Provaro",
+      "description": "O logo e o nome da sua empresa no topo de cada página do relatório com fotos, com CNPJ, contatos e link de avaliações no rodapé. iPhone e iPad.",
+      "card": "O seu logo no topo e os dados da empresa no rodapé de cada página.",
+      "eyebrow": "Relatórios com a sua marca",
+      "h1": [
+        "Cada relatório com fotos",
+        "no seu próprio papel timbrado."
+      ],
+      "lede": "O relatório muitas vezes é a última coisa que o cliente recebe de você, e o que ele encaminha para o sócio, o proprietário do imóvel ou a seguradora. Com o Pro, cada página de um PDF do Provaro leva o seu logo e o nome da empresa no topo e os seus dados no rodapé, então o relatório diz quem fez o serviço muito depois de você ir embora.",
+      "problem": {
+        "h2": "Um monte de fotos não diz quem você é",
+        "p": [
+          "Fotos enviadas uma a uma pelo WhatsApp, ou um link de galeria, não levam o nome de ninguém. Depois de dois encaminhamentos, ninguém sabe que empresa fez o serviço nem como chamá-la de novo. Uma página montada por você no Word fica bonita, mas custa uma noite que você não tem.",
+          "Preencha os dados da empresa uma vez no Provaro e todo relatório sai com eles: o mesmo cabeçalho e o mesmo rodapé em cada página, sem modelo para manter atualizado. É o mesmo relatório que você pode fazer de graça; o Pro, um pagamento único, coloca o seu nome nele."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Preencha os seus dados uma vez",
+          "p": "Logo, nome da empresa, CNPJ, endereço, telefone, e-mail e link de avaliações. O Pro é um pagamento único, comprado dentro do app."
+        },
+        {
+          "h3": "Faça o relatório como sempre",
+          "p": "Fotografe o serviço, marque o que importa, adicione legendas e o endereço. Uma foto por página, duas lado a lado ou uma grade, com ou sem capa."
+        },
+        {
+          "h3": "Envie um PDF com o seu nome em cada página",
+          "p": "Confira o PDF pronto e o tamanho do arquivo e envie pelo WhatsApp, iMessage, e-mail ou AirDrop, ou imprima."
+        }
+      ],
+      "list": {
+        "h2": "O que vai em cada página",
+        "intro": "Exatamente o que o Pro adiciona, e onde fica.",
+        "items": [
+          "No topo: o seu logo e o nome da empresa.",
+          "No rodapé: o seu CNPJ e o endereço.",
+          "No rodapé: telefone e e-mail, para o cliente achar você de novo.",
+          "No rodapé: o seu link de avaliações, para um cliente satisfeito estar a um toque de avaliar.",
+          "No meio: as suas fotos, setas e legendas, com o endereço, um mapa e a data do relatório."
+        ]
+      },
+      "faq": [
+        {
+          "q": "O que exatamente o Pro coloca no relatório?",
+          "a": "{pro} em pagamento único: o seu logo e o nome da empresa no topo de cada página, e o CNPJ, endereço, telefone, e-mail e link de avaliações no rodapé. O Pro também ativa a sincronização pelo iCloud entre os seus próprios aparelhos."
+        },
+        {
+          "q": "Posso criar relatórios sem o Pro?",
+          "a": "Pode. Fotografar, marcar e enviar o PDF é grátis e não expira. O Pro coloca a sua marca no mesmo relatório."
+        },
+        {
+          "q": "Serve para uma empresa pequena?",
+          "a": "Serve, para um autônomo ou uma pequena empresa em que cada um envia os próprios relatórios. Não há projetos compartilhados; o Pro sincroniza os relatórios de uma pessoa entre o próprio iPhone e iPad dela."
+        }
+      ],
+      "related": [
+        "photo-report-app-without-subscription",
+        "job-completion-report",
+        "snagging-list-app"
       ]
     }
   ]

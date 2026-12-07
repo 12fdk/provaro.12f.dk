@@ -132,6 +132,13 @@
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
       ]
+    },
+    {
+      "name": "Per la tua ditta",
+      "slugs": [
+        "photo-report-app-without-subscription",
+        "photo-report-with-company-logo"
+      ]
     }
   ],
   "pages": [
@@ -1147,7 +1154,7 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "photo-report-app-without-subscription"
       ]
     },
     {
@@ -1739,7 +1746,7 @@
       "related": [
         "service-report-app",
         "before-and-after-photo-report",
-        "hidden-work-photo-documentation"
+        "photo-report-with-company-logo"
       ]
     },
     {
@@ -3360,6 +3367,137 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "photo-report-app-without-subscription",
+      "ct": "u-no-subscription",
+      "shot": "report-editor",
+      "title": "App per report fotografici senza abbonamento, una tantum — Provaro",
+      "description": "Un’app per report fotografici che compri una volta, invece di affittarla per utente al mese. Creare e inviare report è gratis; un pagamento mette la tua ditta su ogni pagina.",
+      "card": "Comprata una volta, come un attrezzo. Non affittata per utente, al mese.",
+      "eyebrow": "Senza abbonamento",
+      "h1": [
+        "Pagala una volta.",
+        "Poi usala e basta."
+      ],
+      "lede": "Quasi tutte le app per rapportini d’intervento e foto di cantiere si affittano: un canone per utente, ogni mese, finché esiste la ditta. Provaro si compra. Creare, annotare e inviare report è gratis; un solo pagamento mette la tua ditta su ogni pagina, e non si rinnova mai niente.",
+      "problem": {
+        "h2": "Per persona, al mese: il conto sale in silenzio",
+        "p": [
+          "I software per interventi e foto di cantiere si pagano quasi sempre per utente, al mese. Prendi un apprendista e il conto sale; smetti di pagare e perdi l’accesso. Per una ditta che soprattutto ha bisogno di un report fotografico pulito alla fine di ogni lavoro, è tanto affitto per un solo documento.",
+          "Provaro fa quel documento, e lo compri come un attrezzo. Per chiarezza: non ci sono progetti condivisi in squadra, né compiti da assegnare, né una dashboard per l’ufficio. I report si sincronizzano solo tra il tuo iPhone e il tuo iPad, tramite il tuo iCloud. Per un artigiano che lavora da solo o una piccola ditta in cui ognuno invia i propri report, di solito basta questo."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Inizia gratis, senza account",
+          "p": "Fai un report vero al prossimo lavoro. Foto, annotazioni, PDF e invio sono gratis e non scadono. Nessuna prova che finisce."
+        },
+        {
+          "h3": "Paga una volta quando vuoi il tuo nome",
+          "p": "Pro è un unico pagamento nell’app. Mette il tuo logo e i dati della ditta su ogni pagina e attiva la sincronizzazione iCloud tra i tuoi dispositivi."
+        },
+        {
+          "h3": "Niente da rinnovare, niente da disdire",
+          "p": "Nessuna data di rinnovo e nessun account da chiudere. Lasciala ferma un anno e non cambia nulla; i tuoi report sono ancora sul telefono."
+        }
+      ],
+      "list": {
+        "h2": "Cosa copre il pagamento una tantum",
+        "intro": "Tutto questo è già nell’app. La versione gratuita copre tutto il lavoro; Pro aggiunge il tuo nome e la sincronizzazione.",
+        "items": [
+          "Tutti i report che ti servono: fotografa, annota, esporta e invia, gratis e senza scadenza.",
+          "Frecce, cerchi, punti, mano libera e testi in sei colori.",
+          "Frasi salvate, l’indirizzo con la mappa e impaginazioni con una foto per pagina, due affiancate o a griglia.",
+          "Con Pro: logo e ragione sociale in testa a ogni pagina.",
+          "Con Pro: partita IVA, indirizzo, telefono, e-mail e link alle recensioni in fondo.",
+          "Con Pro: sincronizzazione iCloud tra il tuo iPhone e il tuo iPad, tramite il tuo iCloud, non un server nostro."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Davvero niente abbonamento?",
+          "a": "Niente abbonamento. Creare e inviare report è gratis. Pro costa {pro} una tantum: nessun canone mensile, nessun rinnovo, niente da disdire."
+        },
+        {
+          "q": "Può usarla tutta la mia squadra?",
+          "a": "Ognuno può creare report gratis sul proprio iPhone e mandare il PDF a te o al cliente. Non ci sono progetti condivisi; Pro sincronizza i report di una persona tra il suo iPhone e il suo iPad."
+        },
+        {
+          "q": "Che fine fanno i miei report se smetto di usarla?",
+          "a": "Nessuna. Restano sul tuo dispositivo e, con Pro, nel tuo iCloud. Non c’è un account da chiudere né un accesso da perdere."
+        }
+      ],
+      "related": [
+        "photo-report-with-company-logo",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "photo-report-with-company-logo",
+      "ct": "u-company-logo",
+      "shot": "document-preview",
+      "title": "Report fotografico con il logo della tua ditta — Provaro",
+      "description": "Logo e ragione sociale in testa a ogni pagina del report fotografico, con partita IVA, contatti e link alle recensioni in fondo. Su iPhone e iPad.",
+      "card": "Il tuo logo in testa e i dati della ditta in fondo a ogni pagina.",
+      "eyebrow": "Report con il tuo logo",
+      "h1": [
+        "Ogni report fotografico",
+        "sulla tua carta intestata."
+      ],
+      "lede": "Un report è spesso l’ultima cosa che il cliente riceve da te, e quella che inoltra al socio, al proprietario di casa o all’assicurazione. Con Pro, ogni pagina di un PDF di Provaro porta in testa il tuo logo e la ragione sociale e in fondo i tuoi dati: il report dice chi ha fatto il lavoro anche molto tempo dopo.",
+      "problem": {
+        "h2": "Un mucchio di foto non dice chi sei",
+        "p": [
+          "Foto mandate una alla volta su WhatsApp, o un link a una galleria, non portano il nome di nessuno. Dopo due inoltri nessuno sa più quale ditta ha fatto il lavoro né come richiamarla. Una pagina impaginata da te in Word fa la sua figura, ma ti costa una serata che non hai.",
+          "Inserisci una volta i dati della ditta in Provaro e ogni report li porta: la stessa intestazione e lo stesso piè di pagina su ogni pagina, senza un modello da tenere aggiornato. È lo stesso report che puoi fare gratis; Pro, un pagamento una tantum, ci mette il tuo nome."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Inserisci i tuoi dati una volta",
+          "p": "Logo, ragione sociale, partita IVA, indirizzo, telefono, e-mail e link alle recensioni. Pro è un pagamento una tantum, nell’app."
+        },
+        {
+          "h3": "Fai il report come sempre",
+          "p": "Fotografa il lavoro, segna ciò che conta, aggiungi didascalie e indirizzo. Una foto per pagina, due affiancate o una griglia, con o senza copertina."
+        },
+        {
+          "h3": "Invia un PDF col tuo nome su ogni pagina",
+          "p": "Controlla il PDF e il suo peso, poi invialo via WhatsApp, iMessage, e-mail o AirDrop, oppure stampalo."
+        }
+      ],
+      "list": {
+        "h2": "Cosa c’è su ogni pagina",
+        "intro": "Esattamente ciò che aggiunge Pro, e dove.",
+        "items": [
+          "In testa: il tuo logo e la ragione sociale.",
+          "In fondo: partita IVA e indirizzo.",
+          "In fondo: telefono ed e-mail, perché il cliente ti ritrovi.",
+          "In fondo: il link alle recensioni, così un cliente soddisfatto è a un tocco da una recensione.",
+          "In mezzo: le tue foto, frecce e didascalie, con l’indirizzo, una mappa e la data del report."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Cosa mette esattamente Pro sul report?",
+          "a": "{pro} una tantum: logo e ragione sociale in testa a ogni pagina, e partita IVA, indirizzo, telefono, e-mail e link alle recensioni in fondo. Pro attiva anche la sincronizzazione iCloud tra i tuoi dispositivi."
+        },
+        {
+          "q": "Posso fare report senza Pro?",
+          "a": "Sì. Fotografare, annotare e inviare il PDF è gratis e non scade. Pro aggiunge il tuo marchio allo stesso report."
+        },
+        {
+          "q": "Va bene per una piccola ditta?",
+          "a": "Sì, per un artigiano che lavora da solo o una piccola ditta in cui ognuno invia i propri report. Non ci sono progetti condivisi; Pro sincronizza i report di una persona tra il suo iPhone e il suo iPad."
+        }
+      ],
+      "related": [
+        "photo-report-app-without-subscription",
+        "job-completion-report",
+        "snagging-list-app"
       ]
     }
   ]

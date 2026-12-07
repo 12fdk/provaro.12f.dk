@@ -132,6 +132,13 @@
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
       ]
+    },
+    {
+      "name": "Pour votre entreprise",
+      "slugs": [
+        "photo-report-app-without-subscription",
+        "photo-report-with-company-logo"
+      ]
     }
   ],
   "pages": [
@@ -1147,7 +1154,7 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "photo-report-app-without-subscription"
       ]
     },
     {
@@ -1739,7 +1746,7 @@
       "related": [
         "service-report-app",
         "before-and-after-photo-report",
-        "hidden-work-photo-documentation"
+        "photo-report-with-company-logo"
       ]
     },
     {
@@ -3360,6 +3367,137 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "photo-report-app-without-subscription",
+      "ct": "u-no-subscription",
+      "shot": "report-editor",
+      "title": "Application de rapport photo sans abonnement, paiement unique — Provaro",
+      "description": "Une application de rapport photo que vous achetez une fois, au lieu de la louer par utilisateur et par mois. Créer et envoyer est gratuit ; un paiement met votre entreprise sur chaque page.",
+      "card": "Achetée une fois, comme un outil. Pas louée par utilisateur et par mois.",
+      "eyebrow": "Sans abonnement",
+      "h1": [
+        "Payez une fois.",
+        "Ensuite, servez-vous-en."
+      ],
+      "lede": "La plupart des applications de rapport d’intervention et de photos de chantier se louent : un montant par utilisateur, chaque mois, tant que l’entreprise existe. Provaro s’achète. Créer, annoter et envoyer des rapports est gratuit ; un seul paiement met votre entreprise sur chaque page, et rien ne se renouvelle.",
+      "problem": {
+        "h2": "Par personne et par mois, la facture monte sans bruit",
+        "p": [
+          "Les logiciels d’intervention et de photos de chantier se paient le plus souvent par utilisateur et par mois. Vous embauchez un apprenti, la facture augmente ; vous arrêtez de payer, l’accès s’arrête. Pour une entreprise qui a surtout besoin d’un rapport photo propre à la fin de chaque chantier, c’est beaucoup de loyer pour un seul document.",
+          "Provaro fait ce document-là, et vous l’achetez comme un outil. Pour être clair : il n’y a pas de projets partagés en équipe, pas de tâches à distribuer et pas de tableau de bord pour le bureau. Les rapports se synchronisent seulement entre votre iPhone et votre iPad, par votre propre iCloud. Pour un artisan seul ou une petite entreprise où chacun envoie ses propres rapports, c’est en général tout ce qu’il faut."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Commencez gratuitement, sans compte",
+          "p": "Faites un vrai rapport sur le prochain chantier. Photos, annotations, PDF et envoi sont gratuits et n’expirent pas. Aucun essai qui se termine."
+        },
+        {
+          "h3": "Payez une fois pour y mettre votre nom",
+          "p": "Pro est un paiement unique dans l’app. Il met votre logo et les coordonnées de l’entreprise sur chaque page et active la synchronisation iCloud entre vos propres appareils."
+        },
+        {
+          "h3": "Rien à renouveler, rien à résilier",
+          "p": "Pas de date de renouvellement ni de compte à fermer. Laissez l’app de côté un an : rien ne change, vos rapports sont toujours sur votre téléphone."
+        }
+      ],
+      "list": {
+        "h2": "Ce que couvre le paiement unique",
+        "intro": "Tout cela est déjà dans l’app. La version gratuite couvre tout le chantier ; Pro ajoute votre nom et la synchronisation.",
+        "items": [
+          "Autant de rapports qu’il vous faut : photographier, annoter, exporter et envoyer, gratuitement et sans limite de durée.",
+          "Flèches, cercles, points, main levée et bulles de texte en six couleurs.",
+          "Phrases enregistrées, l’adresse avec un plan, et des mises en page à une photo par page, deux côte à côte ou en grille.",
+          "Avec Pro : votre logo et la raison sociale en haut de chaque page.",
+          "Avec Pro : numéro SIRET, adresse, téléphone, e-mail et lien d’avis en bas.",
+          "Avec Pro : synchronisation iCloud entre votre iPhone et votre iPad, par votre iCloud, pas par un serveur à nous."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Il n’y a vraiment pas d’abonnement ?",
+          "a": "Pas d’abonnement. Créer et envoyer des rapports est gratuit. Pro coûte {pro} une seule fois : pas de mensualité, pas de renouvellement, rien à résilier."
+        },
+        {
+          "q": "Toute mon équipe peut-elle l’utiliser ?",
+          "a": "Chacun peut créer des rapports gratuitement sur son propre iPhone et envoyer le PDF à vous ou au client. Il n’y a pas de projets partagés ; Pro synchronise les rapports d’une personne entre son propre iPhone et son iPad."
+        },
+        {
+          "q": "Que deviennent mes rapports si j’arrête ?",
+          "a": "Rien ne change. Ils restent sur votre appareil et, avec Pro, dans votre propre iCloud. Il n’y a pas de compte à fermer ni d’accès à perdre."
+        }
+      ],
+      "related": [
+        "photo-report-with-company-logo",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "photo-report-with-company-logo",
+      "ct": "u-company-logo",
+      "shot": "document-preview",
+      "title": "Rapport photo avec le logo de votre entreprise — Provaro",
+      "description": "Votre logo et votre raison sociale en haut de chaque page du rapport photo, avec SIRET, coordonnées et lien d’avis en bas. Sur iPhone et iPad.",
+      "card": "Votre logo en haut et les coordonnées de l’entreprise en bas de chaque page.",
+      "eyebrow": "Rapports à votre en-tête",
+      "h1": [
+        "Chaque rapport photo",
+        "à votre propre en-tête."
+      ],
+      "lede": "Un rapport, c’est souvent la dernière chose que le client reçoit de vous, et celle qu’il transmet à un associé, à un bailleur ou à l’assurance. Avec Pro, chaque page d’un PDF Provaro porte votre logo et votre raison sociale en haut et vos coordonnées en bas : le rapport dit qui a fait le travail bien après votre départ.",
+      "problem": {
+        "h2": "Une pile de photos ne dit pas qui vous êtes",
+        "p": [
+          "Des photos envoyées une par une sur WhatsApp, ou un lien de galerie, ne portent aucun nom. Transférées deux fois, plus personne ne sait quelle entreprise a fait le chantier ni comment la rappeler. Une page montée vous-même dans Word fait sérieux, mais elle vous coûte une soirée que vous n’avez pas.",
+          "Saisissez une fois vos coordonnées dans Provaro et chaque rapport les porte : le même en-tête et le même pied de page partout, sans modèle à tenir à jour. C’est le même rapport que vous pouvez faire gratuitement ; Pro, un paiement unique, y ajoute votre nom."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Saisissez vos coordonnées une fois",
+          "p": "Logo, raison sociale, numéro SIRET, adresse, téléphone, e-mail et lien d’avis. Pro est un paiement unique, acheté dans l’app."
+        },
+        {
+          "h3": "Faites le rapport comme d’habitude",
+          "p": "Photographiez le chantier, annotez l’essentiel, ajoutez légendes et adresse. Une photo par page, deux côte à côte ou une grille, avec ou sans page de garde."
+        },
+        {
+          "h3": "Envoyez un PDF à votre nom sur chaque page",
+          "p": "Vérifiez le PDF et sa taille, puis envoyez-le par WhatsApp, iMessage, e-mail ou AirDrop, ou imprimez-le."
+        }
+      ],
+      "list": {
+        "h2": "Ce qui figure sur chaque page",
+        "intro": "Exactement ce que Pro ajoute, et où.",
+        "items": [
+          "En haut : votre logo et votre raison sociale.",
+          "En bas : votre numéro SIRET et votre adresse.",
+          "En bas : téléphone et e-mail, pour que le client vous recontacte.",
+          "En bas : votre lien d’avis, pour qu’un client content soit à un geste d’un avis.",
+          "Entre les deux : vos photos, flèches et légendes, avec l’adresse, un plan et la date du rapport."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Qu’est-ce que Pro ajoute exactement au rapport ?",
+          "a": "{pro} une seule fois : votre logo et votre raison sociale en haut de chaque page, et votre numéro SIRET, adresse, téléphone, e-mail et lien d’avis en bas. Pro active aussi la synchronisation iCloud entre vos propres appareils."
+        },
+        {
+          "q": "Puis-je faire des rapports sans Pro ?",
+          "a": "Oui. Photographier, annoter et envoyer le PDF est gratuit et n’expire pas. Pro ajoute votre logo au même rapport."
+        },
+        {
+          "q": "Est-ce adapté à une petite entreprise ?",
+          "a": "Oui, pour un artisan seul ou une petite entreprise où chacun envoie ses propres rapports. Il n’y a pas de projets partagés ; Pro synchronise les rapports d’une personne entre son propre iPhone et son iPad."
+        }
+      ],
+      "related": [
+        "photo-report-app-without-subscription",
+        "job-completion-report",
+        "snagging-list-app"
       ]
     }
   ]

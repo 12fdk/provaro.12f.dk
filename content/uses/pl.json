@@ -132,6 +132,13 @@
         "tenant-repair-request-photos",
         "party-wall-condition-photos"
       ]
+    },
+    {
+      "name": "Dla firmy",
+      "slugs": [
+        "photo-report-app-without-subscription",
+        "photo-report-with-company-logo"
+      ]
     }
   ],
   "pages": [
@@ -1147,7 +1154,7 @@
       "related": [
         "before-and-after-photo-report",
         "cleaning-report",
-        "roof-inspection-report"
+        "photo-report-app-without-subscription"
       ]
     },
     {
@@ -1739,7 +1746,7 @@
       "related": [
         "service-report-app",
         "before-and-after-photo-report",
-        "hidden-work-photo-documentation"
+        "photo-report-with-company-logo"
       ]
     },
     {
@@ -3360,6 +3367,137 @@
         "before-and-after-photo-report",
         "property-inspection-report",
         "insurance-damage-report"
+      ]
+    },
+    {
+      "slug": "photo-report-app-without-subscription",
+      "ct": "u-no-subscription",
+      "shot": "report-editor",
+      "title": "Aplikacja do raportów ze zdjęciami bez abonamentu — Provaro",
+      "description": "Aplikacja do raportów ze zdjęciami, którą kupujesz raz, zamiast wynajmować ją za użytkownika co miesiąc. Tworzenie i wysyłanie jest za darmo; jedna płatność daje twoją firmę na każdej stronie.",
+      "card": "Kupiona raz, jak narzędzie. Nie wynajmowana za użytkownika, co miesiąc.",
+      "eyebrow": "Bez abonamentu",
+      "h1": [
+        "Zapłać raz.",
+        "Potem po prostu używaj."
+      ],
+      "lede": "Większość aplikacji do raportów serwisowych i dokumentacji zdjęciowej się wynajmuje: opłata za użytkownika, co miesiąc, dopóki istnieje firma. Provaro się kupuje. Tworzenie, oznaczanie i wysyłanie raportów jest za darmo; jedna płatność daje twoją firmę na każdej stronie i nic się nie odnawia.",
+      "problem": {
+        "h2": "Za osobę, co miesiąc — rachunek rośnie po cichu",
+        "p": [
+          "Oprogramowanie do serwisu i zdjęć z budowy jest zwykle płatne za użytkownika, co miesiąc. Przyjmujesz praktykanta — rachunek rośnie; przestajesz płacić — tracisz dostęp. Dla firmy, której przede wszystkim potrzebny jest porządny raport ze zdjęciami po każdym zleceniu, to dużo czynszu za jeden dokument.",
+          "Provaro robi ten jeden dokument, a ty kupujesz go jak narzędzie. Żeby było jasne: nie ma wspólnych projektów zespołu, przydzielania zadań ani panelu dla biura. Raporty synchronizują się tylko między twoim iPhone’em a iPadem, przez twój własny iCloud. Dla jednoosobowej firmy albo małej ekipy, w której każdy wysyła własne raporty, zwykle to wystarcza."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Zacznij za darmo, bez konta",
+          "p": "Zrób prawdziwy raport przy następnym zleceniu. Zdjęcia, oznaczenia, PDF i wysyłka są za darmo i nie wygasają. Żaden okres próbny się nie kończy."
+        },
+        {
+          "h3": "Zapłać raz, gdy chcesz mieć na nim swoją nazwę",
+          "p": "Pro to jedna płatność w aplikacji. Dodaje logo i dane firmy na każdej stronie i włącza synchronizację przez iCloud między twoimi urządzeniami."
+        },
+        {
+          "h3": "Nic do odnawiania, nic do anulowania",
+          "p": "Bez daty odnowienia i bez konta do zamknięcia. Nie używaj jej przez rok i nic się nie zmieni; raporty nadal są w telefonie."
+        }
+      ],
+      "list": {
+        "h2": "Co obejmuje jedna płatność",
+        "intro": "Wszystko to jest w aplikacji już dziś. Wersja darmowa obejmuje całe zlecenie; Pro dodaje twoją nazwę i synchronizację.",
+        "items": [
+          "Tyle raportów, ile potrzebujesz: zdjęcia, oznaczenia, eksport i wysyłka, za darmo i bez terminu ważności.",
+          "Strzałki, okręgi, kropki, rysunek odręczny i opisy tekstowe w sześciu kolorach.",
+          "Zapisane frazy, adres z mapą i układy z jednym zdjęciem na stronę, dwoma obok siebie albo siatką.",
+          "Z Pro: logo i nazwa firmy u góry każdej strony.",
+          "Z Pro: NIP, adres, telefon, e-mail i link do opinii na dole.",
+          "Z Pro: synchronizacja przez iCloud między twoim iPhone’em a iPadem, przez twój iCloud, nie nasz serwer."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Naprawdę nie ma abonamentu?",
+          "a": "Nie ma abonamentu. Tworzenie i wysyłanie raportów jest za darmo. Pro kosztuje {pro} jednorazowo: bez opłaty miesięcznej, bez odnowienia, nic do anulowania."
+        },
+        {
+          "q": "Czy cała moja ekipa może z niej korzystać?",
+          "a": "Każdy może za darmo tworzyć raporty na własnym iPhonie i wysyłać PDF tobie albo klientowi. Nie ma wspólnych projektów; Pro synchronizuje raporty jednej osoby między jej własnym iPhone’em a iPadem."
+        },
+        {
+          "q": "Co się stanie z raportami, jeśli przestanę z niej korzystać?",
+          "a": "Nic. Zostają na twoim urządzeniu, a z Pro w twoim własnym iCloud. Nie ma konta do zamknięcia ani dostępu do stracenia."
+        }
+      ],
+      "related": [
+        "photo-report-with-company-logo",
+        "service-report-app",
+        "job-completion-report"
+      ]
+    },
+    {
+      "slug": "photo-report-with-company-logo",
+      "ct": "u-company-logo",
+      "shot": "document-preview",
+      "title": "Raport fotograficzny z logo firmy — Provaro",
+      "description": "Logo i nazwa firmy u góry każdej strony raportu ze zdjęciami, a NIP, dane kontaktowe i link do opinii na dole. iPhone i iPad.",
+      "card": "Twoje logo u góry i dane firmy na dole każdej strony.",
+      "eyebrow": "Raporty z logo",
+      "h1": [
+        "Każdy raport ze zdjęciami",
+        "na twoim firmowym papierze."
+      ],
+      "lede": "Raport to często ostatnia rzecz, jaką klient od ciebie dostaje, i ta, którą przesyła dalej: wspólnikowi, właścicielowi mieszkania albo ubezpieczycielowi. Z Pro każda strona PDF-a z Provaro ma u góry twoje logo i nazwę firmy, a na dole twoje dane, więc raport mówi, kto wykonał pracę, długo po tym, jak odjedziesz.",
+      "problem": {
+        "h2": "Sterta zdjęć nie mówi, kim jesteś",
+        "p": [
+          "Zdjęcia wysyłane pojedynczo na WhatsAppie albo link do galerii nie mają niczyjego nazwiska. Po dwóch przekazaniach nikt nie wie, która firma robiła zlecenie ani jak ją znowu zamówić. Stronę złożoną samodzielnie w Wordzie da się zrobić porządnie, ale to wieczór, którego nie masz.",
+          "Wpisz dane firmy raz w Provaro, a każdy raport będzie je miał: ten sam nagłówek i stopka na każdej stronie, bez szablonu do pilnowania. To ten sam raport, który możesz zrobić za darmo; Pro, jedna płatność, dodaje do niego twoją nazwę."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Wpisz swoje dane raz",
+          "p": "Logo, nazwa firmy, NIP, adres, telefon, e-mail i link do opinii. Pro to jedna płatność, kupowana w aplikacji."
+        },
+        {
+          "h3": "Zrób raport jak zwykle",
+          "p": "Sfotografuj zlecenie, oznacz to, co ważne, dodaj opisy i adres. Jedno zdjęcie na stronę, dwa obok siebie albo siatka, ze stroną tytułową lub bez."
+        },
+        {
+          "h3": "Wyślij PDF z twoją nazwą na każdej stronie",
+          "p": "Sprawdź gotowy PDF i rozmiar pliku, potem wyślij go przez WhatsApp, iMessage, e-mail albo AirDrop lub wydrukuj."
+        }
+      ],
+      "list": {
+        "h2": "Co jest na każdej stronie",
+        "intro": "Dokładnie to, co dodaje Pro, i gdzie to stoi.",
+        "items": [
+          "U góry: twoje logo i nazwa firmy.",
+          "Na dole: NIP i adres.",
+          "Na dole: telefon i e-mail, żeby klient mógł cię znowu złapać.",
+          "Na dole: link do opinii, żeby zadowolony klient był jedno stuknięcie od opinii.",
+          "Pomiędzy: twoje zdjęcia, strzałki i opisy, z adresem, mapą i datą raportu."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Co dokładnie Pro dodaje do raportu?",
+          "a": "{pro} jednorazowo: logo i nazwę firmy u góry każdej strony, a NIP, adres, telefon, e-mail i link do opinii na dole. Pro włącza też synchronizację przez iCloud między twoimi urządzeniami."
+        },
+        {
+          "q": "Czy mogę robić raporty bez Pro?",
+          "a": "Tak. Zdjęcia, oznaczenia i wysyłanie PDF są za darmo i nie wygasają. Pro dodaje twoje logo do tego samego raportu."
+        },
+        {
+          "q": "Czy to pasuje do małej firmy?",
+          "a": "Tak, do jednoosobowej firmy albo małej ekipy, w której każdy wysyła własne raporty. Nie ma wspólnych projektów; Pro synchronizuje raporty jednej osoby między jej własnym iPhone’em a iPadem."
+        }
+      ],
+      "related": [
+        "photo-report-app-without-subscription",
+        "job-completion-report",
+        "snagging-list-app"
       ]
     }
   ]
