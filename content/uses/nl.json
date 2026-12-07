@@ -297,39 +297,39 @@
       "slug": "snagging-list-app",
       "ct": "u-snagging",
       "shot": "markup",
-      "title": "Opleverpunten app — opleverrapport als PDF — Provaro",
-      "description": "Fotografeer elk opleverpunt, omcirkel het en lever een gedateerd opleverrapport als PDF op. Voor nieuwbouw en verbouw. Offline, geen account, één keer betalen.",
+      "title": "Opleverapp voor opleverpunten — gratis, met foto’s en PDF — Provaro",
+      "description": "Opleverapp voor iPhone en iPad: fotografeer elk opleverpunt, omcirkel het en stuur een gedateerd opleverrapport als PDF. Gratis, offline, geen account, plus een gratis sjabloon om te printen.",
       "card": "Een gedateerd opleverrapport met elk gebrek omcirkeld, klaar voor de oplevering.",
       "eyebrow": "Opleverpunten",
       "h1": [
-        "Elk gebrek omcirkeld.",
+        "Elk opleverpunt omcirkeld.",
         "Eén rapport bij de oplevering."
       ],
-      "lede": "Of je nu de aannemer bent die een verbouwing afrondt of de koper die een nieuwbouwwoning keurt: een lijst met opleverpunten waarop het gebrek omcirkeld is op de foto, kan niemand verkeerd lezen.",
+      "lede": "Provaro is een opleverapp voor iPhone en iPad. Loop de woning kamer voor kamer door, fotografeer elk opleverpunt, omcirkel het op de foto en stuur het opleverrapport als gedateerde PDF voordat je vertrekt. Gratis, zonder account en zonder bereik — voor de aannemer die een verbouwing afrondt en voor de koper bij de oplevering van een nieuwbouwwoning.",
       "problem": {
         "h2": "Een gebrek dat niemand vindt, wordt ook niet hersteld",
         "p": [
           "“Verf op plint, slaapkamer 2” stuurt de schilder de hele kamer rond om het te zoeken. Doe dat keer veertig punten en het herstelbezoek wordt een tweede klus.",
-          "Een gedateerd rapport telt ook nadat de sleutels zijn overgedragen. Is een gebrek bij de oplevering vastgelegd, dan was het er al voordat de eigenaar erin trok — en dat staat in het rapport."
+          "De meeste opleversoftware is gemaakt voor teams: toewijzingen, statussen, dashboards en een prijs per gebruiker. Heb je vooral de lijst zelf nodig — zo duidelijk dat de vakman elk punt in één keer vindt — dan doet een foto met een cirkel dat. En een gedateerd rapport telt ook na de sleuteloverdracht: een punt dat bij de oplevering is vastgelegd, was er al voordat de eigenaar erin trok."
         ]
       },
       "steps": [
         {
-          "h3": "Loop het kamer voor kamer door",
-          "p": "Maak een onderdeel per kamer en fotografeer elk gebrek zonder de camera te verlaten. Eerder gemaakte foto’s haal je uit de filmrol."
+          "h3": "Eén onderdeel per kamer",
+          "p": "Begin een rapport met het adres en maak een onderdeel per kamer of bouwnummer. Fotografeer elk opleverpunt zonder de camera te verlaten, of haal eerder gemaakte foto’s uit de filmrol."
         },
         {
-          "h3": "Omcirkel het gebrek, noem de oplossing",
-          "p": "Pijlen, cirkels en tekstlabels komen precies op de kras, de kier of de beschadiging. Je originele foto blijft eronder onaangetast."
+          "h3": "Omcirkel het punt, noem het herstel",
+          "p": "Een pijl of cirkel komt precies op de kras, de kier of de beschadiging, met een bijschrift als “Slaapkamer 2: verf op plint, schilder”. Opgeslagen zinnen maken de vaste punten één tik. Je originele foto blijft eronder onaangetast."
         },
         {
-          "h3": "Lever een gedateerde PDF op",
-          "p": "Een voorblad met adres en datum, daarna een of meer punten per pagina. Stuur hem bij de deur, of print hem."
+          "h3": "Stuur het opleverrapport en rond het af",
+          "p": "Een voorblad met adres en datum, daarna één, twee of een raster van punten per pagina. Stuur de PDF bij de deur. Is alles hersteld, dupliceer dan het rapport en fotografeer elk punt opnieuw."
         }
       ],
       "list": {
-        "h2": "Waar je op let bij een oplevering",
-        "intro": "De gebruikelijke verdachten, kamer voor kamer.",
+        "h2": "Checklist oplevering: waar je op let, kamer voor kamer",
+        "intro": "De opleverpunten die bij bijna elke nieuwbouw en verbouwing terugkomen.",
         "items": [
           "Verf: druppels, gemiste plekken, verf op stopcontacten, glas en plinten.",
           "Timmerwerk: deuren die aanlopen of niet in het slot vallen, kieren bij aftimmering, beschadigde werkbladen.",
@@ -403,16 +403,16 @@
       },
       "faq": [
         {
-          "q": "Kan een koper het gebruiken bij de oplevering van een nieuwbouwwoning?",
-          "a": "Ja. Niets in de app gaat ervan uit dat je vakman bent. De gratis versie maakt het hele rapport; je hebt alleen geen logo om erop te zetten."
+          "q": "Is er een gratis opleverapp?",
+          "a": "Met Provaro maak, markeer en verstuur je opleverrapporten gratis, zonder account en zonder einddatum. Niets in de app gaat ervan uit dat je vakman bent, dus een koper kan er zijn nieuwbouwwoning mee opleveren. Een eenmalige Pro-aankoop zet alleen je logo en bedrijfsgegevens op elke pagina en synchroniseert via iCloud tussen je eigen iPhone en iPad."
         },
         {
-          "q": "Staat er een datum op het opleverrapport?",
-          "a": "Ja. Het rapport draagt zijn datum en, als je die toevoegt, het adres en een kaartje."
+          "q": "Is het volledige opleversoftware voor een team?",
+          "a": "Nee. Er zijn geen toewijzingen, statussen, deadlines of tekeningen om punten op te prikken, en geen webdashboard. Het maakt de opleverlijst zelf: gefotografeerde, omcirkelde punten in een gedateerde PDF die aannemer, vakmensen en koper zonder de app kunnen openen."
         },
         {
           "q": "Kan ik het herstel later vastleggen?",
-          "a": "Dupliceer het rapport, fotografeer elk punt opnieuw als het hersteld is en stuur de afgeronde versie."
+          "a": "Ja. Dupliceer het rapport, fotografeer elk punt opnieuw als het hersteld is en stuur de afgeronde versie. Met twee foto’s per pagina staan het gebrek en het herstel naast elkaar."
         }
       ],
       "related": [
@@ -485,7 +485,8 @@
       "related": [
         "move-in-report",
         "move-out-report",
-        "airbnb-damage-claim-photos"
+        "airbnb-damage-claim-photos",
+        "property-inspection-report"
       ]
     },
     {
@@ -980,22 +981,23 @@
       "related": [
         "construction-progress-report",
         "before-and-after-photo-report",
-        "solar-installation-photo-report"
+        "solar-installation-photo-report",
+        "renovation-photo-record"
       ]
     },
     {
       "slug": "construction-progress-report",
       "ct": "u-progress",
       "shot": "report-library",
-      "title": "Voortgangsrapport bouw met foto’s — per dag of week — Provaro",
-      "description": "Stuur klanten elke dag of week een fotorapport van de voortgang: wat er klaar is en wat er nu komt, met je naam op elke pagina. iPhone en iPad, offline.",
+      "title": "Voortgangsrapportage bouw met foto’s — per dag of week — Provaro",
+      "description": "Voortgangsrapportage voor de bouw met foto’s: elke dag of week een gedateerd fotorapport als PDF, wat er klaar is en wat er nu komt. Voor aannemers en opdrachtgevers, op iPhone en iPad, offline.",
       "card": "Een dagelijkse of wekelijkse foto-update, zodat de klant nooit hoeft te bellen.",
       "eyebrow": "Voortgangsrapporten",
       "h1": [
         "Beantwoord “hoe gaat het?”",
         "voordat ze het vragen."
       ],
-      "lede": "Een klant die een verbouwing betaalt, wil het zien gebeuren, zeker als hij er niet bij is. Een kort fotorapport aan het eind van de dag of de week doet dat, en het kost je minder tijd dan het telefoontje dat het vervangt.",
+      "lede": "Een voortgangsrapportage in de bouw hoeft geen spreadsheet te zijn. Een kort fotorapport per bezoek of per week, gemaakt vanaf dezelfde plekken en met een datum, laat de opdrachtgever zien hoe het gaat — en het kost je minder tijd dan het telefoontje dat het vervangt.",
       "problem": {
         "h2": "Stilte maakt klanten zenuwachtig",
         "p": [
@@ -1018,20 +1020,20 @@
         }
       ],
       "list": {
-        "h2": "Wat er in een voortgangsupdate hoort",
-        "intro": "Kort is prima. Regelmatig telt meer dan lang.",
+        "h2": "Wat er in een voortgangsrapportage bouw hoort",
+        "intro": "Kort is prima. Regelmatig en vanaf dezelfde plekken telt meer dan lang.",
         "items": [
-          "Wat er vandaag gedaan is, met één foto per taak.",
+          "Elke bouwfase voordat de volgende begint: fundering, ruwbouw, dak, kozijnen, dekvloer, afbouw.",
+          "Wat er vandaag gedaan is, met één foto per taak en een regel bijschrift.",
+          "Leidingen, isolatie en afdichtingen voordat ze dicht gaan, met een duimstok in beeld.",
           "Alles wat je tegenkwam dat het plan verandert — gefotografeerd, niet alleen genoemd.",
-          "Leveringen en materialen op de bouwplaats.",
-          "Wat er hierna gebeurt, en wanneer je terug bent.",
-          "Werk dat straks dicht gaat, gefotografeerd voordat het zover is."
+          "Leveringen en materialen op de bouwplaats, en wat er hierna gebeurt."
         ]
       },
       "faq": [
         {
-          "q": "Kan ik een rapport hergebruiken als sjabloon?",
-          "a": "Ja. Dupliceer een rapport en houd klant, adres en indeling, en vul dan de nieuwe foto’s in."
+          "q": "Hoe maak ik een voortgangsrapportage voor de bouw?",
+          "a": "Eén rapport per bezoek of week, gefotografeerd vanaf dezelfde plekken, met een regel per foto en de datum op het voorblad. Dupliceer het rapport van vorige week als sjabloon: klant, adres en indeling staan al klaar, je vult alleen de nieuwe foto’s in."
         },
         {
           "q": "Kan ik oude voortgangsrapporten van een klus terugvinden?",
@@ -1046,7 +1048,8 @@
         "construction-site-diary",
         "hidden-work-photo-documentation",
         "change-order-photos",
-        "app-for-builders"
+        "app-for-builders",
+        "snagging-list-app"
       ]
     },
     {
@@ -1981,7 +1984,7 @@
       "slug": "car-detailing-before-and-after",
       "ct": "u-detailing",
       "shot": "markup",
-      "title": "Auto detailing voor en na foto’s — Provaro",
+      "title": "Auto detailing en polijsten: voor en na foto’s — Provaro",
       "description": "Leg bestaande krassen en deuken vast voordat je de auto aanraakt, en laat daarna het resultaat zien. Een gemarkeerde PDF voor detailers en autopoetsers.",
       "card": "Bestaande schade gemarkeerd voordat je begint, het resultaat getoond als je klaar bent.",
       "eyebrow": "Auto detailing",
@@ -3270,7 +3273,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "construction-progress-report",
-        "home-buyer-walkthrough"
+        "home-buyer-walkthrough",
+        "party-wall-condition-photos"
       ]
     },
     {
@@ -3403,7 +3407,8 @@
       "related": [
         "before-and-after-photo-report",
         "property-inspection-report",
-        "insurance-damage-report"
+        "insurance-damage-report",
+        "renovation-photo-record"
       ]
     },
     {

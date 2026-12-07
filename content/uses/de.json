@@ -297,20 +297,20 @@
       "slug": "snagging-list-app",
       "ct": "u-snagging",
       "shot": "markup",
-      "title": "Abnahmeprotokoll mit Fotos und kostenlose Vorlage als PDF | Provaro",
-      "description": "Kostenlose Vorlage für Abnahmeprotokoll und Mängelliste als PDF – oder jeden Mangel bei der Abnahme fotografieren, einkreisen und ein datiertes PDF übergeben. Offline, ohne Konto.",
+      "title": "Abnahmeprotokoll und Mängelliste: kostenlose Vorlage (PDF) und App | Provaro",
+      "description": "Abnahmeprotokoll kostenlos als PDF-Vorlage zum Ausdrucken – oder die Mängelliste mit Fotos per App: jeden Mangel bei der Bauabnahme fotografieren, einkreisen, als datiertes PDF senden.",
       "card": "Ein datiertes Abnahmeprotokoll mit jedem Mangel eingekreist, bereit zur Übergabe.",
       "eyebrow": "Abnahme",
       "h1": [
         "Jeder Mangel eingekreist.",
         "Ein Bericht bei der Abnahme."
       ],
-      "lede": "Ob Sie als Handwerker eine Sanierung abschließen oder als Bauherr den Neubau abnehmen: Eine Mängelliste mit dem Mangel eingekreist auf dem Foto ist die Version, die niemand falsch verstehen kann.",
+      "lede": "Hier gibt es zwei Wege zum Abnahmeprotokoll: eine kostenlose Vorlage als PDF zum Ausdrucken, und die App, mit der Sie die Mängelliste direkt bei der Bauabnahme mit Fotos erstellen. Ob Handwerker oder Bauherr: Ein Mangel, eingekreist auf dem Foto, ist die Version, die niemand falsch verstehen kann.",
       "problem": {
         "h2": "Einen Mangel, den keiner findet, behebt auch keiner",
         "p": [
           "„Farbe auf Sockelleiste, Schlafzimmer 2“ schickt den Maler auf Suche durchs ganze Zimmer. Mal vierzig Punkte, und der Abnahmetermin wird zum zweiten Auftrag.",
-          "Ein datierter Bericht zählt auch nach der Schlüsselübergabe. Wurde ein Mangel bei der Abnahme festgehalten, war er da, bevor der Eigentümer eingezogen ist – und der Bericht belegt das."
+          "Ein Foto mit einem Kreis zeigt, welcher Kratzer, welche Fuge, welche Abplatzung gemeint ist. Und ein datiertes Abnahmeprotokoll zählt auch nach der Schlüsselübergabe: Wurde ein Mangel bei der Abnahme festgehalten, war er da, bevor der Eigentümer eingezogen ist – und das Protokoll belegt das."
         ]
       },
       "steps": [
@@ -403,16 +403,16 @@
       },
       "faq": [
         {
-          "q": "Kann ich als Bauherr damit die Mängel beim Neubau festhalten?",
-          "a": "Ja. Nichts in der App setzt voraus, dass Sie Handwerker sind. Die kostenlose Version erstellt den kompletten Bericht – nur ohne Logo."
+          "q": "Ist das Abnahmeprotokoll kostenlos?",
+          "a": "Ja, beides. Die Vorlage oben ist ein kostenloses PDF ohne Anmeldung. In der App ist das Erstellen, Markieren und Senden von Mängellisten kostenlos und läuft nicht ab. Nichts setzt voraus, dass Sie Handwerker sind; als Bauherr nehmen Sie damit Ihren Neubau ab. Pro fügt nur Ihr Logo und Ihre Firmendaten hinzu."
         },
         {
-          "q": "Ist das Abnahmeprotokoll datiert?",
-          "a": "Ja. Der Bericht trägt sein Datum und, wenn Sie sie eintragen, die Adresse des Objekts und eine Karte."
+          "q": "Ist das Abnahmeprotokoll aus der App datiert?",
+          "a": "Ja. Der Bericht trägt sein Datum und, wenn Sie sie eintragen, die Adresse des Objekts und eine Karte. Unterschriften gibt es in der App nicht; braucht der Vertrag ein unterschriebenes Protokoll, nehmen Sie die Vorlage und hängen das PDF mit den Fotos an."
         },
         {
           "q": "Kann ich die Nacharbeiten später festhalten?",
-          "a": "Bericht duplizieren, jeden Punkt nach der Behebung neu fotografieren und die abgeschlossene Version senden."
+          "a": "Ja. Bericht duplizieren, jeden Punkt nach der Behebung neu fotografieren und die abgeschlossene Version senden. Mit zwei Fotos pro Seite stehen Mangel und Behebung nebeneinander."
         }
       ],
       "related": [
@@ -485,7 +485,8 @@
       "related": [
         "move-in-report",
         "move-out-report",
-        "airbnb-damage-claim-photos"
+        "airbnb-damage-claim-photos",
+        "property-inspection-report"
       ]
     },
     {
@@ -980,33 +981,34 @@
       "related": [
         "construction-progress-report",
         "before-and-after-photo-report",
-        "solar-installation-photo-report"
+        "solar-installation-photo-report",
+        "renovation-photo-record"
       ]
     },
     {
       "slug": "construction-progress-report",
       "ct": "u-progress",
       "shot": "report-library",
-      "title": "Baufortschrittsbericht mit Fotos für Bauherren | Provaro",
-      "description": "Halten Sie Bauherren auf dem Laufenden: am Ende jedes Tages oder jeder Woche ein Fotobericht, was erledigt ist und was kommt – mit Ihrem Namen auf jeder Seite.",
+      "title": "Baufortschritt dokumentieren mit Fotos – Bericht als PDF | Provaro",
+      "description": "Baufortschritt dokumentieren, Bauphase für Bauphase: pro Termin oder Woche ein datierter Fotobericht als PDF – was erledigt ist, was als Nächstes kommt. Für Handwerker und Bauherren.",
       "card": "Ein Fotobericht pro Tag oder Woche, damit der Bauherr nie anrufen und fragen muss.",
       "eyebrow": "Baufortschritt",
       "h1": [
         "„Wie läuft’s?“ beantworten,",
         "bevor jemand fragt."
       ],
-      "lede": "Wer eine Sanierung bezahlt, will sehen, wie es vorangeht – vor allem, wenn er nicht dabei ist. Ein kurzer Fotobericht am Ende des Tages oder der Woche leistet genau das und kostet Sie weniger Zeit als der Anruf, den er ersetzt.",
+      "lede": "Den Baufortschritt dokumentieren heißt: regelmäßig, von denselben Standpunkten, mit Datum. Ob Sie als Handwerker dem Bauherrn zeigen, wie es vorangeht, oder als Bauherr den eigenen Hausbau festhalten – ein kurzer Fotobericht pro Termin oder Woche leistet genau das und kostet weniger Zeit als der Anruf, den er ersetzt.",
       "problem": {
         "h2": "Funkstille macht Bauherren nervös",
         "p": [
           "Wenn der Kunde den ganzen Tag arbeitet und Sie bei ihm auf der Baustelle sind, kommt er nach Hause zu Staub und hat keine Ahnung, wofür er bezahlt. Aus der Sorge werden Anrufe, Nachrichten und unangekündigte Besuche.",
-          "Ein regelmäßiger Bericht verändert das Verhältnis. Der Kunde sieht Fortschritt, sieht Sorgfalt und hat etwas, das er zu Hause zeigen kann – und Sie haben eine datierte Baudokumentation, Bauabschnitt für Bauabschnitt."
+          "Ein regelmäßiger Bericht verändert das Verhältnis. Der Kunde sieht Fortschritt und Sorgfalt – und es entsteht eine datierte Dokumentation des Baufortschritts, Bauabschnitt für Bauabschnitt. Die hilft später auch bei Abschlagsrechnungen, Mängeln und der Frage, was hinter der Wand liegt."
         ]
       },
       "steps": [
         {
           "h3": "Ein Bericht pro Termin oder Woche",
-          "p": "Den Bericht der Vorwoche als Vorlage duplizieren – Adresse, Deckblatt und Layout stehen schon."
+          "p": "Den Bericht der Vorwoche duplizieren – Adresse, Deckblatt und Layout stehen schon. Fotografieren Sie immer von denselben Standpunkten, dann zeigen die Berichte nebeneinander den Fortschritt."
         },
         {
           "h3": "Fotografieren, was sich geändert hat",
@@ -1018,35 +1020,36 @@
         }
       ],
       "list": {
-        "h2": "Was in einen Bericht zum Baufortschritt gehört",
-        "intro": "Kurz ist in Ordnung. Regelmäßig ist wichtiger als ausführlich.",
+        "h2": "Baufortschritt dokumentieren: was Sie fotografieren sollten",
+        "intro": "Kurz ist in Ordnung. Regelmäßig und von denselben Standpunkten ist wichtiger als ausführlich.",
         "items": [
-          "Was heute erledigt wurde, ein Foto pro Arbeitsschritt.",
+          "Jede Bauphase, bevor die nächste beginnt: Bodenplatte, Rohbau, Dach, Fenster, Estrich, Innenausbau.",
+          "Was heute erledigt wurde, ein Foto pro Arbeitsschritt, mit einer Zeile Bildunterschrift.",
+          "Leitungen, Dämmung und Abdichtungen, bevor sie verschlossen werden – mit Zollstock im Bild.",
           "Alles, was Sie vorgefunden haben und was den Plan ändert – fotografiert, nicht nur erwähnt.",
-          "Lieferungen und Material auf der Baustelle.",
-          "Wie es weitergeht und wann Sie wiederkommen.",
-          "Arbeiten, die als Nächstes verschlossen werden – fotografiert, bevor es so weit ist."
+          "Lieferungen und Material auf der Baustelle, und wie es weitergeht."
         ]
       },
       "faq": [
         {
-          "q": "Kann ich einen Bericht als Vorlage wiederverwenden?",
-          "a": "Ja. Bericht duplizieren, Kunde, Adresse und Layout behalten und die neuen Fotos einfügen."
+          "q": "Wie dokumentiere ich den Baufortschritt am besten?",
+          "a": "Ein Bericht pro Baustellentermin oder Woche, von denselben Standpunkten fotografiert, mit einer Zeile pro Foto und dem Datum auf dem Deckblatt. Den Bericht der Vorwoche duplizieren Sie als Vorlage und tauschen nur die Fotos."
+        },
+        {
+          "q": "Kann ich als Bauherr den Baufortschritt meines Hauses dokumentieren?",
+          "a": "Ja. Nichts in der App setzt voraus, dass Sie Handwerker sind, und Berichte erstellen und senden ist kostenlos. Fotografieren Sie jede Bauphase, bevor sie verschlossen wird; so wissen Sie später, wo Leitungen liegen und was eingebaut wurde."
         },
         {
           "q": "Finde ich alte Berichte zu einer Baustelle wieder?",
-          "a": "Das Berichtsarchiv ist nach Adresse und Titel durchsuchbar, und Sie können Aufträge sortieren und archivieren."
-        },
-        {
-          "q": "Kann ich auf dem iPhone anfangen und auf dem iPad weitermachen?",
-          "a": "Mit Pro synchronisieren sich die Berichte über Ihre eigene iCloud zwischen iPhone und iPad."
+          "a": "Das Berichtsarchiv ist nach Adresse und Titel durchsuchbar, und Sie können Aufträge sortieren und archivieren. Mit Pro synchronisieren sich die Berichte über Ihre eigene iCloud zwischen iPhone und iPad."
         }
       ],
       "related": [
         "construction-site-diary",
         "hidden-work-photo-documentation",
         "change-order-photos",
-        "app-for-builders"
+        "app-for-builders",
+        "snagging-list-app"
       ]
     },
     {
@@ -1848,7 +1851,7 @@
       "slug": "exterior-cleaning-before-and-after",
       "ct": "u-ext-clean",
       "shot": "document-preview",
-      "title": "Hochdruckreinigung vorher nachher – Fotos als PDF | Provaro",
+      "title": "Dachreinigung und Hochdruckreinigung vorher nachher – Fotos als PDF | Provaro",
       "description": "Vorher-Nachher-Fotos von Dachrinnen, Einfahrt und Terrasse, Moosentfernung und Fassadenreinigung nebeneinander im PDF, bei der Abfahrt gesendet.",
       "card": "Einfahrten, Dachrinnen, Dächer und Putz, vorher und nachher, für Kunden, die nicht da waren.",
       "eyebrow": "Außenreinigung",
@@ -1981,7 +1984,7 @@
       "slug": "car-detailing-before-and-after",
       "ct": "u-detailing",
       "shot": "markup",
-      "title": "Fahrzeugaufbereitung vorher nachher – Fotos als PDF | Provaro",
+      "title": "Fahrzeugaufbereitung und Polieren vorher nachher – Fotos als PDF | Provaro",
       "description": "Vorhandene Kratzer und Dellen festhalten, bevor Sie das Auto anfassen, dann das Ergebnis zeigen. Ein markiertes PDF für Aufbereiter und Smart Repair.",
       "card": "Vorschäden markiert, bevor Sie anfangen, das Ergebnis gezeigt, wenn Sie fertig sind.",
       "eyebrow": "Fahrzeugaufbereitung",
@@ -3270,7 +3273,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "construction-progress-report",
-        "home-buyer-walkthrough"
+        "home-buyer-walkthrough",
+        "party-wall-condition-photos"
       ]
     },
     {
@@ -3403,7 +3407,8 @@
       "related": [
         "before-and-after-photo-report",
         "property-inspection-report",
-        "insurance-damage-report"
+        "insurance-damage-report",
+        "renovation-photo-record"
       ]
     },
     {

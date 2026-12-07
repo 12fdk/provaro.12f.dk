@@ -485,7 +485,8 @@
       "related": [
         "move-in-report",
         "move-out-report",
-        "airbnb-damage-claim-photos"
+        "airbnb-damage-claim-photos",
+        "property-inspection-report"
       ]
     },
     {
@@ -980,7 +981,8 @@
       "related": [
         "construction-progress-report",
         "before-and-after-photo-report",
-        "solar-installation-photo-report"
+        "solar-installation-photo-report",
+        "renovation-photo-record"
       ]
     },
     {
@@ -1046,7 +1048,8 @@
         "construction-site-diary",
         "hidden-work-photo-documentation",
         "change-order-photos",
-        "app-for-builders"
+        "app-for-builders",
+        "snagging-list-app"
       ]
     },
     {
@@ -3270,7 +3273,8 @@
       "related": [
         "hidden-work-photo-documentation",
         "construction-progress-report",
-        "home-buyer-walkthrough"
+        "home-buyer-walkthrough",
+        "party-wall-condition-photos"
       ]
     },
     {
@@ -3403,7 +3407,8 @@
       "related": [
         "before-and-after-photo-report",
         "property-inspection-report",
-        "insurance-damage-report"
+        "insurance-damage-report",
+        "renovation-photo-record"
       ]
     },
     {

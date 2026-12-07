@@ -33,7 +33,7 @@
 ### Handover and defects
 
 - [Punch lists](https://provaro.12f.dk/punch-list-app/): Walk the job, photograph each open item, circle it and send the punch list as a PDF before you leave. iPhone and iPad, offline, pay once.
-- [Snagging](https://provaro.12f.dk/snagging-list-app/): Photograph every snag, circle it and hand over a dated PDF snagging report for new builds and refurbishments. Offline, no account, pay once.
+- [Snagging](https://provaro.12f.dk/snagging-list-app/): A snagging app for iPhone and iPad: photograph each snag, circle it and send a dated PDF snag list at handover. Free, offline, no account, plus a printable snagging list template.
 - [Change orders and variations](https://provaro.12f.dk/change-order-photos/): When the job finds something the quote did not cover, photograph it, mark it up and send it the same hour. Variations backed by a photo.
 - [Warranty and callbacks](https://provaro.12f.dk/warranty-callback-photos/): When a customer calls back months later, the job report shows what you fitted and how. Then record the callback visit: the cause found, the fix made.
 - [Quality control](https://provaro.12f.dk/quality-control-documentation/): QA/QC and self-inspection photos for every stage of the job, marked up and captioned, in a PDF you hand to the builder or main contractor.
