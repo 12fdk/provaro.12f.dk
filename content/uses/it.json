@@ -1098,6 +1098,95 @@
           "Danni o intralci lasciati da altre imprese, prima di toccarli."
         ]
       },
+      "template": {
+        "file": "modello-giornale-dei-lavori",
+        "h2": "Modello gratuito di giornale dei lavori (PDF)",
+        "intro": "Un foglio giornaliero vuoto per il giornale dei lavori: data, meteo e orario, chi era in cantiere, lavori eseguiti, forniture e mezzi, ritardi e imprevisti, il programma di domani e le firme. Stampane uno al giorno e compilalo a mano. Gratis, senza registrazione.",
+        "link": "Scarica il modello di giornale dei lavori (PDF)",
+        "fine": "Una lista di controllo, non il giornale dei lavori ufficiale né una consulenza legale. Cosa va registrato dipende dal tuo contratto e dalle norme che si applicano al cantiere.",
+        "form": {
+          "title": "Giornale dei lavori",
+          "subtitle": "Rapporto giornaliero, un foglio al giorno",
+          "fields": [
+            "Cantiere",
+            "Indirizzo",
+            "Data",
+            "Rapporto n.",
+            "Meteo",
+            "Temperatura (min. / max.)",
+            "Orario di lavoro",
+            "Committente",
+            "Compilato da"
+          ],
+          "columns": [
+            {
+              "h": "Voce",
+              "w": 52
+            },
+            {
+              "h": "Dettagli",
+              "w": 0
+            },
+            {
+              "h": "N. foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Personale in cantiere",
+              "items": [
+                "Direttore di cantiere / capocantiere",
+                "Operai propri (numero)",
+                "Subappaltatori (ditta, numero)",
+                "Visite e sopralluoghi"
+              ]
+            },
+            {
+              "name": "Lavori eseguiti oggi",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "Forniture e mezzi",
+              "items": [
+                "Materiali consegnati (fornitore, DDT)",
+                "Mezzi e attrezzature in cantiere",
+                "Materiali resi o portati via"
+              ]
+            },
+            {
+              "name": "Ritardi e imprevisti",
+              "items": [
+                "In attesa di altre ditte o di disegni",
+                "Fermo per maltempo (ore)",
+                "Infortuni e mancati infortuni",
+                "Ordini e modifiche del committente",
+                "Difetti riscontrati"
+              ]
+            },
+            {
+              "name": "Programma di domani",
+              "items": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "notes": "Altre annotazioni",
+          "signatures": [
+            "Direttore di cantiere",
+            "Committente / direzione lavori"
+          ],
+          "sign": "Data e firma",
+          "footer": "Modello gratuito da provaro.12f.dk. Con l’app Provaro fai la documentazione fotografica giornaliera, in PDF, su iPhone e iPad."
+        }
+      },
       "faq": [
         {
           "q": "Provaro sostituisce il giornale dei lavori ufficiale?",
@@ -1361,6 +1450,112 @@
           "Dopo la riparazione: gli stessi punti, sistemati."
         ]
       },
+      "template": {
+        "file": "modello-report-ispezione-tetto",
+        "h2": "Modello gratuito di report di ispezione del tetto (PDF)",
+        "intro": "Un report di ispezione del tetto vuoto: manto, colmo e bordi, scossaline e finestre da tetto, grondaie, la copertura piana se c’è e il sottotetto visto da dentro, ognuno con caselle buono, da riparare e urgente e un numero di foto. Stampalo e portalo sulla scala. Gratis, senza registrazione.",
+        "link": "Scarica il modello di ispezione del tetto (PDF)",
+        "fine": "Una lista per annotare ciò che hai visto, non una perizia a norma né una garanzia. Il lavoro in quota ha le sue regole di sicurezza.",
+        "form": {
+          "title": "Report di ispezione del tetto",
+          "subtitle": "Stato del tetto, con numeri di foto",
+          "fields": [
+            "Indirizzo dell’immobile",
+            "Cliente",
+            "Tipo di tetto / manto",
+            "Età approssimativa del tetto",
+            "Ispezionato da",
+            "Data e meteo"
+          ],
+          "columns": [
+            {
+              "h": "Elemento",
+              "w": 60
+            },
+            {
+              "h": "Buono",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Riparare",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Urgente",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Nota",
+              "w": 0
+            },
+            {
+              "h": "N. foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Manto di copertura",
+              "items": [
+                "Tegole / coppi: rotti, spostati, mancanti",
+                "Colmo e displuvi",
+                "Bordi laterali",
+                "Muschio e detriti"
+              ]
+            },
+            {
+              "name": "Scossaline e attraversamenti",
+              "items": [
+                "Camino e scossalina del camino",
+                "Raccordi a muro e compluvi",
+                "Finestre da tetto e lucernari",
+                "Aeratori e tubi che attraversano"
+              ]
+            },
+            {
+              "name": "Smaltimento acque",
+              "items": [
+                "Grondaie: pulite, pendenza, giunti",
+                "Pluviali e scarichi",
+                "Frontalini e sottogronda"
+              ]
+            },
+            {
+              "name": "Copertura piana (se presente)",
+              "items": [
+                "Guaina: bolle, crepe, ristagni",
+                "Risvolti e scossaline di bordo"
+              ]
+            },
+            {
+              "name": "Sottotetto (da dentro)",
+              "items": [
+                "Segni di infiltrazioni, umidità o macchie",
+                "Telo sottotegola",
+                "Ventilazione e isolamento",
+                "Legno: marcescenza, inflessioni"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Stato",
+            "options": [
+              "Buono",
+              "Riparazioni necessarie",
+              "Riparazione urgente"
+            ]
+          },
+          "notes": "Lavori consigliati",
+          "signatures": [
+            "Ispezionato da"
+          ],
+          "sign": "Data e firma",
+          "footer": "Modello gratuito da provaro.12f.dk. Con l’app Provaro fai la documentazione fotografica del tetto, in PDF, su iPhone e iPad."
+        }
+      },
       "faq": [
         {
           "q": "Posso usare le foto col drone?",
@@ -1494,6 +1689,103 @@
           "Per il fine locazione: ogni stanza come la lasci, per l’agenzia."
         ]
       },
+      "template": {
+        "file": "modello-checklist-pulizie",
+        "h2": "Modello gratuito di checklist delle pulizie (PDF)",
+        "intro": "Una checklist delle pulizie vuota: cucina, bagno e tutti gli ambienti, con una casella fatto e una controllato, spazio per note e numeri di foto, l’esito e le due firme. Stampala e spunta man mano. Gratis, senza registrazione.",
+        "link": "Scarica la checklist delle pulizie (PDF)",
+        "fine": "Una lista di controllo, non un contratto. Cosa comprende la pulizia è ciò che hai concordato con il cliente.",
+        "form": {
+          "title": "Checklist delle pulizie",
+          "subtitle": "Spunta ogni attività quando è fatta e controllata",
+          "fields": [
+            "Cliente / sede",
+            "Indirizzo",
+            "Data",
+            "Addetto/i",
+            "Orario da / a",
+            "Tipo di pulizia"
+          ],
+          "columns": [
+            {
+              "h": "Attività",
+              "w": 0
+            },
+            {
+              "h": "Fatto",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Controllato",
+              "w": 17,
+              "box": true
+            },
+            {
+              "h": "Nota",
+              "w": 50
+            },
+            {
+              "h": "N. foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Cucina",
+              "items": [
+                "Piani di lavoro e paraschizzi",
+                "Piano cottura, forno e cappa",
+                "Frigorifero e congelatore, interno",
+                "Pensili, interno ed esterno",
+                "Lavello e rubinetto"
+              ]
+            },
+            {
+              "name": "Bagno e WC",
+              "items": [
+                "WC, interno ed esterno",
+                "Doccia, vasca e piastrelle senza calcare",
+                "Lavabo, rubinetto e specchio",
+                "Aspiratore e scarico"
+              ]
+            },
+            {
+              "name": "Tutti gli ambienti",
+              "items": [
+                "Polvere: superfici, battiscopa, stipiti",
+                "Finestre, davanzali e telai",
+                "Interruttori, prese e maniglie",
+                "Termosifoni",
+                "Pavimenti aspirati e lavati"
+              ]
+            },
+            {
+              "name": "Chiusura",
+              "items": [
+                "Cestini svuotati",
+                "Rifiuti portati via",
+                "Chiavi restituite"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Esito",
+            "options": [
+              "Approvato",
+              "Approvato con note",
+              "Da ripassare"
+            ]
+          },
+          "notes": "Note e cose da ripassare",
+          "signatures": [
+            "Addetto",
+            "Cliente"
+          ],
+          "sign": "Data e firma",
+          "footer": "Modello gratuito da provaro.12f.dk. Con l’app Provaro fai il report prima e dopo con foto, in PDF, su iPhone e iPad."
+        }
+      },
       "faq": [
         {
           "q": "Per quali lavori di pulizia è?",
@@ -1626,6 +1918,107 @@
           "Etichette e posizione dei punti di sezionamento.",
           "La lettura del contatore di produzione il giorno della messa in servizio."
         ]
+      },
+      "template": {
+        "file": "modello-verbale-consegna-impianto-fotovoltaico",
+        "h2": "Modello gratuito di verbale di consegna dell’impianto fotovoltaico (PDF)",
+        "intro": "Un verbale di consegna vuoto per un impianto fotovoltaico: dati di moduli, inverter e batteria, le misure per stringa, il controllo dell’installazione, i documenti consegnati e le due firme. Stampalo e compilalo all’avvio dell’impianto. Gratis, senza registrazione.",
+        "link": "Scarica il verbale di consegna fotovoltaico (PDF)",
+        "fine": "Una lista di controllo, non una dichiarazione di conformità né un rapporto di prova a norma. Le prove richieste, e chi può firmarle, dipendono dalle norme del luogo dell’impianto.",
+        "form": {
+          "title": "Verbale di consegna – impianto fotovoltaico",
+          "subtitle": "Dati dell’impianto, prove e documenti consegnati",
+          "fields": [
+            "Cliente",
+            "Indirizzo dell’impianto",
+            "Installatore / ditta",
+            "Potenza (kWp)",
+            "Data di avvio",
+            "POD / distributore"
+          ],
+          "columns": [
+            {
+              "h": "Controllo",
+              "w": 70
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "N/A",
+              "w": 14,
+              "box": true
+            },
+            {
+              "h": "Valore / nota",
+              "w": 0
+            },
+            {
+              "h": "N. foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Dati dell’impianto",
+              "items": [
+                "Moduli: marca, modello, numero",
+                "Inverter: marca, modello, n. di serie",
+                "Batteria: marca, capacità, n. di serie",
+                "Stringhe: numero, moduli per stringa",
+                "Struttura di montaggio e staffe sul tetto"
+              ]
+            },
+            {
+              "name": "Prove e misure",
+              "items": [
+                "Tensione a vuoto per stringa (V)",
+                "Corrente di cortocircuito per stringa (A)",
+                "Resistenza di isolamento (MΩ)",
+                "Polarità verificata",
+                "Messa a terra ed equipotenziale",
+                "Scaricatori di sovratensione installati",
+                "L’inverter si avvia e immette in rete"
+              ]
+            },
+            {
+              "name": "Installazione",
+              "items": [
+                "Copertura integra intorno alle staffe",
+                "Cavi fissati, protetti da UV e spigoli",
+                "Sezionatore CC e sgancio accessibili",
+                "Etichette su quadro, sezionatore e contatore"
+              ]
+            },
+            {
+              "name": "Consegnato al cliente",
+              "items": [
+                "Schede tecniche e certificati",
+                "Rapporto di prova / avvio",
+                "Schema stringhe e schema elettrico",
+                "App di monitoraggio configurata",
+                "Spiegato al cliente come spegnere l’impianto"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Esito",
+            "options": [
+              "Consegnato, senza difetti",
+              "Consegnato, punti aperti sotto",
+              "Non consegnato"
+            ]
+          },
+          "notes": "Punti aperti",
+          "signatures": [
+            "Cliente",
+            "Installatore"
+          ],
+          "sign": "Data e firma",
+          "footer": "Modello gratuito da provaro.12f.dk. Con l’app Provaro fai la documentazione fotografica dell’impianto, in PDF, su iPhone e iPad."
+        }
       },
       "faq": [
         {
@@ -2591,6 +2984,62 @@
           "La ceppaia fresata e la buca riempita.",
           "L’area alla fine: prato, vialetto e aiuole liberi da trucioli e ramaglie."
         ]
+      },
+      "template": {
+        "file": "modello-scheda-valutazione-alberi",
+        "h2": "Modello gratuito di scheda di valutazione degli alberi (PDF)",
+        "intro": "Una scheda di censimento e valutazione vuota, una riga per albero: specie, altezza, diametro del fusto, stato e difetti, l’intervento consigliato con la sua priorità e un numero di foto. Stampala e compilala mentre percorri l’area. Gratis, senza registrazione.",
+        "link": "Scarica la scheda di valutazione degli alberi (PDF)",
+        "fine": "Una lista per annotare ciò che hai visto, non una valutazione di stabilità (VTA) a norma. Verifica vincoli e autorizzazioni prima di qualsiasi intervento.",
+        "form": {
+          "title": "Scheda di valutazione degli alberi",
+          "subtitle": "Una riga per albero. Priorità: 1 = subito, 2 = entro 6 mesi, 3 = al prossimo controllo",
+          "fields": [
+            "Area / indirizzo",
+            "Committente",
+            "Rilevato da",
+            "Data",
+            "Motivo del rilievo",
+            "Vincoli / autorizzazioni"
+          ],
+          "columns": [
+            {
+              "h": "N.",
+              "w": 11
+            },
+            {
+              "h": "Specie",
+              "w": 30
+            },
+            {
+              "h": "Altezza (m)",
+              "w": 18
+            },
+            {
+              "h": "Diametro (cm)",
+              "w": 22
+            },
+            {
+              "h": "Stato e difetti",
+              "w": 0
+            },
+            {
+              "h": "Intervento / priorità",
+              "w": 34
+            },
+            {
+              "h": "N. foto",
+              "w": 16
+            }
+          ],
+          "rows": 22,
+          "notes": "Note sull’area (accesso, pericoli, fauna)",
+          "signatures": [
+            "Rilevato da"
+          ],
+          "sign": "Data e firma",
+          "footer": "Modello gratuito da provaro.12f.dk. Con l’app Provaro fai la documentazione fotografica di ogni albero, in PDF, su iPhone e iPad."
+        }
       },
       "faq": [
         {

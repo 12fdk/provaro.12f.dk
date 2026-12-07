@@ -1098,6 +1098,95 @@
           "Les dégâts ou obstacles laissés par d’autres corps d’état, avant d’y toucher."
         ]
       },
+      "template": {
+        "file": "modele-journal-de-chantier",
+        "h2": "Modèle gratuit de journal de chantier (PDF)",
+        "intro": "Une feuille journalière vierge pour le journal de chantier : date, météo et horaires, qui était sur le chantier, travaux réalisés, livraisons et matériel, retards et incidents, le programme du lendemain et les signatures. Imprimez-en une par jour et remplissez-la à la main. Gratuit, sans inscription.",
+        "link": "Télécharger le modèle de journal de chantier (PDF)",
+        "fine": "Une liste de contrôle, pas un registre réglementaire ni un conseil juridique. Ce que le journal de chantier doit contenir dépend de votre marché et des règles applicables.",
+        "form": {
+          "title": "Journal de chantier",
+          "subtitle": "Rapport journalier, une feuille par jour",
+          "fields": [
+            "Chantier",
+            "Adresse",
+            "Date",
+            "Rapport n°",
+            "Météo",
+            "Température (min. / max.)",
+            "Horaires",
+            "Maître d’ouvrage",
+            "Rempli par"
+          ],
+          "columns": [
+            {
+              "h": "Sujet",
+              "w": 52
+            },
+            {
+              "h": "Détails",
+              "w": 0
+            },
+            {
+              "h": "N° photo",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Effectif sur le chantier",
+              "items": [
+                "Conducteur de travaux / chef de chantier",
+                "Ouvriers de l’entreprise (nombre)",
+                "Sous-traitants (entreprise, nombre)",
+                "Visites et contrôles"
+              ]
+            },
+            {
+              "name": "Travaux réalisés aujourd’hui",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "Livraisons et matériel",
+              "items": [
+                "Matériaux livrés (fournisseur, bon de livraison)",
+                "Engins et matériel sur le chantier",
+                "Matériaux repris ou évacués"
+              ]
+            },
+            {
+              "name": "Retards et incidents",
+              "items": [
+                "Attente d’autres corps d’état ou de plans",
+                "Intempéries (heures)",
+                "Accidents et presque-accidents",
+                "Ordres et modifications du client",
+                "Défauts constatés"
+              ]
+            },
+            {
+              "name": "Prévu pour demain",
+              "items": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "notes": "Autres remarques",
+          "signatures": [
+            "Chef de chantier",
+            "Client / maître d’œuvre"
+          ],
+          "sign": "Date et signature",
+          "footer": "Modèle gratuit de provaro.12f.dk. L’app Provaro fait le relevé photo quotidien, en PDF, sur iPhone et iPad."
+        }
+      },
       "faq": [
         {
           "q": "Provaro remplace-t-il un journal de chantier officiel ?",
@@ -1361,6 +1450,112 @@
           "Après réparation : les mêmes endroits, remis en état."
         ]
       },
+      "template": {
+        "file": "modele-rapport-inspection-toiture",
+        "h2": "Modèle gratuit de rapport d’inspection de toiture (PDF)",
+        "intro": "Un rapport d’inspection de toiture vierge : couverture, faîtage et rives, solins et fenêtres de toit, gouttières, toiture-terrasse s’il y en a une et combles vus de l’intérieur, chacun avec des cases bon, à réparer et urgent et un numéro de photo. Imprimez-le et montez-le à l’échelle. Gratuit, sans inscription.",
+        "link": "Télécharger le modèle d’inspection de toiture (PDF)",
+        "fine": "Une liste pour noter ce que vous avez vu, pas un diagnostic normalisé ni une garantie. Le travail en hauteur a ses propres règles de sécurité.",
+        "form": {
+          "title": "Rapport d’inspection de toiture",
+          "subtitle": "État de la toiture, avec numéros de photo",
+          "fields": [
+            "Adresse du bien",
+            "Client",
+            "Type de toiture / couverture",
+            "Âge approx. de la toiture",
+            "Inspecté par",
+            "Date et météo"
+          ],
+          "columns": [
+            {
+              "h": "Élément",
+              "w": 60
+            },
+            {
+              "h": "Bon",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Réparer",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Urgent",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Remarque",
+              "w": 0
+            },
+            {
+              "h": "N° photo",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Couverture",
+              "items": [
+                "Tuiles / ardoises : fêlées, glissées, manquantes",
+                "Faîtage et arêtiers",
+                "Rives",
+                "Mousse et débris"
+              ]
+            },
+            {
+              "name": "Solins et traversées",
+              "items": [
+                "Cheminée et son solin",
+                "Raccords contre mur et noues",
+                "Fenêtres de toit et lanterneaux",
+                "Ventilations et conduits traversants"
+              ]
+            },
+            {
+              "name": "Évacuation des eaux",
+              "items": [
+                "Gouttières : propres, pente, jonctions",
+                "Descentes et évacuations",
+                "Bandeaux et sous-faces"
+              ]
+            },
+            {
+              "name": "Toiture-terrasse (le cas échéant)",
+              "items": [
+                "Étanchéité : cloques, fissures, flaques",
+                "Relevés et couvertines"
+              ]
+            },
+            {
+              "name": "Combles (vus de l’intérieur)",
+              "items": [
+                "Traces de fuite, d’humidité ou taches",
+                "Écran sous toiture",
+                "Ventilation et isolation",
+                "Charpente : pourriture, affaissement"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "État",
+            "options": [
+              "Bon",
+              "Réparations nécessaires",
+              "Réparation urgente"
+            ]
+          },
+          "notes": "Travaux recommandés",
+          "signatures": [
+            "Inspecté par"
+          ],
+          "sign": "Date et signature",
+          "footer": "Modèle gratuit de provaro.12f.dk. L’app Provaro fait le relevé photo de la toiture, en PDF, sur iPhone et iPad."
+        }
+      },
       "faq": [
         {
           "q": "Puis-je utiliser des photos de drone ?",
@@ -1494,6 +1689,103 @@
           "En fin de bail : chaque pièce telle que vous la laissez, pour l’agence."
         ]
       },
+      "template": {
+        "file": "modele-fiche-controle-nettoyage",
+        "h2": "Modèle gratuit de fiche de contrôle du nettoyage (PDF)",
+        "intro": "Une fiche de contrôle du nettoyage vierge : cuisine, salle de bains et toutes les pièces, avec une case fait et une case contrôlé, de la place pour les remarques et les numéros de photo, le résultat et les deux signatures. Imprimez-la et cochez au fur et à mesure. Gratuit, sans inscription.",
+        "link": "Télécharger la fiche de contrôle du nettoyage (PDF)",
+        "fine": "Une liste de contrôle, pas un contrat. Ce que comprend le nettoyage, c’est ce que vous avez convenu avec le client.",
+        "form": {
+          "title": "Fiche de contrôle du nettoyage",
+          "subtitle": "Cochez chaque tâche une fois faite et contrôlée",
+          "fields": [
+            "Client / site",
+            "Adresse",
+            "Date",
+            "Agent(s) de nettoyage",
+            "Heure de / à",
+            "Type de nettoyage"
+          ],
+          "columns": [
+            {
+              "h": "Tâche",
+              "w": 0
+            },
+            {
+              "h": "Fait",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Contrôlé",
+              "w": 17,
+              "box": true
+            },
+            {
+              "h": "Remarque",
+              "w": 50
+            },
+            {
+              "h": "N° photo",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Cuisine",
+              "items": [
+                "Plans de travail et crédence",
+                "Plaque, four et hotte",
+                "Réfrigérateur et congélateur, intérieur",
+                "Placards, intérieur et extérieur",
+                "Évier et robinetterie"
+              ]
+            },
+            {
+              "name": "Salle de bains et WC",
+              "items": [
+                "WC, intérieur et extérieur",
+                "Douche, baignoire et carrelage détartrés",
+                "Lavabo, robinetterie et miroir",
+                "VMC et siphon"
+              ]
+            },
+            {
+              "name": "Toutes les pièces",
+              "items": [
+                "Poussière : surfaces, plinthes, encadrements",
+                "Fenêtres, rebords et cadres",
+                "Interrupteurs, prises et poignées",
+                "Radiateurs",
+                "Sols aspirés et lavés"
+              ]
+            },
+            {
+              "name": "Fin",
+              "items": [
+                "Poubelles vidées",
+                "Déchets évacués",
+                "Clés rendues"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Résultat",
+            "options": [
+              "Validé",
+              "Validé avec remarques",
+              "À refaire"
+            ]
+          },
+          "notes": "Remarques et points à refaire",
+          "signatures": [
+            "Agent de nettoyage",
+            "Client"
+          ],
+          "sign": "Date et signature",
+          "footer": "Modèle gratuit de provaro.12f.dk. L’app Provaro fait le rapport photo avant après, en PDF, sur iPhone et iPad."
+        }
+      },
       "faq": [
         {
           "q": "Pour quels nettoyages est-ce fait ?",
@@ -1626,6 +1918,107 @@
           "Les étiquettes et l’emplacement des points de coupure.",
           "Le relevé du compteur de production le jour de la mise en service."
         ]
+      },
+      "template": {
+        "file": "modele-proces-verbal-reception-photovoltaique",
+        "h2": "Modèle gratuit de PV de réception d’installation photovoltaïque (PDF)",
+        "intro": "Un procès-verbal de réception vierge pour une installation photovoltaïque : données des modules, de l’onduleur et de la batterie, les mesures par chaîne, le contrôle de l’installation, les documents remis et les deux signatures. Imprimez-le et remplissez-le à la mise en service. Gratuit, sans inscription.",
+        "link": "Télécharger le PV de réception photovoltaïque (PDF)",
+        "fine": "Une liste de contrôle, pas une attestation ni un rapport d’essais normalisé. Les essais exigés, et qui peut les signer, dépendent des règles du lieu de l’installation.",
+        "form": {
+          "title": "PV de réception – installation photovoltaïque",
+          "subtitle": "Données de l’installation, essais et documents remis",
+          "fields": [
+            "Client",
+            "Adresse de l’installation",
+            "Installateur / entreprise",
+            "Puissance (kWc)",
+            "Date de mise en service",
+            "N° de compteur / gestionnaire de réseau"
+          ],
+          "columns": [
+            {
+              "h": "Contrôle",
+              "w": 70
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "S.O.",
+              "w": 14,
+              "box": true
+            },
+            {
+              "h": "Valeur / remarque",
+              "w": 0
+            },
+            {
+              "h": "N° photo",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Données de l’installation",
+              "items": [
+                "Modules : marque, type, nombre",
+                "Onduleur : marque, type, n° de série",
+                "Batterie : marque, capacité, n° de série",
+                "Chaînes : nombre, modules par chaîne",
+                "Système de montage et fixations en toiture"
+              ]
+            },
+            {
+              "name": "Essais et mesures",
+              "items": [
+                "Tension à vide par chaîne (V)",
+                "Courant de court-circuit par chaîne (A)",
+                "Résistance d’isolement (MΩ)",
+                "Polarité vérifiée",
+                "Mise à la terre et liaison équipotentielle",
+                "Parafoudre installé",
+                "L’onduleur démarre et injecte"
+              ]
+            },
+            {
+              "name": "Installation",
+              "items": [
+                "Couverture intacte autour des fixations",
+                "Câbles fixés, protégés des UV et des arêtes",
+                "Sectionneur CC et coupure accessibles",
+                "Étiquettes sur tableau, sectionneur et compteur"
+              ]
+            },
+            {
+              "name": "Remis au client",
+              "items": [
+                "Fiches techniques et certificats",
+                "Rapport d’essais / mise en service",
+                "Plan des chaînes et schéma électrique",
+                "Application de suivi configurée",
+                "Arrêt de l’installation expliqué au client"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Résultat",
+            "options": [
+              "Réceptionnée sans réserve",
+              "Réceptionnée avec réserves",
+              "Non réceptionnée"
+            ]
+          },
+          "notes": "Réserves et points ouverts",
+          "signatures": [
+            "Client",
+            "Installateur"
+          ],
+          "sign": "Date et signature",
+          "footer": "Modèle gratuit de provaro.12f.dk. L’app Provaro fait le relevé photo de l’installation, en PDF, sur iPhone et iPad."
+        }
       },
       "faq": [
         {
@@ -2591,6 +2984,62 @@
           "La souche rognée et le trou rebouché.",
           "Le terrain à la fin : pelouse, allée et massifs débarrassés des copeaux et des branchages."
         ]
+      },
+      "template": {
+        "file": "modele-fiche-diagnostic-arbre",
+        "h2": "Modèle gratuit de fiche de diagnostic des arbres (PDF)",
+        "intro": "Une fiche d’inventaire et de diagnostic vierge, une ligne par arbre : essence, hauteur, diamètre du tronc, état et défauts, l’intervention conseillée avec sa priorité et un numéro de photo. Imprimez-la et remplissez-la en parcourant le terrain. Gratuit, sans inscription.",
+        "link": "Télécharger la fiche de diagnostic des arbres (PDF)",
+        "fine": "Une liste pour noter ce que vous avez vu, pas une expertise de risque normalisée. Vérifiez les protections d’arbres et les autorisations avant toute intervention.",
+        "form": {
+          "title": "Fiche de diagnostic des arbres",
+          "subtitle": "Une ligne par arbre. Priorité : 1 = tout de suite, 2 = sous 6 mois, 3 = au prochain contrôle",
+          "fields": [
+            "Site / adresse",
+            "Client",
+            "Diagnostic par",
+            "Date",
+            "Motif du diagnostic",
+            "Protections / autorisations"
+          ],
+          "columns": [
+            {
+              "h": "N°",
+              "w": 11
+            },
+            {
+              "h": "Essence",
+              "w": 30
+            },
+            {
+              "h": "Hauteur (m)",
+              "w": 18
+            },
+            {
+              "h": "Diamètre (cm)",
+              "w": 22
+            },
+            {
+              "h": "État et défauts",
+              "w": 0
+            },
+            {
+              "h": "Intervention / priorité",
+              "w": 34
+            },
+            {
+              "h": "N° photo",
+              "w": 16
+            }
+          ],
+          "rows": 22,
+          "notes": "Notes sur le site (accès, dangers, faune)",
+          "signatures": [
+            "Diagnostic par"
+          ],
+          "sign": "Date et signature",
+          "footer": "Modèle gratuit de provaro.12f.dk. L’app Provaro fait le relevé photo de chaque arbre, en PDF, sur iPhone et iPad."
+        }
       },
       "faq": [
         {

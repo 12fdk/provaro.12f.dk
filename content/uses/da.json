@@ -1056,8 +1056,8 @@
       "slug": "construction-site-diary",
       "ct": "u-site-diary",
       "shot": "report-library",
-      "title": "Byggedagbog med billeder – dag for dag på iPhone | Provaro",
-      "description": "Før byggedagbog med billeder: én dateret rapport pr. dag eller besøg, med billedtekster og markeringer, samlet under byggepladsens adresse. Virker offline.",
+      "title": "Byggedagbog: gratis skabelon (PDF) og app med billeder | Provaro",
+      "description": "Gratis skabelon til byggedagbog som PDF til print – eller før byggedagbogen med billeder: én dateret rapport pr. dag, med billedtekster og markeringer. Virker offline.",
       "card": "En dateret fotodagbog over byggeriet, dag for dag, samlet under adressen.",
       "eyebrow": "Byggedagbog",
       "h1": [
@@ -1097,6 +1097,95 @@
           "Arbejde, der snart bliver lukket inde: rør, el, isolering, vådrumsmembran.",
           "Skader eller forhindringer fra andre faggrupper, før du rører dem."
         ]
+      },
+      "template": {
+        "file": "byggedagbog-skabelon",
+        "h2": "Gratis skabelon til byggedagbog (PDF)",
+        "intro": "Et tomt dagsark til byggedagbogen: dato, vejr og arbejdstid, hvem der var på pladsen, udført arbejde, leverancer og materiel, forsinkelser og hændelser, planen for i morgen og underskrifter. Print ét ark pr. dag, og udfyld det i hånden. Gratis, uden tilmelding.",
+        "link": "Hent skabelonen til byggedagbog (PDF)",
+        "fine": "En tjekliste, ikke en lovpligtig byggedagbog eller juridisk rådgivning. Hvad byggedagbogen skal indeholde, afhænger af din kontrakt og de regler, der gælder for byggeriet.",
+        "form": {
+          "title": "Byggedagbog",
+          "subtitle": "Dagsrapport, ét ark pr. dag",
+          "fields": [
+            "Byggesag",
+            "Adresse",
+            "Dato",
+            "Rapport nr.",
+            "Vejr",
+            "Temperatur (min. / maks.)",
+            "Arbejdstid",
+            "Bygherre",
+            "Udfyldt af"
+          ],
+          "columns": [
+            {
+              "h": "Emne",
+              "w": 52
+            },
+            {
+              "h": "Beskrivelse",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Bemanding på pladsen",
+              "items": [
+                "Byggeleder / formand",
+                "Egne folk (antal)",
+                "Underentreprenører (firma, antal)",
+                "Besøg og tilsyn"
+              ]
+            },
+            {
+              "name": "Udført arbejde i dag",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "Leverancer og materiel",
+              "items": [
+                "Leverede materialer (leverandør, følgeseddel)",
+                "Materiel og maskiner på pladsen",
+                "Materialer returneret eller fjernet"
+              ]
+            },
+            {
+              "name": "Forsinkelser og hændelser",
+              "items": [
+                "Venter på andre fag eller oplysninger",
+                "Vejrlig (timer)",
+                "Ulykker og nærved-hændelser",
+                "Instrukser og ændringer fra bygherren",
+                "Fundne mangler"
+              ]
+            },
+            {
+              "name": "Plan for i morgen",
+              "items": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "notes": "Andre bemærkninger",
+          "signatures": [
+            "Byggeleder",
+            "Bygherre / tilsyn"
+          ],
+          "sign": "Dato og underskrift",
+          "footer": "Gratis skabelon fra provaro.12f.dk. Med appen Provaro laver du den daglige fotodokumentation som PDF på iPhone og iPad."
+        }
       },
       "faq": [
         {
@@ -1361,6 +1450,112 @@
           "Efter reparationen: de samme steder, udbedret."
         ]
       },
+      "template": {
+        "file": "taginspektion-tjekliste",
+        "h2": "Gratis tjekliste til taginspektion (PDF)",
+        "intro": "En tom tagrapport: tagdækning, rygning og gavle, inddækninger og ovenlysvinduer, tagrender, et fladt tag, hvis der er et, og tagrummet indefra, hver med felter til god, reparation og akut og et fotonummer. Print den, og tag den med op ad stigen. Gratis, uden tilmelding.",
+        "link": "Hent tjeklisten til taginspektion (PDF)",
+        "fine": "En tjekliste til at notere, hvad du så – ikke en tilstandsrapport efter en standard eller en garanti. Arbejde i højden har sine egne sikkerhedsregler.",
+        "form": {
+          "title": "Tagrapport – taginspektion",
+          "subtitle": "Tagets tilstand, med fotonumre",
+          "fields": [
+            "Ejendommens adresse",
+            "Kunde",
+            "Tagtype / tagdækning",
+            "Tagets alder (ca.)",
+            "Inspiceret af",
+            "Dato og vejr"
+          ],
+          "columns": [
+            {
+              "h": "Bygningsdel",
+              "w": 60
+            },
+            {
+              "h": "God",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Rep.",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Akut",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Bemærkning",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Tagdækning",
+              "items": [
+                "Tagsten / skifer: revnede, skredne, manglende",
+                "Rygning og grater",
+                "Gavle og vindskeder",
+                "Mos og snavs"
+              ]
+            },
+            {
+              "name": "Inddækninger og gennemføringer",
+              "items": [
+                "Skorsten og skorsteninddækning",
+                "Inddækninger mod mur og skotrender",
+                "Ovenlysvinduer",
+                "Udluftninger og rør gennem taget"
+              ]
+            },
+            {
+              "name": "Afvanding",
+              "items": [
+                "Tagrender: rene, fald, samlinger",
+                "Nedløbsrør og afløb",
+                "Sternbrædder og udhæng"
+              ]
+            },
+            {
+              "name": "Fladt tag (hvis relevant)",
+              "items": [
+                "Tagpap / membran: blærer, revner, vandsamlinger",
+                "Opkanter og inddækningsprofiler"
+              ]
+            },
+            {
+              "name": "Tagrum (indefra)",
+              "items": [
+                "Tegn på utætheder, fugt eller pletter",
+                "Undertag",
+                "Ventilation og isolering",
+                "Træværk: råd, nedbøjning"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Tilstand",
+            "options": [
+              "God",
+              "Reparation nødvendig",
+              "Akut reparation nødvendig"
+            ]
+          },
+          "notes": "Anbefalet arbejde",
+          "signatures": [
+            "Inspiceret af"
+          ],
+          "sign": "Dato og underskrift",
+          "footer": "Gratis skabelon fra provaro.12f.dk. Med appen Provaro laver du fotodokumentationen af taget som PDF på iPhone og iPad."
+        }
+      },
       "faq": [
         {
           "q": "Kan jeg bruge dronebilleder?",
@@ -1494,6 +1689,103 @@
           "Ved flytterengøring: hvert rum, som du efterlader det, til udlejeren."
         ]
       },
+      "template": {
+        "file": "rengoeringstjekliste-skabelon",
+        "h2": "Gratis rengøringstjekliste (PDF)",
+        "intro": "En tom rengøringstjekliste: køkken, bad og alle rum, med et felt til udført og et til kontrolleret, plads til bemærkninger og fotonumre, resultatet og begge underskrifter. Print den, og sæt kryds undervejs. Gratis, uden tilmelding.",
+        "link": "Hent rengøringstjeklisten (PDF)",
+        "fine": "En tjekliste, ikke en kontrakt. Hvad rengøringen omfatter, er det, du har aftalt med kunden.",
+        "form": {
+          "title": "Rengøringstjekliste",
+          "subtitle": "Sæt kryds, når opgaven er udført og kontrolleret",
+          "fields": [
+            "Kunde / sted",
+            "Adresse",
+            "Dato",
+            "Rengøring udført af",
+            "Tid fra / til",
+            "Type rengøring"
+          ],
+          "columns": [
+            {
+              "h": "Opgave",
+              "w": 0
+            },
+            {
+              "h": "Udført",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Kontrol",
+              "w": 17,
+              "box": true
+            },
+            {
+              "h": "Bemærkning",
+              "w": 50
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Køkken",
+              "items": [
+                "Bordplader og stænkplade",
+                "Kogeplader, ovn og emhætte",
+                "Køleskab og fryser indvendigt",
+                "Skabe ind- og udvendigt",
+                "Vask og armatur"
+              ]
+            },
+            {
+              "name": "Bad og toilet",
+              "items": [
+                "Toilet ind- og udvendigt",
+                "Bruser, badekar og fliser, kalk fjernet",
+                "Håndvask, armatur og spejl",
+                "Udsugning og afløb"
+              ]
+            },
+            {
+              "name": "Alle rum",
+              "items": [
+                "Støv aftørret: flader, fodlister, karme",
+                "Vinduer, vindueskarme og rammer",
+                "Kontakter, stikkontakter og dørhåndtag",
+                "Radiatorer",
+                "Gulve støvsuget og vasket"
+              ]
+            },
+            {
+              "name": "Afslutning",
+              "items": [
+                "Skraldespande tømt",
+                "Affald fjernet",
+                "Nøgler afleveret"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultat",
+            "options": [
+              "Godkendt",
+              "Godkendt med bemærkninger",
+              "Skal gøres om"
+            ]
+          },
+          "notes": "Bemærkninger og det, der skal gøres om",
+          "signatures": [
+            "Rengøring",
+            "Kunde"
+          ],
+          "sign": "Dato og underskrift",
+          "footer": "Gratis skabelon fra provaro.12f.dk. Med appen Provaro laver du før og efter-rapporten med billeder som PDF på iPhone og iPad."
+        }
+      },
       "faq": [
         {
           "q": "Hvilke rengøringsopgaver er det til?",
@@ -1626,6 +1918,107 @@
           "Mærkning og placering af adskillere.",
           "Produktionsmålerens aflæsning på idriftsættelsesdagen."
         ]
+      },
+      "template": {
+        "file": "solcelleanlaeg-afleveringsprotokol",
+        "h2": "Gratis afleveringsprotokol til solcelleanlæg (PDF)",
+        "intro": "En tom afleveringsprotokol til et solcelleanlæg: anlægsdata for paneler, inverter og batteri, måleværdier pr. streng, kontrol af installationen, de dokumenter kunden får, og begge underskrifter. Print den, og udfyld den ved idriftsættelsen. Gratis, uden tilmelding.",
+        "link": "Hent afleveringsprotokollen til solceller (PDF)",
+        "fine": "En tjekliste, ikke et certifikat eller en verifikationsrapport efter en standard. Hvilke målinger der kræves, og hvem der må skrive under, afhænger af de regler, der gælder for anlægget.",
+        "form": {
+          "title": "Afleveringsprotokol – solcelleanlæg",
+          "subtitle": "Anlægsdata, målinger og dokumenter afleveret til kunden",
+          "fields": [
+            "Kunde",
+            "Anlæggets adresse",
+            "Installatør / firma",
+            "Anlægsstørrelse (kWp)",
+            "Dato for idriftsættelse",
+            "Målernr. / netselskab"
+          ],
+          "columns": [
+            {
+              "h": "Kontrolpunkt",
+              "w": 70
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Ikke rel.",
+              "w": 14,
+              "box": true
+            },
+            {
+              "h": "Værdi / bemærkning",
+              "w": 0
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Anlægsdata",
+              "items": [
+                "Paneler: fabrikat, type, antal",
+                "Inverter: fabrikat, type, serienr.",
+                "Batteri: fabrikat, kapacitet, serienr.",
+                "Strenge: antal, paneler pr. streng",
+                "Montagesystem og tagbeslag"
+              ]
+            },
+            {
+              "name": "Målinger og afprøvning",
+              "items": [
+                "Tomgangsspænding pr. streng (V)",
+                "Kortslutningsstrøm pr. streng (A)",
+                "Isolationsmodstand (MΩ)",
+                "Polaritet kontrolleret",
+                "Jording og potentialudligning",
+                "Overspændingsbeskyttelse monteret",
+                "Inverter starter og leverer til nettet"
+              ]
+            },
+            {
+              "name": "Installation",
+              "items": [
+                "Tagdækning intakt ved beslagene",
+                "Kabler fastgjort og beskyttet mod UV og skarpe kanter",
+                "DC-afbryder og nødstop tilgængelige",
+                "Mærkning på tavle, afbryder og måler"
+              ]
+            },
+            {
+              "name": "Afleveret til kunden",
+              "items": [
+                "Datablade og certifikater",
+                "Målerapport / idriftsættelsesrapport",
+                "Strengplan og diagram",
+                "Overvågningsapp sat op",
+                "Kunden vist, hvordan anlægget slukkes"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultat",
+            "options": [
+              "Afleveret uden mangler",
+              "Afleveret, åbne punkter nedenfor",
+              "Ikke afleveret"
+            ]
+          },
+          "notes": "Åbne punkter",
+          "signatures": [
+            "Kunde",
+            "Installatør"
+          ],
+          "sign": "Dato og underskrift",
+          "footer": "Gratis skabelon fra provaro.12f.dk. Med appen Provaro laver du fotodokumentationen af installationen som PDF på iPhone og iPad."
+        }
       },
       "faq": [
         {
@@ -2591,6 +2984,62 @@
           "Stubben fræset væk og hullet fyldt.",
           "Stedet til sidst: græsplæne, indkørsel og bede ryddet for flis og kvas."
         ]
+      },
+      "template": {
+        "file": "traeregistrering-skabelon",
+        "h2": "Gratis skabelon til træregistrering (PDF)",
+        "intro": "Et tomt skema til træregistrering, én linje pr. træ: art, højde, stammediameter, tilstand og skader, anbefalet arbejde med prioritet og et fotonummer. Print det, og udfyld det, mens du går området igennem. Gratis, uden tilmelding.",
+        "link": "Hent skabelonen til træregistrering (PDF)",
+        "fine": "En tjekliste til at notere, hvad du så – ikke en risikovurdering af træer efter en standard. Tjek fredninger, lokalplan og tilladelser før arbejdet.",
+        "form": {
+          "title": "Træregistrering",
+          "subtitle": "Én linje pr. træ. Prioritet: 1 = nu, 2 = inden for 6 måneder, 3 = ved næste eftersyn",
+          "fields": [
+            "Område / adresse",
+            "Kunde",
+            "Registreret af",
+            "Dato",
+            "Formål",
+            "Fredning / tilladelser"
+          ],
+          "columns": [
+            {
+              "h": "Nr.",
+              "w": 11
+            },
+            {
+              "h": "Art",
+              "w": 30
+            },
+            {
+              "h": "Højde (m)",
+              "w": 18
+            },
+            {
+              "h": "Diameter (cm)",
+              "w": 22
+            },
+            {
+              "h": "Tilstand og skader",
+              "w": 0
+            },
+            {
+              "h": "Arbejde / prioritet",
+              "w": 34
+            },
+            {
+              "h": "Foto nr.",
+              "w": 16
+            }
+          ],
+          "rows": 22,
+          "notes": "Noter om stedet (adgang, farer, dyreliv)",
+          "signatures": [
+            "Registreret af"
+          ],
+          "sign": "Dato og underskrift",
+          "footer": "Gratis skabelon fra provaro.12f.dk. Med appen Provaro laver du fotodokumentationen af hvert træ som PDF på iPhone og iPad."
+        }
       },
       "faq": [
         {

@@ -1056,8 +1056,8 @@
       "slug": "construction-site-diary",
       "ct": "u-site-diary",
       "shot": "report-library",
-      "title": "Bautagebuch-App mit Fotos – Baufortschritt dokumentieren | Provaro",
-      "description": "Baufortschritt Tag für Tag in Fotos dokumentieren: ein datierter Bericht pro Tag oder Termin, beschriftet und markiert, unter der Baustellenadresse abgelegt. Offline.",
+      "title": "Bautagebuch: kostenlose Vorlage (PDF) und App mit Fotos | Provaro",
+      "description": "Kostenlose Bautagebuch-Vorlage als PDF zum Ausdrucken – oder den Baufortschritt in Fotos: ein datierter Bericht pro Tag, beschriftet und markiert, unter der Baustellenadresse.",
       "card": "Ein datiertes Foto-Bautagebuch, Tag für Tag, abgelegt unter der Adresse der Baustelle.",
       "eyebrow": "Bautagebuch",
       "h1": [
@@ -1097,6 +1097,95 @@
           "Arbeiten, die bald verschlossen werden: Leitungen, Kabel, Dämmung, Abdichtung.",
           "Schäden oder Behinderungen durch andere Gewerke – fotografiert, bevor Sie etwas anfassen."
         ]
+      },
+      "template": {
+        "file": "bautagebuch-vorlage",
+        "h2": "Bautagebuch: kostenlose Vorlage (PDF)",
+        "intro": "Ein leeres Tagesblatt für das Bautagebuch: Datum, Wetter und Arbeitszeit, wer auf der Baustelle war, ausgeführte Arbeiten, Lieferungen und Geräte, Behinderungen und Vorkommnisse, die Planung für morgen und Unterschriften. Ein Blatt pro Tag ausdrucken und von Hand ausfüllen. Kostenlos, ohne Anmeldung.",
+        "link": "Vorlage Bautagebuch herunterladen (PDF)",
+        "fine": "Eine Checkliste, kein vorgeschriebenes Formular und keine Rechtsberatung. Was ein Bautagebuch enthalten muss, hängt von Ihrem Vertrag und den geltenden Regeln ab.",
+        "form": {
+          "title": "Bautagebuch",
+          "subtitle": "Tagesbericht, ein Blatt pro Tag",
+          "fields": [
+            "Bauvorhaben",
+            "Adresse",
+            "Datum",
+            "Bericht Nr.",
+            "Wetter",
+            "Temperatur (min. / max.)",
+            "Arbeitszeit",
+            "Bauherr",
+            "Ausgefüllt von"
+          ],
+          "columns": [
+            {
+              "h": "Thema",
+              "w": 52
+            },
+            {
+              "h": "Angaben",
+              "w": 0
+            },
+            {
+              "h": "Foto Nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Personal auf der Baustelle",
+              "items": [
+                "Bauleiter / Polier",
+                "Eigene Mitarbeiter (Anzahl)",
+                "Nachunternehmer (Firma, Anzahl)",
+                "Besuche und Begehungen"
+              ]
+            },
+            {
+              "name": "Ausgeführte Arbeiten heute",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "Lieferungen und Geräte",
+              "items": [
+                "Gelieferte Materialien (Lieferant, Lieferschein)",
+                "Geräte und Maschinen auf der Baustelle",
+                "Material zurückgegeben oder abgefahren"
+              ]
+            },
+            {
+              "name": "Behinderungen und Vorkommnisse",
+              "items": [
+                "Warten auf Vorleistungen oder Pläne",
+                "Schlechtwetter (Stunden)",
+                "Unfälle und Beinaheunfälle",
+                "Anordnungen und Änderungen des Bauherrn",
+                "Festgestellte Mängel"
+              ]
+            },
+            {
+              "name": "Planung für morgen",
+              "items": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "notes": "Sonstige Bemerkungen",
+          "signatures": [
+            "Bauleiter",
+            "Bauherr / Bauüberwachung"
+          ],
+          "sign": "Datum und Unterschrift",
+          "footer": "Kostenlose Vorlage von provaro.12f.dk. Mit der App Provaro erstellen Sie die tägliche Fotodokumentation als PDF auf iPhone und iPad."
+        }
       },
       "faq": [
         {
@@ -1361,6 +1450,112 @@
           "Nach der Reparatur: dieselben Stellen, instand gesetzt."
         ]
       },
+      "template": {
+        "file": "dachinspektion-protokoll-vorlage",
+        "h2": "Protokoll Dachinspektion: kostenlose Vorlage (PDF)",
+        "intro": "Ein leeres Protokoll für die Dachinspektion: Eindeckung, First und Ortgang, Anschlüsse und Dachfenster, Dachrinnen, ein Flachdach, wenn vorhanden, und der Dachboden von innen, jeweils mit Kästchen für gut, Reparatur und dringend und einer Fotonummer. Ausdrucken und mit auf die Leiter nehmen. Kostenlos, ohne Anmeldung.",
+        "link": "Vorlage Dachinspektion herunterladen (PDF)",
+        "fine": "Eine Checkliste, um festzuhalten, was Sie gesehen haben – kein Gutachten nach Norm und keine Garantie. Für Arbeiten in der Höhe gelten eigene Sicherheitsregeln.",
+        "form": {
+          "title": "Protokoll Dachinspektion",
+          "subtitle": "Zustand des Daches, mit Fotonummern",
+          "fields": [
+            "Objektadresse",
+            "Kunde",
+            "Dachform / Eindeckung",
+            "Alter des Daches (ca.)",
+            "Geprüft von",
+            "Datum und Wetter"
+          ],
+          "columns": [
+            {
+              "h": "Bauteil",
+              "w": 60
+            },
+            {
+              "h": "Gut",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Rep.",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Dringend",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Bemerkung",
+              "w": 0
+            },
+            {
+              "h": "Foto Nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Dacheindeckung",
+              "items": [
+                "Ziegel / Schiefer: gerissen, verrutscht, fehlend",
+                "First und Grate",
+                "Ortgang",
+                "Moos und Schmutz"
+              ]
+            },
+            {
+              "name": "Anschlüsse und Durchdringungen",
+              "items": [
+                "Schornstein und Schornsteinanschluss",
+                "Wandanschlüsse und Kehlen",
+                "Dachfenster und Lichtkuppeln",
+                "Lüfter und Rohrdurchführungen"
+              ]
+            },
+            {
+              "name": "Entwässerung",
+              "items": [
+                "Dachrinnen: sauber, Gefälle, Stöße",
+                "Fallrohre und Abläufe",
+                "Traufe und Dachüberstand"
+              ]
+            },
+            {
+              "name": "Flachdach (falls vorhanden)",
+              "items": [
+                "Abdichtung: Blasen, Risse, Pfützen",
+                "Aufkantungen und Randabschlüsse"
+              ]
+            },
+            {
+              "name": "Dachboden (von innen)",
+              "items": [
+                "Spuren von Undichtigkeit, Feuchte, Flecken",
+                "Unterspannbahn",
+                "Belüftung und Dämmung",
+                "Holz: Fäulnis, Durchbiegung"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Zustand",
+            "options": [
+              "Gut",
+              "Reparatur nötig",
+              "Dringende Reparatur nötig"
+            ]
+          },
+          "notes": "Empfohlene Arbeiten",
+          "signatures": [
+            "Geprüft von"
+          ],
+          "sign": "Datum und Unterschrift",
+          "footer": "Kostenlose Vorlage von provaro.12f.dk. Mit der App Provaro erstellen Sie die Fotodokumentation des Daches als PDF auf iPhone und iPad."
+        }
+      },
       "faq": [
         {
           "q": "Kann ich Drohnenfotos verwenden?",
@@ -1494,6 +1689,103 @@
           "Bei der Endreinigung: jeder Raum so, wie Sie ihn verlassen, für die Hausverwaltung."
         ]
       },
+      "template": {
+        "file": "reinigungsprotokoll-vorlage",
+        "h2": "Reinigungsprotokoll: kostenlose Vorlage (PDF)",
+        "intro": "Eine leere Checkliste für die Reinigung: Küche, Bad und alle Räume, mit einem Kästchen für erledigt und einem für geprüft, Platz für Bemerkungen und Fotonummern, das Ergebnis und beide Unterschriften. Ausdrucken und unterwegs abhaken. Kostenlos, ohne Anmeldung.",
+        "link": "Vorlage Reinigungsprotokoll herunterladen (PDF)",
+        "fine": "Eine Checkliste, kein Vertrag. Was zur Reinigung gehört, ist das, was Sie mit dem Kunden vereinbart haben.",
+        "form": {
+          "title": "Reinigungsprotokoll",
+          "subtitle": "Jede Aufgabe abhaken, wenn sie erledigt und geprüft ist",
+          "fields": [
+            "Kunde / Objekt",
+            "Adresse",
+            "Datum",
+            "Reinigungskraft",
+            "Uhrzeit von / bis",
+            "Art der Reinigung"
+          ],
+          "columns": [
+            {
+              "h": "Aufgabe",
+              "w": 0
+            },
+            {
+              "h": "Erledigt",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Geprüft",
+              "w": 17,
+              "box": true
+            },
+            {
+              "h": "Bemerkung",
+              "w": 50
+            },
+            {
+              "h": "Foto Nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Küche",
+              "items": [
+                "Arbeitsplatten und Fliesenspiegel",
+                "Kochfeld, Backofen und Dunstabzug",
+                "Kühlschrank und Gefrierfach innen",
+                "Schränke innen und außen",
+                "Spüle und Armatur"
+              ]
+            },
+            {
+              "name": "Bad und WC",
+              "items": [
+                "WC innen und außen",
+                "Dusche, Wanne und Fliesen entkalkt",
+                "Waschbecken, Armatur und Spiegel",
+                "Lüfter und Abfluss"
+              ]
+            },
+            {
+              "name": "Alle Räume",
+              "items": [
+                "Staub gewischt: Flächen, Sockelleisten, Türrahmen",
+                "Fenster, Fensterbänke und Rahmen",
+                "Schalter, Steckdosen und Türgriffe",
+                "Heizkörper",
+                "Böden gesaugt und gewischt"
+              ]
+            },
+            {
+              "name": "Abschluss",
+              "items": [
+                "Mülleimer geleert",
+                "Müll entsorgt",
+                "Schlüssel zurückgegeben"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Ergebnis",
+            "options": [
+              "Abgenommen",
+              "Abgenommen mit Bemerkungen",
+              "Nachreinigung nötig"
+            ]
+          },
+          "notes": "Bemerkungen und Nachreinigung",
+          "signatures": [
+            "Reinigungskraft",
+            "Kunde"
+          ],
+          "sign": "Datum und Unterschrift",
+          "footer": "Kostenlose Vorlage von provaro.12f.dk. Mit der App Provaro erstellen Sie den Vorher-Nachher-Bericht mit Fotos als PDF auf iPhone und iPad."
+        }
+      },
       "faq": [
         {
           "q": "Für welche Reinigungsaufträge ist das?",
@@ -1585,8 +1877,8 @@
       "slug": "solar-installation-photo-report",
       "ct": "u-solar",
       "shot": "report-editor",
-      "title": "PV-Anlage dokumentieren – Fotobericht zur Übergabe | Provaro",
-      "description": "Jede PV-Anlage dokumentieren: Dachhaken, Kabelwege, Wechselrichter, Speicher und Beschriftung, im PDF mit Ihrem Logo zur Übergabe. Auf dem Dach erstellt.",
+      "title": "Übergabeprotokoll PV-Anlage: Vorlage (PDF) und Fotobericht | Provaro",
+      "description": "Kostenlose Vorlage für das Übergabeprotokoll der PV-Anlage – und die Fotodokumentation: Dachhaken, Kabelwege, Wechselrichter, Speicher und Beschriftung im PDF mit Ihrem Logo.",
       "card": "Dachhaken, Kabelwege, Wechselrichter und Beschriftung, dokumentiert bei der Übergabe.",
       "eyebrow": "PV-Installateure",
       "h1": [
@@ -1626,6 +1918,107 @@
           "Beschriftung und Lage der Freischaltstellen.",
           "Der Zählerstand am Tag der Inbetriebnahme."
         ]
+      },
+      "template": {
+        "file": "uebergabeprotokoll-pv-anlage-vorlage",
+        "h2": "Übergabeprotokoll PV-Anlage: kostenlose Vorlage (PDF)",
+        "intro": "Ein leeres Übergabeprotokoll für die PV-Anlage: Anlagendaten zu Modulen, Wechselrichter und Speicher, die Messwerte pro String, die Prüfung der Installation, die übergebenen Unterlagen und beide Unterschriften. Ausdrucken und bei der Inbetriebnahme ausfüllen. Kostenlos, ohne Anmeldung.",
+        "link": "Vorlage Übergabeprotokoll PV-Anlage herunterladen (PDF)",
+        "fine": "Eine Checkliste, kein Prüfbericht nach Norm und kein Zertifikat. Welche Prüfungen nötig sind und wer sie unterschreiben darf, hängt von den Regeln am Ort der Anlage ab.",
+        "form": {
+          "title": "Übergabeprotokoll PV-Anlage",
+          "subtitle": "Anlagendaten, Messungen und übergebene Unterlagen",
+          "fields": [
+            "Kunde",
+            "Anlagenadresse",
+            "Installateur / Firma",
+            "Anlagenleistung (kWp)",
+            "Datum der Inbetriebnahme",
+            "Zählernr. / Netzbetreiber"
+          ],
+          "columns": [
+            {
+              "h": "Prüfpunkt",
+              "w": 70
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "Entf.",
+              "w": 14,
+              "box": true
+            },
+            {
+              "h": "Messwert / Bemerkung",
+              "w": 0
+            },
+            {
+              "h": "Foto Nr.",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Anlagendaten",
+              "items": [
+                "Module: Hersteller, Typ, Anzahl",
+                "Wechselrichter: Hersteller, Typ, Seriennr.",
+                "Speicher: Hersteller, Kapazität, Seriennr.",
+                "Strings: Anzahl, Module pro String",
+                "Montagesystem und Dachhaken"
+              ]
+            },
+            {
+              "name": "Prüfungen und Messungen",
+              "items": [
+                "Leerlaufspannung pro String (V)",
+                "Kurzschlussstrom pro String (A)",
+                "Isolationswiderstand (MΩ)",
+                "Polarität geprüft",
+                "Erdung und Potentialausgleich",
+                "Überspannungsschutz eingebaut",
+                "Wechselrichter startet und speist ein"
+              ]
+            },
+            {
+              "name": "Installation",
+              "items": [
+                "Dacheindeckung an den Dachhaken intakt",
+                "Kabel befestigt, gegen UV und scharfe Kanten geschützt",
+                "DC-Freischalter zugänglich",
+                "Beschriftung an Verteiler, Freischalter und Zähler"
+              ]
+            },
+            {
+              "name": "Dem Kunden übergeben",
+              "items": [
+                "Datenblätter und Zertifikate",
+                "Prüfprotokoll / Inbetriebnahmeprotokoll",
+                "Stringplan und Schaltplan",
+                "Monitoring-App eingerichtet",
+                "Abschalten der Anlage erklärt"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Ergebnis",
+            "options": [
+              "Übergeben, ohne Mängel",
+              "Übergeben, offene Punkte unten",
+              "Nicht übergeben"
+            ]
+          },
+          "notes": "Offene Punkte",
+          "signatures": [
+            "Kunde",
+            "Installateur"
+          ],
+          "sign": "Datum und Unterschrift",
+          "footer": "Kostenlose Vorlage von provaro.12f.dk. Mit der App Provaro erstellen Sie die Fotodokumentation der Anlage als PDF auf iPhone und iPad."
+        }
       },
       "faq": [
         {
@@ -2591,6 +2984,62 @@
           "Der gefräste Stubben und das verfüllte Loch.",
           "Die Fläche am Ende: Rasen, Einfahrt und Beete frei von Hackschnitzeln und Reisig."
         ]
+      },
+      "template": {
+        "file": "baumkontrolle-protokoll-vorlage",
+        "h2": "Protokoll Baumkontrolle: kostenlose Vorlage (PDF)",
+        "intro": "Ein leeres Protokoll für die Baumkontrolle, eine Zeile pro Baum: Baumart, Höhe, Stammdurchmesser, Zustand und Schäden, die empfohlene Maßnahme mit Dringlichkeit und eine Fotonummer. Ausdrucken und beim Rundgang ausfüllen. Kostenlos, ohne Anmeldung.",
+        "link": "Vorlage Baumkontrolle herunterladen (PDF)",
+        "fine": "Eine Checkliste, um festzuhalten, was Sie gesehen haben – keine Regelkontrolle nach Norm. Prüfen Sie Baumschutzsatzung und Genehmigungen vor jeder Maßnahme.",
+        "form": {
+          "title": "Protokoll Baumkontrolle",
+          "subtitle": "Eine Zeile pro Baum. Dringlichkeit: 1 = sofort, 2 = innerhalb von 6 Monaten, 3 = bei der nächsten Kontrolle",
+          "fields": [
+            "Standort / Adresse",
+            "Auftraggeber",
+            "Kontrolliert von",
+            "Datum",
+            "Anlass der Kontrolle",
+            "Baumschutz / Genehmigungen"
+          ],
+          "columns": [
+            {
+              "h": "Nr.",
+              "w": 11
+            },
+            {
+              "h": "Baumart",
+              "w": 30
+            },
+            {
+              "h": "Höhe (m)",
+              "w": 18
+            },
+            {
+              "h": "Stamm-Ø (cm)",
+              "w": 22
+            },
+            {
+              "h": "Zustand und Schäden",
+              "w": 0
+            },
+            {
+              "h": "Maßnahme / Dringl.",
+              "w": 34
+            },
+            {
+              "h": "Foto Nr.",
+              "w": 16
+            }
+          ],
+          "rows": 22,
+          "notes": "Hinweise zum Standort (Zugang, Gefahren, Tiere)",
+          "signatures": [
+            "Kontrolliert von"
+          ],
+          "sign": "Datum und Unterschrift",
+          "footer": "Kostenlose Vorlage von provaro.12f.dk. Mit der App Provaro erstellen Sie die Fotodokumentation jedes Baumes als PDF auf iPhone und iPad."
+        }
       },
       "faq": [
         {

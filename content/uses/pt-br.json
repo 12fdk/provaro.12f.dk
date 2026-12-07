@@ -1098,6 +1098,95 @@
           "Danos ou obstáculos deixados por outras equipes, antes de mexer neles."
         ]
       },
+      "template": {
+        "file": "modelo-rdo-diario-de-obra",
+        "h2": "Modelo grátis de diário de obra (RDO) em PDF",
+        "intro": "Uma folha diária em branco para o diário de obra: data, clima e horário, quem esteve na obra, serviços executados, entregas e equipamentos, atrasos e ocorrências, o plano para amanhã e as assinaturas. Imprima uma por dia e preencha à mão. Grátis, sem cadastro.",
+        "link": "Baixar o modelo de diário de obra (PDF)",
+        "fine": "Uma lista de verificação, não um diário de obra oficial nem orientação jurídica. O que o diário de obra deve registrar depende do seu contrato e das regras do local.",
+        "form": {
+          "title": "Relatório diário de obra (RDO)",
+          "subtitle": "Registro diário, uma folha por dia",
+          "fields": [
+            "Obra",
+            "Endereço",
+            "Data",
+            "RDO nº",
+            "Clima",
+            "Temperatura (mín. / máx.)",
+            "Horário de trabalho",
+            "Contratante",
+            "Preenchido por"
+          ],
+          "columns": [
+            {
+              "h": "Assunto",
+              "w": 52
+            },
+            {
+              "h": "Detalhes",
+              "w": 0
+            },
+            {
+              "h": "Nº da foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Efetivo na obra",
+              "items": [
+                "Engenheiro / mestre de obras",
+                "Equipe própria (quantidade)",
+                "Terceirizados (empresa, quantidade)",
+                "Visitas e fiscalizações"
+              ]
+            },
+            {
+              "name": "Serviços executados hoje",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "Entregas e equipamentos",
+              "items": [
+                "Materiais recebidos (fornecedor, nota fiscal)",
+                "Equipamentos e máquinas na obra",
+                "Materiais devolvidos ou retirados"
+              ]
+            },
+            {
+              "name": "Atrasos e ocorrências",
+              "items": [
+                "Aguardando outras equipes ou informações",
+                "Paralisação por chuva (horas)",
+                "Acidentes e quase acidentes",
+                "Ordens e mudanças do contratante",
+                "Defeitos encontrados"
+              ]
+            },
+            {
+              "name": "Previsto para amanhã",
+              "items": [
+                "1",
+                "2"
+              ]
+            }
+          ],
+          "notes": "Outras observações",
+          "signatures": [
+            "Responsável pela obra",
+            "Contratante / fiscalização"
+          ],
+          "sign": "Data e assinatura",
+          "footer": "Modelo grátis de provaro.12f.dk. Com o app Provaro você faz o registro fotográfico diário, em PDF, no iPhone e no iPad."
+        }
+      },
       "faq": [
         {
           "q": "O Provaro substitui o diário de obra oficial?",
@@ -1361,6 +1450,112 @@
           "Depois do reparo: os mesmos pontos, corrigidos."
         ]
       },
+      "template": {
+        "file": "modelo-relatorio-inspecao-telhado",
+        "h2": "Modelo grátis de relatório de inspeção de telhado (PDF)",
+        "intro": "Um relatório de inspeção de telhado em branco: telhas, cumeeira e beirais, rufos e janelas de telhado, calhas, a laje ou cobertura plana se houver, e o forro visto por dentro, cada item com caixas de bom, reparar e urgente e um número de foto. Imprima e leve para a escada. Grátis, sem cadastro.",
+        "link": "Baixar o modelo de inspeção de telhado (PDF)",
+        "fine": "Uma lista para registrar o que você viu, não um laudo técnico conforme norma nem uma garantia. Trabalho em altura tem regras de segurança próprias.",
+        "form": {
+          "title": "Relatório de inspeção de telhado",
+          "subtitle": "Estado do telhado, com números de foto",
+          "fields": [
+            "Endereço do imóvel",
+            "Cliente",
+            "Tipo de telhado / telha",
+            "Idade aprox. do telhado",
+            "Inspecionado por",
+            "Data e clima"
+          ],
+          "columns": [
+            {
+              "h": "Elemento",
+              "w": 60
+            },
+            {
+              "h": "Bom",
+              "w": 13,
+              "box": true
+            },
+            {
+              "h": "Reparar",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Urgente",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Observação",
+              "w": 0
+            },
+            {
+              "h": "Nº da foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Cobertura",
+              "items": [
+                "Telhas: quebradas, deslocadas, faltando",
+                "Cumeeira e espigões",
+                "Beirais e oitões",
+                "Musgo e sujeira"
+              ]
+            },
+            {
+              "name": "Rufos e passagens",
+              "items": [
+                "Chaminé e rufo da chaminé",
+                "Rufos junto a paredes e águas-furtadas",
+                "Janelas de telhado e claraboias",
+                "Respiros e tubos que atravessam"
+              ]
+            },
+            {
+              "name": "Escoamento",
+              "items": [
+                "Calhas: limpas, caimento, emendas",
+                "Condutores e ralos",
+                "Testeiras e forro do beiral"
+              ]
+            },
+            {
+              "name": "Cobertura plana (se houver)",
+              "items": [
+                "Impermeabilização: bolhas, trincas, empoçamento",
+                "Platibandas e rufos de borda"
+              ]
+            },
+            {
+              "name": "Sótão / forro (por dentro)",
+              "items": [
+                "Sinais de goteira, umidade ou manchas",
+                "Manta sob as telhas",
+                "Ventilação e isolamento",
+                "Madeiramento: podridão, flechas"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Estado",
+            "options": [
+              "Bom",
+              "Precisa de reparo",
+              "Reparo urgente"
+            ]
+          },
+          "notes": "Serviços recomendados",
+          "signatures": [
+            "Inspecionado por"
+          ],
+          "sign": "Data e assinatura",
+          "footer": "Modelo grátis de provaro.12f.dk. Com o app Provaro você faz o registro fotográfico do telhado, em PDF, no iPhone e no iPad."
+        }
+      },
       "faq": [
         {
           "q": "Posso usar fotos de drone?",
@@ -1494,6 +1689,103 @@
           "Na limpeza de saída: cada cômodo como você deixou, para a imobiliária."
         ]
       },
+      "template": {
+        "file": "modelo-checklist-limpeza",
+        "h2": "Modelo grátis de checklist de limpeza (PDF)",
+        "intro": "Um checklist de limpeza em branco: cozinha, banheiro e todos os cômodos, com uma caixa de feito e outra de conferido, espaço para observações e números de foto, o resultado e as duas assinaturas. Imprima e marque enquanto trabalha. Grátis, sem cadastro.",
+        "link": "Baixar o checklist de limpeza (PDF)",
+        "fine": "Uma lista de verificação, não um contrato. O que a limpeza inclui é o que você combinou com o cliente.",
+        "form": {
+          "title": "Checklist de limpeza",
+          "subtitle": "Marque cada tarefa quando estiver feita e conferida",
+          "fields": [
+            "Cliente / local",
+            "Endereço",
+            "Data",
+            "Feito por",
+            "Horário de / até",
+            "Tipo de limpeza"
+          ],
+          "columns": [
+            {
+              "h": "Tarefa",
+              "w": 0
+            },
+            {
+              "h": "Feito",
+              "w": 15,
+              "box": true
+            },
+            {
+              "h": "Conferido",
+              "w": 17,
+              "box": true
+            },
+            {
+              "h": "Observação",
+              "w": 50
+            },
+            {
+              "h": "Nº da foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Cozinha",
+              "items": [
+                "Bancadas e revestimento",
+                "Cooktop, forno e coifa",
+                "Geladeira e freezer por dentro",
+                "Armários por dentro e por fora",
+                "Pia e torneira"
+              ]
+            },
+            {
+              "name": "Banheiro e lavabo",
+              "items": [
+                "Vaso sanitário por dentro e por fora",
+                "Box, banheira e azulejos sem calcário",
+                "Cuba, torneira e espelho",
+                "Exaustor e ralo"
+              ]
+            },
+            {
+              "name": "Todos os cômodos",
+              "items": [
+                "Pó: superfícies, rodapés, batentes",
+                "Janelas, peitoris e caixilhos",
+                "Interruptores, tomadas e maçanetas",
+                "Aquecedores e ar-condicionado",
+                "Pisos aspirados e passados pano"
+              ]
+            },
+            {
+              "name": "Finalização",
+              "items": [
+                "Lixeiras esvaziadas",
+                "Lixo retirado",
+                "Chaves devolvidas"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultado",
+            "options": [
+              "Aprovado",
+              "Aprovado com observações",
+              "Refazer"
+            ]
+          },
+          "notes": "Observações e o que refazer",
+          "signatures": [
+            "Limpeza",
+            "Cliente"
+          ],
+          "sign": "Data e assinatura",
+          "footer": "Modelo grátis de provaro.12f.dk. Com o app Provaro você faz o relatório de antes e depois com fotos, em PDF, no iPhone e no iPad."
+        }
+      },
       "faq": [
         {
           "q": "Para quais serviços de limpeza é?",
@@ -1626,6 +1918,107 @@
           "Etiquetas e a localização dos pontos de seccionamento.",
           "A leitura do medidor de geração no dia do comissionamento."
         ]
+      },
+      "template": {
+        "file": "modelo-checklist-entrega-sistema-fotovoltaico",
+        "h2": "Modelo grátis de checklist de entrega do sistema fotovoltaico (PDF)",
+        "intro": "Um termo de entrega em branco para um sistema fotovoltaico: dados dos módulos, inversor e bateria, as medições por string, a verificação da instalação, os documentos entregues e as duas assinaturas. Imprima e preencha no comissionamento. Grátis, sem cadastro.",
+        "link": "Baixar o checklist de entrega fotovoltaico (PDF)",
+        "fine": "Uma lista de verificação, não um certificado nem um relatório de ensaios conforme norma. Os ensaios exigidos, e quem pode assiná-los, dependem das regras do local da instalação.",
+        "form": {
+          "title": "Checklist de entrega – sistema fotovoltaico",
+          "subtitle": "Dados do sistema, ensaios e documentos entregues",
+          "fields": [
+            "Cliente",
+            "Endereço da instalação",
+            "Instalador / empresa",
+            "Potência (kWp)",
+            "Data do comissionamento",
+            "Nº do medidor / distribuidora"
+          ],
+          "columns": [
+            {
+              "h": "Verificação",
+              "w": 70
+            },
+            {
+              "h": "OK",
+              "w": 11,
+              "box": true
+            },
+            {
+              "h": "N/A",
+              "w": 14,
+              "box": true
+            },
+            {
+              "h": "Valor / observação",
+              "w": 0
+            },
+            {
+              "h": "Nº da foto",
+              "w": 16
+            }
+          ],
+          "sections": [
+            {
+              "name": "Dados do sistema",
+              "items": [
+                "Módulos: marca, modelo, quantidade",
+                "Inversor: marca, modelo, nº de série",
+                "Bateria: marca, capacidade, nº de série",
+                "Strings: quantidade, módulos por string",
+                "Estrutura e fixações no telhado"
+              ]
+            },
+            {
+              "name": "Ensaios e medições",
+              "items": [
+                "Tensão de circuito aberto por string (V)",
+                "Corrente de curto-circuito por string (A)",
+                "Resistência de isolamento (MΩ)",
+                "Polaridade verificada",
+                "Aterramento e equipotencialização",
+                "DPS instalado",
+                "Inversor liga e injeta na rede"
+              ]
+            },
+            {
+              "name": "Instalação",
+              "items": [
+                "Telhado intacto ao redor das fixações",
+                "Cabos fixados, protegidos de UV e quinas",
+                "Chave seccionadora CC e desligamento acessíveis",
+                "Etiquetas no quadro, chave e medidor"
+              ]
+            },
+            {
+              "name": "Entregue ao cliente",
+              "items": [
+                "Folhas de dados e certificados",
+                "Relatório de ensaios / comissionamento",
+                "Diagrama de strings e unifilar",
+                "App de monitoramento configurado",
+                "Explicado ao cliente como desligar"
+              ]
+            }
+          ],
+          "choices": {
+            "h": "Resultado",
+            "options": [
+              "Entregue, sem defeitos",
+              "Entregue, pendências abaixo",
+              "Não entregue"
+            ]
+          },
+          "notes": "Pendências",
+          "signatures": [
+            "Cliente",
+            "Instalador"
+          ],
+          "sign": "Data e assinatura",
+          "footer": "Modelo grátis de provaro.12f.dk. Com o app Provaro você faz o registro fotográfico da instalação, em PDF, no iPhone e no iPad."
+        }
       },
       "faq": [
         {
@@ -2591,6 +2984,62 @@
           "O toco triturado e o buraco preenchido.",
           "O local no final: grama, garagem e canteiros limpos de cavacos e galhada."
         ]
+      },
+      "template": {
+        "file": "modelo-inventario-arboreo",
+        "h2": "Modelo grátis de inventário arbóreo (PDF)",
+        "intro": "Uma ficha de inventário arbóreo em branco, uma linha por árvore: espécie, altura, DAP, estado e defeitos, o manejo recomendado com a prioridade e um número de foto. Imprima e preencha enquanto percorre o local. Grátis, sem cadastro.",
+        "link": "Baixar o modelo de inventário arbóreo (PDF)",
+        "fine": "Uma lista para registrar o que você viu, não um laudo de risco conforme norma. Confira a proteção das árvores e as autorizações antes de qualquer serviço.",
+        "form": {
+          "title": "Inventário arbóreo",
+          "subtitle": "Uma linha por árvore. Prioridade: 1 = já, 2 = em até 6 meses, 3 = na próxima vistoria",
+          "fields": [
+            "Local / endereço",
+            "Cliente",
+            "Vistoriado por",
+            "Data",
+            "Motivo da vistoria",
+            "Proteção / autorizações"
+          ],
+          "columns": [
+            {
+              "h": "Nº",
+              "w": 11
+            },
+            {
+              "h": "Espécie",
+              "w": 30
+            },
+            {
+              "h": "Altura (m)",
+              "w": 18
+            },
+            {
+              "h": "DAP (cm)",
+              "w": 22
+            },
+            {
+              "h": "Estado e defeitos",
+              "w": 0
+            },
+            {
+              "h": "Manejo / prioridade",
+              "w": 34
+            },
+            {
+              "h": "Nº da foto",
+              "w": 16
+            }
+          ],
+          "rows": 22,
+          "notes": "Notas do local (acesso, riscos, fauna)",
+          "signatures": [
+            "Vistoriado por"
+          ],
+          "sign": "Data e assinatura",
+          "footer": "Modelo grátis de provaro.12f.dk. Com o app Provaro você faz o registro fotográfico de cada árvore, em PDF, no iPhone e no iPad."
+        }
       },
       "faq": [
         {
