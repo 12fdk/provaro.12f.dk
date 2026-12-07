@@ -103,6 +103,8 @@
       "slugs": [
         "insurance-damage-report",
         "rental-inspection-report",
+        "move-in-report",
+        "move-out-report",
         "airbnb-damage-claim-photos",
         "moving-inventory-photos",
         "equipment-hire-condition-report",
@@ -332,8 +334,8 @@
       "slug": "rental-inspection-report",
       "ct": "u-rental",
       "shot": "report-editor",
-      "title": "Wohnungsübergabeprotokoll mit Fotos – Einzug und Auszug | Provaro",
-      "description": "Wohnung bei Einzug und Auszug fotografieren, Vorschäden markieren und ein datiertes PDF für die Kaution behalten. Für Vermieter, Hausverwaltungen und Mieter.",
+      "title": "Wohnungsübergabeprotokoll mit Fotos als PDF, für die Kaution | Provaro",
+      "description": "Wohnung beim Einzug und noch einmal beim Auszug fotografieren, Schäden einkreisen und zwei datierte PDFs für die Kaution behalten. Für Vermieter, Hausverwaltungen und Mieter.",
       "card": "Fotos bei Einzug und Auszug in einem datierten PDF, für den Streit um die Kaution.",
       "eyebrow": "Wohnungsübergabe",
       "h1": [
@@ -389,9 +391,141 @@
         }
       ],
       "related": [
-        "airbnb-damage-claim-photos",
-        "damp-and-mould-report",
-        "snagging-list-app"
+        "move-in-report",
+        "move-out-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "move-in-report",
+      "ct": "u-movein",
+      "shot": "markup",
+      "title": "Einzugsprotokoll mit Fotos als PDF erstellen | Provaro",
+      "description": "Einzugsprotokoll auf dem iPhone: jeden Raum am ersten Tag fotografieren, Vorschäden einkreisen und ein datiertes PDF schicken. Für Mieter und Vermieter.",
+      "card": "Der Zustand der Wohnung am ersten Tag, jeder Vorschaden eingekreist, in einem datierten PDF.",
+      "eyebrow": "Einzugsprotokoll",
+      "h1": [
+        "Tag eins, dokumentiert.",
+        "Jeder Vorschaden, der schon da war."
+      ],
+      "lede": "Das Einzugsprotokoll ist das Dokument, das die Kaution schützt. Fotografieren Sie jeden Raum, bevor die Kartons kommen, kreisen Sie Kratzer, Flecken und Macken ein, die schon da sind, und schicken Sie das datierte PDF noch am selben Tag an die andere Seite.",
+      "problem": {
+        "h2": "Was am ersten Tag nicht festgehalten ist, gilt beim Auszug als Ihr Schaden",
+        "p": [
+          "Am Umzugstag schaut niemand auf die Arbeitsplatte. Ein Jahr später zeigt der Vermieter als Erstes auf die Brandstelle darauf, und die einzige Frage ist, ob sie schon vor Ihnen da war.",
+          "Ein Einzugsprotokoll mit Fotos beantwortet diese Frage, bevor sie jemand stellt. Fotos von jedem Raum, die Vorschäden eingekreist und beschriftet, ein Datum auf dem Bericht: gemacht in der leeren Wohnung, verschickt vor der ersten Nacht."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Bevor die Möbel kommen",
+          "p": "Neuen Bericht mit der Adresse anlegen, ein Abschnitt pro Raum. Im leeren Raum sieht man jede Wand und jeden Boden."
+        },
+        {
+          "h3": "Vorschäden einkreisen",
+          "p": "Ein Übersichtsfoto pro Raum, dann eine Nahaufnahme jeder Macke, jedes Flecks, jeder Abplatzung. Einkreisen und beschriften: „Brandstelle Arbeitsplatte links vom Kochfeld.“"
+        },
+        {
+          "h3": "Noch am selben Tag senden",
+          "p": "Schicken Sie das PDF vor der ersten Nacht an Vermieter oder Mieter. Behalten Sie Ihre Kopie: Beim Auszug ist es der Bericht, mit dem verglichen wird."
+        }
+      ],
+      "list": {
+        "h2": "Checkliste zum Einzug: was Sie fotografieren sollten",
+        "intro": "Raum für Raum. Das sind die Stellen, die bei der Wohnungsabnahme zuerst angeschaut werden.",
+        "items": [
+          "Wände und Decken: Löcher, Macken, Risse, Verfärbungen und Anzeichen von Feuchtigkeit.",
+          "Böden: Kratzer im Parkett, Flecken und Brandstellen im Teppich, Abnutzung in Türbereichen.",
+          "Küche: Arbeitsplatten, Kochfeld, Backofen und Kühlschrank innen, Schranktüren und Scharniere.",
+          "Bad: Silikon, Fugen, Kalk, WC-Sitz, Risse in Waschbecken oder Wanne.",
+          "Fenster, Türen und Schlösser: gesprungene Scheiben, klemmende Griffe, die Zahl der übergebenen Schlüssel.",
+          "Zähler und Rauchmelder: ein Foto jedes Zählerstands am Einzugstag."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Wer sollte das Einzugsprotokoll machen, Mieter oder Vermieter?",
+          "a": "Beide können es. Viele Vermieter machen eines; ein Mieter, der zusätzlich sein eigenes macht und noch am selben Tag verschickt, hat einen Nachweis, der von niemand anderem abhängt."
+        },
+        {
+          "q": "Gibt es eine Vorlage für das Einzugsprotokoll?",
+          "a": "Ein festes Formular gibt es nicht. Legen Sie einmal einen Abschnitt pro Raum an, dann ist der Bericht Ihre Vorlage: duplizieren Sie ihn für die nächste Wohnung oder für den Auszug."
+        },
+        {
+          "q": "Ist das Einzugsprotokoll rechtsgültig?",
+          "a": "Provaro erstellt die Fotodokumentation, nicht das rechtliche Dokument. Wenn Ihr Mietvertrag ein unterschriebenes Übergabeprotokoll vorsieht, nutzen Sie es und legen Sie das datierte Foto-PDF als Nachweis bei."
+        }
+      ],
+      "related": [
+        "move-out-report",
+        "rental-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "move-out-report",
+      "ct": "u-moveout",
+      "shot": "report-library",
+      "title": "Auszugsprotokoll mit Fotos als PDF erstellen | Provaro",
+      "description": "Auszugsprotokoll auf dem iPhone: jeden Raum vom selben Standpunkt wie beim Einzug fotografieren, Neues einkreisen und ein datiertes PDF für die Kaution behalten.",
+      "card": "Die Wohnung bei der Rückgabe, Raum für Raum, neben den Fotos vom Einzug.",
+      "eyebrow": "Auszugsprotokoll",
+      "h1": [
+        "Schlüssel abgeben,",
+        "den Nachweis in der Tasche."
+      ],
+      "lede": "Beim Auszug wird über die Kaution entschieden, und gestritten wird darüber, was sich verändert hat. Duplizieren Sie das Einzugsprotokoll, fotografieren Sie jeden Raum vom selben Standpunkt neu und behalten Sie ein datiertes PDF der Wohnung, wie Sie sie übergeben haben.",
+      "problem": {
+        "h2": "Über die Kaution wird bei der Wohnungsabnahme entschieden",
+        "p": [
+          "Der Vermieter geht mit einer Liste durch die Wohnung: hier eine Macke, dort ein Fleck, dazu Schönheitsreparaturen und eine Reinigungsrechnung. Ein Mieter ohne Fotos kann nur sagen, dass es schon so war. Ein Vermieter ohne Fotos kann nicht zeigen, dass es nicht so war.",
+          "Ein Auszugsprotokoll mit Fotos, kurz vor der Schlüsselübergabe gemacht, macht daraus einen Vergleich. Dieselben Räume, vom selben Standpunkt wie am ersten Tag, jeweils mit Datum. Normale Abnutzung und neue Schäden sind leicht auseinanderzuhalten, wenn beide Fotos nebeneinander liegen."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Einzugsprotokoll öffnen",
+          "p": "In der Bibliothek nach Adresse suchen und duplizieren. Räume, Abschnitte und Beschriftungen sind schon da."
+        },
+        {
+          "h3": "Selber Standpunkt, neues Foto",
+          "p": "Jeden Raum von dort fotografieren, wo das Einzugsfoto entstand. Neues einkreisen, Reparaturen und Reinigung beschriften."
+        },
+        {
+          "h3": "Beide PDFs zusammen aufbewahren",
+          "p": "Schicken Sie das Auszugsprotokoll am Tag der Schlüsselübergabe. Wird die Kaution infrage gestellt, zeigen die zwei datierten Berichte, was sich verändert hat."
+        }
+      ],
+      "list": {
+        "h2": "Checkliste zum Auszug: was Sie fotografieren sollten",
+        "intro": "Fotografieren Sie die Wohnung sauber und leer, in derselben Reihenfolge wie beim Einzug.",
+        "items": [
+          "Jeden Raum aus derselben Ecke wie das Einzugsfoto.",
+          "Jeden Vorschaden aus dem Einzugsprotokoll, um zu zeigen, dass er unverändert ist.",
+          "Alles, was Sie repariert oder ausgebessert haben, aus der Nähe und beschriftet.",
+          "Backofen, Kühlschrank, Bad und Fenster nach der Endreinigung.",
+          "Die Zählerstände am Tag der Schlüsselübergabe.",
+          "Die Schlüssel selbst, nebeneinander gelegt, bevor Sie sie abgeben."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Geht ein Auszugsprotokoll auch ohne Einzugsprotokoll?",
+          "a": "Ja. Es zeigt trotzdem den Zustand, in dem Sie die Wohnung übergeben haben, in einem datierten Bericht. Am stärksten ist es neben einem Einzugsprotokoll, also fangen Sie beim nächsten Einzug damit an."
+        },
+        {
+          "q": "Kann ich es während der Wohnungsabnahme mit dem Vermieter machen?",
+          "a": "Ja. Es funktioniert offline, auch in einer leeren Wohnung ohne Empfang, und das PDF ist fertig zum Senden, bevor Sie das Haus verlassen."
+        },
+        {
+          "q": "Entscheidet Provaro, wer für einen Schaden zahlt?",
+          "a": "Nein. Es erstellt die datierte Fotodokumentation, die beide Seiten ansehen können. Was als normale Abnutzung gilt und was von der Kaution abgezogen wird, hängt vom Mietvertrag und vom geltenden Recht ab."
+        }
+      ],
+      "related": [
+        "move-in-report",
+        "rental-inspection-report",
+        "cleaning-report"
       ]
     },
     {

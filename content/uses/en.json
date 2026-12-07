@@ -103,6 +103,8 @@
       "slugs": [
         "insurance-damage-report",
         "rental-inspection-report",
+        "move-in-report",
+        "move-out-report",
         "airbnb-damage-claim-photos",
         "moving-inventory-photos",
         "equipment-hire-condition-report",
@@ -332,8 +334,8 @@
       "slug": "rental-inspection-report",
       "ct": "u-rental",
       "shot": "report-editor",
-      "title": "Rental inspection report app: move-in, move-out — Provaro",
-      "description": "Photograph a rental at check-in and check-out, circle existing damage and keep a dated PDF for the deposit. For landlords, agents and tenants.",
+      "title": "Rental inspection report app with photos, for the deposit — Provaro",
+      "description": "Photograph a rental at move-in and again at move-out, circle the damage and keep two dated PDFs for the deposit. For landlords, agents and tenants.",
       "card": "Check-in and check-out photos in a dated PDF, for when the deposit is discussed.",
       "eyebrow": "Rental inspections",
       "h1": [
@@ -389,9 +391,141 @@
         }
       ],
       "related": [
-        "airbnb-damage-claim-photos",
-        "damp-and-mould-report",
-        "snagging-list-app"
+        "move-in-report",
+        "move-out-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "move-in-report",
+      "ct": "u-movein",
+      "shot": "markup",
+      "title": "Move-in inspection report with photos, as a PDF — Provaro",
+      "description": "Make a move-in report on your iPhone: photograph every room on the first day, circle the marks already there and send a dated PDF. For tenants and landlords.",
+      "card": "The state of the place on day one, every existing mark circled, in a dated PDF.",
+      "eyebrow": "Move-in report",
+      "h1": [
+        "Day one, on record.",
+        "Every mark that was already there."
+      ],
+      "lede": "The move-in report is the one that protects the deposit. Photograph each room before the boxes come in, circle the scratches, stains and chips that are already there, and send the dated PDF to the other side the same day.",
+      "problem": {
+        "h2": "What is not written down on day one becomes your damage at move-out",
+        "p": [
+          "On moving day nobody looks at the worktop. A year later the burn mark on it is the first thing the landlord points to, and the only question is whether it was there before you.",
+          "A move-in report answers that question before anyone asks it. Photos of every room, the existing marks circled and captioned, and a date on the report: made in the empty flat, sent before the first night."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Before the furniture comes in",
+          "p": "Start a report with the address and make a section per room. An empty room shows every wall and every floor."
+        },
+        {
+          "h3": "Circle what is already there",
+          "p": "An overview of each room, then a close-up of each mark, stain and chip. Circle it and caption it: “Burn mark, worktop left of the hob.”"
+        },
+        {
+          "h3": "Send it the same day",
+          "p": "Email the PDF to the landlord or tenant before the first night. Keep your copy: at move-out it is the report you compare against."
+        }
+      ],
+      "list": {
+        "h2": "Move-in checklist: what to photograph",
+        "intro": "Go room by room. These are the things a move-out inspection looks at first.",
+        "items": [
+          "Walls and ceilings: holes, scuffs, cracks, discolouring and any sign of damp.",
+          "Floors: scratches in wood, stains and burns in carpet, wear in doorways.",
+          "Kitchen: worktops, hob, the inside of the oven and the fridge, cupboard doors and hinges.",
+          "Bathroom: sealant, grout, limescale, the toilet seat, cracks in the basin or bath.",
+          "Windows, doors and locks: cracked panes, sticking handles, the number of keys you received.",
+          "Meters and smoke alarms: a photo of each reading on the day you move in."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Who should make the move-in report, the tenant or the landlord?",
+          "a": "Either. Many landlords make one; a tenant who makes their own as well and sends it the same day has a record that does not depend on anyone else’s."
+        },
+        {
+          "q": "Is there a move-in report template?",
+          "a": "There is no fixed form. Make a section per room once, and the report becomes your template: duplicate it for the next property or for the move-out."
+        },
+        {
+          "q": "Is the move-in report legally valid?",
+          "a": "Provaro makes the photo record, not the legal document. If your lease or local rules ask for a signed inspection form, use it, and attach the dated photo PDF as the evidence behind it."
+        }
+      ],
+      "related": [
+        "move-out-report",
+        "rental-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "move-out-report",
+      "ct": "u-moveout",
+      "shot": "report-library",
+      "title": "Move-out inspection report with photos, as a PDF — Provaro",
+      "description": "Make a move-out report on your iPhone: rephotograph each room from the move-in spots, circle what changed and keep a dated PDF for the deposit settlement.",
+      "card": "The flat as you hand it back, room by room, next to the move-in photos.",
+      "eyebrow": "Move-out report",
+      "h1": [
+        "Hand back the keys",
+        "with the proof in your pocket."
+      ],
+      "lede": "At move-out the deposit is settled, and the argument is about what changed. Duplicate the move-in report, photograph each room again from the same spot, and keep a dated PDF of the place as you left it.",
+      "problem": {
+        "h2": "The deposit is decided at the move-out inspection",
+        "p": [
+          "The landlord walks through with a list of things to deduct for: a scuff here, a stain there, a cleaning bill. A tenant without photos can only say it was like that already. A landlord without photos cannot show that it was not.",
+          "A move-out report taken just before the keys change hands turns that into a comparison. The same rooms, from the same spots as on day one, each with a date. Fair wear and new damage are easy to tell apart when the two photos sit next to each other."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Open the move-in report",
+          "p": "Find it in the library by address and duplicate it. The rooms, sections and captions are already there."
+        },
+        {
+          "h3": "Same spot, new photo",
+          "p": "Rephotograph each room from where the move-in photo was taken. Circle anything new, and caption what was repaired or cleaned."
+        },
+        {
+          "h3": "Keep both PDFs together",
+          "p": "Send the move-out report on the day the keys are handed back. If the deposit is questioned, the two dated reports say what changed."
+        }
+      ],
+      "list": {
+        "h2": "Move-out checklist: what to photograph",
+        "intro": "Photograph the place clean and empty, in the same order as at move-in.",
+        "items": [
+          "Every room from the same corner as the move-in photo.",
+          "Each mark from the move-in report, to show it is unchanged.",
+          "Anything you repaired or filled, close up, with a caption.",
+          "The oven, fridge, bathroom and windows after the final clean.",
+          "Meter readings on the day you hand over the keys.",
+          "The keys themselves, laid out, before you give them back."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can I make a move-out report without a move-in report?",
+          "a": "Yes. It still shows the state you left the place in, on a dated report. It is strongest next to a move-in report, so start one at the next move-in."
+        },
+        {
+          "q": "Can I make it during the move-out inspection with the landlord?",
+          "a": "Yes. It works offline in an empty flat with no signal, and the PDF is ready to send before you leave the building."
+        },
+        {
+          "q": "Does Provaro decide who pays for the damage?",
+          "a": "No. It makes the dated photo record that both sides can look at. What counts as wear and tear and what is deducted from the deposit depends on the lease and local rules."
+        }
+      ],
+      "related": [
+        "move-in-report",
+        "rental-inspection-report",
+        "cleaning-report"
       ]
     },
     {

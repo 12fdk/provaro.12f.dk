@@ -103,6 +103,8 @@
       "slugs": [
         "insurance-damage-report",
         "rental-inspection-report",
+        "move-in-report",
+        "move-out-report",
         "airbnb-damage-claim-photos",
         "moving-inventory-photos",
         "equipment-hire-condition-report",
@@ -332,8 +334,8 @@
       "slug": "rental-inspection-report",
       "ct": "u-rental",
       "shot": "report-editor",
-      "title": "État des lieux d’entrée et de sortie en photos — Provaro",
-      "description": "Photographiez le logement à l’entrée et à la sortie, annotez les dégâts existants et gardez un PDF daté pour le dépôt de garantie. Bailleurs et locataires.",
+      "title": "État des lieux en photos, pour le dépôt de garantie — Provaro",
+      "description": "Photographiez le logement à l’arrivée puis au départ, entourez les dégâts et gardez deux PDF datés pour le dépôt de garantie. Bailleurs, agences et locataires.",
       "card": "Photos d’état des lieux d’entrée et de sortie dans un PDF daté, pour le jour où l’on parle du dépôt de garantie.",
       "eyebrow": "États des lieux",
       "h1": [
@@ -389,9 +391,141 @@
         }
       ],
       "related": [
-        "airbnb-damage-claim-photos",
-        "damp-and-mould-report",
-        "snagging-list-app"
+        "move-in-report",
+        "move-out-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "move-in-report",
+      "ct": "u-movein",
+      "shot": "markup",
+      "title": "État des lieux d’entrée en photos, en PDF — Provaro",
+      "description": "Faites l’état des lieux d’entrée sur iPhone : photographiez chaque pièce le premier jour, entourez les défauts déjà présents et envoyez un PDF daté. Locataires et bailleurs.",
+      "card": "L’état du logement le premier jour, chaque défaut existant entouré, dans un PDF daté.",
+      "eyebrow": "État des lieux d’entrée",
+      "h1": [
+        "Le premier jour, en photos.",
+        "Chaque défaut déjà présent."
+      ],
+      "lede": "C’est l’état des lieux d’entrée qui protège le dépôt de garantie. Photographiez chaque pièce avant l’arrivée des cartons, entourez les rayures, taches et éclats déjà présents, et envoyez le PDF daté à l’autre partie le jour même.",
+      "problem": {
+        "h2": "Ce qui n’est pas noté à l’entrée devient votre dégât à la sortie",
+        "p": [
+          "Le jour du déménagement, personne ne regarde le plan de travail. Un an plus tard, la brûlure dessus est la première chose que montre le bailleur, et la seule question est de savoir si elle était là avant vous.",
+          "Un état des lieux d’entrée en photos répond à cette question avant qu’on la pose. Chaque pièce photographiée, les défauts existants entourés et légendés, une date sur le rapport : fait dans le logement vide, envoyé avant la première nuit. Il complète l’état des lieux contradictoire, il ne le remplace pas."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Avant l’arrivée des meubles",
+          "p": "Créez un rapport avec l’adresse et une section par pièce. Une pièce vide montre chaque mur et chaque sol."
+        },
+        {
+          "h3": "Entourez ce qui est déjà là",
+          "p": "Une vue d’ensemble par pièce, puis un gros plan de chaque marque, tache et éclat. Entourez et légendez : « Brûlure, plan de travail à gauche des plaques. »"
+        },
+        {
+          "h3": "Envoyez-le le jour même",
+          "p": "Envoyez le PDF au bailleur ou au locataire avant la première nuit. Gardez votre copie : à la sortie, c’est le rapport de comparaison."
+        }
+      ],
+      "list": {
+        "h2": "Checklist d’entrée : ce qu’il faut photographier",
+        "intro": "Pièce par pièce. Ce sont les points que l’état des lieux de sortie regarde en premier.",
+        "items": [
+          "Murs et plafonds : trous, traces, fissures, décolorations et tout signe d’humidité.",
+          "Sols : rayures sur le parquet, taches et brûlures sur la moquette, usure aux passages de portes.",
+          "Cuisine : plans de travail, plaques, intérieur du four et du réfrigérateur, portes et charnières des placards.",
+          "Salle de bains : joints silicone, joints de carrelage, calcaire, abattant des WC, fissures du lavabo ou de la baignoire.",
+          "Fenêtres, portes et serrures : vitres fêlées, poignées qui coincent, le nombre de clés remises.",
+          "Compteurs et détecteurs de fumée : une photo de chaque relevé le jour de l’entrée."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Qui doit faire l’état des lieux d’entrée, le locataire ou le bailleur ?",
+          "a": "Les deux peuvent le faire. Souvent le bailleur ou l’agence s’en charge ; un locataire qui fait aussi le sien et l’envoie le jour même a une trace qui ne dépend de personne d’autre."
+        },
+        {
+          "q": "Existe-t-il un modèle d’état des lieux d’entrée ?",
+          "a": "Il n’y a pas de formulaire figé. Créez une section par pièce une fois, et le rapport devient votre modèle : dupliquez-le pour le logement suivant ou pour la sortie."
+        },
+        {
+          "q": "L’état des lieux en photos a-t-il une valeur juridique ?",
+          "a": "Provaro produit le relevé photo, pas le document juridique. Si votre bail ou les règles locales demandent un état des lieux signé, faites-le, et joignez le PDF photo daté comme preuve."
+        }
+      ],
+      "related": [
+        "move-out-report",
+        "rental-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "move-out-report",
+      "ct": "u-moveout",
+      "shot": "report-library",
+      "title": "État des lieux de sortie en photos, en PDF — Provaro",
+      "description": "Faites l’état des lieux de sortie sur iPhone : rephotographiez chaque pièce depuis les mêmes endroits qu’à l’entrée, entourez ce qui a changé et gardez un PDF daté.",
+      "card": "Le logement tel que vous le rendez, pièce par pièce, à côté des photos d’entrée.",
+      "eyebrow": "État des lieux de sortie",
+      "h1": [
+        "Rendez les clés",
+        "avec la preuve en poche."
+      ],
+      "lede": "À la sortie, on règle le dépôt de garantie, et la discussion porte sur ce qui a changé. Dupliquez l’état des lieux d’entrée, rephotographiez chaque pièce depuis le même endroit et gardez un PDF daté du logement tel que vous l’avez laissé.",
+      "problem": {
+        "h2": "Le dépôt de garantie se décide à l’état des lieux de sortie",
+        "p": [
+          "Le bailleur fait le tour avec une liste de retenues : une trace ici, une tache là, une facture de ménage. Un locataire sans photos peut seulement dire que c’était déjà comme ça. Un bailleur sans photos ne peut pas montrer que ce ne l’était pas.",
+          "Un état des lieux de sortie en photos, fait juste avant la remise des clés, en fait une comparaison. Les mêmes pièces, depuis les mêmes endroits que le premier jour, chacune avec une date. L’usure normale et les nouveaux dégâts se distinguent facilement quand les deux photos sont côte à côte."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Ouvrez l’état des lieux d’entrée",
+          "p": "Retrouvez-le dans la bibliothèque par adresse et dupliquez-le. Les pièces, sections et légendes sont déjà là."
+        },
+        {
+          "h3": "Même endroit, nouvelle photo",
+          "p": "Rephotographiez chaque pièce depuis l’endroit de la photo d’entrée. Entourez tout ce qui est nouveau et légendez ce qui a été réparé ou nettoyé."
+        },
+        {
+          "h3": "Gardez les deux PDF ensemble",
+          "p": "Envoyez l’état des lieux de sortie le jour de la remise des clés. Si le dépôt de garantie est contesté, les deux rapports datés montrent ce qui a changé."
+        }
+      ],
+      "list": {
+        "h2": "Checklist de sortie : ce qu’il faut photographier",
+        "intro": "Photographiez le logement propre et vide, dans le même ordre qu’à l’entrée.",
+        "items": [
+          "Chaque pièce depuis le même angle que la photo d’entrée.",
+          "Chaque défaut de l’état des lieux d’entrée, pour montrer qu’il n’a pas changé.",
+          "Tout ce que vous avez réparé ou rebouché, en gros plan, avec une légende.",
+          "Le four, le réfrigérateur, la salle de bains et les fenêtres après le ménage final.",
+          "Les relevés de compteurs le jour de la remise des clés.",
+          "Les clés elles-mêmes, posées côte à côte, avant de les rendre."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Puis-je faire un état des lieux de sortie sans état des lieux d’entrée ?",
+          "a": "Oui. Il montre quand même l’état dans lequel vous avez laissé le logement, dans un rapport daté. Il a plus de poids à côté d’un état des lieux d’entrée : commencez-en un au prochain emménagement."
+        },
+        {
+          "q": "Puis-je le faire pendant l’état des lieux de sortie avec le bailleur ?",
+          "a": "Oui. Il fonctionne hors ligne, même dans un logement vide sans réseau, et le PDF est prêt à envoyer avant de quitter l’immeuble."
+        },
+        {
+          "q": "Provaro décide-t-il qui paie les dégâts ?",
+          "a": "Non. Il produit le relevé photo daté que les deux parties peuvent consulter. Ce qui relève de l’usure normale et ce qui est retenu sur le dépôt de garantie dépend du bail et des règles applicables."
+        }
+      ],
+      "related": [
+        "move-in-report",
+        "rental-inspection-report",
+        "cleaning-report"
       ]
     },
     {

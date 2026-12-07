@@ -103,6 +103,8 @@
       "slugs": [
         "insurance-damage-report",
         "rental-inspection-report",
+        "move-in-report",
+        "move-out-report",
         "airbnb-damage-claim-photos",
         "moving-inventory-photos",
         "equipment-hire-condition-report",
@@ -332,8 +334,8 @@
       "slug": "rental-inspection-report",
       "ct": "u-rental",
       "shot": "report-editor",
-      "title": "Verbale di consegna immobile in affitto con foto — Provaro",
-      "description": "Fotografa l’immobile a ingresso e uscita, segna i danni già presenti e tieni un PDF datato per il deposito cauzionale. Per proprietari, agenzie e inquilini.",
+      "title": "Stato dell’immobile in affitto con foto, per il deposito cauzionale — Provaro",
+      "description": "Fotografa l’immobile all’ingresso e di nuovo all’uscita, cerchia i danni e tieni due PDF datati per il deposito cauzionale. Per proprietari, agenzie e inquilini.",
       "card": "Foto di ingresso e uscita in un PDF datato, per quando si parla del deposito cauzionale.",
       "eyebrow": "Immobili in affitto",
       "h1": [
@@ -389,9 +391,141 @@
         }
       ],
       "related": [
-        "airbnb-damage-claim-photos",
-        "damp-and-mould-report",
-        "snagging-list-app"
+        "move-in-report",
+        "move-out-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "move-in-report",
+      "ct": "u-movein",
+      "shot": "markup",
+      "title": "Verbale di consegna immobile con foto, in PDF — Provaro",
+      "description": "Prepara il verbale di consegna dell’immobile con l’iPhone: fotografa ogni stanza il giorno dell’ingresso, cerchia i segni già presenti e invia un PDF datato.",
+      "card": "La casa il giorno della consegna delle chiavi, ogni segno già presente cerchiato, in un PDF datato.",
+      "eyebrow": "Verbale di consegna",
+      "h1": [
+        "Il primo giorno, nero su bianco.",
+        "Ogni segno che c’era già."
+      ],
+      "lede": "Il verbale di consegna è quello che tutela il deposito cauzionale. Fotografa ogni stanza prima che arrivino gli scatoloni, cerchia graffi, macchie e scheggiature che ci sono già e manda il PDF datato all’altra parte il giorno stesso.",
+      "problem": {
+        "h2": "Quello che non risulta alla consegna diventa un tuo danno alla riconsegna",
+        "p": [
+          "Il giorno del trasloco nessuno guarda il piano cucina. Dopo un anno la bruciatura che c’è sopra è la prima cosa che il proprietario indica, e l’unica domanda è se c’era già prima di te.",
+          "Un verbale di consegna con le foto risponde prima che qualcuno lo chieda. Ogni stanza fotografata, i segni esistenti cerchiati e descritti, e la data sul report: fatto a casa vuota, inviato prima della prima notte."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Prima che entrino i mobili",
+          "p": "Apri un report con l’indirizzo e crea una sezione per stanza. Una stanza vuota mostra ogni parete e ogni metro di pavimento."
+        },
+        {
+          "h3": "Cerchia quello che c’è già",
+          "p": "Una panoramica di ogni stanza, poi un primo piano di ogni segno, macchia e scheggiatura. Cerchialo e scrivi una didascalia: “Bruciatura sul piano, a sinistra del piano cottura.”"
+        },
+        {
+          "h3": "Invialo il giorno stesso",
+          "p": "Manda il PDF al proprietario o all’inquilino prima della prima notte. Tieni la tua copia: alla riconsegna è il report con cui confrontare."
+        }
+      ],
+      "list": {
+        "h2": "Checklist di ingresso: cosa fotografare",
+        "intro": "Stanza per stanza. Sono le prime cose che si guardano alla riconsegna.",
+        "items": [
+          "Pareti e soffitti: buchi, strisciate, crepe, aloni e qualsiasi traccia di umidità.",
+          "Pavimenti: graffi sul parquet, macchie e bruciature, usura vicino alle porte.",
+          "Cucina: piano di lavoro, piano cottura, interno di forno e frigo, ante e cerniere dei pensili.",
+          "Bagno: silicone, fughe, calcare, la tavoletta del WC, crepe nel lavabo o nella vasca.",
+          "Finestre, porte e serrature: vetri incrinati, maniglie dure, quante chiavi hai ricevuto.",
+          "Contatori e rilevatori di fumo: una foto di ogni lettura il giorno dell’ingresso."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Chi deve fare il verbale di consegna, l’inquilino o il proprietario?",
+          "a": "Tutti e due possono. Molti proprietari e agenzie fanno il loro; un inquilino che fa anche il proprio e lo invia il giorno stesso ha una prova che non dipende da nessun altro."
+        },
+        {
+          "q": "Esiste un fac-simile di verbale di consegna?",
+          "a": "Non c’è un modulo fisso. Crea una volta una sezione per stanza e il report diventa il tuo modello: duplicalo per il prossimo immobile o per la riconsegna."
+        },
+        {
+          "q": "Ha valore legale?",
+          "a": "Provaro fa la documentazione fotografica, non il documento legale. Se il contratto o l’agenzia chiedono un verbale firmato, usalo e allega il PDF datato con le foto come prova."
+        }
+      ],
+      "related": [
+        "move-out-report",
+        "rental-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "move-out-report",
+      "ct": "u-moveout",
+      "shot": "report-library",
+      "title": "Verbale di riconsegna immobile con foto, per il deposito — Provaro",
+      "description": "Prepara il verbale di riconsegna con l’iPhone: rifotografa ogni stanza dagli stessi punti dell’ingresso, cerchia cosa è cambiato e tieni un PDF datato per il deposito.",
+      "card": "La casa come la restituisci, stanza per stanza, accanto alle foto della consegna.",
+      "eyebrow": "Verbale di riconsegna",
+      "h1": [
+        "Restituisci le chiavi",
+        "con le prove in tasca."
+      ],
+      "lede": "Alla riconsegna si decide la restituzione del deposito cauzionale, e la discussione è su cosa è cambiato. Duplica il verbale di consegna, rifotografa ogni stanza dallo stesso punto e tieni un PDF datato della casa come l’hai lasciata.",
+      "problem": {
+        "h2": "Il deposito si decide il giorno della riconsegna",
+        "p": [
+          "Il proprietario gira per casa con l’elenco di cosa trattenere: una strisciata qui, una macchia là, le pulizie. Un inquilino senza foto può solo dire che era già così. Un proprietario senza foto non può dimostrare il contrario.",
+          "Un verbale di riconsegna con le foto, fatto poco prima di consegnare le chiavi, lo trasforma in un confronto. Le stesse stanze, dagli stessi punti del primo giorno, ognuna con la sua data. Normale usura e danno nuovo si distinguono subito quando le due foto stanno una accanto all’altra."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Apri il verbale di consegna",
+          "p": "Cercalo nella libreria per indirizzo e duplicalo. Stanze, sezioni e didascalie sono già lì."
+        },
+        {
+          "h3": "Stesso punto, foto nuova",
+          "p": "Rifotografa ogni stanza da dove era stata scattata la foto d’ingresso. Cerchia quello che è nuovo e scrivi cosa hai riparato o pulito."
+        },
+        {
+          "h3": "Tieni insieme i due PDF",
+          "p": "Invia il verbale di riconsegna il giorno in cui restituisci le chiavi. Se il deposito viene contestato, i due report datati dicono cosa è cambiato."
+        }
+      ],
+      "list": {
+        "h2": "Checklist di uscita: cosa fotografare",
+        "intro": "Fotografa la casa pulita e vuota, nello stesso ordine dell’ingresso.",
+        "items": [
+          "Ogni stanza dallo stesso angolo della foto d’ingresso.",
+          "Ogni segno del verbale di consegna, per mostrare che è invariato.",
+          "Quello che hai riparato o stuccato, da vicino, con una didascalia.",
+          "Forno, frigo, bagno e finestre dopo le pulizie finali.",
+          "Le letture dei contatori il giorno della riconsegna.",
+          "Le chiavi stesse, ben in vista, prima di consegnarle."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Posso fare il verbale di riconsegna senza quello di consegna?",
+          "a": "Sì. Mostra comunque, in un report datato, come hai lasciato la casa. Ha più forza accanto a un verbale di consegna, quindi iniziane uno al prossimo ingresso."
+        },
+        {
+          "q": "Posso farlo durante il sopralluogo con il proprietario?",
+          "a": "Sì. Funziona offline, anche in una casa vuota senza campo, e il PDF è pronto da inviare prima di uscire dal palazzo."
+        },
+        {
+          "q": "Provaro decide chi paga i danni?",
+          "a": "No. Fa la documentazione fotografica datata che entrambe le parti possono guardare. Cosa è normale usura e cosa si trattiene dal deposito dipende dal contratto e dalle norme."
+        }
+      ],
+      "related": [
+        "move-in-report",
+        "rental-inspection-report",
+        "cleaning-report"
       ]
     },
     {

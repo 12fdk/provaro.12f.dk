@@ -103,6 +103,8 @@
       "slugs": [
         "insurance-damage-report",
         "rental-inspection-report",
+        "move-in-report",
+        "move-out-report",
         "airbnb-damage-claim-photos",
         "moving-inventory-photos",
         "equipment-hire-condition-report",
@@ -333,7 +335,7 @@
       "ct": "u-rental",
       "shot": "report-editor",
       "title": "Protokół zdawczo-odbiorczy mieszkania ze zdjęciami — Provaro",
-      "description": "Sfotografuj mieszkanie przy wprowadzce i wyprowadzce, zaznacz uszkodzenia i zachowaj datowany PDF na rozmowę o kaucji. Dla wynajmujących i najemców.",
+      "description": "Sfotografuj mieszkanie przy wprowadzce i drugi raz przy wyprowadzce, zaznacz uszkodzenia i zachowaj dwa datowane PDF na rozmowę o kaucji. Dla wynajmujących i najemców.",
       "card": "Zdjęcia z wprowadzki i wyprowadzki w datowanym PDF, na wypadek rozmowy o kaucji.",
       "eyebrow": "Wynajem mieszkań",
       "h1": [
@@ -389,9 +391,141 @@
         }
       ],
       "related": [
-        "airbnb-damage-claim-photos",
-        "damp-and-mould-report",
-        "snagging-list-app"
+        "move-in-report",
+        "move-out-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "move-in-report",
+      "ct": "u-movein",
+      "shot": "markup",
+      "title": "Protokół przekazania mieszkania przy wprowadzce, ze zdjęciami — Provaro",
+      "description": "Zrób protokół zdawczo-odbiorczy przy wprowadzce na iPhonie: sfotografuj każdy pokój pierwszego dnia, zakreśl istniejące uszkodzenia i wyślij datowany PDF.",
+      "card": "Stan mieszkania pierwszego dnia, każdy istniejący ślad zakreślony, w datowanym PDF.",
+      "eyebrow": "Protokół przy wprowadzce",
+      "h1": [
+        "Pierwszy dzień, udokumentowany.",
+        "Każdy ślad, który już był."
+      ],
+      "lede": "To protokół z wprowadzki chroni kaucję. Sfotografuj każdy pokój, zanim wniesiesz kartony, zakreśl rysy, plamy i odpryski, które już są, i jeszcze tego samego dnia wyślij datowany PDF drugiej stronie.",
+      "problem": {
+        "h2": "Czego nie zapiszesz pierwszego dnia, to przy wyprowadzce będzie twoja szkoda",
+        "p": [
+          "W dniu przeprowadzki nikt nie patrzy na blat. Rok później przypalenie na nim jest pierwszą rzeczą, którą pokazuje wynajmujący, a jedyne pytanie brzmi: czy było tam przed tobą?",
+          "Protokół przekazania mieszkania ze zdjęciami odpowiada na to pytanie, zanim ktoś je zada. Zdjęcia każdego pokoju, istniejące ślady zakreślone i opisane, data na raporcie: zrobiony w pustym mieszkaniu, wysłany przed pierwszą nocą."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Zanim wniesiesz meble",
+          "p": "Załóż raport z adresem i zrób sekcję na każdy pokój. W pustym pokoju widać każdą ścianę i całą podłogę."
+        },
+        {
+          "h3": "Zakreśl to, co już jest",
+          "p": "Ujęcie ogólne każdego pokoju, potem zbliżenie każdego śladu, plamy i odprysku. Zakreśl i opisz: „Przypalenie na blacie, na lewo od płyty”."
+        },
+        {
+          "h3": "Wyślij tego samego dnia",
+          "p": "Wyślij PDF wynajmującemu albo najemcy przed pierwszą nocą. Zachowaj swoją kopię: przy wyprowadzce to z nią porównasz stan mieszkania."
+        }
+      ],
+      "list": {
+        "h2": "Checklista przy wprowadzce: co sfotografować",
+        "intro": "Idź pokój po pokoju. Na te rzeczy patrzy się najpierw przy odbiorze mieszkania.",
+        "items": [
+          "Ściany i sufity: dziury, otarcia, pęknięcia, przebarwienia i oznaki wilgoci.",
+          "Podłogi: rysy na panelach i parkiecie, plamy i przypalenia na wykładzinie, przetarcia w przejściach.",
+          "Kuchnia: blaty, płyta, wnętrze piekarnika i lodówki, drzwiczki szafek i zawiasy.",
+          "Łazienka: silikon, fugi, kamień, deska sedesowa, pęknięcia umywalki lub wanny.",
+          "Okna, drzwi i zamki: pęknięte szyby, zacinające się klamki, liczba otrzymanych kluczy.",
+          "Liczniki i czujniki dymu: zdjęcie każdego stanu licznika w dniu wprowadzki."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kto powinien zrobić protokół przy wprowadzce: najemca czy wynajmujący?",
+          "a": "Każdy z nich. Wielu wynajmujących robi własny; najemca, który zrobi też swój i wyśle go tego samego dnia, ma zapis niezależny od nikogo."
+        },
+        {
+          "q": "Czy jest wzór protokołu zdawczo-odbiorczego?",
+          "a": "Nie ma sztywnego formularza. Raz zrób sekcję na każdy pokój, a raport stanie się twoim wzorem: zduplikuj go przy kolejnym mieszkaniu albo przy wyprowadzce."
+        },
+        {
+          "q": "Czy taki protokół jest ważny prawnie?",
+          "a": "Provaro robi dokumentację zdjęciową, nie dokument prawny. Jeśli umowa najmu wymaga podpisanego protokołu, sporządź go, a datowany PDF ze zdjęciami dołącz jako dowód."
+        }
+      ],
+      "related": [
+        "move-out-report",
+        "rental-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "move-out-report",
+      "ct": "u-moveout",
+      "shot": "report-library",
+      "title": "Protokół zwrotu mieszkania przy wyprowadzce, ze zdjęciami — Provaro",
+      "description": "Zrób protokół zwrotu mieszkania na iPhonie: sfotografuj każdy pokój z tych samych miejsc co przy wprowadzce, zakreśl zmiany i zachowaj datowany PDF do zwrotu kaucji.",
+      "card": "Mieszkanie w stanie, w jakim je oddajesz, pokój po pokoju, obok zdjęć z wprowadzki.",
+      "eyebrow": "Protokół przy wyprowadzce",
+      "h1": [
+        "Oddaj klucze",
+        "z dowodem w kieszeni."
+      ],
+      "lede": "Przy wyprowadzce rozlicza się kaucję, a spór dotyczy tego, co się zmieniło. Zduplikuj protokół z wprowadzki, sfotografuj każdy pokój z tego samego miejsca i zachowaj datowany PDF mieszkania w stanie, w jakim je zostawiasz.",
+      "problem": {
+        "h2": "O zwrocie kaucji decyduje odbiór mieszkania",
+        "p": [
+          "Wynajmujący chodzi po mieszkaniu z listą potrąceń: tu otarcie, tam plama, do tego rachunek za sprzątanie. Najemca bez zdjęć może tylko powiedzieć, że tak już było. Wynajmujący bez zdjęć nie pokaże, że nie było.",
+          "Protokół zwrotu mieszkania zrobiony tuż przed oddaniem kluczy zamienia to w porównanie. Te same pokoje, z tych samych miejsc co pierwszego dnia, każdy z datą. Normalne zużycie i nowe uszkodzenia łatwo odróżnić, gdy oba zdjęcia leżą obok siebie."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Otwórz protokół z wprowadzki",
+          "p": "Znajdź go w bibliotece po adresie i zduplikuj. Pokoje, sekcje i opisy już tam są."
+        },
+        {
+          "h3": "To samo miejsce, nowe zdjęcie",
+          "p": "Sfotografuj każdy pokój z miejsca, z którego zrobiono zdjęcie przy wprowadzce. Zakreśl wszystko, co nowe, i opisz, co naprawiono lub wyczyszczono."
+        },
+        {
+          "h3": "Trzymaj oba PDF razem",
+          "p": "Wyślij protokół z wyprowadzki w dniu oddania kluczy. Jeśli zwrot kaucji stanie pod znakiem zapytania, dwa datowane raporty pokażą, co się zmieniło."
+        }
+      ],
+      "list": {
+        "h2": "Checklista przy wyprowadzce: co sfotografować",
+        "intro": "Sfotografuj mieszkanie czyste i puste, w tej samej kolejności co przy wprowadzce.",
+        "items": [
+          "Każdy pokój z tego samego rogu co na zdjęciu z wprowadzki.",
+          "Każdy ślad z protokołu z wprowadzki, żeby pokazać, że się nie zmienił.",
+          "Wszystko, co naprawiłeś lub zaszpachlowałeś, z bliska i z opisem.",
+          "Piekarnik, lodówkę, łazienkę i okna po końcowym sprzątaniu.",
+          "Stany liczników w dniu oddania kluczy.",
+          "Same klucze, rozłożone, zanim je oddasz."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Czy mogę zrobić protokół przy wyprowadzce bez protokołu z wprowadzki?",
+          "a": "Tak. Nadal pokazuje, w jakim stanie zostawiasz mieszkanie, w datowanym raporcie. Najmocniejszy jest obok protokołu z wprowadzki, więc przy następnej przeprowadzce zacznij od niego."
+        },
+        {
+          "q": "Czy mogę go zrobić podczas odbioru mieszkania z wynajmującym?",
+          "a": "Tak. Działa offline, także w pustym mieszkaniu bez zasięgu, a PDF jest gotowy do wysłania, zanim wyjdziesz z budynku."
+        },
+        {
+          "q": "Czy Provaro rozstrzyga, kto płaci za szkody?",
+          "a": "Nie. Robi datowaną dokumentację zdjęciową, na którą mogą spojrzeć obie strony. Co jest normalnym zużyciem, a co potrąca się z kaucji, zależy od umowy najmu i przepisów."
+        }
+      ],
+      "related": [
+        "move-in-report",
+        "rental-inspection-report",
+        "cleaning-report"
       ]
     },
     {

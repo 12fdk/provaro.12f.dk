@@ -103,6 +103,8 @@
       "slugs": [
         "insurance-damage-report",
         "rental-inspection-report",
+        "move-in-report",
+        "move-out-report",
         "airbnb-damage-claim-photos",
         "moving-inventory-photos",
         "equipment-hire-condition-report",
@@ -332,8 +334,8 @@
       "slug": "rental-inspection-report",
       "ct": "u-rental",
       "shot": "report-editor",
-      "title": "Inspectierapport huurwoning — in- en uitcheck — Provaro",
-      "description": "Fotografeer een huurwoning bij in- en uitcheck, markeer bestaande schade en bewaar een gedateerde PDF voor de borg. Voor verhuurders, beheerders en huurders.",
+      "title": "Inspectierapport huurwoning met foto’s, voor de borg — Provaro",
+      "description": "Fotografeer een huurwoning bij de intrek en opnieuw bij vertrek, omcirkel schade en bewaar twee gedateerde PDF’s voor de borg. Voor verhuurders, beheerders en huurders.",
       "card": "Foto’s bij in- en uitcheck in een gedateerde PDF, voor als het over de borg gaat.",
       "eyebrow": "Inspectie huurwoning",
       "h1": [
@@ -389,9 +391,141 @@
         }
       ],
       "related": [
-        "airbnb-damage-claim-photos",
-        "damp-and-mould-report",
-        "snagging-list-app"
+        "move-in-report",
+        "move-out-report",
+        "airbnb-damage-claim-photos"
+      ]
+    },
+    {
+      "slug": "move-in-report",
+      "ct": "u-movein",
+      "shot": "markup",
+      "title": "Opleveringsrapport huurwoning bij intrek, met foto’s — Provaro",
+      "description": "Maak het opleveringsrapport bij intrek op je iPhone: fotografeer elke kamer op dag één, omcirkel bestaande schade en stuur een gedateerde PDF. Voor huurders en verhuurders.",
+      "card": "De staat van de woning op dag één, elke bestaande beschadiging omcirkeld, in een gedateerde PDF.",
+      "eyebrow": "Opleveringsrapport bij intrek",
+      "h1": [
+        "Dag één, vastgelegd.",
+        "Elke plek die er al was."
+      ],
+      "lede": "Het opleveringsrapport bij intrek is het rapport dat je borg beschermt. Fotografeer elke kamer voordat de dozen binnenkomen, omcirkel de krassen, vlekken en beschadigingen die er al zijn, en stuur de gedateerde PDF dezelfde dag naar de andere partij.",
+      "problem": {
+        "h2": "Wat op dag één niet is vastgelegd, wordt bij vertrek jouw schade",
+        "p": [
+          "Op de verhuisdag kijkt niemand naar het werkblad. Een jaar later is de brandplek erop het eerste waar de verhuurder naar wijst, en de enige vraag is of die er al was voor jij kwam.",
+          "Een inspectierapport bij intrek beantwoordt die vraag voordat iemand hem stelt. Foto’s van elke kamer, bestaande schade omcirkeld en beschreven, een datum op het rapport: gemaakt in de lege woning, verstuurd voor de eerste nacht."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Voordat de meubels erin staan",
+          "p": "Start een rapport met het adres en maak een onderdeel per kamer. Een lege kamer laat elke wand en elke vloer zien."
+        },
+        {
+          "h3": "Omcirkel wat er al is",
+          "p": "Een overzicht van elke kamer, dan een close-up van elke plek, vlek en beschadiging. Omcirkel en beschrijf: “Brandplek, werkblad links van de kookplaat.”"
+        },
+        {
+          "h3": "Stuur het dezelfde dag",
+          "p": "Mail de PDF voor de eerste nacht naar de verhuurder of huurder. Bewaar je kopie: bij vertrek is dit het rapport waarmee je vergelijkt."
+        }
+      ],
+      "list": {
+        "h2": "Checklist bij intrek: wat je fotografeert",
+        "intro": "Kamer voor kamer. Dit zijn de dingen waar bij de eindinspectie het eerst naar gekeken wordt.",
+        "items": [
+          "Wanden en plafonds: gaten, schrammen, scheuren, verkleuring en tekenen van vocht.",
+          "Vloeren: krassen in hout of laminaat, vlekken en brandplekken in tapijt, slijtage bij deuropeningen.",
+          "Keuken: werkbladen, kookplaat, binnenkant van oven en koelkast, kastdeurtjes en scharnieren.",
+          "Badkamer: kit, voegen, kalkaanslag, de toiletbril, barsten in wastafel of bad.",
+          "Ramen, deuren en sloten: gebarsten glas, klemmende klinken, het aantal sleutels dat je kreeg.",
+          "Meters en rookmelders: een foto van elke meterstand op de dag van de intrek."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Wie maakt het opleveringsrapport, de huurder of de verhuurder?",
+          "a": "Allebei kan. Vaak maakt de verhuurder of makelaar er een; een huurder die ook een eigen rapport maakt en het dezelfde dag verstuurt, heeft vastlegging die van niemand anders afhangt."
+        },
+        {
+          "q": "Is er een sjabloon voor het opleveringsrapport?",
+          "a": "Er is geen vast formulier. Maak één keer een onderdeel per kamer, en het rapport wordt je sjabloon: dupliceer het voor de volgende woning of voor de eindinspectie."
+        },
+        {
+          "q": "Is dit rapport juridisch geldig?",
+          "a": "Provaro maakt de fotovastlegging, niet het juridische document. Vraagt je huurcontract om een ondertekend proces-verbaal van oplevering, gebruik dat dan en voeg de gedateerde foto-PDF toe als bewijs."
+        }
+      ],
+      "related": [
+        "move-out-report",
+        "rental-inspection-report",
+        "damp-and-mould-report"
+      ]
+    },
+    {
+      "slug": "move-out-report",
+      "ct": "u-moveout",
+      "shot": "report-library",
+      "title": "Eindinspectie huurwoning met foto’s, als PDF — Provaro",
+      "description": "Leg de oplevering bij vertrek vast op je iPhone: fotografeer elke kamer opnieuw vanaf dezelfde plek als bij intrek, omcirkel wat veranderd is en bewaar een gedateerde PDF voor de borg.",
+      "card": "De woning zoals je hem teruggeeft, kamer voor kamer, naast de foto’s van de intrek.",
+      "eyebrow": "Eindinspectie huurwoning",
+      "h1": [
+        "Lever de sleutels in",
+        "met het bewijs op zak."
+      ],
+      "lede": "Bij vertrek wordt de borg afgerekend, en de discussie gaat over wat er veranderd is. Dupliceer het opleveringsrapport van de intrek, fotografeer elke kamer opnieuw vanaf dezelfde plek en bewaar een gedateerde PDF van de woning zoals je hem achterliet.",
+      "problem": {
+        "h2": "Over de borg wordt beslist bij de eindinspectie",
+        "p": [
+          "De verhuurder loopt rond met een lijstje voor de borg: hier een schram, daar een vlek, plus een schoonmaakrekening. Een huurder zonder foto’s kan alleen zeggen dat het al zo was. Een verhuurder zonder foto’s kan niet laten zien dat het niet zo was.",
+          "Een eindinspectie met foto’s, gemaakt vlak voor de sleuteloverdracht, maakt er een vergelijking van. Dezelfde kamers, vanaf dezelfde plekken als op dag één, elk met een datum. Normale slijtage en nieuwe schade zijn makkelijk uit elkaar te houden als de twee foto’s naast elkaar staan."
+        ]
+      },
+      "steps": [
+        {
+          "h3": "Open het rapport van de intrek",
+          "p": "Zoek het in de bibliotheek op adres en dupliceer het. Kamers, onderdelen en bijschriften staan er al in."
+        },
+        {
+          "h3": "Zelfde plek, nieuwe foto",
+          "p": "Fotografeer elke kamer vanaf de plek van de intrekfoto. Omcirkel alles wat nieuw is en beschrijf wat gerepareerd of schoongemaakt is."
+        },
+        {
+          "h3": "Bewaar beide PDF’s samen",
+          "p": "Stuur het rapport van de oplevering op de dag dat je de sleutels inlevert. Wordt de borg betwist, dan laten de twee gedateerde rapporten zien wat er veranderd is."
+        }
+      ],
+      "list": {
+        "h2": "Checklist bij vertrek: wat je fotografeert",
+        "intro": "Fotografeer de woning schoon en leeg, in dezelfde volgorde als bij de intrek.",
+        "items": [
+          "Elke kamer vanuit dezelfde hoek als de intrekfoto.",
+          "Elke plek uit het opleveringsrapport bij intrek, om te laten zien dat die niet veranderd is.",
+          "Alles wat je gerepareerd of dichtgemaakt hebt, van dichtbij, met een bijschrift.",
+          "Oven, koelkast, badkamer en ramen na de eindschoonmaak.",
+          "De meterstanden op de dag van de sleuteloverdracht.",
+          "De sleutels zelf, naast elkaar gelegd, voordat je ze inlevert."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Kan ik een eindinspectie vastleggen zonder rapport van de intrek?",
+          "a": "Ja. Het laat nog steeds zien in welke staat je de woning achterliet, in een gedateerd rapport. Het sterkst is het naast een rapport van de intrek, dus begin daarmee bij de volgende verhuizing."
+        },
+        {
+          "q": "Kan ik het maken tijdens de eindinspectie met de verhuurder?",
+          "a": "Ja. Het werkt offline, ook in een lege woning zonder bereik, en de PDF is klaar om te versturen voordat je het pand uit loopt."
+        },
+        {
+          "q": "Beslist Provaro wie de schade betaalt?",
+          "a": "Nee. Het maakt de gedateerde fotovastlegging waar beide partijen naar kunnen kijken. Wat normale slijtage is en wat van de borg wordt ingehouden, hangt af van het huurcontract en de regels die gelden."
+        }
+      ],
+      "related": [
+        "move-in-report",
+        "rental-inspection-report",
+        "cleaning-report"
       ]
     },
     {
