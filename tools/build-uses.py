@@ -57,7 +57,8 @@ CHEVRON = ('<svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><
 
 UMAMI = """<script>
 (function(){var H="provaro.12f.dk",d=document;if(location.hostname===H||location.hostname==="www."+H){var s=d.createElement("script");s.src="https://umami.robert-jensen.dk/script.js";s.defer=true;s.dataset.websiteId="007e0c65-405a-4881-99a3-ca9bb0895715";s.dataset.performance="true";d.head.appendChild(s);}})();
-</script>"""
+</script>
+  <script src="/assets/js/track.js" data-store-prop="placement" defer></script>"""
 
 SCROLL = """<script>
 (function () {
@@ -100,7 +101,7 @@ class Page:
     def store(self, ct):
         token = "site-provaro" + (f"-{self.lang['dirname']}" if self.lang["dirname"] else "") + f"-{ct}"
         assert len(token) <= 40, token
-        return STORE.format(store=self.lang["store"]) + f"?ct={token}&amp;mt=8"
+        return STORE.format(store=self.lang["store"]) + f"?pt=127521693&amp;ct={token}&amp;mt=8"
 
     def badge_link(self, ct):
         return (f'<a data-umami-event="appstore-click" data-umami-event-placement="cta" class="appstore" '
