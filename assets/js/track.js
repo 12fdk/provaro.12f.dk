@@ -94,12 +94,14 @@
     if (el.closest("aside")) return "aside";
     return "content";
   }
+  var UTILITY = /^(section|prose|relative|absolute|sticky|block|hidden|group|container|grid|flex|hs-|on-|col-|row-|order-|[pm][trblxy]?-|w-|h-|max-|min-|gap-|bg-|text-|font-|border|rounded|z-|overflow|space-|items-|justify-|self-|mx-|my-|lg-|md-|sm-)/;
   function section(el) {
     var s = el.closest("section, article");
     if (!s) return "";
     if (s.id) return s.id;
+    // The first class that names the section, not a utility class.
     var c = (s.getAttribute("class") || "").split(/\s+/).filter(function (x) {
-      return x && x !== "section" && !/^(hs-|col-|md:|sm:|lg:|on-)/.test(x);
+      return x && !/[:\[\/]/.test(x) && !UTILITY.test(x);
     });
     return c[0] || s.tagName.toLowerCase();
   }
